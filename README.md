@@ -18,6 +18,7 @@ Officium is accepted (GitDocRead requirement SYS025).
 | `alma-redemptoris-mater`, `ave-regina-caelorum`, `regina-caeli`, `salve-regina` | hymn (Marian antiphons) | la, it, en | Divinum Officium | MIT |
 | `ordo-missae` | liturgy | la, it, en | Divinum Officium | MIT |
 | `baltimore-catechism` | catechism | en (No. 1, 1885) | [Project Gutenberg #14551](https://github.com/GITenberg/A-Catechism-of-Christian-Doctrine_14551) | public domain |
+| `pius-x-catechism-1905` | catechism | **it** Compendio della dottrina cristiana (Roma, 1905): Prime nozioni, Catechismo breve, Catechismo maggiore of Saint Pius X (993 questions), Istruzione sopra le feste, Breve storia della religione, Orazioni | [it.wikisource.org](https://it.wikisource.org/wiki/Compendio_della_dottrina_cristiana), proofread transcription; about 45 errors corrected on the scan | public domain |
 
 The Bible editions use the numbering of the Clementine Vulgate (`vul-clementine`), except the
 Martini Bible, whose numbering (as published by Scrutatio) differs in 102 psalms and 12 other
@@ -29,7 +30,7 @@ Clementine Vulgate, so that the parallel view and references in Hebrew numbering
 
 - Texts of Divinum Officium: MIT License, © Divinum Officium project —
   [LICENSES/MIT-DivinumOfficium.txt](LICENSES/MIT-DivinumOfficium.txt).
-- Clementine Vulgate, Douay-Rheims, Baltimore Catechism: public domain.
+- Clementine Vulgate, Douay-Rheims, Baltimore Catechism, Compendio della dottrina cristiana (1905): public domain.
 - The license of every edition is also given in its `edition.yaml` (`copyright`, `license`, `source`).
 - Manifests and this README: CC0-1.0.
 
@@ -49,7 +50,8 @@ for this version:
 |--------|--------|
 | Divinum Officium | `d6c806624c9dcff6c715ef2d4abc3c9dee25d412` |
 | open-bibles | `8b330654ade69f7c96268c761da18dc83a1f49b7` |
-| gitdocread (converters, branch `dev`) | `42b41a2` |
+| gitdocread (converters, branch `dev`) | `c230e7c` |
+| it.wikisource.org (Compendio 1905) | pages of `Indice:Compendio della dottrina cristiana, Roma, 1905.djvu` read on 2026-11-28 with `tools/import/pius_x.py` |
 | Scrutatio (Martini Bible) | pages read on 2026-11-26 with `tools/import/scrutatio.py`; versification by `packages/gitdocread/tool/derive_vrs.dart` |
 
 ## Known limits
@@ -75,8 +77,17 @@ for this version:
   chapters have their summary; the others (e.g. Psalms after 73) cannot be recovered from the
   site and have none.
 
+- **Compendio della dottrina cristiana (1905)**: the questions are not numbered in the book;
+  here they are numbered in order within each part (Catechismo maggiore 1–993, as in the usual
+  editions). The text of Wikisource was collated with the transcription of clerus.org
+  (maranatha.it) and with an OCR of the scan; the errors found were checked on the scan and
+  corrected (list in `tools/import/pius_x.py`). Some misprints of the book are kept (e.g.
+  "disperazione delle salute").
+
 ## Planned
 
-- Catechisms of Saint Pius X (1905, 1912): public domain, waiting for a digital source of the
-  text.
+- Catechism of Saint Pius X of 1912 (*Catechismo della dottrina cristiana*, 433 questions): no
+  digital source of the 1912 text was found; the editions online reproduce later revisions
+  (e.g. Libreria Editrice Vaticana 1959, with the eucharistic fast of 1957 and the Concordat of
+  1929).
 - Ricciotti Bible: under copyright until 2034 (Giuseppe Ricciotti died in 1964); not included.

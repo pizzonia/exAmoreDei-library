@@ -1,0 +1,43 @@
+language: it
+id: compendio-1905
+title: Compendio della dottrina cristiana prescritto da Sua Santità Papa Pio X alle diocesi della provincia
+  di Roma
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (Roma, Tipografia Vaticana, 1905).
+license: LicenseRef-PublicDomain
+source:
+  title: it.wikisource.org, Compendio della dottrina cristiana (Roma, 1905), transcription proofread on
+    the scan
+  url: https://it.wikisource.org/wiki/Compendio_della_dottrina_cristiana
+  version: fetched 2026-11-28
+source_ids:
+  wikisource-it: Indice:Compendio della dottrina cristiana, Roma, 1905.djvu
+notes: 'Converted by gitdocread tools/import/pius_x.py. Divisions: introduzione, prime-nozioni, breve
+  (Catechismo breve), maggiore (Catechismo maggiore), feste (Istruzione sopra le feste), storia (Breve
+  storia della religione), orazioni. Units: the questions, numbered in order within each division (the
+  book does not number them; maggiore 1–993 as in the usual editions); in storia the numbered paragraphs
+  of the book; elsewhere paragraphs. About 45 errors of the Wikisource text corrected on the scan (list
+  in pius_x.py); the publisher''s reservation of rights of 1905 and the index are omitted.'
+files:
+  - path: 00-introduzione.md
+    sha256: 9951efb4e6b3307ffaba6561b8169a0a993c0625d614858d798496ffb4df53ef
+    bytes: 2057
+  - path: 01-prime-nozioni.md
+    sha256: 2b176202fed7e8e62537523b1a6c6abfe2d118e9f0c0d5e81518630affdd2325
+    bytes: 9998
+  - path: 02-catechismo-breve.md
+    sha256: 183cbbee1bd60799df1d31e6170fe3e25273849d0b100061ae47969fdbb0d7fa
+    bytes: 75652
+  - path: 03-catechismo-maggiore.md
+    sha256: 86a3380a835b6d9e373358388632a7ec78fdee71179c14759e4b1d24b2e490a2
+    bytes: 273450
+  - path: 04-feste.md
+    sha256: 2f92920593fb60fb37c36a903717ee18e681b4951b90374f30e2a9a2c1c65169
+    bytes: 78267
+  - path: 05-storia.md
+    sha256: 9e78d0e972ac1022f8fc20565a650bfff990942ba71d5257e385dd9e8efb1b0b
+    bytes: 82653
+  - path: 06-orazioni.md
+    sha256: b66cde1029e825678597af741071224992c121a99ba8a54837e45b9730596fa5
+    bytes: 15278

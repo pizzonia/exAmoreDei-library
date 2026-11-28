@@ -1,0 +1,18 @@
+id: pius-x-catechism-1905
+kind: catechism
+reference_scheme: units
+title:
+  it: Catechismo maggiore di san Pio X (Compendio della dottrina cristiana, 1905)
+  en: Catechism of Saint Pius X (Compendium of Christian Doctrine, 1905)
+description:
+  it: Prime nozioni, Catechismo breve, Catechismo maggiore (993 domande), istruzione sulle feste, breve
+    storia della religione e orazioni.
+  en: First notions, Short Catechism, Major Catechism (993 questions), instruction on the feasts, short
+    history of religion and prayers (Italian).
+authors:
+- name: Pius X
+  role: author
+date: '1905'
+editions:
+- language: it
+  id: compendio-1905
