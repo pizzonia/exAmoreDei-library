@@ -1,0 +1,12 @@
+id: litany-of-the-sacred-heart
+kind: prayer
+reference_scheme: units
+title:
+  la: Litaniae Sacratissimi Cordis Iesu
+  it: Litanie del Sacro Cuore di Gesù
+  en: Litany of the Sacred Heart of Jesus
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

@@ -1,0 +1,18 @@
+language: it
+id: do
+title: Vexilla Regis (Avanzano i vessilli del Re)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/Italiano/Psalterium/Special/Major Special.txt [Hymnus Quad5 Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 2129e7a1133bdac001935a68beb664ec68983ae6a7e7f86e203ad4705cf95dc8
+    bytes: 1042

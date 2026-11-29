@@ -1,0 +1,12 @@
+id: o-sanctissima
+kind: hymn
+reference_scheme: units
+title:
+  la: O sanctissima
+  it: O santissima
+  en: O sanctissima
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

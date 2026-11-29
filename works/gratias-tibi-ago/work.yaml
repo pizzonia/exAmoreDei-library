@@ -1,0 +1,14 @@
+id: gratias-tibi-ago
+kind: prayer
+reference_scheme: units
+title:
+  la: Oratio S. Thomae Aquinatis post Missam
+  it: Orazione di san Tommaso d'Aquino dopo la Comunione
+  en: Prayer of St Thomas Aquinas after Mass
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

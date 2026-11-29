@@ -1,0 +1,12 @@
+id: sub-tuum-praesidium
+kind: prayer
+reference_scheme: units
+title:
+  la: Sub tuum praesidium
+  it: Sotto la tua protezione
+  en: Sub tuum praesidium
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

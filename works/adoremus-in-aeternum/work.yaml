@@ -1,0 +1,12 @@
+id: adoremus-in-aeternum
+kind: hymn
+reference_scheme: units
+title:
+  la: Adoremus in aeternum
+  it: Adoriamo in eterno
+  en: Adoremus in aeternum
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

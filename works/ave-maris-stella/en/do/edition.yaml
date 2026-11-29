@@ -1,0 +1,18 @@
+language: en
+id: do
+title: Ave maris stella
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/English/Commune/C11.txt [Hymnus Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 235c505b0eb803f5f00c5d75e001faa79174da8a5ceca374771a477e419b4cbc
+    bytes: 811

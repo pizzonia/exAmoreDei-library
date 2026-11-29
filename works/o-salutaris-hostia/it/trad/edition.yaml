@@ -1,0 +1,16 @@
+language: it
+id: trad
+title: O salutifer Ostia
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1905).
+license: LicenseRef-PublicDomain
+source:
+  title: Compendio della dottrina cristiana, Roma 1905, Orazioni quotidiane (it.wikisource.org)
+  url: https://it.wikisource.org/wiki/Compendio_della_dottrina_cristiana
+notes: 'Compendio della dottrina cristiana (1905), Inni al Santissimo Sacramento: the Italian verse paraphrase
+  of the book.'
+files:
+  - path: text.md
+    sha256: aa24d482346c145b59a63d69a6bfc7ceb20af09192b9aa6e40d6b27605be9a90
+    bytes: 393

@@ -1,0 +1,14 @@
+id: adoro-te-devote
+kind: hymn
+reference_scheme: units
+title:
+  la: Adoro te devote
+  it: Ti adoro devotamente
+  en: Adoro te devote
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

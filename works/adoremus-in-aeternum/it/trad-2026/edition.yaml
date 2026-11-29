@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: Adoriamo in eterno
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: 024fbc2bcc75dc9157e7df46b257409e1e55f25e20930734c7ae210c4d8d8893
+    bytes: 459

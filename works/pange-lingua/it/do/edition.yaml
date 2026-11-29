@@ -1,0 +1,18 @@
+language: it
+id: do
+title: Pange lingua (Canta, o lingua)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/Italiano/Tempora/Pent01-4.txt [Hymnus Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 6a8061d290cab2a94856deecfd09dcf486709ef156299a01495a7701023da3f2
+    bytes: 1137

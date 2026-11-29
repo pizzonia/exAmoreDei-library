@@ -1,0 +1,12 @@
+id: en-ego
+kind: prayer
+reference_scheme: units
+title:
+  la: En ego, o bone et dulcissime Iesu
+  it: Eccomi, o mio amato e buon Gesù
+  en: En ego, o bone et dulcissime Iesu
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad

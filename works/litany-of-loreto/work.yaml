@@ -1,0 +1,12 @@
+id: litany-of-loreto
+kind: prayer
+reference_scheme: units
+title:
+  la: Litaniae Lauretanae
+  it: Litanie lauretane
+  en: Litany of Loreto
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

@@ -1,0 +1,12 @@
+id: oratio-s-ambrosii-ad-mensam
+kind: prayer
+reference_scheme: units
+title:
+  la: Oratio S. Ambrosii ante Communionem (Ad mensam)
+  it: Orazione di sant’Ambrogio prima della Comunione
+  en: Prayer of St Ambrose before Communion
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

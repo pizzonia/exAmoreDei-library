@@ -1,0 +1,12 @@
+id: rorate-caeli
+kind: hymn
+reference_scheme: units
+title:
+  la: Rorate caeli
+  it: Stillate, cieli
+  en: Rorate caeli
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

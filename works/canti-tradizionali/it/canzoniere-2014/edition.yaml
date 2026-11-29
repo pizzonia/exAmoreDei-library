@@ -1,0 +1,17 @@
+language: it
+id: canzoniere-2014
+title: Canti tradizionali a Gesù e a Maria
+format: gdr-markdown/1
+direction: ltr
+copyright: Traditional texts, public domain.
+license: LicenseRef-PublicDomain
+source:
+  title: Canzoniere della Tradizione, 4a ed., Priorato San Marco, Lanzago di Silea, 2014
+notes: 'Songs of the sections «Canti a Nostro Signore Gesù Cristo» and «Canti a Maria Santissima» of the
+  songbook that are traditional (St Alphonsus, 19th-century hymns and their Italian adaptations, popular
+  songs); one division per song, units: stanzas; refrains are part of the preceding stanza. The other
+  songs of the book, whose authors or dates are uncertain, are in the private library only.'
+files:
+  - path: text.md
+    sha256: 646d04d07324d4efb747cbc3914fc4bc59371d7f70f34ae3cdcd19ac3cfc50e5
+    bytes: 12714

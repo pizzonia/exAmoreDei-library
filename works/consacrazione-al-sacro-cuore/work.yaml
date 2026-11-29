@@ -1,0 +1,9 @@
+id: consacrazione-al-sacro-cuore
+kind: prayer
+reference_scheme: units
+title:
+  it: Atto di consacrazione al Sacro Cuore (santa Margherita Maria Alacoque)
+  en: Act of consecration to the Sacred Heart (St Margaret Mary)
+editions:
+- language: it
+  id: trad

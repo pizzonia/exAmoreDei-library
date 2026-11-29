@@ -1,0 +1,16 @@
+language: la
+id: trad
+title: Rorate caeli
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
+  url: https://archive.org/details/7liber-usualis-1913
+notes: Liber Usualis 1913, Variae preces, Tempore Adventus, pp. 44*-46*; checked on the scan (accents
+  of the chant omitted).
+files:
+  - path: text.md
+    sha256: 6382b1eeaaf580850dae3f63f25e97f4f1e7ae2a55085dfafb02582f8e121b51
+    bytes: 1016

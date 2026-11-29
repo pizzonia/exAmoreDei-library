@@ -1,0 +1,17 @@
+language: la
+id: trad
+title: Angelus Domini
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1898).
+license: LicenseRef-PublicDomain
+source:
+  title: Raccolta di orazioni e pie opere per le quali sono state concesse dai Sommi Pontefici le SS.
+    Indulgenze, Roma, Tipografia Poliglotta della S. C. de Propaganda Fide, 1898
+  url: https://archive.org/details/raccoltaorazioni0000less
+notes: Raccolta 1898, n. 132; checked on the scan. In Eastertide the Regina caeli is said instead (work
+  regina-caeli).
+files:
+  - path: text.md
+    sha256: 3783b4030c873cd490760fa3b7a579dcf22bd773665525eb60b3b2fe288cf62a
+    bytes: 670

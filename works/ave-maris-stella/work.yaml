@@ -1,0 +1,14 @@
+id: ave-maris-stella
+kind: hymn
+reference_scheme: units
+title:
+  la: Ave maris stella
+  it: Ave, stella del mare
+  en: Ave maris stella
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

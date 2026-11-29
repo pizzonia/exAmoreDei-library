@@ -1,0 +1,14 @@
+id: veni-creator
+kind: hymn
+reference_scheme: units
+title:
+  la: Veni Creator Spiritus
+  it: Vieni, o Spirito Creatore
+  en: Veni Creator Spiritus
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

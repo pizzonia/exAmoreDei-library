@@ -1,0 +1,9 @@
+id: comunione-spirituale
+kind: prayer
+reference_scheme: units
+title:
+  it: Atto di Comunione spirituale (sant’Alfonso)
+  en: Act of spiritual Communion (St Alphonsus)
+editions:
+- language: it
+  id: trad

@@ -1,0 +1,12 @@
+id: o-salutaris-hostia
+kind: hymn
+reference_scheme: units
+title:
+  la: O salutaris Hostia
+  it: O salutifer Ostia
+  en: O salutaris Hostia
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad

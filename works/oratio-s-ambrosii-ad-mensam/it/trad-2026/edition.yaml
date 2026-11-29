@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: Orazione di sant’Ambrogio prima della Comunione
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: 3db623808e37147f3ef65ca7a297861a29904f8ebae61e68cbcd24cf024069d2
+    bytes: 2111

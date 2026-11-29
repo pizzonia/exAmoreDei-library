@@ -1,0 +1,12 @@
+id: angelus
+kind: prayer
+reference_scheme: units
+title:
+  la: Angelus Domini
+  it: Angelus (L’Angelo del Signore)
+  en: The Angelus
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

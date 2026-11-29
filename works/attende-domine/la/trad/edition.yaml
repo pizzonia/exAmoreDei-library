@@ -1,0 +1,16 @@
+language: la
+id: trad
+title: Attende Domine
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
+  url: https://archive.org/details/7liber-usualis-1913
+notes: Liber Usualis 1913, Variae preces, Tempore Quadragesimae, pp. 59*-60*; checked on the scan (accents
+  of the chant omitted).
+files:
+  - path: text.md
+    sha256: 42b682ced4dcecfbccf8a5cc4548bf7d70a2ad26915ece193593e64d44d4ba3d
+    bytes: 738

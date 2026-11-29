@@ -1,0 +1,8 @@
+id: canti-tradizionali
+kind: hymn
+reference_scheme: units
+title:
+  it: Canti tradizionali a Gesù e a Maria
+editions:
+- language: it
+  id: canzoniere-2014

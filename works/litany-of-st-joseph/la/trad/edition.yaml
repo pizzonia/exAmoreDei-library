@@ -1,0 +1,16 @@
+language: la
+id: trad
+title: Litaniae S. Ioseph
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
+  url: https://archive.org/details/7liber-usualis-1913
+notes: Liber Usualis 1913, Variae preces, pp. 70*-72* (In festo S. Joseph, Litaniae); checked on the scan.
+  Approved by St Pius X in 1909. Spelling «Ioseph» for «Joseph» of the book; accents of the chant omitted.
+files:
+  - path: text.md
+    sha256: 6f6d0bf403fdaae3a686d21412ba1becbe2810ca5871328777cead0ea9f525a2
+    bytes: 1808

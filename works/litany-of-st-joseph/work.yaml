@@ -1,0 +1,12 @@
+id: litany-of-st-joseph
+kind: prayer
+reference_scheme: units
+title:
+  la: Litaniae S. Ioseph
+  it: Litanie di san Giuseppe
+  en: Litany of St Joseph
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

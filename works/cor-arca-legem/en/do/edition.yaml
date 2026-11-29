@@ -1,0 +1,18 @@
+language: en
+id: do
+title: Cor, arca legem continens (Sacred Heart)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/English/Tempora/Pent02-5.txt [Hymnus Laudes]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: a35f3d78041a824c68ffe8563d234ae2ff49842d44f092584d30306f35c23928
+    bytes: 929

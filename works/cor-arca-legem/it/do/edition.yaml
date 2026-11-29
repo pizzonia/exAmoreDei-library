@@ -1,0 +1,18 @@
+language: it
+id: do
+title: Cuore, arca che contiene la legge (Sacro Cuore)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/Italiano/Tempora/Pent02-5.txt [Hymnus Laudes]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 43a6b818ff174c5bc78f5868f4da5c0ba024a7a81df136ec48d7dcc11653cdd9
+    bytes: 913

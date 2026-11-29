@@ -1,0 +1,12 @@
+id: veni-sancte-spiritus-reple
+kind: prayer
+reference_scheme: units
+title:
+  la: Veni, Sancte Spiritus, reple
+  it: Vieni, Santo Spirito, riempi
+  en: Come, Holy Spirit, fill
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

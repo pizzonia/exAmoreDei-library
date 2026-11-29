@@ -1,0 +1,16 @@
+language: la
+id: trad
+title: Litaniae Sacratissimi Cordis Iesu
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
+  url: https://archive.org/details/7liber-usualis-1913
+notes: Liber Usualis 1913, Variae preces, pp. 78*-79*; checked on the scan. Approved by Leo XIII in 1899.
+  Spelling «Iesu» for «Jesu» of the book; accents of the chant omitted.
+files:
+  - path: text.md
+    sha256: 4ec6cae8dab1c150784b92c9ae742b49428c48e2569088fee16d581198fdbebc
+    bytes: 2747

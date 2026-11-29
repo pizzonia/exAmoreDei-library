@@ -1,0 +1,18 @@
+language: en
+id: do
+title: Prayer of St Bonaventure (Transfige)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/English/Ordo/Post.txt [#2]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 45bf15ae48028aace36054ec811d24d453aae788023eda8823c6a96ccbc110f0
+    bytes: 1895

@@ -1,0 +1,16 @@
+language: la
+id: trad
+title: Sub tuum praesidium
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1898).
+license: LicenseRef-PublicDomain
+source:
+  title: Raccolta di orazioni e pie opere per le quali sono state concesse dai Sommi Pontefici le SS.
+    Indulgenze, Roma, Tipografia Poliglotta della S. C. de Propaganda Fide, 1898
+  url: https://archive.org/details/raccoltaorazioni0000less
+notes: Raccolta 1898, n. 134 (for the evening); checked on the scan.
+files:
+  - path: text.md
+    sha256: b9e78eff142a993b217466abd53bf317e130c7df626e5ba7dbacaf077b8e7087
+    bytes: 410

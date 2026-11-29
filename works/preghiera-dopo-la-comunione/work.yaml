@@ -1,0 +1,9 @@
+id: preghiera-dopo-la-comunione
+kind: prayer
+reference_scheme: units
+title:
+  it: Preghiera dopo la santa Comunione
+  en: Prayer after Holy Communion
+editions:
+- language: it
+  id: trad

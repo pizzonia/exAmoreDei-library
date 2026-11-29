@@ -1,0 +1,14 @@
+id: vexilla-regis
+kind: hymn
+reference_scheme: units
+title:
+  la: Vexilla Regis
+  it: Vexilla Regis (Avanzano i vessilli del Re)
+  en: Vexilla Regis
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

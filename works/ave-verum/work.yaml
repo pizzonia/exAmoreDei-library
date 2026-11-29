@@ -1,0 +1,12 @@
+id: ave-verum
+kind: hymn
+reference_scheme: units
+title:
+  la: Ave verum Corpus
+  it: Ave, vero Corpo
+  en: Ave verum Corpus
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

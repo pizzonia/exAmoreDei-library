@@ -1,0 +1,14 @@
+id: cor-arca-legem
+kind: hymn
+reference_scheme: units
+title:
+  la: Cor, arca legem continens (Sacratissimi Cordis Iesu)
+  it: Cuore, arca che contiene la legge (Sacro Cuore)
+  en: Cor, arca legem continens (Sacred Heart)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

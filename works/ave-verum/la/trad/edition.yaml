@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Ave verum Corpus
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
+  url: https://archive.org/details/7liber-usualis-1913
+notes: Liber Usualis 1913, Variae preces, p. 30*; checked on the scan (accents of the chant omitted).
+files:
+  - path: text.md
+    sha256: b6d88d0c76aae0ce6fba2457fa796dd145ed2a915b8ae2840e94e79cff954579
+    bytes: 298

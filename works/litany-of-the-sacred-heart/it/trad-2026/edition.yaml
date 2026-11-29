@@ -1,0 +1,12 @@
+language: it
+id: trad-2026
+title: Litanie del Sacro Cuore di Gesù
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation (2026), one unit per invocation as the Latin text.
+files:
+  - path: text.md
+    sha256: b59f41555f17552be16e2f88a12f2b51df2781c03602287f4443b5038beb6ac7
+    bytes: 3169

@@ -1,0 +1,18 @@
+language: it
+id: do
+title: Orazione di san Tommaso d'Aquino dopo la Comunione
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/Italiano/Ordo/Post.txt [#1]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 32579a54a071c3571b13f30d6844e1e4ba64164b810a509d2b0974d7b56fe9ce
+    bytes: 1240

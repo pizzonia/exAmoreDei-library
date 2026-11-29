@@ -1,0 +1,14 @@
+id: veni-sancte-spiritus
+kind: hymn
+reference_scheme: units
+title:
+  la: Veni, Sancte Spiritus (sequentia)
+  it: Vieni, Santo Spirito (sequenza)
+  en: Veni, Sancte Spiritus (sequence)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

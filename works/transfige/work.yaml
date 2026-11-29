@@ -1,0 +1,14 @@
+id: transfige
+kind: prayer
+reference_scheme: units
+title:
+  la: Oratio S. Bonaventurae (Transfige)
+  it: Orazione di san Bonaventura (Trafiggi)
+  en: Prayer of St Bonaventure (Transfige)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

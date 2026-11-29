@@ -1,0 +1,18 @@
+language: la
+id: do
+title: Oratio S. Thomae Aquinatis post Missam
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/Latin/Ordo/Post.txt [#1]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: b387aed5fdc7e745353bba5a66525b1b136c702e796e97f85770e028dfc114b9
+    bytes: 1249

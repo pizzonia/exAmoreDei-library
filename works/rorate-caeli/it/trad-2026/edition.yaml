@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: Stillate, cieli
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: e59478961aa041e87bcca3fce444170f7f7d43be75845b52e6f5100158d47f9f
+    bytes: 1187

@@ -1,0 +1,12 @@
+id: memorare
+kind: prayer
+reference_scheme: units
+title:
+  la: Memorare
+  it: Ricordati, o piissima Vergine Maria
+  en: Memorare
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

@@ -1,0 +1,18 @@
+language: en
+id: do
+title: Adoro te devote
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/English/Ordo/Post.txt [#3]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 4d1788df39238295c7bc179640e12292b5461198eed49fc3e41ed4bc3a1dd6e5
+    bytes: 1538

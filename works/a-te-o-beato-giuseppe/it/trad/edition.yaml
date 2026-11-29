@@ -1,0 +1,17 @@
+language: it
+id: trad
+title: A te, o beato Giuseppe (Leone XIII)
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1898).
+license: LicenseRef-PublicDomain
+source:
+  title: Raccolta di orazioni e pie opere per le quali sono state concesse dai Sommi Pontefici le SS.
+    Indulgenze, Roma, Tipografia Poliglotta della S. C. de Propaganda Fide, 1898
+  url: https://archive.org/details/raccoltaorazioni0000less
+notes: Raccolta 1898, n. 228 (Leo XIII, encyclical Quamquam pluries, 15 August 1889); checked on the scan.
+  When it is not said after the Rosary, the words «dopo quello della tua santissima Sposa» are left out.
+files:
+  - path: text.md
+    sha256: 56f401a0a819784bb1e87a6b89e941f70ad51df0fbfe2bf3b08e05d1eccf069f
+    bytes: 1230

@@ -1,0 +1,9 @@
+id: a-te-o-beato-giuseppe
+kind: prayer
+reference_scheme: units
+title:
+  it: A te, o beato Giuseppe (Leone XIII)
+  en: To thee, O blessed Joseph (Leo XIII)
+editions:
+- language: it
+  id: trad

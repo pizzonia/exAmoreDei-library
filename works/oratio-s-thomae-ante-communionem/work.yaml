@@ -1,0 +1,12 @@
+id: oratio-s-thomae-ante-communionem
+kind: prayer
+reference_scheme: units
+title:
+  la: Oratio S. Thomae Aquinatis ante Communionem
+  it: Orazione di san Tommaso d’Aquino prima della Comunione
+  en: Prayer of St Thomas Aquinas before Communion
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

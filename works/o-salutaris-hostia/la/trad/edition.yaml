@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: O salutaris Hostia
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1905).
+license: LicenseRef-PublicDomain
+source:
+  title: Compendio della dottrina cristiana, Roma 1905, Orazioni quotidiane (it.wikisource.org)
+  url: https://it.wikisource.org/wiki/Compendio_della_dottrina_cristiana
+notes: Compendio della dottrina cristiana (1905), Inni al Santissimo Sacramento.
+files:
+  - path: text.md
+    sha256: 484236720b89461ce4fb77d0135c04a0730977aa242616d1846d13baf60cad01
+    bytes: 279

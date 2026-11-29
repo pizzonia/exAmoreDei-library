@@ -1,0 +1,18 @@
+language: en
+id: do
+title: Veni Creator Spiritus
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/English/Psalterium/Special/Minor Special.txt [Hymnus Pasc7 Tertia]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 5f8377fd93e7b631b7fef2c7daeef545b15b969faa4ff5f12197dcb69edfdf3f
+    bytes: 1138

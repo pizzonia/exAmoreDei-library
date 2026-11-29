@@ -1,0 +1,18 @@
+language: la
+id: do
+title: Oratio S. Bonaventurae (Transfige)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/Latin/Ordo/Post.txt [#2]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 041185ad8c7ca3811f967db791c1862207c8e40700afe3ea9ce7c4d51ddad7d9
+    bytes: 1622

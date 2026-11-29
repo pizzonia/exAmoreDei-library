@@ -1,0 +1,14 @@
+language: la
+id: trad
+title: Christus vincit (Laudes)
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (traditional text (Laudes regiae)).
+license: LicenseRef-PublicDomain
+source:
+  title: Canzoniere della Tradizione, 4ª ed., Priorato San Marco, 2014 (traditional texts)
+notes: Traditional acclamations (Laudes regiae), as in the Canzoniere della Tradizione, 2014.
+files:
+  - path: text.md
+    sha256: 952b78309cd1e9e5f5ac9bd08e3a0fedb90390305b190419b85df71936b4de70
+    bytes: 454

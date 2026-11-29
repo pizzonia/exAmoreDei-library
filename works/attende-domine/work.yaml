@@ -1,0 +1,12 @@
+id: attende-domine
+kind: hymn
+reference_scheme: units
+title:
+  la: Attende Domine
+  it: Volgiti, o Signore
+  en: Attende Domine
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

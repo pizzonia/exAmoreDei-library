@@ -17,6 +17,12 @@ Officium is accepted (GitDocRead requirement SYS025).
 | `our-father`, `hail-mary`, `gloria-patri`, `apostles-creed`, `confiteor`, `te-deum`, `requiem-aeternam`, `fidelium-animae`, `deus-in-adjutorium` | prayer, creed, hymn, liturgy | la, it, en | Divinum Officium | MIT |
 | `alma-redemptoris-mater`, `ave-regina-caelorum`, `regina-caeli`, `salve-regina` | hymn (Marian antiphons) | la, it, en | Divinum Officium | MIT |
 | `ordo-missae` | liturgy | la, it, en | Divinum Officium | MIT |
+| `adoro-te-devote`, `gratias-tibi-ago`, `transfige` (thanksgiving after Communion), `pange-lingua`, `veni-creator`, `veni-sancte-spiritus` (sequence), `ave-maris-stella`, `vexilla-regis`, `cor-arca-legem` (Sacred Heart) | hymn, prayer | la, it, en | Divinum Officium | MIT |
+| Prayers before and after Communion (`oratio-s-thomae-ante-communionem`, `oratio-s-ambrosii-ad-mensam`, `anima-christi`, `en-ego`, `comunione-spirituale`, `preghiera-dopo-la-comunione`), to the Holy Spirit (`veni-sancte-spiritus-reple`), to Our Lady (`angelus`, `memorare`, `sub-tuum-praesidium`, `litany-of-loreto`), to St Joseph (`a-te-o-beato-giuseppe`), to the Sacred Heart (`consacrazione-al-sacro-cuore`) | prayer | la and/or it | *Raccolta di orazioni e pie opere*, Roma 1898 ([archive.org](https://archive.org/details/raccoltaorazioni0000less)), checked on the scan | public domain |
+| `litany-of-st-joseph`, `litany-of-the-sacred-heart`, `rorate-caeli`, `attende-domine`, `ave-verum` | prayer, hymn | la, it | *Liber Usualis*, 1913 ([archive.org](https://archive.org/details/7liber-usualis-1913)), checked on the scan | public domain |
+| `o-salutaris-hostia` | hymn | la, it (verse paraphrase) | Compendio della dottrina cristiana, 1905 | public domain |
+| `adoremus-in-aeternum`, `o-sanctissima`, `christus-vincit` | hymn | la, it | traditional texts (Canzoniere della Tradizione, 2014) | public domain |
+| `canti-tradizionali` | hymn | it: 16 traditional songs to Jesus and Mary (*Noi vogliam Dio*, *Mira il tuo popolo*, *O bella mia speranza*, *Andrò a vederla un dì*, …) | Canzoniere della Tradizione, 2014 | public domain |
 | `baltimore-catechism` | catechism | en (No. 1, 1885) | [Project Gutenberg #14551](https://github.com/GITenberg/A-Catechism-of-Christian-Doctrine_14551) | public domain |
 | `pius-x-catechism-1905` | catechism | **it** Compendio della dottrina cristiana (Roma, 1905): Prime nozioni, Catechismo breve, Catechismo maggiore of Saint Pius X (993 questions), Istruzione sopra le feste, Breve storia della religione, Orazioni | [it.wikisource.org](https://it.wikisource.org/wiki/Compendio_della_dottrina_cristiana), proofread transcription; about 45 errors corrected on the scan | public domain |
 
@@ -31,6 +37,7 @@ Clementine Vulgate, so that the parallel view and references in Hebrew numbering
 - Texts of Divinum Officium: MIT License, © Divinum Officium project —
   [LICENSES/MIT-DivinumOfficium.txt](LICENSES/MIT-DivinumOfficium.txt).
 - Clementine Vulgate, Douay-Rheims, Baltimore Catechism, Compendio della dottrina cristiana (1905): public domain.
+- Italian translations marked `trad-2026` (of Latin prayers that have no public-domain Italian text in the sources): new translations prepared for this library, CC0-1.0.
 - The license of every edition is also given in its `edition.yaml` (`copyright`, `license`, `source`).
 - Manifests and this README: CC0-1.0.
 
@@ -50,7 +57,7 @@ for this version:
 |--------|--------|
 | Divinum Officium | `d6c806624c9dcff6c715ef2d4abc3c9dee25d412` |
 | open-bibles | `8b330654ade69f7c96268c761da18dc83a1f49b7` |
-| gitdocread (converters, branch `dev`) | `c230e7c` |
+| gitdocread (converters, branch `dev`) | `7f0b146` |
 | it.wikisource.org (Compendio 1905) | pages of `Indice:Compendio della dottrina cristiana, Roma, 1905.djvu` read on 2026-11-28 with `tools/import/pius_x.py` |
 | Scrutatio (Martini Bible) | pages read on 2026-11-26 with `tools/import/scrutatio.py`; versification by `packages/gitdocread/tool/derive_vrs.dart` |
 
@@ -83,6 +90,13 @@ for this version:
   (maranatha.it) and with an OCR of the scan; the errors found were checked on the scan and
   corrected (list in `tools/import/pius_x.py`). Some misprints of the book are kept (e.g.
   "disperazione delle salute").
+
+- **Prayers and songs**: the Latin texts follow the editions of 1898 (Raccolta) and 1913 (Liber Usualis), so the
+  Litany of Loreto has no invocations added after 1898 (*Mater boni consilii*, *Regina pacis*, …). Of the songbook
+  *Canzoniere della Tradizione* only the traditional songs are here; the songs whose authors or dates could not be
+  verified (e.g. *La creazione giubili*, *Madonna pellegrina*, *Te saeculorum principem*, by V. Genovesi, 1925) are in the
+  private library only. Not yet included: the Supplica alla Madonna di Pompei, the consecration of mankind to the Sacred
+  Heart (Leo XIII, 1899) and the Latin text of the prayer to St Joseph: no public-domain source was found.
 
 ## Planned
 

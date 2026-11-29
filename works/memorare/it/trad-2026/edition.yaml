@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: Ricordati, o piissima Vergine Maria
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: 85d423ceee56cf09a9c8a78420eb9572292804628307a5a68a1030ea3bab9bc0
+    bytes: 530

@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: Litanie lauretane
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation (2026), one unit per invocation as the Latin text; the response «prega
+  per noi» is repeated after each invocation.
+files:
+  - path: text.md
+    sha256: 393541e1161af37ec5acba79f04f3bff0540a911ff93e6f575e255110e272b95
+    bytes: 2144

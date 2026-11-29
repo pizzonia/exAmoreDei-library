@@ -1,0 +1,12 @@
+language: it
+id: trad-2026
+title: Litanie di san Giuseppe
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation (2026), one unit per invocation as the Latin text.
+files:
+  - path: text.md
+    sha256: 5013c756be64391111f67649dd22051ce8e1d6354a1fe562baf6bc5bf910034e
+    bytes: 2022

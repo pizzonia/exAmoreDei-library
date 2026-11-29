@@ -1,0 +1,12 @@
+id: christus-vincit
+kind: hymn
+reference_scheme: units
+title:
+  la: Christus vincit (Laudes)
+  it: Christus vincit (Cristo vince)
+  en: Christus vincit
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

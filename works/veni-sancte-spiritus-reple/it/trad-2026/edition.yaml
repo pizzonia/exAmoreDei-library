@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: Vieni, Santo Spirito, riempi
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: 8f6f8a2bdac8f8bfc3397ca41e59894055aab5dd861486b103c23853f7aeabea
+    bytes: 520

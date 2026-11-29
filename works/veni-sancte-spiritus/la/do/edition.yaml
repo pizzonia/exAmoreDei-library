@@ -1,0 +1,18 @@
+language: la
+id: do
+title: Veni, Sancte Spiritus (sequentia)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/Latin/Tempora/Pasc7-0.txt [Sequentia]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 8820ca771ed430002e946ce539d0e0fe88f36620e90a437e46989405565b3d5e
+    bytes: 876

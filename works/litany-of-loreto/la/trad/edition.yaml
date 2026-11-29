@@ -1,0 +1,18 @@
+language: la
+id: trad
+title: Litaniae Lauretanae
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1898).
+license: LicenseRef-PublicDomain
+source:
+  title: Raccolta di orazioni e pie opere per le quali sono state concesse dai Sommi Pontefici le SS.
+    Indulgenze, Roma, Tipografia Poliglotta della S. C. de Propaganda Fide, 1898
+  url: https://archive.org/details/raccoltaorazioni0000less
+notes: Raccolta 1898, n. 139, checked on the scan. The invocations added after 1898 (Mater boni consilii,
+  Regina pacis, Regina in caelum assumpta, …) are not in this edition. One unit per invocation; the response
+  «ora pro nobis» is printed at the first and last of a group, as in the book.
+files:
+  - path: text.md
+    sha256: 41a0f3a4940df16ec4849ee33c0008a19a5826aa952e1af2a611715fd21aeb35
+    bytes: 1968

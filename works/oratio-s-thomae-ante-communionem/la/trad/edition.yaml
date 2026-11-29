@@ -1,0 +1,16 @@
+language: la
+id: trad
+title: Oratio S. Thomae Aquinatis ante Communionem
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1898).
+license: LicenseRef-PublicDomain
+source:
+  title: Raccolta di orazioni e pie opere per le quali sono state concesse dai Sommi Pontefici le SS.
+    Indulgenze, Roma, Tipografia Poliglotta della S. C. de Propaganda Fide, 1898
+  url: https://archive.org/details/raccoltaorazioni0000less
+notes: Raccolta 1898, n. 356 (Preparazione alla Messa), checked on the scan.
+files:
+  - path: text.md
+    sha256: 411c8937d8b38a1785b1fe6917636b87ab6cd4bac2191b0835144513d657227a
+    bytes: 1364
