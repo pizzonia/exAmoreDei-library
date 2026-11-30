@@ -17,6 +17,7 @@ Officium is accepted (GitDocRead requirement SYS025).
 | `our-father`, `hail-mary`, `gloria-patri`, `apostles-creed`, `confiteor`, `te-deum`, `requiem-aeternam`, `fidelium-animae`, `deus-in-adjutorium` | prayer, creed, hymn, liturgy | la, it, en | Divinum Officium | MIT |
 | `alma-redemptoris-mater`, `ave-regina-caelorum`, `regina-caeli`, `salve-regina` | hymn (Marian antiphons) | la, it, en | Divinum Officium | MIT |
 | `ordo-missae` | liturgy | la, it, en | Divinum Officium | MIT |
+| `missale-romanum-1962` | liturgy | la, it, en | Divinum Officium (proper of the Mass and calendar, rubrics of 1960) | MIT |
 | `adoro-te-devote`, `gratias-tibi-ago`, `transfige` (thanksgiving after Communion), `pange-lingua`, `veni-creator`, `veni-sancte-spiritus` (sequence), `ave-maris-stella`, `vexilla-regis`, `cor-arca-legem` (Sacred Heart) | hymn, prayer | la, it, en | Divinum Officium | MIT |
 | Prayers before and after Communion (`oratio-s-thomae-ante-communionem`, `oratio-s-ambrosii-ad-mensam`, `anima-christi`, `en-ego`, `comunione-spirituale`, `preghiera-dopo-la-comunione`), to the Holy Spirit (`veni-sancte-spiritus-reple`), to Our Lady (`angelus`, `memorare`, `sub-tuum-praesidium`, `litany-of-loreto`), to St Joseph (`a-te-o-beato-giuseppe`), to the Sacred Heart (`consacrazione-al-sacro-cuore`) | prayer | la and/or it | *Raccolta di orazioni e pie opere*, Roma 1898 ([archive.org](https://archive.org/details/raccoltaorazioni0000less)), checked on the scan | public domain |
 | `litany-of-st-joseph`, `litany-of-the-sacred-heart`, `rorate-caeli`, `attende-domine`, `ave-verum` | prayer, hymn | la, it | *Liber Usualis*, 1913 ([archive.org](https://archive.org/details/7liber-usualis-1913)), checked on the scan | public domain |
@@ -63,7 +64,10 @@ for this version:
 
 ## Known limits
 
-- **Parts that vary by day** (introit, collect, readings, …) are not in the Ordinary of the Mass.
+- **Parts that vary by day** (introit, collect, readings, …) are not in the Ordinary of the Mass: they are in
+  the Missal of 1962 (`missale-romanum-1962`, one file per Mass, with the calendar in `calendar.yaml`);
+  the Ordinary marks where they go. Votive Masses: only those that Divinum Officium has (Blessed Virgin,
+  St Joseph, Passion, propagation of the faith, Mass for the dead).
 - **Parallel view**: every work with several languages can be read in parallel. Translations are
   numbered as the Latin text (automatic alignment, division by division in the Ordinary of the
   Mass); a unit with a letter (e.g. `incipit.33a`) has no Latin counterpart. Where the texts really

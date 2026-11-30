@@ -1,0 +1,75 @@
+---
+title: "Feria Tertia infra Hebdomadam XVII post Octavam Pentecostes"
+---
+
+# Feria Tertia infra Hebdomadam XVII post Octavam Pentecostes {#tempora-pent17-2}
+
+## Introito {#tempora-pent17-2-introitus .div}
+
+[Ps 118:137; 118:124]{.rubric}
+
+[1]{.v} Tu sei giusto, o Signore, e retto è il tuo giudizio; agisci col tuo servo secondo la tua misericordia.
+
+[Ps 118:1]{.rubric}
+
+[2]{.v} Beati gli uomini retti: che procedono secondo la legge del Signore.\
+[3]{.v} V. Gloria al Padre, e al Figlio, e allo Spirito Santo.\
+[4]{.v} R. Come era nel principio e ora e sempre nei secoli dei secoli. Amen.\
+[5]{.v} Tu sei giusto, o Signore, e retto è il tuo giudizio; agisci col tuo servo secondo la tua misericordia.
+
+## Colletta {#tempora-pent17-2-oratio .div}
+
+[1]{.v} O Signore, Te ne preghiamo, concedi al tuo popolo di evitare ogni diabolico contagio: e di seguire Te, unico Dio, con cuore puro.\
+Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
+[2]{.v} R. Amen.
+
+## Epistola {#tempora-pent17-2-lectio .div}
+
+[1]{.v} Lettura della Lettera del B. Paolo Ap. agli Efesini.
+
+[Ephes 4:1-6]{.rubric}
+
+[2]{.v} Fratelli: Io, prigioniero del Signore, vi esorto a procedere in modo degno della vocazione a cui siete stati chiamati, con tutta umiltà e mansuetudine, con pazienza, sopportandovi gli uni gli altri con carità, solléciti di conservare l’unità dello spirito mediante il vincolo della pace. Uno solo il corpo e uno solo lo spirito, come anche siete stati chiamati a una sola speranza della vostra vocazione. Un solo Signore, una sola fede, un solo battesimo. Un solo Dio, e Padre di tutti, che è al di sopra di tutti e agisce in tutti, ed è in tutti noi. Egli è benedetto nei secoli dei secoli. Amen.
+
+## Graduale {#tempora-pent17-2-graduale .div}
+
+[Ps 32:12; 32:6]{.rubric}
+
+[1]{.v} Beato il popolo che ha per suo Dio il Signore: quel popolo che il Signore scelse per suo popolo.\
+[2]{.v} V. Una parola del Signore creò i cieli, e un soffio della sua bocca li ornò tutti. Allelúia, allelúia
+
+[Ps 101:2]{.rubric}
+
+[3]{.v} O Signore, esaudisci la mia preghiera, e il mio grido giunga fino a Te. Allelúia.
+
+## Vangelo {#tempora-pent17-2-evangelium .div}
+
+[1]{.v} Séguito ++ del S. Vangelo secondo Matteo.
+
+[Matt 22:34-46]{.rubric}
+
+[2]{.v} In quel tempo: I Farisei si avvicinarono a Gesú, e uno di essi, dottore della legge, lo interrogò per tentarlo: Maestro, qual è il grande comandamento della legge? Gesú gli disse: Amerai il Signore Dio tuo con tutto il tuo cuore, con tutta la tua ànima e con tutta la tua mente. Questo è il piú grande e il primo comandamento. Il secondo poi è simile a questo: Amerai il prossimo tuo come te stesso. In questi due comandamenti è racchiusa tutta la legge e i profeti. Ed essendo i Farisei radunati insieme, Gesú domandò loro: Che cosa vi pare del Cristo? di chi è figlio? Gli risposero: Di Davide. Egli disse loro: Com’è allora che Davide in spirito lo chiama Signore, dicendo: Dice il Signore al mio Signore, siedi alla mia destra, sino a tanto che io metta i tuoi nemici a sgabello dei tuoi piedi? Se dunque Davide lo chiama Signore, com’è egli suo figlio? E nessuno sapeva rispondergli: né da quel momento in poi vi fu chi ardisse interrogarlo.
+
+## Offertorio {#tempora-pent17-2-offertorium .div}
+
+[Dan 9:17; 9:18; 9:19]{.rubric}
+
+[1]{.v} Io, Daniele, pregai Iddio, dicendo: Esaudisci, o Signore, la preghiera del tuo servo, e volgi lo sguardo sereno sul tuo santuario, e guarda benigno a questo popolo sul quale è stato invocato, o Dio, il tuo nome.
+
+## Secreta {#tempora-pent17-2-secreta .div}
+
+[1]{.v} Preghiamo la tua maestà, supplichevoli, o Signore, affinché questi santi misteri che compiamo ci liberino dai passati e dai futuri peccati.\
+Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
+[2]{.v} R. Amen.
+
+## Communio {#tempora-pent17-2-communio .div}
+
+[Ps 75:12-13]{.rubric}
+
+[1]{.v} Fate voti e scioglieteli al Signore Dio vostro; voi tutti che siete vicini a Lui: offrite doni al Dio temibile, a Lui che toglie il respiro ai príncipi ed è temuto dai re della terra.
+
+## Postcommunio {#tempora-pent17-2-postcommunio .div}
+
+[1]{.v} O Dio onnipotente, in virtú di questi santificanti misteri siano guariti i nostri vizii e ci siano concessi rimedii eterni.\
+Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
+[2]{.v} R. Amen.

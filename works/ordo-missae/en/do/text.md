@@ -85,13 +85,19 @@ Take away from us our iniquities, we beseech Thee, O Lord, that we may be worthy
 
 [33]{.v} We beseech Thee, O Lord, by the merits of Thy Saints, (He kisses the sacred stone) whose relics are here, and of all the Saints, that Thou wouldst vouchsafe to forgive me all my sins. Amen.
 
+## Incense {#incensatio .div}
+
 [In Solemn Masses the altar is here incensed. The deacon says:]{.rubric}
 
-[33a]{.v} Bless, reverend father!
+[1]{.v} Bless, reverend father!
 
 [Whilst blessing the incense the priest says:]{.rubric}
 
-[33b]{.v} Be blessed ✠ by Him in whose honor thou art burnt. Amen.
+[2]{.v} Be blessed ✠ by Him in whose honor thou art burnt. Amen.
+
+## Introit {#introitus .div}
+
+[Introit]{.rubric .proper-introitus}
 
 ## Kyrie {#kyrie .div}
 
@@ -105,17 +111,27 @@ Take away from us our iniquities, we beseech Thee, O Lord, that we may be worthy
 [8]{.v} **S.** Lord, have mercy.\
 [9]{.v} **P.** Lord, have mercy.
 
-[! Gloria]{.rubric}
+## Gloria {#gloria .div}
 
 [Afterwards, standing at the middle of the altar, extending and then joining his hands, and bowing slightly, the priest says — except during Lent, Advent and in Masses for the Dead — the Gloria. When he says the words: We adore Thee, We give Thee thanks; Jesus Christ; and Receive our prayer, he bows, and at the end he signs himself with the Sign of the Cross from forehead to breast:]{.rubric}
 
-[10]{.v} Glory be to God on high, and on earth peace to men of good will. We praise Thee. We bless Thee. We adore Thee. We glorify Thee. We give Thee thanks for Thy great glory. O Lord God, heavenly King, God the Father almighty. O Lord Jesus Christ, the only begotten Son. O Lord God, Lamb of God, Son of the Father. Who takest away the sins of the world, have mercy on us. Who takest away the sins of the world, receive our prayer. Who sittest at the right hand of the Father, have mercy on us. For Thou only art holy. Thou only art the Lord. Thou only art most high, O Jesus Christ. Together with the Holy Ghost ✠ in the glory of God the Father. Amen.
+[1]{.v} Glory be to God on high, and on earth peace to men of good will. We praise Thee. We bless Thee. We adore Thee. We glorify Thee. We give Thee thanks for Thy great glory. O Lord God, heavenly King, God the Father almighty. O Lord Jesus Christ, the only begotten Son. O Lord God, Lamb of God, Son of the Father. Who takest away the sins of the world, have mercy on us. Who takest away the sins of the world, receive our prayer. Who sittest at the right hand of the Father, have mercy on us. For Thou only art holy. Thou only art the Lord. Thou only art most high, O Jesus Christ. Together with the Holy Ghost ✠ in the glory of God the Father. Amen.
 
 ## Collect {#collecta .div}
 
 [Then the priest kisses the altar, and turning to the people says:]{.rubric}
 
 [The Collects mean the collected prayers of all the faithful assisting at the Holy Sacrifice. Raising his voice, his hands, and his sentiments to God, the priest excites the faithful to unite their prayers with his.]{.rubric}
+
+[Collect]{.rubric .proper-oratio}
+
+## Lesson {#lectio .div}
+
+[Lesson]{.rubric .proper-lectio}
+
+## Gradual {#graduale .div}
+
+[Gradual]{.rubric .proper-graduale}
 
 ## Evangelium {#evangelium .div}
 
@@ -137,6 +153,8 @@ Take away from us our iniquities, we beseech Thee, O Lord, that we may be worthy
 [4]{.v} **P.** The Lord be with you.\
 [5]{.v} **S.** And with thy spirit.
 
+[Gospel]{.rubric .proper-evangelium}
+
 ## Evangelium {#evangelium-2 .div}
 
 [The Missal is transferred to the other side of the altar. At Low Masses, the priest, bowing down at the middle of the altar, with his hands joined, says:]{.rubric}
@@ -145,6 +163,8 @@ Take away from us our iniquities, we beseech Thee, O Lord, that we may be worthy
 Give me Thy blessing, O Lord. The Lord be in my heart and on my lips, that I may worthily and in a becoming manner, proclaim His holy Gospel. Amen.\
 [2]{.v} **P.** The Lord be with you.\
 [3]{.v} **S.** And with thy spirit.
+
+[Gospel]{.rubric .proper-evangelium}
 
 ## Evangelium {#evangelium-3 .div}
 
@@ -156,6 +176,8 @@ Give me Thy blessing, O Lord. The Lord be in my heart and on my lips, that I may
 
 [2]{.v} **P.** The Lord be with you.\
 [3]{.v} **S.** And with thy spirit.
+
+[Gospel]{.rubric .proper-evangelium}
 
 ## Creed {#credo .div}
 
@@ -175,6 +197,8 @@ And in the Holy Ghost, the Lord and Giver of Life, proceeding from the Father an
 [After saluting the people once more, the priest enters upon the Sacrifice of the Mass proper and urges the faithful to pray with him.]{.rubric}
 
 [3]{.v} Let us pray.
+
+[Offertory]{.rubric .proper-offertorium}
 
 [Then the priest reads the Offertory-verse, a short quotation from Holy Scripture which varies with the Mass of each day. This being finished, he offers the bread and wine, which, by virtue of the words of consecration, he is going to change into the adorable Body and Blood of Jesus Christ. He takes the paten with the host and offering it up, says:]{.rubric}
 
@@ -247,6 +271,8 @@ Set a watch, O Lord, before my mouth, and a door round about my lips. May my hea
 
 [!Secret]{.rubric}
 
+[Secret]{.rubric .proper-secreta}
+
 ## Preface {#praefatio .div}
 
 [The priest begins the preface, a call to render thanks to God the Father, through Jesus Christ, in union with all the heavenly spirits. The prayer of thanksgiving and praise varies with important Feasts. The priest begins the Preface, holding his hands over the altar:]{.rubric}
@@ -258,6 +284,8 @@ Set a watch, O Lord, before my mouth, and a door round about my lips. May my hea
 [5]{.v} **P.** Let us give thanks to the Lord our God.\
 [6]{.v} **S.** It is meet and just.
 
+[Preface]{.rubric .proper-prefatio}
+
 [7]{.v} Holy, Holy, Holy, Lord God of Sabaoth! Heaven and earth are full of Thy glory! Hosanna in the highest! Blessed is He that cometh in the Name of the Lord! Hosanna in the highest!
 
 ## Canon {#canon .div}
@@ -267,6 +295,8 @@ Set a watch, O Lord, before my mouth, and a door round about my lips. May my hea
 [Commemoration of the Living]{.rubric}
 
 [2]{.v} Be mindful, O Lord, of Thy servants and handmaidens, N. and N. (The priest joins his hands and prays silently for those for whom he intends to pray. Then extending his hands, he proceeds:) and of all here present, whose faith and devotion are known unto Thee, for whom we offer, or who offer up to Thee, this sacrifice of praise for themselves, their families and friends, for the redemption of their souls, for the health and salvation they hope for; and who now pay their vows to Thee, the everlasting, living and true God.
+
+[Communicantes]{.rubric .proper-communicantes}
 
 [3]{.v} and of the blessed Apostles and Martyrs Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon, and Thaddeus; Linus, Cletus, Clement, Xystus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian, and of all Thy Saints, through whose merits and prayers, grant that we may in all things be defended by the help of Thy protection. (He joins his hands.) Through the same Christ our Lord. Amen.
 
@@ -424,12 +454,18 @@ Lamb of God, who takest away the sins of the world, Grant them eternal rest.
 
 [The priest then washes his fingers and receives the second ablution. Then he covers the chalice and folding the corporal, places it on the chalice, as at the beginning of Mass, and goes to the right side of the altar to say the prayers from the Missal.]{.rubric}
 
+## Communion {#communio .div}
+
+[Communion]{.rubric .proper-communio}
+
 ## Post Communion {#postcommunio .div}
 
 [The priest kisses the altar. Then he turns to the people, and says or sings:]{.rubric}
 
 [1]{.v} **P.** The Lord be with you.\
 [2]{.v} **S.** And with thy spirit.
+
+[Postcommunion]{.rubric .proper-postcommunio}
 
 ## Conclusion {#conclusio .div}
 

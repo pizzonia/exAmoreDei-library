@@ -103,6 +103,10 @@ Aufer a nobis, quǽsumus, Dómine, iniquitátes nostras: ut ad Sancta sanctórum
 
 [Sacerdos, accedit ad cornu Epistolæ et, signans se signo crucis, intelligibili voce incipit antiphonam ad Introitum:]{.rubric}
 
+## Introitus {#introitus .div}
+
+[Introitus]{.rubric .proper-introitus}
+
 ## Kyrie {#kyrie .div}
 
 [Qua finita, junctis manibus, et alternatim cum Ministris, dicit:]{.rubric}
@@ -117,15 +121,27 @@ Aufer a nobis, quǽsumus, Dómine, iniquitátes nostras: ut ad Sancta sanctórum
 [8]{.v} **M.** Kýrie, eléison.\
 [9]{.v} **S.** Kýrie, eléison.
 
-[! Gloria]{.rubric}
+## Gloria {#gloria .div}
 
 [Postea in medio Altaris extendens et jungens manus, caputque aliquantulum inclínans, dicit, si dicendum est, Glória in excélsis Deo, et prosequitur junctis manibus. Cum dicit Adorámus te, Grátias agimus tibi, et Jesu Christe, et Suscipe deprecatiónem, inclinat caput; et in fine dicens: Cum Sancto Spíritu, signat se a fronte ad pectus.]{.rubric}
 
-[10]{.v} Glória in excélsis Deo. Et in terra pax homínibus bonæ voluntátis. Laudámus te. Benedícimus te. Adorámus te. Glorificámus te. Grátias ágimus tibi propter magnam glóriam tuam. Dómine Deus, Rex cæléstis, Deus Pater omnípotens. Dómine Fili unigénite, Jesu Christe. Dómine Deus, Agnus Dei, Fílius Patris. Qui tollis peccáta mundi, miserére nobis. Qui tollis peccáta mundi, súscipe deprecatiónem nostram. Qui sedes ad déxteram Patris, miserére nobis. Quóniam tu solus Sanctus. Tu solus Dóminus. Tu solus Altíssimus, Jesu Christe. Cum Sancto Spíritu ✠ in glória Dei Patris. Amen.
+[1]{.v} Glória in excélsis Deo. Et in terra pax homínibus bonæ voluntátis. Laudámus te. Benedícimus te. Adorámus te. Glorificámus te. Grátias ágimus tibi propter magnam glóriam tuam. Dómine Deus, Rex cæléstis, Deus Pater omnípotens. Dómine Fili unigénite, Jesu Christe. Dómine Deus, Agnus Dei, Fílius Patris. Qui tollis peccáta mundi, miserére nobis. Qui tollis peccáta mundi, súscipe deprecatiónem nostram. Qui sedes ad déxteram Patris, miserére nobis. Quóniam tu solus Sanctus. Tu solus Dóminus. Tu solus Altíssimus, Jesu Christe. Cum Sancto Spíritu ✠ in glória Dei Patris. Amen.
+
+## Oratio {#collecta .div}
 
 [Deinde osculatur Altare in medio, et versus ad populum dicit:]{.rubric}
 
 [Postea dicit: Orémus, et Orationes, unam aut plures, ut ordo Officii postulat. Sequitur Epistola, Graduale, Tractus, vel Allelúja cum Versu, aut Sequentia, prout Tempus aut qualitas Missæ postulat.]{.rubric}
+
+[Oratio]{.rubric .proper-oratio}
+
+## Lectio {#lectio .div}
+
+[Lectio]{.rubric .proper-lectio}
+
+## Graduale {#graduale .div}
+
+[Graduale]{.rubric .proper-graduale}
 
 ## Evangelium {#evangelium .div}
 
@@ -148,6 +164,8 @@ Aufer a nobis, quǽsumus, Dómine, iniquitátes nostras: ut ad Sancta sanctórum
 
 [Et pronuntians: Sequéntia sancti Evangélii secúndum N., sive Inítium, pollice dexteræ manus signat librum in principio Evangelii, quod est lecturus, deinde seipsum in fronte, ore et pectore: et dum Ministri respondent Glória tibi, Dómine, incensat ter librum, postea prosequitur Evangelium junctis manibus. Quo finito, Subdiaconus defert librum Sacerdoti, qui osculatur Evangelium, dicens:]{.rubric}
 
+[Evangelium]{.rubric .proper-evangelium}
+
 [Deinde Sacerdos incensatur a Diacono.]{.rubric}
 
 ## Evangelium {#evangelium-2 .div}
@@ -164,6 +182,8 @@ Jube, Dómine, benedícere. Dóminus sit in corde meo et in lábiis meis: ut dig
 
 [Et pronuntians: Inítium, sive Sequéntia sancti Evangélii, signat librum, et se in fronte, ore et pectore, et legit Evangelium, ut dictum est. Quo finito, respondet Minister: Laus tibi, Christe, et Sacerdos osculatur Evangelium, dicens: per evangelica dicta, ut supra.]{.rubric}
 
+[Evangelium]{.rubric .proper-evangelium}
+
 ## Evangelium {#evangelium-3 .div}
 
 [In Missis Defunctorum dicitur Munda cor meum, sed non petitur benedictio, non deferuntur luminaria, nec Celebrans osculatur librum.]{.rubric}
@@ -176,6 +196,8 @@ Jube, Dómine, benedícere. Dóminus sit in corde meo et in lábiis meis: ut dig
 [3]{.v} R. Et cum spíritu tuo.
 
 [Et pronuntians: Inítium, sive Sequéntia sancti Evangélii, signat librum, et se in fronte, ore et pectore, et legit Evangelium, ut dictum est. Quo finito, respondet Minister: Laus tibi, Christe.]{.rubric}
+
+[Evangelium]{.rubric .proper-evangelium}
 
 ## Credo {#credo .div}
 
@@ -193,6 +215,8 @@ Jube, Dómine, benedícere. Dóminus sit in corde meo et in lábiis meis: ut dig
 [Postea dicit: Orémus, et Offertorium.]{.rubric}
 
 [3]{.v} Orémus.
+
+[Offertorium]{.rubric .proper-offertorium}
 
 [Quo dicto, si est Missa sollemnis, Diaconus porrigit Celebranti Patenam cum Hostia: si privata, Sacerdos ipse accipit Patenam cum Hostia, quam offerens, dicit:]{.rubric}
 
@@ -264,6 +288,8 @@ Jube, Dómine, benedícere. Dóminus sit in corde meo et in lábiis meis: ut dig
 
 [!Secreta]{.rubric}
 
+[Secreta]{.rubric .proper-secreta}
+
 ## Præfatio {#praefatio .div}
 
 [Quibus finitis, cum pervenerit ad conclusionem, clara voce dicit: Per ómnia sǽcula sæculórum, cum Præfatione, ut in sequentibus. Præfationem incipit ambabus manibus positis hinc inde super Altare: quas aliquantulum elevat, cum dicit: Sursum corda. Jungit eas ante pectus, et caput inclinat, cum dicit: Grátias agamus Dómino, Deo nostro. Deinde disjungit manus, et disjunctas tenet usque ad finem Præfationis: qua finita, iterum jungit eas, et inclinatus dicit: Sanctus. Et cum dicit: Benedíctus, qui venit, signum crucis sibi producit a fronte ad pectus.]{.rubric}
@@ -274,6 +300,8 @@ Jube, Dómine, benedícere. Dóminus sit in corde meo et in lábiis meis: ut dig
 [4]{.v} R. Habémus ad Dóminum.\
 [5]{.v} V. Grátias agámus Dómino, Deo nostro.\
 [6]{.v} R. Dignum et justum est.
+
+[Præfatio]{.rubric .proper-prefatio}
 
 [7]{.v} Sanctus, Sanctus, Sanctus Dóminus, Deus Sábaoth. Pleni sunt cæli et terra glória tua. Hosánna in excélsis. Benedíctus, qui venit in nómine Dómini. Hosánna in excélsis.
 
@@ -286,6 +314,8 @@ Jube, Dómine, benedícere. Dóminus sit in corde meo et in lábiis meis: ut dig
 [Commemoratio pro vivis]{.rubric}
 
 [2]{.v} Meménto, Dómine, famulórum famularúmque tuarum N. et N. (Jungit manus, orat aliquantulum pro quibus orare intendit: deinde manibus extensis prosequitur:) et ómnium circumstántium, quorum tibi fides cógnita est et nota devótio, pro quibus tibi offérimus: vel qui tibi ófferunt hoc sacrifícium laudis, pro se suísque ómnibus: pro redemptióne animárum suárum, pro spe salútis et incolumitátis suæ: tibíque reddunt vota sua ætérno Deo, vivo et vero.
+
+[Communicantes]{.rubric .proper-communicantes}
 
 [3]{.v} et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Jacóbi, Joánnis, Thomæ, Jacóbi, Philíppi, Bartholomǽi, Matthǽi, Simónis et Thaddǽi: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Joánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio. (Jungit manus) Per eúndem Christum, Dóminum nostrum. Amen.
 
@@ -445,6 +475,10 @@ Agnus Dei, qui tollis peccáta mundi: dona eis réquiem sempitérnam.
 
 [Abluit et extergit digitos, ac sumit ablutionem: extergit os et Calicem, quem, plicato Corporali, operit et collocat in Altari ut prius: deinde prosequitur Missam.]{.rubric}
 
+## Communio {#communio .div}
+
+[Communio]{.rubric .proper-communio}
+
 ## Postcommunio {#postcommunio .div}
 
 [Dicta antiphona ad Communionem, osculatur altare, et versus ad populum dicit :]{.rubric}
@@ -453,6 +487,8 @@ Agnus Dei, qui tollis peccáta mundi: dona eis réquiem sempitérnam.
 [2]{.v} R. Et cum spíritu tuo.
 
 [Deinde, reversus ad altare, dicit :]{.rubric}
+
+[Postcommunio]{.rubric .proper-postcommunio}
 
 ## Conclusio {#conclusio .div}
 

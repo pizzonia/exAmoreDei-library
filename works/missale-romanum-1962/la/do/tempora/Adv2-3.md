@@ -1,0 +1,71 @@
+---
+title: "Feria IV infra Hebdomadam II Adventus"
+---
+
+# Feria IV infra Hebdomadam II Adventus {#tempora-adv2-3}
+
+## Introitus {#tempora-adv2-3-introitus .div}
+
+[Is 30:30]{.rubric}
+
+[1]{.v} Pópulus Sion, ecce, Dóminus véniet ad salvándas gentes: et audítam fáciet Dóminus glóriam vocis suæ in lætítia cordis vestri.
+
+[Ps 79:2]{.rubric}
+
+[2]{.v} Qui regis Israël, inténde: qui dedúcis, velut ovem, Joseph.\
+[3]{.v} V. Glória Patri, et Fílio, et Spirítui Sancto.\
+[4]{.v} R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\
+[5]{.v} Pópulus Sion, ecce, Dóminus véniet ad salvándas gentes: et audítam fáciet Dóminus glóriam vocis suæ in lætítia cordis vestri.
+
+## Oratio {#tempora-adv2-3-oratio .div}
+
+[1]{.v} Excita, Dómine, corda nostra ad præparándas Unigéniti tui vias: ut, per ejus advéntum, purificátis tibi méntibus servíre mereámur:\
+Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.\
+[2]{.v} R. Amen.
+
+## Lectio {#tempora-adv2-3-lectio .div}
+
+[1]{.v} Lectio Epístolæ beáti Pauli Apostoli ad Romános
+
+[Rom 15:4-13.]{.rubric}
+
+[2]{.v} Fratres: Quæcúmque scripta sunt, ad nostram doctrínam scripta sunt: ut per patiéntiam et consolatiónem Scripturárum spem habeámus. Deus autem patiéntiæ et solácii det vobis idípsum sápere in altérutrum secúndum Jesum Christum: ut unánimes, uno ore honorificétis Deum et Patrem Dómini nostri Jesu Christi. Propter quod suscípite ínvicem, sicut et Christus suscépit vos in honórem Dei. Dico enim Christum Jesum minístrum fuísse circumcisiónis propter veritátem Dei, ad confirmándas promissiónes patrum: gentes autem super misericórdia honoráre Deum, sicut scriptum est: Proptérea confitébor tibi in géntibus, Dómine, et nómini tuo cantábo. Et íterum dicit: Lætámini, gentes, cum plebe ejus. Et iterum: Laudáte, omnes gentes, Dóminum: et magnificáte eum, omnes pópuli. Et rursus Isaías ait: Erit radix Jesse, et qui exsúrget régere gentes, in eum gentes sperábunt. Deus autem spei répleat vos omni gáudio et pace in credéndo: ut abundétis in spe et virtúte Spíritus Sancti.
+
+## Graduale {#tempora-adv2-3-graduale .div}
+
+[Ps 49:2-3; 49:5]{.rubric}
+
+[1]{.v} Ex Sion species decóris ejus: Deus maniféste véniet,\
+[2]{.v} V. Congregáte illi sanctos ejus, qui ordinavérunt testaméntum ejus super sacrifícia.
+
+## Evangelium {#tempora-adv2-3-evangelium .div}
+
+[1]{.v} Sequéntia ++ sancti Evangélii secúndum Matthǽum
+
+[Matt 11:2-10]{.rubric}
+
+[2]{.v} In illo tempore: Cum audísset Joánnes in vínculis ópera Christi, mittens duos de discípulis suis, ait illi: Tu es, qui ventúrus es, an alium exspectámus? Et respóndens Jesus, ait illis: Eúntes renuntiáte Joánni, quæ audístis et vidístis. Cæci vident, claudi ámbulant, leprósi mundántur, surdi áudiunt, mórtui resúrgunt, páuperes evangelizántur: et beátus est, qui non fúerit scandalizátus in me. Illis autem abeúntibus, cœpit Jesus dícere ad turbas de Joánne: Quid exístis in desértum vidére? arúndinem vento agitátam? Sed quid exístis vidére? hóminem móllibus vestitum? Ecce, qui móllibus vestiúntur, in dómibus regum sunt. Sed quid exístis vidére? Prophétam? Etiam dico vobis, et plus quam Prophétam. Hic est enim, de quo scriptum est: Ecce, ego mitto Angelum meum ante fáciem tuam, qui præparábit viam tuam ante te.
+
+## Offertorium {#tempora-adv2-3-offertorium .div}
+
+[Ps 84:7-8]{.rubric}
+
+[1]{.v} Deus, tu convérsus vivificábis nos, et plebs tua lætábitur in te: osténde nobis, Dómine, misericórdiam tuam, et salutáre tuum da nobis.
+
+## Secreta {#tempora-adv2-3-secreta .div}
+
+[1]{.v} Placáre, quǽsumus, Dómine, humilitátis nostræ précibus et hóstiis: et, ubi nulla suppétunt suffrágia meritórum, tuis nobis succúrre præsídiis.\
+Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.\
+[2]{.v} R. Amen.
+
+## Communio {#tempora-adv2-3-communio .div}
+
+[Bar 5:5; 4:36]{.rubric}
+
+[1]{.v} Jerúsalem, surge et sta in excélso, et vide jucunditátem, quæ véniet tibi a Deo tuo.
+
+## Postcommunio {#tempora-adv2-3-postcommunio .div}
+
+[1]{.v} Repléti cibo spirituális alimóniæ, súpplices te, Dómine, deprecámur: ut, hujus participatióne mystérii, dóceas nos terréna despícere et amáre cœléstia.\
+Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.\
+[2]{.v} R. Amen.

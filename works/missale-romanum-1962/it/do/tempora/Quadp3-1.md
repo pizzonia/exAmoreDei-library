@@ -1,0 +1,71 @@
+---
+title: "Feria II infra Hebdomadam Quinquagesimae"
+---
+
+# Feria II infra Hebdomadam Quinquagesimae {#tempora-quadp3-1}
+
+## Introito {#tempora-quadp3-1-introitus .div}
+
+[Ps 30:3-4]{.rubric}
+
+[1]{.v} Sii mio protettore, o Dio, e mio luogo di rifugio per salvarmi: poiché tu sei la mia fortezza e il mio riparo: per il tuo nome guídami e assistimi.
+
+[Ps 30:2]{.rubric}
+
+[2]{.v} In Te, o Signore, ho sperato, ch’io non resti confuso in eterno: nella tua giustizia líberami e sàlvami.\
+[3]{.v} V. Gloria al Padre, e al Figlio, e allo Spirito Santo.\
+[4]{.v} R. Come era nel principio e ora e sempre nei secoli dei secoli. Amen.\
+[5]{.v} Sii mio protettore, o Dio, e mio luogo di rifugio per salvarmi: poiché tu sei la mia fortezza e il mio riparo: per il tuo nome guídami e assistimi.
+
+## Colletta {#tempora-quadp3-1-oratio .div}
+
+[1]{.v} O Signore, Te ne preghiamo, esaudisci clemente le nostre preghiere: e liberati dai ceppi del peccato, preservaci da ogni avversità.\
+Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
+[2]{.v} R. Amen.
+
+## Epistola {#tempora-quadp3-1-lectio .div}
+
+[1]{.v} Lettura della Lettera del B. Paolo Ap. ai Corinti.
+
+[1 Cor 13:1-13]{.rubric}
+
+[2]{.v} Fratelli: Quand’io parlassi le lingue degli uomini e degli àngeli, se non ho la carità sono come un bronzo risonante o un cémbalo squillante. E quando avessi la profezia e intendessi tutti i misteri e ogni scienza, e se avessi tutta la fede così da spostare le montagne: se non ho la carità sono un niente. E quando distribuissi in nutrimento per i poveri tutti i miei possessi e sacrificassi il mio corpo per essere bruciato: se non ho la carità nulla mi giova. La carità è paziente, è benigna. La carità non è astiosa, non è insolente, non è tronfia, non è ambiziosa, non cerca il proprio interesse, non si muove ad ira, non pensa male, non gode dell’ingiustizia, ma si rallegra della verità: tutto soffre, tutto crede, tutto spera, tutto sopporta. La carità non viene mai meno: mentre invece le profezie passeranno, le lingue cesseranno e la scienza sarà abolita. Adesso conosciamo imperfettamente e profetiamo imperfettamente. Quando verrà ciò che è perfetto, verrà rimosso ciò che è imperfetto. Quand’ero bambino, parlavo da bambino, avevo gusti da bambino, pensavo da bambino. Divenuto uomo, ho smesso le cose che erano dei bambini. Adesso vediamo come in uno specchio, per enigma: allora poi faccia a faccia. Ora conosco in parte: allora conoscerò come sono conosciuto. Per ora restano queste tre cose: la fede, la speranza e la carità, ma la più grande è la carità.
+
+## Graduale {#tempora-quadp3-1-graduale .div}
+
+[Ps 76:15; 76:16]{.rubric}
+
+[1]{.v} Tu sei Dio, il solo che operi meraviglie: hai fatto conoscere tra le genti la tua potenza.\
+[2]{.v} V. Liberasti con la tua forza il tuo popolo, i figli di Israele e di Giuseppe.
+
+## Vangelo {#tempora-quadp3-1-evangelium .div}
+
+[1]{.v} Séguito ++ del S. Vangelo secondo Luca.
+
+[Luc 18:31-43]{.rubric}
+
+[2]{.v} In quel tempo: Gesù prese a parte i dodici e disse loro: Ecco, andiamo a Gerusalemme, e si adempirà tutto quello che è stato scritto dai profeti sul Figlio dell’uomo. Poiché sarà dato nelle mani della gente e sarà schernito, flagellato e sputato: e dopo che l’avranno flagellato, lo uccideranno e il terzo giorno risorgerà. Ed essi non compresero nulla di tutto questo, un tal parlare era oscuro per essi e non comprendevano quel che diceva. E avvenne che, avvicinandosi a Gerico, un cieco se ne stava sulla strada mendicando. E udendo la folla che passava, domandava cosa accadesse. Gli dissero che passava Gesù Nazareno. E quegli gridò e disse: Gesù, figlio di Davide, abbi pietà di me. E quelli che andavano avanti lo sgridavano perché tacesse. Ma egli gridava sempre più: Gesù, figlio di Davide, abbi pietà di me. E Gesù, fermatosi, ordinò che glielo conducessero. Quando gli fu vicino, lo interrogò dicendo: Cosa vuoi che ti faccia? E quegli disse: Signore, che io vegga. E Gesù gli disse: Vedi, la tua fede ti ha salvato. E subito vide, e lo seguiva: magnificando Dio. E tutto il popolo, vedendo ciò, rese lode a Dio.
+
+## Offertorio {#tempora-quadp3-1-offertorium .div}
+
+[Ps 118:12-13]{.rubric}
+
+[1]{.v} Benedetto sei Tu, o Signore, insegnami i tuoi comandamenti: le mie labbra pronunciarono tutti i decreti della tua bocca.
+
+## Secreta {#tempora-quadp3-1-secreta .div}
+
+[1]{.v} O Signore, Te ne preghiamo, quest’ostia ci purifichi dai nostri peccati: e, santificando i corpi e le ànime dei tuoi servi, li disponga alla celebrazione del sacrificio.\
+Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
+[2]{.v} R. Amen.
+
+## Communio {#tempora-quadp3-1-communio .div}
+
+[Ps 77:29-30]{.rubric}
+
+[1]{.v} Mangiarono e si saziarono, e il Signore appagò i loro desiderii: non furono delusi nelle loro speranze.
+
+## Postcommunio {#tempora-quadp3-1-postcommunio .div}
+
+[1]{.v} Ti preghiamo, o Dio onnipotente, affinché, ricevuti i celesti alimenti, siamo muniti da questi contro ogni avversità.\
+Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
+[2]{.v} R. Amen.

@@ -15,5 +15,5 @@ notes: 'Traditional Roman Mass (Divinum Officium). Sections are divisions; parts
   are numbered as the Latin text, division by division (units with a letter, e.g. 16a, have no Latin counterpart).'
 files:
   - path: text.md
-    sha256: fe6799155e476ec9095005071fff2b9bde26e2a32019d344e1358518f3eac71a
-    bytes: 37743
+    sha256: b7dde2f97757eb3a58be087d54d0b0ee15ce8197a08984b02a8ede8feb6d7f76
+    bytes: 38416

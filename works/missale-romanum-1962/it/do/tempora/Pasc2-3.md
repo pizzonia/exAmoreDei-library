@@ -1,0 +1,71 @@
+---
+title: "Patrocinii St. Joseph Confessoris Sponsi B.M.V. confessoris"
+---
+
+# Patrocinii St. Joseph Confessoris Sponsi B.M.V. confessoris {#tempora-pasc2-3}
+
+## Introito {#tempora-pasc2-3-introitus .div}
+
+[Ps 32:20-21]{.rubric}
+
+[1]{.v} Il Signore è il nostro aiuto e il nostro protettore: il nostro cuore si rallegrerà in lui; e nel suo santo nome abbiamo sperato, alleluia, alleluia.
+
+[Ps 79:2]{.rubric}
+
+[2]{.v} Pastore d'Israele, ascolta: Tu che guidi Giuseppe come una pecora.\
+[3]{.v} V. Gloria al Padre, e al Figlio, e allo Spirito Santo.\
+[4]{.v} R. Come era nel principio e ora e sempre nei secoli dei secoli. Amen.\
+[5]{.v} Il Signore è il nostro aiuto e il nostro protettore: il nostro cuore si rallegrerà in lui; e nel suo santo nome abbiamo sperato, alleluia, alleluia.
+
+## Colletta {#tempora-pasc2-3-oratio .div}
+
+[1]{.v} O Dio, che con ineffabile provvidenza ti sei degnato di eleggere il beato Giuseppe a sposo della tua Madre santissima; concedici, te ne preghiamo, che come lo veneriamo protettore in terra, così meritiamo di averlo intercessore in cielo:\
+Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
+[2]{.v} R. Amen.
+
+## Epistola {#tempora-pasc2-3-lectio .div}
+
+[1]{.v} Lettura del libro della Genesi
+
+[Gen 49:22-26]{.rubric}
+
+[2]{.v} Figliuolo crescente Giuseppe, figliuolo crescente, e bello di aspetto: le fanciulle corsero sulle mura. Ma lo amareggiarono, e contesero con lui, e gli portarono invidia i maestri di tirar frecce. L'arco di lui si appoggiò sul (Dio) forte, e i legami della braccia, e delle mani di lui furono disciolti per mano del possente (Dio) di Giaccobbe: indi uscì egli pastore, e pietra d'Israele. Il Dio del padre tuo sarà tuo aiutatore, e l'Onnipotente ti benedirà colle benedizioni di su alto del cielo, colle benedizioni dell'abisso, che giace giù basso, colle benedizióni delle mammelle, e degli uteri. Le benedizioni del padre tuo sorpassano quelle de' padri di lui; fino al venire di lui, che è il desiderio de colli eterni: posino elle sul capo di Giuseppe, sul capo di lui Nazareno tra' suoi fratelli.
+
+## Graduale {#tempora-pasc2-3-graduale .div}
+
+[1]{.v} Alleluia, alleluia.\
+In qualunque calamità mi invocheranno, io li esaudirò, e sarò il loro protettore in perpetuo. Alleluia.\
+[2]{.v} V. Facci trascorrere, o Giuseppe, una vita innocente: e sia sempre sicura con il tuo patrocinio. Alleluia.
+
+## Vangelo {#tempora-pasc2-3-evangelium .div}
+
+[1]{.v} Séguito ++ del S. Vangelo secondo Luca.
+
+[Luc 3:21-23]{.rubric}
+
+[2]{.v} In quel tempo: 0r avvenne che nel battezzarsi tutto il popolo essendo stato battezzato anche Gesù, e stando egli in orazione, si spalancò il cielo : e discese lo Spirito santo sopra di lui in forma corporale come una colomba : e dal cielo venne questa voce : Tu se' il mio Figliuolo diletto : in te mi sono compiagciuto. Ed esso Gesù, quando cominciò era di circa trent'anni; figliuolo, come si credeva,\
+di Giuseppe.
+
+## Offertorio {#tempora-pasc2-3-offertorium .div}
+
+[Ps 147:12; 147:13]{.rubric}
+
+[1]{.v} Loda, o Gerusalemme, il Signore: Perché ha rinforzato le sbarre delle tue porte: ha benedetto i tuoi figli dentro di te, alleluia, alleluia.
+
+## Secreta {#tempora-pasc2-3-secreta .div}
+
+[1]{.v} Confortati dal patrocinio dello Sposo della tua santissima Madre, noi imploriamo la tua clemenza, o Signore, affinché i nostri cuori, per tua grazia, disprezzino le cose terrene, e te, vero Dio, amino con perfetto amore:\
+Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
+[2]{.v} R. Amen.
+
+## Communio {#tempora-pasc2-3-communio .div}
+
+[Matt 1:16]{.rubric}
+
+[1]{.v} Giacobbe generò Giuseppe spogso di Maria, dalla quale nacque Gesù chia- mato il Cristo, alleluia, alleluia.
+
+## Postcommunio {#tempora-pasc2-3-postcommunio .div}
+
+[1]{.v} Ristorati alla sorgente dei doni celesti, ti supplichiamo, o Signore Dio nostro, affinché, come ci hai fatto godere della protezione del beato Giuseppe, Così pure per i suoi meriti e la sua intercessione, ci faccia partecipi delta divina gloria.\
+Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
+[2]{.v} R. Amen.

@@ -1,0 +1,2381 @@
+language: la
+id: do
+title: Missale Romanum (1962)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+notes: Proper of the Mass according to the rubrics of 1960, as Divinum Officium reads it; parts taken
+  from the common or from the Sunday are copied into each Mass; a parenthesised Alleluia is said only
+  in Paschaltide. Calendar data in calendar.yaml.
+source_ids:
+  divinum-officium: missa/Latin@d6c806624c9d
+calendar: calendar.yaml
+files:
+  - path: prefationes.md
+    sha256: 1a1362fff07d5024faa49d1cfef68ade3ff45f1b429efdc7aa09cf03174a260a
+    bytes: 15794
+  - path: tempora/Adv1-0.md
+    sha256: 14081e5264f89959f3ffa80226bfc70f7ff1854856f6f43db0e7d9f117421a86
+    bytes: 4052
+  - path: tempora/Adv1-1.md
+    sha256: be92149eef77da3dcd1571109cd5ea81fcc918552e2564a30b693238ea6da2cb
+    bytes: 3946
+  - path: tempora/Adv1-2.md
+    sha256: 645189ce8ad68a0cec1197e7e4e3bddae9cec734db3a2456ed29d64982508145
+    bytes: 3948
+  - path: tempora/Adv1-3.md
+    sha256: bb2034c391ce584d3e8c57a94b8a75dbdd0fd92c03f1bfec60927964eb1a123f
+    bytes: 3946
+  - path: tempora/Adv1-4.md
+    sha256: aa6129fb886b9724d23aa98d86b05e278cbe5c2d04279d417e32bafc09484193
+    bytes: 3944
+  - path: tempora/Adv1-5.md
+    sha256: aaf9470de6698bb1574c1e4c254e0ef95d023564b7c8074754c0a9ef2564f7b3
+    bytes: 3946
+  - path: tempora/Adv1-6.md
+    sha256: e7917454dd1106cee251aab6af122763e9bfc2a95ae1016a687c90f788ae8fb2
+    bytes: 3944
+  - path: tempora/Adv2-0.md
+    sha256: 173bc1618909c1ff6772d6c122e49460657fae47fcdbcb66a72f59408c7848b4
+    bytes: 4685
+  - path: tempora/Adv2-1.md
+    sha256: c8a9400da3edc0447ade0e5b3762402f2e8d57c305173ce7fffc8b8c7f35c533
+    bytes: 4583
+  - path: tempora/Adv2-2.md
+    sha256: 56db94cefd3422fb42295308bbe622dd747f77157aac27cd12fb4b6f0fd57431
+    bytes: 4585
+  - path: tempora/Adv2-3.md
+    sha256: e5291c69685d094ed9f72e426a175e6cab65d6b7c05252789e53d2b5e28377f9
+    bytes: 4583
+  - path: tempora/Adv2-4.md
+    sha256: 99cc3e65bf4744262a855e05d05cd03b9ff80dcf0d14500c364639e933e04aa2
+    bytes: 4581
+  - path: tempora/Adv2-5.md
+    sha256: ca5940981a25801e563cf722b0a92d32191194c76749d41366e836abc3f7d9a3
+    bytes: 4583
+  - path: tempora/Adv2-6.md
+    sha256: 85681c101a4899b4902d4c3c576d06222a53c289b3df2f69b8ed4ff0a6f351df
+    bytes: 4581
+  - path: tempora/Adv3-0.md
+    sha256: 1f9bb56d94272347c6493711d0a16508be1dd8fe3e629097f22e64c77429f728
+    bytes: 4221
+  - path: tempora/Adv3-1.md
+    sha256: 1a8a2dd1692767244849263750a0e6bb4ba4709f4246c654e30da473bbf0bc3c
+    bytes: 4145
+  - path: tempora/Adv3-2.md
+    sha256: 9331e33091366ee1d601a5fdc16f2253844d64ae07a7741eef211165d3cbab58
+    bytes: 4147
+  - path: tempora/Adv3-3.md
+    sha256: af821cf55a60e0cad18f9a8012b8942fa4332d84b0a3ab70f099e735411219e9
+    bytes: 5822
+  - path: tempora/Adv3-4.md
+    sha256: 11dea9a87c94b2483b20225a181f31ec4b30d3ad5c3996b9a0e23e11b1862a81
+    bytes: 4143
+  - path: tempora/Adv3-5.md
+    sha256: 8233bda5f7b0f2eebab513fe1e747da57b2977df8f7f59c15af63e41e86a8642
+    bytes: 3939
+  - path: tempora/Adv3-6.md
+    sha256: 52f2b58d0282d183472e3d2d5d26cb5f5f5b6b4f4d6b5a7bcc4344056132fdf2
+    bytes: 12122
+  - path: tempora/Adv4-0.md
+    sha256: 6545e5392c53c824f821b6ef87db7c084e1b93d4a8aa7020f1919e66e7bfc90f
+    bytes: 3944
+  - path: tempora/Adv4-1.md
+    sha256: 7ed12a94a2078a924bb9188e3b7a18855806d09a4c48da4a490f565693c2dcf8
+    bytes: 3861
+  - path: tempora/Adv4-2.md
+    sha256: 0a175296cb40eb89e76862af24d5b7816437be696427f2fcfd1255afc0be8ba9
+    bytes: 3863
+  - path: tempora/Adv4-3.md
+    sha256: cb63a949f79cfdf32032e0863c150904dde516252e7a846b560ca62b2653c587
+    bytes: 3861
+  - path: tempora/Adv4-4.md
+    sha256: 926cc0b478ea61692baa91404c63ff98bb76e3b96402e72456a96a264edcdbda
+    bytes: 3859
+  - path: tempora/Adv4-5.md
+    sha256: c8b1c895967371c7e3dd49def97c7225d2b2b2b019fb30400249a98094030f74
+    bytes: 3861
+  - path: tempora/Epi1-0.md
+    sha256: b8e163a72ccb3c1f2f17453f4201b2b7f4ed070b046ebfa3e5393274ee7e85df
+    bytes: 6828
+  - path: tempora/Epi1-0a.md
+    sha256: fc697a54343a20fedaed4b88f3e9097921136739edd45ea7f2cb1cf8e2fb4473
+    bytes: 6036
+  - path: tempora/Epi1-1.md
+    sha256: a85656c656911da04af969177567cbb250a69bed2a5df73490b3051792176d9e
+    bytes: 6043
+  - path: tempora/Epi1-2.md
+    sha256: bc98d8f56f945499184ff596aa71a40413d061dcb606043b9643cf5117dbac01
+    bytes: 6045
+  - path: tempora/Epi1-3.md
+    sha256: 2ab4c25aa99b0e7dee1022e764a0834ce98cc28d7b3192c6eefd4291713d2859
+    bytes: 6043
+  - path: tempora/Epi1-4.md
+    sha256: 6203ef2701ce2c51f00973bfb15c57c2f419c783bad7afd44c75a1ee9c374bbb
+    bytes: 6041
+  - path: tempora/Epi1-5.md
+    sha256: 69ccbe695e848fc67273d5a8627728283d6965d98e035a5e0ff371987a492bde
+    bytes: 6043
+  - path: tempora/Epi1-6.md
+    sha256: 36c78544392d657cef43ca13ba6e93bbea336ba0fc040c78a05ec570d1aaec4d
+    bytes: 6041
+  - path: tempora/Epi2-0.md
+    sha256: 38416233f320b608ac789617b967a91adaaa5fd94f02dee856c18d6ccb6ed3d1
+    bytes: 4874
+  - path: tempora/Epi2-1.md
+    sha256: 15e201f63c84a63b279a43a305699068dfb352a0d248e23fe66bd2818f14bc35
+    bytes: 4908
+  - path: tempora/Epi2-2.md
+    sha256: e8a6593a9ceb5ad0ba99b1ecccc172c22849977718b1f2d10335c29ee265e0fc
+    bytes: 4910
+  - path: tempora/Epi2-3.md
+    sha256: 73f8b3779bdd09e968b69b1800de260f5fb0b5cddf9f76406945c3caafe0382b
+    bytes: 4908
+  - path: tempora/Epi2-4.md
+    sha256: 3357cda7df42c757d03c643e2c3df77def22fdf1f17ea823e6323f1516befe32
+    bytes: 4906
+  - path: tempora/Epi2-5.md
+    sha256: 25cfce0bae8c63fc174304b33b80dc32308306eeeba3d2abe96ab0ec92bab383
+    bytes: 4908
+  - path: tempora/Epi2-6.md
+    sha256: 6a579d65d049419db570e4ecfcdd021aa2e4e4045eb120a29c3c4a5723755e8e
+    bytes: 4906
+  - path: tempora/Epi3-0.md
+    sha256: 14fc584f19361df09b90b08425a569bd24f494130f58c10253baaabc2df07730
+    bytes: 4556
+  - path: tempora/Epi3-1.md
+    sha256: 0a9cb789b52d5d29c5511cf1757d7a17ec9709ed820302f528465d87072f26a4
+    bytes: 4590
+  - path: tempora/Epi3-2.md
+    sha256: e96920969c29cc59b828fdcc67be321094d8a0b1a6693fdd2e8b8d7f23966293
+    bytes: 4592
+  - path: tempora/Epi3-3.md
+    sha256: a997a5e298eb43cea04447fcc790d2e791013edf9044b88a5fe6a2e370b3fd3f
+    bytes: 4590
+  - path: tempora/Epi3-4.md
+    sha256: c6b028b961c5a2c9d6c79630bd1f4a30aa72ea2d79f07d4a13808212c6f43e79
+    bytes: 4588
+  - path: tempora/Epi3-5.md
+    sha256: b186d1f9a10dbf90ad83f5cf0342045ce12030c0ff79b0ba4a80ff695d7fd0df
+    bytes: 4590
+  - path: tempora/Epi3-6.md
+    sha256: 5403dd70ff392e9cc8c0e3b3eca2d49a47dd43d7c4a8eb39f66a962425b4268a
+    bytes: 4588
+  - path: tempora/Epi4-0.md
+    sha256: b0d3010414c8748b9b4336185766d02ba8b5acbf72faa74c13e4f4c37479511f
+    bytes: 3625
+  - path: tempora/Epi4-1.md
+    sha256: b0e021b1833a899b0ac093bff8dbf35cd4061e353bdeec2e58ea026feaf0fb7c
+    bytes: 3671
+  - path: tempora/Epi4-2.md
+    sha256: 0060c698e670a82f684a898a19addc5336e4d3ee08d93fc70cb61c888d1b6fd3
+    bytes: 3667
+  - path: tempora/Epi4-3.md
+    sha256: 78d405faea5d7892e5ecd46789e8a070c65ac74cfdef15d962d4f570c8238b4f
+    bytes: 3659
+  - path: tempora/Epi4-4.md
+    sha256: c7a7776ac369a954eaac284f0deb08019ecd49c80a1835e643f952bf8b56448d
+    bytes: 3657
+  - path: tempora/Epi4-5.md
+    sha256: 0f3beb208fd59c0e2c2365c8cfd0896d16a5fb5cfc2cceed90ed2214856cf636
+    bytes: 3659
+  - path: tempora/Epi4-6.md
+    sha256: 91241f1ccc2d48d0a9a6abb56ccda52c6a7b47f852f1b404ed99530289811af6
+    bytes: 3657
+  - path: tempora/Epi5-0.md
+    sha256: 742ad916c6212e461e95143488670dfa267e6597ea78c4d778d90b03b440e152
+    bytes: 4333
+  - path: tempora/Epi5-1.md
+    sha256: c57fe23327cab5c1282e4b60d1b15443d04181a210815e92221b8148ccfc308e
+    bytes: 4367
+  - path: tempora/Epi5-2.md
+    sha256: 4785d7994fcb5ba542f4a777927ace253c50bbecff953a4a3e2173aa4db9c32f
+    bytes: 4369
+  - path: tempora/Epi5-3.md
+    sha256: f64b0fdb1863df90c679217de6820d18ae194bd46b56160c52f63ff992eb9e60
+    bytes: 4367
+  - path: tempora/Epi5-4.md
+    sha256: 746f4e39a72570e7f8b7142bb31cbcc0163bd5ee11e9529dc310094c95325e29
+    bytes: 4365
+  - path: tempora/Epi5-5.md
+    sha256: 4ac54c5d05d29c7c6c6e7a53379f140f0a8fdc25c749a1f65f54e5e7ccf91167
+    bytes: 4367
+  - path: tempora/Epi5-6.md
+    sha256: f78eaa7e2bee40b9c1bf76bb030c95f0cdb7b9e2ba0b70172f27349bbf14bf05
+    bytes: 4365
+  - path: tempora/Epi6-0.md
+    sha256: 4578aa7440f934f3fc9870d73f90c96c3bd4e0d9bd775864b15b7bf12697ddfb
+    bytes: 4476
+  - path: tempora/Epi6-1.md
+    sha256: b65df7b848f1af20601ef1535056508537bee7fb1c49f5481433b8ca5990c4a3
+    bytes: 4510
+  - path: tempora/Epi6-2.md
+    sha256: 3ce85536cd1bcc9d03bf98e6e80b21e76233b05a547705450a0d82a2c3fb31e3
+    bytes: 4512
+  - path: tempora/Epi6-3.md
+    sha256: cb11a3b1eaea69af987f17861b23d2503696c73069f672570a082128cf48c10e
+    bytes: 4510
+  - path: tempora/Epi6-4.md
+    sha256: 027bd68183e37a16eb818131095210203cb886b58b34ccb0186667fa5d40c918
+    bytes: 4508
+  - path: tempora/Epi6-5.md
+    sha256: 97bc5563a5809a5eb5ce504ae873319530061b49cc6216a51889139c423052b0
+    bytes: 4510
+  - path: tempora/Epi6-6.md
+    sha256: 56b7df1304a00f42ee01595b8ae2c77a3f5c759680331bf241d3c4bc7a3994e6
+    bytes: 4508
+  - path: tempora/Nat02.md
+    sha256: 0a74a9b416cf59ed46a66bc83a3950d68136cbbc10b24cbe130571c34f2d3d2a
+    bytes: 3542
+  - path: tempora/Nat03.md
+    sha256: 71e3649a864663c9461820d4ad48c5748760a1f5f25167d7b4315ef00d5301a2
+    bytes: 3540
+  - path: tempora/Nat04.md
+    sha256: 79dfdec32c7086ed8389f977684ce5060c2a9f7b8c32b48c328153f913917c8c
+    bytes: 3540
+  - path: tempora/Nat05.md
+    sha256: 0628d747d33a2f85e3a4f4027061d617bdc01994c4e42ac7a8336692b93a840b
+    bytes: 3540
+  - path: tempora/Nat1-0.md
+    sha256: e0b8ae2411595c8f25e340b21e8aed9783d35416961ccd3a30c115d18ed0ac9c
+    bytes: 4494
+  - path: tempora/Nat1-0a.md
+    sha256: 31bb8e4411e5bbc0bf306c6601203c7e04d4b7ec6cb0ec45bd25dda3e1bdd7a0
+    bytes: 4504
+  - path: tempora/Nat2-0.md
+    sha256: d907bd4dfc148d4e6beaaa7974aba00a7b0aef36462bdd871655d3113f619f81
+    bytes: 5119
+  - path: tempora/Nat29.md
+    sha256: 74133e9b56f4fdca67801f043b798aa5344c776f8e52652c4b6f75b855036dee
+    bytes: 3823
+  - path: tempora/Nat30.md
+    sha256: 753c6b684fb38a3a57e66f80bc44515c7a48c42faf8bba0606e7a4998bd3063a
+    bytes: 3825
+  - path: tempora/Nat31.md
+    sha256: 5c8156f3ba1a38a05e3fcb2d9b14724afec7f9bc7acb2ce02a881704d43e4713
+    bytes: 3827
+  - path: tempora/Pasc0-0.md
+    sha256: 2dc31f0ae3ce022fc2c32be566c701b7556eb7b6448b38330c39dd5137132490
+    bytes: 4507
+  - path: tempora/Pasc0-1.md
+    sha256: 8b0275a560f082723c968d9951ac8b4cad689f4ed57666ac847fc546a6f81db2
+    bytes: 6876
+  - path: tempora/Pasc0-2.md
+    sha256: 7189391f0d25db2e08bc4138054fec425a322df447285002fd45cee025f05624
+    bytes: 5547
+  - path: tempora/Pasc0-3.md
+    sha256: e5e34b22ff94633d0c90e6c16f048275fe8a73720a19836bac9ae407957d0a7b
+    bytes: 5756
+  - path: tempora/Pasc0-4.md
+    sha256: 0e53818c9d9c655a72c2e17d21782903f4529b297fb5f13d283fc9a15ce782c6
+    bytes: 6421
+  - path: tempora/Pasc0-5.md
+    sha256: 488b217cd4e79856382902f507f896f829d7dc2dc434b588908296206c59c343
+    bytes: 4707
+  - path: tempora/Pasc0-6.md
+    sha256: 59d42e853f2873602cf64d070b1e677b41627e4470e3ec236ba336652ade426a
+    bytes: 5834
+  - path: tempora/Pasc1-0.md
+    sha256: cab8103f5fc7cc0395f7106073f03d844e0e7c0fc832dc669235bf5ea3380d44
+    bytes: 5124
+  - path: tempora/Pasc1-1.md
+    sha256: 311c1a706ca42803f1d7cdd8d72d182926d8352c5b75c1b83948079f1ab5df9e
+    bytes: 5160
+  - path: tempora/Pasc1-2.md
+    sha256: 3e38ce25cb1e8f7e3478c5bf79fa78549aabd6bfee30d08e89d14289ebfdfd38
+    bytes: 5158
+  - path: tempora/Pasc1-3.md
+    sha256: 8126e71ac1515802961108261ee77a5197fad10a33b1d0a488db1e601dd4e532
+    bytes: 5158
+  - path: tempora/Pasc1-4.md
+    sha256: 86c2ef19ef48967983473e908ec5dbd020cd5c3f10cad4c7cbd5b2f3be977420
+    bytes: 5158
+  - path: tempora/Pasc1-5.md
+    sha256: f8146ad83dfbe409b8b92c67a13ce8cb34b757dfdcd4859d53a8692f8e3c2587
+    bytes: 5156
+  - path: tempora/Pasc1-6.md
+    sha256: d6890fe00af94c9b791561a9e39481fcb76fe179b021464ea8cd9deb4561e2ce
+    bytes: 5148
+  - path: tempora/Pasc2-0.md
+    sha256: 2d582abc1ee95e1b7a3af444cd1a755a67e67f5c240ba4593fd0dedff7b0264d
+    bytes: 3845
+  - path: tempora/Pasc2-1.md
+    sha256: 7b4011497c4fbdbe7eae984bc7988dcd9758884ef42cc03c1bcb46f8c733e091
+    bytes: 3907
+  - path: tempora/Pasc2-2.md
+    sha256: 37cb3abcfa0a7592fd84f9661b036631e91efda2154807d4b64f8af7bb22ed5b
+    bytes: 3905
+  - path: tempora/Pasc2-3.md
+    sha256: bbc6666ae5d937d6fa3a6fdf0219a3fcd09e6cba4199a17fb0edd7da31609801
+    bytes: 3988
+  - path: tempora/Pasc2-3Feria.md
+    sha256: e13f22ef6cc7e6bdc52463409ddf4e40cffb8fe479bd1667a0922ddf88991a6f
+    bytes: 3955
+  - path: tempora/Pasc2-4Feria.md
+    sha256: 987ccd79ed787a9ad325e79c388c161d2a878cd3646bdaba0ef10c96e5202808
+    bytes: 3955
+  - path: tempora/Pasc2-5Feria.md
+    sha256: a43212a49b3aabe6612c124a0893a737d297d410cba649edc03123d14982a498
+    bytes: 3953
+  - path: tempora/Pasc2-6Feria.md
+    sha256: c290321cea4fd9baa0b0d2071ed77f33a3950b5319f12084e5b072c1391651d1
+    bytes: 3945
+  - path: tempora/Pasc3-0r.md
+    sha256: 28b26491eca790a7f9f9371854891060c25530caac8ab835e6b3fdd2a11dbf30
+    bytes: 4838
+  - path: tempora/Pasc3-1Feria.md
+    sha256: 14ed85025f99c26b08918a50a7ec63c8e3b378d5c4348a6dd78a4f0fbc975d9b
+    bytes: 4941
+  - path: tempora/Pasc3-2Feria.md
+    sha256: 826edc7afd87514bf00bca151b8e461bf0d91237b0773598569388dc7ad2746a
+    bytes: 4939
+  - path: tempora/Pasc3-3Feria.md
+    sha256: d7ca14aa754035290e2b76d344fb49f97aa5be8978092594ca8431d5f5076d4c
+    bytes: 4939
+  - path: tempora/Pasc3-4.md
+    sha256: 7731bb4ceda976706bb188fa2f31625ad162c63939e25ed64ca401da31686e74
+    bytes: 4889
+  - path: tempora/Pasc3-5.md
+    sha256: a12773d0d20140b1b4841a0b5b0063a382a84459b334775b1d89dd524c020c41
+    bytes: 4887
+  - path: tempora/Pasc3-6.md
+    sha256: e2bf169d27be8391bdace01209bf97dd24c0970aecfc95601e5712a0ea71391e
+    bytes: 4879
+  - path: tempora/Pasc4-0.md
+    sha256: 6b33eda72d1c53c08c7cfb845898d56b22548551e5d192d6319dc7945c463d11
+    bytes: 4541
+  - path: tempora/Pasc4-1.md
+    sha256: b6f6bd6fff0a7c18ce067f4c5b1e3dcd8d1c5e35fc95b380c0478bd3209fba9c
+    bytes: 4603
+  - path: tempora/Pasc4-2.md
+    sha256: b8a26cdfcebf1fda113c6094569d41e8843c1b4b32136841766a728103a34371
+    bytes: 4601
+  - path: tempora/Pasc4-3.md
+    sha256: 20595090689a0e68322ed37a1f4cca71de9c0cf2036dd7b53cc1883cdcdbfb42
+    bytes: 4601
+  - path: tempora/Pasc4-4.md
+    sha256: 507f3d41defd8fe85538acd5bec22b93c94d4b987db50dd73da4596eb0e56133
+    bytes: 4601
+  - path: tempora/Pasc4-5.md
+    sha256: 8b318fef723ad80b133cbaa23bf668733af5c541056edc67f49e6d57b44c8d70
+    bytes: 4599
+  - path: tempora/Pasc4-6.md
+    sha256: 5a38d3eee440e04f8991e181a214995a8dbb228187116ba8d4f7339a2f1d60ad
+    bytes: 4591
+  - path: tempora/Pasc5-0.md
+    sha256: aa2432e7b8b268cae1aad83feeee6a65c692e40a1070291a53b3a65991eb7dbd
+    bytes: 4478
+  - path: tempora/Pasc5-1r.md
+    sha256: c9d0b19cd8322876f2853bbbfafcce90c2dc6681c351a7e432533288f19dc4f8
+    bytes: 4502
+  - path: tempora/Pasc5-2.md
+    sha256: d7bb028bf3b4c610c5ffe7196971e98882f058cb65b19784c60c073f06b8f615
+    bytes: 4490
+  - path: tempora/Pasc5-3.md
+    sha256: 4c15e98a4ec5e9a941c36aeb48925fecd31ae4ef4e842e328e1565dd9e214dae
+    bytes: 4749
+  - path: tempora/Pasc5-4.md
+    sha256: b68959374c422fc4ff021bd33c32696c44562b152a5458b915dc2065f65465fd
+    bytes: 5023
+  - path: tempora/Pasc5-5.md
+    sha256: ee712fc5872ad6d799a4a7c9f4aa0460143ef54903ee1cfd775a79a9dfebf4da
+    bytes: 4974
+  - path: tempora/Pasc5-6.md
+    sha256: 7cfa62e6f5b84c2042f51490990413a7e38aa7f00c978b792b041d8eb1896ace
+    bytes: 4972
+  - path: tempora/Pasc6-0.md
+    sha256: 30b393838663fb422dbb2cc41993941ad8f8664daac026d2fce90741a4a896f6
+    bytes: 5310
+  - path: tempora/Pasc6-1.md
+    sha256: 8e84e98ad7bdd9185c4de147dfad7a509ed51d71e637da2f5363ef9ee7f6d4ff
+    bytes: 4974
+  - path: tempora/Pasc6-2.md
+    sha256: 290abd700c33f1807bf81b0952969407e7b36971afbf3b2964a75663a255cc1a
+    bytes: 4976
+  - path: tempora/Pasc6-3.md
+    sha256: 9d3a9dc20b379c55a8d75b2ffd38570a9c6af487ca0728f33379f1812ddb9f50
+    bytes: 4974
+  - path: tempora/Pasc6-4r.md
+    sha256: d504c5cfba7ab8184c4dce595307e33a26aaa0c39fab8628746674dee508b311
+    bytes: 5075
+  - path: tempora/Pasc6-5.md
+    sha256: bda30b10ac5874f61f6051beb9da2ac1152f5c4348af78bd4bbbc11403844b3c
+    bytes: 5067
+  - path: tempora/Pasc6-6r.md
+    sha256: 0fdca890b0c76e5f6a1481259e340881702b59893e5469c28769af1a16196923
+    bytes: 4698
+  - path: tempora/Pasc7-0.md
+    sha256: fbac5f07cbff9dbbb180e05954cdd7fc0cbcaf8d196f68dfdac71438467c360a
+    bytes: 5845
+  - path: tempora/Pasc7-1.md
+    sha256: fa79fe5911c2c71cf3d2b72f7d66be8a21b6b1a17e0e3180bf8a401b14751c64
+    bytes: 4997
+  - path: tempora/Pasc7-2.md
+    sha256: e0e41335f827ec731839c8bf924d3e6984de3f7d0b9a79096159b9bdabd4ea63
+    bytes: 4966
+  - path: tempora/Pasc7-3.md
+    sha256: 58df35fc6752cff957490a9a38a00fee46e255f29956c465d61dc77e0f7a62ab
+    bytes: 7101
+  - path: tempora/Pasc7-4.md
+    sha256: 9774a8605d5f3576b0c4b52deb4543101962688472d69ae9e34fd80a7769445b
+    bytes: 4729
+  - path: tempora/Pasc7-5.md
+    sha256: e49f23baf6b64c4f308de35dea963137dfdd606fb90caf6b2b7bf3fda830491a
+    bytes: 5570
+  - path: tempora/Pasc7-6.md
+    sha256: 7f37c41fd1a35425b7174f8ef0bbb95c0bdac287fc12a566d80110fd63384b25
+    bytes: 13033
+  - path: tempora/Pent01-0a.md
+    sha256: 2bf4304e84b4a7ae48f73e051aa4c103ba271043427152389bdf1dee79afba04
+    bytes: 5314
+  - path: tempora/Pent01-0r.md
+    sha256: 5f79fde68e6585c81c7a37ab684330a3788141b9bdce809b5ede2decaabb055e
+    bytes: 5039
+  - path: tempora/Pent01-1.md
+    sha256: 304084d3855d215af2c70683365857aa90e1798e747fc50b4f203bab85905196
+    bytes: 5362
+  - path: tempora/Pent01-2.md
+    sha256: 321dfcda1adaa2f2e28a559e9a83903fb3cb84827717374104060303c7795b0a
+    bytes: 5360
+  - path: tempora/Pent01-3.md
+    sha256: 704dd2053032f057f7730188c5c3caba5257d437d9875cf38b09f2a7bad83a6a
+    bytes: 5360
+  - path: tempora/Pent01-4.md
+    sha256: e14e441bd9c7d4ea02138d53872b95578b0067e636fa0cbd1f22a3626a291ec8
+    bytes: 6755
+  - path: tempora/Pent01-5.md
+    sha256: 91bff94338ac6959d8aab0bdede1d68e0edcc715635d8c8fdb1d3099afd15d66
+    bytes: 5352
+  - path: tempora/Pent01-6.md
+    sha256: 017c660d0ec608ac8212cdf041c9f4b5af9f9b83be572894ac353295bff56df5
+    bytes: 5350
+  - path: tempora/Pent02-0r.md
+    sha256: 204bb1a4c2b5416ab59cc8c049e05c14b39bde5ba8d9abdaa21c65cb8d5360e7
+    bytes: 5662
+  - path: tempora/Pent02-1.md
+    sha256: 1bacc57315a9eb34869f0cec4528f68f689fad4938acbb7d6a7f54d06774e7e2
+    bytes: 4387
+  - path: tempora/Pent02-2.md
+    sha256: 2b5bc170c35f18628410b32b9057d8c06b439eb7135cf4ebee69f34efa82a9ef
+    bytes: 4389
+  - path: tempora/Pent02-3.md
+    sha256: 377226ca49e27da4ce35d1dcf5b1ce8c53f60b20c18daa71f3dce881bcad2379
+    bytes: 4387
+  - path: tempora/Pent02-4.md
+    sha256: bc40483a2090a84c9242f758f468d1acd1648837b2a94e34159a651375804f8f
+    bytes: 4385
+  - path: tempora/Pent02-5.md
+    sha256: eec358844f7c4dbf8b1fc5c5949b0b9d247da561888b6b9a4008d339b643784c
+    bytes: 6080
+  - path: tempora/Pent02-6Feria.md
+    sha256: b7639560dc69c1a4eb7e8b6b0eb0c37aee254dfc17440795cae10016cba53242
+    bytes: 4435
+  - path: tempora/Pent03-0r.md
+    sha256: a05728c721c5d52c3d537aed5d5e024d8ce9c4e9653419c299f71dd1b933c978
+    bytes: 4722
+  - path: tempora/Pent03-1Feria.md
+    sha256: c839531c1ea4811a3b2186a127427c0876866b23910b9763f420ba3b8f4cfd28
+    bytes: 4822
+  - path: tempora/Pent03-2Feria.md
+    sha256: c1fe56fc75fbfbbab470c77edb98c0f9a7b9f80303d6d3213c37003b2a796127
+    bytes: 4820
+  - path: tempora/Pent03-3Feria.md
+    sha256: 6a5eb6037063b318af31314b8224251c0ac4bf5aa3383bd4506aa6ac0da1b8d8
+    bytes: 4820
+  - path: tempora/Pent03-4Feria.md
+    sha256: cb621f01455e15f824d1fd3e98b22608bcf711973ed1012de60b92e81e3cc809
+    bytes: 4820
+  - path: tempora/Pent03-5Feria.md
+    sha256: 71a5b13318018f52358d5ae983bae9d51b4198ba0de63dd879f60b302fd41d80
+    bytes: 4818
+  - path: tempora/Pent03-6.md
+    sha256: 82cd9f014dce61328bc14502336004ace7a6f53c97794b4f45372e5875f3cef0
+    bytes: 4760
+  - path: tempora/Pent04-0.md
+    sha256: 1a4f1da6709a4a5cbb3fe2c03162723a633912419740341249897241af6dda76
+    bytes: 4813
+  - path: tempora/Pent04-1.md
+    sha256: a5584e206061002adb61f57bdb2811a104842dd9074c9d566ffc0e50722628b0
+    bytes: 4873
+  - path: tempora/Pent04-2.md
+    sha256: aa691cb9ec87a21c891cd87a78e650764551f5777046a914bb4ddaf44d68cb8f
+    bytes: 4871
+  - path: tempora/Pent04-3.md
+    sha256: 1fadd11a78978ef0ffed9cc08a7710a5be3a2bda14b3381134b38e21b7745675
+    bytes: 4871
+  - path: tempora/Pent04-4.md
+    sha256: f1240216d20d03c90b599ccfed968359ca15a5d3237865fc7cf851d11a87bed0
+    bytes: 4871
+  - path: tempora/Pent04-5.md
+    sha256: 6ecbaefdeecbbba8b06158c4e1e5a0c61a64c778f4e800e6b00316e6d03e1488
+    bytes: 4869
+  - path: tempora/Pent04-6.md
+    sha256: 1e5015f1b4c1256a0dedbda7857ad20780dd6ffe84b36763c180c5d9bc6d0184
+    bytes: 4861
+  - path: tempora/Pent05-0.md
+    sha256: f21d1cb832c52197e1ec3c5f088576e5208eb9d7d089d5eb748128ace3e6d5df
+    bytes: 4470
+  - path: tempora/Pent05-1.md
+    sha256: 4649546b6e390b63961ab357cad9200fa502a2d92767a349d73bdaa6f1c00a49
+    bytes: 4530
+  - path: tempora/Pent05-2.md
+    sha256: 526e2334fe786813f1ddc594d725d0c26b29940c51704e4abf72f6fb9051e3ef
+    bytes: 4528
+  - path: tempora/Pent05-3.md
+    sha256: a605172736ce9baca167a3dcb35259a9f51b43220598f01bac47b3720ecac112
+    bytes: 4528
+  - path: tempora/Pent05-4.md
+    sha256: a6c0a4d62c3ecf0d76387cc2aa536f29ccef78b008f5114be69619a3996fb70f
+    bytes: 4528
+  - path: tempora/Pent05-5.md
+    sha256: 6a5135a6db8d44201f44a3993877bbfcfc6b15d07dcd394bf210f76e83a85025
+    bytes: 4526
+  - path: tempora/Pent05-6.md
+    sha256: cc7fe41ef752d0ed579f936bed1904e010f3df0ff20e453664b06b7e0e661471
+    bytes: 4518
+  - path: tempora/Pent06-0.md
+    sha256: cc1e7190d0d1cafd0ace3483adea72f324c787d39f3dd9ec6663557b49efc590
+    bytes: 5054
+  - path: tempora/Pent06-1.md
+    sha256: 5068f3985b765cc603b5484addb6b6d82925992e1069e26ee2d2af0d6a20407f
+    bytes: 5114
+  - path: tempora/Pent06-2.md
+    sha256: d17d18bbfc74b5c40b930b9bc689936367d927fadcaff8f7aa8a61031dcef78b
+    bytes: 5112
+  - path: tempora/Pent06-3.md
+    sha256: 7a1147430c541f8847387eeb952c35a983013591aa2627f2843122e21c9cb557
+    bytes: 5112
+  - path: tempora/Pent06-4.md
+    sha256: 583f159cc195baea5d836c19e0d71f476102adc1143552c90ad995a147fb37cb
+    bytes: 5112
+  - path: tempora/Pent06-5.md
+    sha256: f34ff141e445f684aa7da346863108353cf45e487026f87690b1b3b4d5a0d4f0
+    bytes: 5110
+  - path: tempora/Pent06-6.md
+    sha256: 5bf19c4131182e55da743b5aeb7af9ef2921a32da5edf2571b9928bedf494408
+    bytes: 5102
+  - path: tempora/Pent07-0.md
+    sha256: 8423fd019b149a3aa2ada0130f771cf5597a1d4a5522de25602b18a7750f90f0
+    bytes: 4222
+  - path: tempora/Pent07-1.md
+    sha256: 0de2ea080027376026f01b6f433952974e3294e6ef31077e863baf6aa6f906ed
+    bytes: 4282
+  - path: tempora/Pent07-2.md
+    sha256: 36120dec07729e86a930f1d038f3ff298e0d0c303549edfa6f805c4cf0b667b5
+    bytes: 4280
+  - path: tempora/Pent07-3.md
+    sha256: 1265ea6f42d71a1a5f38a079b776c2cd11d1ef59f06be6967b1569850c46b1d7
+    bytes: 4280
+  - path: tempora/Pent07-4.md
+    sha256: 616db7b58be0dd2fd55d5e81b72f497d304e8ac0cf1eb2f8c65341f5aa8f1bf0
+    bytes: 4280
+  - path: tempora/Pent07-5.md
+    sha256: 1c057b6b97dbccc61c7470bf01091bded83a82aab0fca4177d798e24c3326d5e
+    bytes: 4278
+  - path: tempora/Pent07-6.md
+    sha256: 8581112b7ef3c791e3dec4d2be6882e46da7b50ea3c339dee83b7af85a7f9321
+    bytes: 4276
+  - path: tempora/Pent08-0.md
+    sha256: 1b3cc19776a25918d132fda3fc5c3ebdb041e216ba2d9c13182385fa3d4323dc
+    bytes: 4700
+  - path: tempora/Pent08-1.md
+    sha256: 6a1a58b445017160147e49d83af447250a78c0bb729aa706552a8be14ed1d92e
+    bytes: 4760
+  - path: tempora/Pent08-2.md
+    sha256: 8400c03fb12b46c5c54445252d0277abe109da3eb818214b9ca9fc8a29eef06a
+    bytes: 4758
+  - path: tempora/Pent08-3.md
+    sha256: c4819fd34f3f9d96d8995249c0be85c4444ecbf708b51e6eb6994f6b12fa3e40
+    bytes: 4758
+  - path: tempora/Pent08-4.md
+    sha256: 7898a717df4965e64fcf61335dc8bc5394c154dae6f705ddb544f9092e7009e6
+    bytes: 4758
+  - path: tempora/Pent08-5.md
+    sha256: 8e09450a1a1171ef1be5cb729a8277f4eed05b067f6771a501bcf682bfd23eb5
+    bytes: 4756
+  - path: tempora/Pent08-6.md
+    sha256: b2d519cea8d9ddf10fdb7f8aeaf5bcde3cc6ab805ab86509a27efae31c6a89f4
+    bytes: 4748
+  - path: tempora/Pent09-0.md
+    sha256: 11d8626c495a8c2d95507312889e010ff451bf92627dbe888ec610b9dc870a17
+    bytes: 4498
+  - path: tempora/Pent09-1.md
+    sha256: 39ecec4462de78f627a22615af110f774fa299f68d1c30b40a97217afa8b14b8
+    bytes: 4558
+  - path: tempora/Pent09-2.md
+    sha256: 9f28728470422b74cf7a29f60c9e8a32f2aed1142b17aec51b43f961f9f10c65
+    bytes: 4556
+  - path: tempora/Pent09-3.md
+    sha256: 842e47c6270c56d3b908b93d3f3e3af95abdf9cfa7c3247c1f2215e2e479a3a8
+    bytes: 4556
+  - path: tempora/Pent09-4.md
+    sha256: 099024a3f84c5c6a6aaa6cf431f71d64db1218f7fa6d981f01baba7622682749
+    bytes: 4556
+  - path: tempora/Pent09-5.md
+    sha256: fbaffbb5a63a4d5bc1fc36ab42fda6ddf4972323452360c0f750630e4f30602a
+    bytes: 4554
+  - path: tempora/Pent09-6.md
+    sha256: 43daeb6885708a3c36b972314894091fb12dbeaf668fcacd8f33fd8fc5d67f15
+    bytes: 4562
+  - path: tempora/Pent10-0.md
+    sha256: a5a0b9bde499bb3e05751fe75fd890320b41d30784c567773a37912910bfd0d9
+    bytes: 4750
+  - path: tempora/Pent10-1.md
+    sha256: 8167cd2c29a14f59282e13c0cca3d429b8dbdab12bed32c1cdc17aa30d304018
+    bytes: 4810
+  - path: tempora/Pent10-2.md
+    sha256: 84a204a3d21b947d44922085ccaa8f0076c7170a11e0c0ad2f8c4cc645eaffe3
+    bytes: 4808
+  - path: tempora/Pent10-3.md
+    sha256: ea0588e2bf2185464266aaeab3b7db285cd1c51c69e716273989d3ea73edcd09
+    bytes: 4808
+  - path: tempora/Pent10-4.md
+    sha256: 34262a09bc9b764d2efd1fabeaa5f6dd539e9a9426ae9dd723f5f5755d332b6b
+    bytes: 4808
+  - path: tempora/Pent10-5.md
+    sha256: 333410dc2234fbe09377a0785ad62705bdc631f8b76951dc9cd9c4bd64550e96
+    bytes: 4806
+  - path: tempora/Pent10-6.md
+    sha256: 35732f147a9c72b2cc50de42fd530ac4be9b6343b6a24c79473b9253c9e6a642
+    bytes: 4798
+  - path: tempora/Pent11-0.md
+    sha256: b3975822e4768f1d6e33fcdb3a8ba6a03a9c076ead3a6273f4c912c343c52dab
+    bytes: 4636
+  - path: tempora/Pent11-1.md
+    sha256: 3a9fab7a15a213e1490858f2be74ac1897837959aaf0ef1793fc3a70ca7590b8
+    bytes: 4696
+  - path: tempora/Pent11-2.md
+    sha256: 425c1c2bd2493d70220c7155eef55369b146cebd110f7cb3119e24d7e2041162
+    bytes: 4694
+  - path: tempora/Pent11-3.md
+    sha256: e63513e2e66352c96bb60654aaf214b46fd540cd8d1627636bcfe4a02aee9484
+    bytes: 4694
+  - path: tempora/Pent11-4.md
+    sha256: ebb2b7e310b1d7709bcd25aa737fe1c078c91317a8e7fed9144db7227621f372
+    bytes: 4694
+  - path: tempora/Pent11-5.md
+    sha256: 256d27eef46ff1815b0517e6badd0ca705ba14596e4474a7b85e69cf9640e5aa
+    bytes: 4692
+  - path: tempora/Pent11-6.md
+    sha256: e4bf10e1339662424bbeec63c3fc24466008e9746e08976a922532070672a3e2
+    bytes: 4684
+  - path: tempora/Pent12-0.md
+    sha256: 5d06b34ffcc2dbcc9a1d9747bd8409c43f0ce0078a45bbefffe58020872a3c41
+    bytes: 5489
+  - path: tempora/Pent12-1.md
+    sha256: 911c6a241bbf07b82369fd46d27f8c425413735fe05464d86415e1f0a13b33ee
+    bytes: 5549
+  - path: tempora/Pent12-2.md
+    sha256: 0def8a2cabe35547e26d2d0d0e39f17d2ece26ec83d9ac8c3fb014d3565421c9
+    bytes: 5547
+  - path: tempora/Pent12-3.md
+    sha256: 92aff847b1fd783938b07741eae599d6033aaed54daaafa7e7e6bacfd68b12cf
+    bytes: 5547
+  - path: tempora/Pent12-4.md
+    sha256: 425f6b04d3a096cee7ae3ac27e5254f9693a79e7b79e5833e45ca73dc2bf9815
+    bytes: 5547
+  - path: tempora/Pent12-5.md
+    sha256: e01d7ca6238232a6ab0f07ec4fc0321b609f1ed32a37697133ea817babbf2477
+    bytes: 5545
+  - path: tempora/Pent12-6.md
+    sha256: 6f9a273500cc572ce73f058990e55b89f10bb390023386f661b876a1399e3588
+    bytes: 5537
+  - path: tempora/Pent13-0.md
+    sha256: 3b48f387a1376e51996f06923faa17ee840072d527962bbab309ac15d27e52fc
+    bytes: 4518
+  - path: tempora/Pent13-1.md
+    sha256: 377818b0b52d4774b89b50760d9392abada51e29f40ff2fc07d325ea4cb59f15
+    bytes: 4578
+  - path: tempora/Pent13-2.md
+    sha256: c9291b0461ae2d75fce7fd1cd3aa29433f7d52fb8dfac515cfd2c79d9866b023
+    bytes: 4576
+  - path: tempora/Pent13-3.md
+    sha256: 9b751942396a277354d44ea5672e677086f0bb6adf484c993cc53005b77b3830
+    bytes: 4576
+  - path: tempora/Pent13-4.md
+    sha256: 93cbc431f28ac14f936c3ea7a9c7c0de3f83d6b17ec0d63654ddbf7e8749d19f
+    bytes: 4576
+  - path: tempora/Pent13-5.md
+    sha256: f2e537e62cd3980f698d34e6d52e02745a983681c7e71c229a8d4a58aa73676b
+    bytes: 4574
+  - path: tempora/Pent13-6.md
+    sha256: 2834076e09b44d4e64b361f7b57bd36632becca99e15f4de57c23b1f57669b12
+    bytes: 4566
+  - path: tempora/Pent14-0.md
+    sha256: e80506c3e4ca1a55c89c6bdf7b61971b87b0072c5bad62dab73d1f9812a057ef
+    bytes: 5006
+  - path: tempora/Pent14-1.md
+    sha256: 4134243a999b80801ddc59769a69e44785c423dcf5b55d8412070034a5667898
+    bytes: 5066
+  - path: tempora/Pent14-2.md
+    sha256: 99e7f4d8686973e612c1e4b264989074f7e280f55fe572f7e41f5b54d5099b2e
+    bytes: 5064
+  - path: tempora/Pent14-3.md
+    sha256: 1e11419694b9762e6d981fe0435856b57058d9e29756e2d0534addf6d220c0e2
+    bytes: 5064
+  - path: tempora/Pent14-4.md
+    sha256: 8bfb1cdfd28b183e09348b226dfde993a3b96c25d351018a78af2307f9906de7
+    bytes: 5064
+  - path: tempora/Pent14-5.md
+    sha256: 1e43498806e3a46fd64dfffd83f428224fd5be9f8c49233368aae7ba906b790c
+    bytes: 5062
+  - path: tempora/Pent14-6.md
+    sha256: 8ae515ec63f16636a8a191bf3158e3d33051a9d34baa4fef3dc6269e9ec8d670
+    bytes: 5054
+  - path: tempora/Pent15-0.md
+    sha256: f76fbc279fc09cc8db9feb74f51a8d88f42d2163469dd77bb9d96808da3fbcbb
+    bytes: 4634
+  - path: tempora/Pent15-1.md
+    sha256: 727c0219d69f8cdd0f1aa5fb5982a23cf581f590c2d3fc5542143d64af1ed5c9
+    bytes: 4694
+  - path: tempora/Pent15-2.md
+    sha256: 2f14db3c7646c41e170af2b02138cba1f4d2dbf025a297f08fb59436fbf1313b
+    bytes: 4692
+  - path: tempora/Pent15-3.md
+    sha256: 9a23ce924428a0c6eb9e961d5e90fbb82dad3d4b27045a6c33f3740cbe862437
+    bytes: 4692
+  - path: tempora/Pent15-4.md
+    sha256: f8884181e0114557a99b448d740f488cddfce7aeebbfbf7860eecfe3446ba0da
+    bytes: 4692
+  - path: tempora/Pent15-5.md
+    sha256: a91a9e42f505888ccb6cb080e0820fc973b45c85203fa6d372aa054b35f2ee4f
+    bytes: 4690
+  - path: tempora/Pent15-6.md
+    sha256: d42984101568a2f44b4d5bf9c7915029cc1d5a2522675dbbbb5de71525054889
+    bytes: 4682
+  - path: tempora/Pent16-0.md
+    sha256: a48d32f605ef4166536702434a5b62cb2f160fd7a6c325bb080e15bac11be49c
+    bytes: 5001
+  - path: tempora/Pent16-1.md
+    sha256: b8f8078a52c90c7e2791a57b4197d03f022a4067d51411cd0e4aa87cfec1171a
+    bytes: 5061
+  - path: tempora/Pent16-2.md
+    sha256: 9f945d5155fd098bf1184924ceb0d6d5d3a8febe3038af9bee0d0e83e784bdcb
+    bytes: 5059
+  - path: tempora/Pent16-3.md
+    sha256: 0711c3399b1e32de4bcf04ab3fb55290af7452509b27a2a816bb3477bf7502ff
+    bytes: 5059
+  - path: tempora/Pent16-4.md
+    sha256: 01e8101e43e517aecfbf7a96f6f3013599312ce56c41af45c036d66f6247d118
+    bytes: 5059
+  - path: tempora/Pent16-5.md
+    sha256: 4afa9bbfe56efb54cc12325cc4b51287b80c40fbcf6dbcf76d070432fb772c41
+    bytes: 5057
+  - path: tempora/Pent16-6.md
+    sha256: 04474eebd6e82416823b38bd3700aa4534e110a2205d929567405f85e8f6c8b8
+    bytes: 5049
+  - path: tempora/Pent17-0.md
+    sha256: 37c3f178d9b309054530f9a268be8a81f6e3a8254acc50a38cf1cbf6dade386d
+    bytes: 4298
+  - path: tempora/Pent17-1.md
+    sha256: dcfe80c758cddc07507548fa9d3c2ed6daae72215c3ddb260cb4c1be13991ff9
+    bytes: 4358
+  - path: tempora/Pent17-2.md
+    sha256: abc046bb611ca16e5e2e9557f2281e04f18e7aeb314201f49177fd2478b352a5
+    bytes: 4356
+  - path: tempora/Pent17-3.md
+    sha256: 93dcc5663e9d9159610c525a3cf9fb76572bcfeb3f8fc36bf1515d6bd611f821
+    bytes: 4356
+  - path: tempora/Pent17-4.md
+    sha256: 8a60c89691ab77ab6b4decd92ce808e6b03f4b4afd7d6ad7802e1e5a9ba1480b
+    bytes: 4356
+  - path: tempora/Pent17-5.md
+    sha256: a1772632cf2b0b83e348c22ad6ae8d309a758fac7c14c1228fd3fbebe1168499
+    bytes: 4354
+  - path: tempora/Pent17-6.md
+    sha256: a79d5741ceecd4e671acd24af34b08539c51c0b620cb471647a0339ee6e0de57
+    bytes: 4346
+  - path: tempora/Pent18-0.md
+    sha256: 708d754187044f493b61878dcf87a8a368e762d1d16564c5a19647d4fbd0b51f
+    bytes: 4164
+  - path: tempora/Pent18-1.md
+    sha256: ff4aa2203675317aa7492f60cf59c9a2e2f8c86852ccdaa4ee00f6990e634b8e
+    bytes: 4224
+  - path: tempora/Pent18-2.md
+    sha256: 5952452737f6ab6054391e93567b4268df6452a80245c5746e5aeddf65e70623
+    bytes: 4222
+  - path: tempora/Pent18-3.md
+    sha256: ee2ea99c720df6881d84c92017072cfa568bc9c54682347bf499e05258f27794
+    bytes: 4222
+  - path: tempora/Pent18-4.md
+    sha256: 97c5597127fc970420bf2868d568144fa03c583f7b712a79bd2fff7aea8fc07c
+    bytes: 4222
+  - path: tempora/Pent18-5.md
+    sha256: 961fdc394097a6431a455382139e6c952238858eebc76b68d932674e15ba8c40
+    bytes: 4220
+  - path: tempora/Pent18-6.md
+    sha256: 6d034b8a2e88ef06ffb7ccb7a50d495408d0670c063eab40125fda05c108e178
+    bytes: 4212
+  - path: tempora/Pent19-0.md
+    sha256: 98daea2d33e22220f0e248b24cd597bb13f2ba2febafaac44d027c1c87a6e63f
+    bytes: 4797
+  - path: tempora/Pent19-1.md
+    sha256: c2eacdf418719fec569048e70c87c9a5f0fedbe9622e3d84bea2b84d95daa061
+    bytes: 4857
+  - path: tempora/Pent19-2.md
+    sha256: 9ba4fe8d6ef9a6091476fa84ba09f50f95f432ed5444c1f41a19c6ee5460e18b
+    bytes: 4855
+  - path: tempora/Pent19-3.md
+    sha256: 7e8cc5b90ad2d5ea6698d485350d5604b570fb9d5b351653ce86f348a4ae1fda
+    bytes: 4855
+  - path: tempora/Pent19-4.md
+    sha256: b0875c79f4a39356ca05fd72e14b95e13cad126f777cb87fa5d7be0fc98ba8cd
+    bytes: 4855
+  - path: tempora/Pent19-5.md
+    sha256: 8425b9409a37b065d92000093c435ba46389d324f76c6539c70cff73bb4f4ef8
+    bytes: 4853
+  - path: tempora/Pent19-6.md
+    sha256: 8cd8ef1f802193ad08ce5b668457f5e00da936c909c06e28c62d9e670d762779
+    bytes: 4845
+  - path: tempora/Pent20-0.md
+    sha256: db4d507aa2b42162c3aa49bd5f748099f6d91b12e1427f368c429c6bfc035292
+    bytes: 4327
+  - path: tempora/Pent20-1.md
+    sha256: 5e3019e8dd28340a7c554756e5b350b034df79d9339d4f84c76c3383155a9ea2
+    bytes: 4387
+  - path: tempora/Pent20-2.md
+    sha256: dd4204512ef95f09064e5faa4ec1cbd5cd344c2259320c1fb7d0be6c53a15d41
+    bytes: 4385
+  - path: tempora/Pent20-3.md
+    sha256: c98dc20dd7ac6e65982d5cb74b4771a8f37d35810f11ebdd95bbfae156322153
+    bytes: 4385
+  - path: tempora/Pent20-4.md
+    sha256: 99e62e07dc9146409219f158e0fbbfd446ab66b5f54def77d14ccbef713ddce3
+    bytes: 4385
+  - path: tempora/Pent20-5.md
+    sha256: d609f855c490b42382723ba578602c42e7df519c7b25d424a4c7cd8aab3714d8
+    bytes: 4383
+  - path: tempora/Pent20-6.md
+    sha256: ad6c42f8917ffdef2c5deb974d29cd731505e331c71df412a9d79f53a856d009
+    bytes: 4375
+  - path: tempora/Pent21-0.md
+    sha256: 9d2419e4aaaa563b7a3bc1145a4282c911adcbd8ed8691566d0404105c33d2e4
+    bytes: 5439
+  - path: tempora/Pent21-1.md
+    sha256: 2f740b5dcf84ac11b7598f9b1b2bb3926cb0e44bf6d52009741dbf1a80511e18
+    bytes: 5499
+  - path: tempora/Pent21-2.md
+    sha256: f1667819ae8058b716d2a36093340e5b984eac8f140d6944dcbaa79f1a351e2b
+    bytes: 5497
+  - path: tempora/Pent21-3.md
+    sha256: fa229173036051effc155cfe42b2ec17e0bb17b8087f0600ca5cf4ed872eb6a5
+    bytes: 5497
+  - path: tempora/Pent21-4.md
+    sha256: 074d3d226cee5ab19e96a93cc57372aba718539d216317bff7481461ec77840c
+    bytes: 5497
+  - path: tempora/Pent21-5.md
+    sha256: b9773788f8edd32702ec16ca0f48fdb01baad9b920687493115dec6f29d2bc27
+    bytes: 5495
+  - path: tempora/Pent21-6.md
+    sha256: a2a9e169c9d1af8434bd7c797d62d07bc8f18b36a5d08ec2ca84bda6389fe751
+    bytes: 5487
+  - path: tempora/Pent22-0.md
+    sha256: e5768e234f8ae17192e228a9c6643c1f5f45e456689abc818f18552ce52e07cc
+    bytes: 4107
+  - path: tempora/Pent22-1.md
+    sha256: 0221303732f7d598e42276b5b7f6912b41a6add79b280712c2b4925e4123d867
+    bytes: 4167
+  - path: tempora/Pent22-2.md
+    sha256: d46856de1a6b9b652aa715c152e2ad96e54f31a57be30697b93c2b0d0014b1db
+    bytes: 4165
+  - path: tempora/Pent22-3.md
+    sha256: 7a17bdfd720c84d1d07acb301ca6e6ebb9f17beaa9e6af57bf3898967c36b1fb
+    bytes: 4165
+  - path: tempora/Pent22-4.md
+    sha256: d9447fd5d4ee372a639ce70a268029e26c35819c65bba7eafe838a2e622ab153
+    bytes: 4165
+  - path: tempora/Pent22-5.md
+    sha256: 726eb86467837fb4bab7c79bf62125e88ec57f195ef9fca96243af3b9a77ea4d
+    bytes: 4163
+  - path: tempora/Pent22-6.md
+    sha256: ad49dc3cda71a1f9b2ff3af8f48b1865a5a8308f6489b258ca933d772050b729
+    bytes: 4155
+  - path: tempora/Pent23-0.md
+    sha256: c2940ea36019ce2ecfc625ad9f47578e88b598d1f5919298ce9fcbed24dc8a92
+    bytes: 4714
+  - path: tempora/Pent23-1.md
+    sha256: cd9628c0bf522ec827ca5b3f5b8694b9842c72f04c68f092fc485384562ced4f
+    bytes: 4774
+  - path: tempora/Pent23-2.md
+    sha256: adafc1e79bd6fb865b39e559ee6aafb06c15d141c6f3dc16ab2e34e4a9872b2e
+    bytes: 4772
+  - path: tempora/Pent23-3.md
+    sha256: 60b4f83608d2e9a8ccaa17da35f4a4ea207f0f0f8a63fe60032fc07008288832
+    bytes: 4772
+  - path: tempora/Pent23-4.md
+    sha256: ce8af9e42c26e3927645a3942d5c989fc125c2ccebcec84b6762bdcf9807b382
+    bytes: 4772
+  - path: tempora/Pent23-5.md
+    sha256: 1f51c4a2fda7c9e26a8d19a6b3685bca0cf75a1ceb50ba497f23f92e53327e09
+    bytes: 4770
+  - path: tempora/Pent23-6.md
+    sha256: 93f70bcb5e23e88cd13eb95f23a8d752fff9505db0cbabd8681b0576ae98801c
+    bytes: 4762
+  - path: tempora/Pent24-0.md
+    sha256: 95e93baeb616d4ac405a44393c93a3852f46603bd19e84be5543669e2800aef3
+    bytes: 5714
+  - path: tempora/Pent24-1.md
+    sha256: 2c62af39572e4e43fc9cc1657c28a3d1fa09cd3e249f21c0345f7545fe6e19d5
+    bytes: 5754
+  - path: tempora/Pent24-2.md
+    sha256: 02f953af9945d21d873109eb7f5d4625e14b7f47db38ebde9f8854c59a181a05
+    bytes: 5752
+  - path: tempora/Pent24-3.md
+    sha256: 18e57f9f7fce55ec7434a3afd078cf9aa33360b6bbf2ea295c1dbdef2433be81
+    bytes: 5752
+  - path: tempora/Pent24-4.md
+    sha256: 644f49c47297271d816bb70feb498484e04698a6d00ea4430614a2c7479c2909
+    bytes: 5752
+  - path: tempora/Pent24-5.md
+    sha256: 74517aeadaf4f1872e13be17030a0bb2feb59d6e406aab90d044dd1373c5d95a
+    bytes: 5750
+  - path: tempora/Pent24-6.md
+    sha256: 38df52d841b540fa42677e7601059a8e65542a792e231719418e0a01c0e68fde
+    bytes: 5742
+  - path: tempora/PentEpi3-0.md
+    sha256: 2c8a4f47ce1c794619821c21d36b14a7f6db1fda827c42787b560bc79601aa81
+    bytes: 4815
+  - path: tempora/PentEpi3-1.md
+    sha256: a1e89af6ae9918540894bf7146b2847bf6db569d1640f3f3b90d1ad3b82f12e5
+    bytes: 4849
+  - path: tempora/PentEpi3-2.md
+    sha256: 4493e7dfdf34058df168d9b123ae70f8baef0335969ae78a8fc50037753e8c1e
+    bytes: 4851
+  - path: tempora/PentEpi3-3.md
+    sha256: fc5a5409f8818a9669c6e2b1c4c71daf9ecf124e2b036d9d5fb78c76e5314e27
+    bytes: 4849
+  - path: tempora/PentEpi3-4.md
+    sha256: fecca63296500c55a6ddb7f90caf735451a0e4957187fd1a9de742ddc45e0f57
+    bytes: 4847
+  - path: tempora/PentEpi3-5.md
+    sha256: 3c74602a2789058868ed2c1bb2d435a9e1ae5b6328f9821adbb5d12af7e45e66
+    bytes: 4849
+  - path: tempora/PentEpi3-6.md
+    sha256: 35ca047d6efc1021c7b6f49f62a01835aff3fa236df46d93d69ecd578de79687
+    bytes: 4847
+  - path: tempora/PentEpi4-0.md
+    sha256: 9422c363588d4b155566d97772342c638e29ce5aa72c4e0ade199dd20cf56e2b
+    bytes: 3884
+  - path: tempora/PentEpi4-1.md
+    sha256: 3995864a3b8a67898449c7713b5af75465b307e150684d2455b0d7588bb39975
+    bytes: 3930
+  - path: tempora/PentEpi4-2.md
+    sha256: 7132da3f70592f35ce39555509ab8ba56b9cc1b927dba7310d0d4fa6b04da433
+    bytes: 3926
+  - path: tempora/PentEpi4-3.md
+    sha256: 1860eefd3fc3fa95a1eb0b2ef550777c2b7477ac2e22584ca9479ab1c9cc2d75
+    bytes: 3918
+  - path: tempora/PentEpi4-4.md
+    sha256: 25c23ee9ebb6d86cbd7470cc81650658a63b337341501babf6ef697272633883
+    bytes: 3916
+  - path: tempora/PentEpi4-5.md
+    sha256: 4cdd08909e1d99424e2a6b089a9d7b72b656cfd0f99f401eec7ec8ead34d40b6
+    bytes: 3918
+  - path: tempora/PentEpi4-6.md
+    sha256: bd74f9ec73636c5305e225428ece9240f5acd86dd31132ac0f2232ae2819c448
+    bytes: 3916
+  - path: tempora/PentEpi5-0.md
+    sha256: 39f5f21a3a340eb60484d6b24e98123185b22e3f4c2c2edd9406729b734ebfa9
+    bytes: 4589
+  - path: tempora/PentEpi5-1.md
+    sha256: e31e6f5ec8eda61216bc6b9315660bb15fdeceded5929bf7f14ba1a4f70655b2
+    bytes: 4623
+  - path: tempora/PentEpi5-2.md
+    sha256: 4ba881dc53aca65d68ad4f96bc8802b559e0b34c85471afda2ba570c7bf15b7a
+    bytes: 4625
+  - path: tempora/PentEpi5-3.md
+    sha256: 82a22940b77b5933a20f3ecdb96191f1a58beeb156efbd68fbeada9698db56e0
+    bytes: 4623
+  - path: tempora/PentEpi5-4.md
+    sha256: 741c1d2fd41c77c1522690b5c6b8a880d9617bb16a513a61804f62be865c53cf
+    bytes: 4621
+  - path: tempora/PentEpi5-5.md
+    sha256: 2edda9513db2f2b761a3abc256f5b0a126a450ecfdeece74693ac5e555c65dfa
+    bytes: 4623
+  - path: tempora/PentEpi5-6.md
+    sha256: bcf21f6e3a7f9d7e4c7312fe2a7e366953da5ea85daf38ad083d0122b88a1982
+    bytes: 4621
+  - path: tempora/PentEpi6-0.md
+    sha256: 8b3261c45811fb0a24e01b042cad6a3102f260c699fa429535ccc493629600ff
+    bytes: 4735
+  - path: tempora/PentEpi6-1.md
+    sha256: b564084a535c7366cfe9a9861b0715a9ee5532f241bad45d61c1b5c4e9e2ed67
+    bytes: 4769
+  - path: tempora/PentEpi6-2.md
+    sha256: 3215b571e53e0f4e18991acbc401bc60c75e272cff8176f172ecdde35fe9401b
+    bytes: 4771
+  - path: tempora/PentEpi6-3.md
+    sha256: aaba34030b62087af18f5f59a22a646fbc8a06c4eea3cfe3af17222b6a4580d6
+    bytes: 4769
+  - path: tempora/PentEpi6-4.md
+    sha256: 5e69f016791c0a077f349dca5f18ae522075609149025d19f87e2aa072a25715
+    bytes: 4767
+  - path: tempora/PentEpi6-5.md
+    sha256: d215c24c51163a2400a48f19c0e367145e505a09ae860282a591ade0859d237f
+    bytes: 4769
+  - path: tempora/PentEpi6-6.md
+    sha256: 4343a26d63ee6d8ae506439c47d45cff1c9a50cc643f2d05f346484c0e165abe
+    bytes: 4767
+  - path: tempora/Quad1-0.md
+    sha256: a3e6936aabed2c5049409fa47356c54968500764bdf0fe1f136ce6acbc3e5346
+    bytes: 6080
+  - path: tempora/Quad1-1.md
+    sha256: c617022d599feb9f844e773822473e512a1d1f701395d95e4c02df270e410ffd
+    bytes: 6472
+  - path: tempora/Quad1-2.md
+    sha256: d43afb5d9a4b8835dcf5e4312e40b3d4d4c9dde6659cffebbd73a291147a6b3b
+    bytes: 4760
+  - path: tempora/Quad1-3.md
+    sha256: dc661de8fb371a2e42cd1269ab4e756d5f6995753ea50f4cbcf917c125d79afa
+    bytes: 7498
+  - path: tempora/Quad1-4.md
+    sha256: 2d4ec7a91dc1fe21f2e74531c563ffe4cad77b4aa37925347e6f135ef7e93441
+    bytes: 4930
+  - path: tempora/Quad1-5.md
+    sha256: 41e89606944d14b636bfb670fa8b73a8bced1f3997cfb73adca8d3bf9548aaa6
+    bytes: 6563
+  - path: tempora/Quad1-6.md
+    sha256: e9a4bd696997aa1dcc712c81339bd617ce1d611bfbf46dd2f88872e3ce428d67
+    bytes: 13189
+  - path: tempora/Quad2-0.md
+    sha256: b459e76041ab99886eb398c2b62260c537c644b749776819e117bc53bf166671
+    bytes: 5019
+  - path: tempora/Quad2-1.md
+    sha256: 229379e9c95c87f454d0180850adb4665b51f363a065b745b6983f0f63c8c115
+    bytes: 5697
+  - path: tempora/Quad2-2.md
+    sha256: 10f4056955fe3465f432252ea6b5e7e2ee35f83502bdd44db78f63fc9dd3f330
+    bytes: 5462
+  - path: tempora/Quad2-3.md
+    sha256: 2824b52e92be461d3676da45221a5d2cf0a0cbdfb478652a336ce17def00ae11
+    bytes: 5760
+  - path: tempora/Quad2-4.md
+    sha256: ad4d26cb3e7fb5316d0d4b7d4eb5465eb37b46c7dbff954951249d55e00e83a3
+    bytes: 5821
+  - path: tempora/Quad2-5.md
+    sha256: 821627e994e5843b9a18ba30bf3fed951adc521105da1faf092ae1126ff39f35
+    bytes: 7186
+  - path: tempora/Quad2-6.md
+    sha256: bd05e9a14874c42e4af1dae205dd07309582a64d0291270302171066090f5257
+    bytes: 9544
+  - path: tempora/Quad3-0.md
+    sha256: fe63e8628d2b842b5c4656b39f1950ab1c583646c5d9e7bd629a66536181ea3b
+    bytes: 5689
+  - path: tempora/Quad3-1.md
+    sha256: 5178b87c8b8f53cadd062532fabe46b36d976554e867d537b7d86cd6537ab5fe
+    bytes: 7003
+  - path: tempora/Quad3-2.md
+    sha256: cabd36a8f1c264185957100b05f1a8244cea25731d8eef747cd09ab6a416e514
+    bytes: 5163
+  - path: tempora/Quad3-3.md
+    sha256: 13e0890106bf5a962e672576934a26bd10480443cbee343f28b9bfc26beb5f9f
+    bytes: 6645
+  - path: tempora/Quad3-4.md
+    sha256: 1a64464da296afef6eed763a6cd479e3e93204a4cd4716be3fbe395c801744d5
+    bytes: 4930
+  - path: tempora/Quad3-5.md
+    sha256: 20a367bdd37ae833cdb58c8fcf62dc22c24db7541732724f2a5d6d1009078750
+    bytes: 8909
+  - path: tempora/Quad3-6.md
+    sha256: d5e52579788b615c4eca59674f322bc0f426a86f5b84e69bb788c8ca23d2c3d2
+    bytes: 9990
+  - path: tempora/Quad4-0.md
+    sha256: 9b0eb726c96205914c8e8442317be8f0d5a4587dfda762a80c9afff9f3a790d1
+    bytes: 5769
+  - path: tempora/Quad4-1.md
+    sha256: 70b867b016ecbbcffdc930de871d576b1d0e15f6fe1c75290fcebc6d66726d51
+    bytes: 6744
+  - path: tempora/Quad4-2.md
+    sha256: c2590c168aa063c2b60b31fa1c629e050b3cf106eabbc11435b1e431552778ab
+    bytes: 6058
+  - path: tempora/Quad4-3.md
+    sha256: cef35901d94bab88cb8052d9b0f6e6a85fd0dbb26b6b4b4c8652642e490d3edc
+    bytes: 9981
+  - path: tempora/Quad4-4.md
+    sha256: 4c2b98f71318f13fe05d98d1d6d33fc61ea620f5b2d003fd40d21f3636bfa6de
+    bytes: 5845
+  - path: tempora/Quad4-5.md
+    sha256: 9614722f497fb2db03c94364f229321fb9dbf66ab294b32286ba9ef3c3243680
+    bytes: 9035
+  - path: tempora/Quad4-6.md
+    sha256: b5e13ce881b97bea19163a91463e6267b68d79eef8178d7e0942573a35a4ee97
+    bytes: 5225
+  - path: tempora/Quad5-0.md
+    sha256: 09147db4a438efa479d09dc0e9267438702089b77b258432310ba9fab367e7a2
+    bytes: 5420
+  - path: tempora/Quad5-1.md
+    sha256: b3b6e446672d7c912be60b7b539e81906f2291b1f90193a823f9ecadc37ba4d1
+    bytes: 5313
+  - path: tempora/Quad5-2.md
+    sha256: 005f026a11fe5035eb7fc09b9321b35a831392bfe7cb8b955e662ead7ec27188
+    bytes: 5889
+  - path: tempora/Quad5-3.md
+    sha256: b552ca6b7fcb504b3027d0579f9ee981aeb7896d72033bc8fc02adad45a1eb3c
+    bytes: 6139
+  - path: tempora/Quad5-4.md
+    sha256: 772636487c3c9bbe5c54a8c589842ab1dbe854964a8949e5f82d32d97238667b
+    bytes: 6437
+  - path: tempora/Quad5-5Feria.md
+    sha256: 2442c1f856a658f82050c9ff8bf293cb5aff3f5e45eb5c28267cde15d3a52ca4
+    bytes: 7025
+  - path: tempora/Quad5-6.md
+    sha256: 066b9a967f728b0f5b8671cebecd244ff795d182c798a834eb1f169cf34000be
+    bytes: 7159
+  - path: tempora/Quad6-0r.md
+    sha256: 390169f7d99a361955847b5fa6fd870a5081d52ea2e01288a91444e98c29f36e
+    bytes: 31815
+  - path: tempora/Quad6-1.md
+    sha256: e15ffd5ee49deac43cf4ae3e6c694202c029190b309dbd9ffaa1a5a252fba89b
+    bytes: 5227
+  - path: tempora/Quad6-2.md
+    sha256: 57ef2fcb2c50b2efcfc1ae6c1df2f5f3b5a7cada6037e74ed4aea1322ec44e7a
+    bytes: 12997
+  - path: tempora/Quad6-3.md
+    sha256: 4e3c1bf0d7ec9d07cc965b5d9ad732088f9f2a160ea1b00dea9585523068913d
+    bytes: 16580
+  - path: tempora/Quad6-4rm1.md
+    sha256: aa3a8b86270e15975656e9585519cefeb9b7ded950f12b8e67b8a2c4a173d18c
+    bytes: 3769
+  - path: tempora/Quad6-4rm2.md
+    sha256: 285bf2d582d0a256b7754f6a0357281b7742e2b4fa56f905c1ac0ef210cea761
+    bytes: 23621
+  - path: tempora/Quad6-5r.md
+    sha256: bc023b5fef9d5e1798d05996203b803f5c685a9566a79b6ecdc32616a376c3fe
+    bytes: 68171
+  - path: tempora/Quad6-6r.md
+    sha256: ceb8a19628f4e8d19704f98bd68a74982eaf1dec9cf1f211d6b069418681cb7f
+    bytes: 99200
+  - path: tempora/Quadp1-0.md
+    sha256: 672ffc9878c878554cd08dbec30bdb6a6e09bd6b8068f78a5b576bd30c4c4287
+    bytes: 5736
+  - path: tempora/Quadp1-1.md
+    sha256: 65af6cef00c5e66ec10ae2d7f752412793d287545093be9ec32e0309fa4d8e08
+    bytes: 5412
+  - path: tempora/Quadp1-2.md
+    sha256: d2333762fb5b346975a75881f90042bbc79da5d4a0c0eede49e6c6122429e0f2
+    bytes: 5414
+  - path: tempora/Quadp1-3.md
+    sha256: e9d7bf13155c696a6c5d463417b07ecbb8107605d94f3457acb042387dc4fe14
+    bytes: 5412
+  - path: tempora/Quadp1-4.md
+    sha256: 97ec4ef67b1cafd8b2695942de4a611662e194988be36f429af3d677506b786e
+    bytes: 5410
+  - path: tempora/Quadp1-5.md
+    sha256: 75d1fd5f89ea5b58c84d32cf0e20ab0cead15c900dfd29a452b5df05b5667022
+    bytes: 5412
+  - path: tempora/Quadp1-6.md
+    sha256: 6e413f883854059fa6be3dbab3013a2e2f8e68d6ee8c13cc632412396e1cb2a1
+    bytes: 5410
+  - path: tempora/Quadp2-0.md
+    sha256: ac90362faf54d806cc099621a076b0f2e17ff969bb10aca3e2e339c0a81fe0e7
+    bytes: 7147
+  - path: tempora/Quadp2-1.md
+    sha256: 160dc3f92c5e92af609b4503d0084ca3175b5b1a05afe5bf77129e9b2150d2da
+    bytes: 6951
+  - path: tempora/Quadp2-2.md
+    sha256: ca04e363142886d3903b5ca1935ef2f1f7ea7226dcfb63b5fef284b4aa3b8b2f
+    bytes: 6953
+  - path: tempora/Quadp2-3.md
+    sha256: 5481b1fc9573f19c97bdd4f35715cd182dfb6c37154e90220895a77d3b024a0f
+    bytes: 6951
+  - path: tempora/Quadp2-4.md
+    sha256: 0c6ce6d33b972496432ee3c32e9b0f576be4130347e7b9b5c0e269421a4ff32b
+    bytes: 6949
+  - path: tempora/Quadp2-5.md
+    sha256: 0da91e455c8d0e9439ca5659bcd0f732fae4e8d0e18552681f81a446b752bb0a
+    bytes: 6951
+  - path: tempora/Quadp2-6.md
+    sha256: 17eb16aba68f27c8b183e04a6a4565c2e1c8b67ced59b8ae43f093b832c1ec1a
+    bytes: 6949
+  - path: tempora/Quadp3-0.md
+    sha256: 4aa674e2475fb7cc3d45c7fb9dd0beacd9d5da1101a8caa0601a3434d94bb52f
+    bytes: 5637
+  - path: tempora/Quadp3-1.md
+    sha256: d5faa9bdc44e6c9b23b751694e3cec749cf373d6e6fffc5c79146a4d7a7d52a3
+    bytes: 5367
+  - path: tempora/Quadp3-2.md
+    sha256: 9831ad1181708a1829c320836e160447426261d23e0319820d99c30dec1e11d7
+    bytes: 5369
+  - path: tempora/Quadp3-3.md
+    sha256: baf7a5d87938f8ca47ef22111665a8c5c1866b1c46bf9029d8e06acdde4ca7ea
+    bytes: 11039
+  - path: tempora/Quadp3-4.md
+    sha256: 6eb364eb4fd19ccf4df2efbd4a753907605439a29b2c96c0506e0029f77d8a1a
+    bytes: 5054
+  - path: tempora/Quadp3-5.md
+    sha256: e35b2f3de3550fd4c827c859c53eff319a405710d5ab9a24f89654d5346b2461
+    bytes: 6259
+  - path: tempora/Quadp3-6.md
+    sha256: 73b241449af04c97dbaf9b2d22ebd743ab2f8716d8768ee92e3ec5224f2dd382
+    bytes: 5227
+  - path: sancti/01-01.md
+    sha256: e43336cf91d001570c950242da585a63c0ca2ace3414f7bf9040c169016cb63f
+    bytes: 3552
+  - path: sancti/01-05cc.md
+    sha256: fb50abf47a68044d0684b96ca980d9b5d02a4aea61a7bbbb27c68e5d8ade5f4d
+    bytes: 5327
+  - path: sancti/01-06.md
+    sha256: 555a42b0b2d7334bf01056c2eec220522b4d1e8c8507ece1d26ff88120cb4f98
+    bytes: 4888
+  - path: sancti/01-07.md
+    sha256: 3b31e5f143bdc7b1e92a4b5414e9239f3c8b73ee170325daee967bb210b5457f
+    bytes: 4890
+  - path: sancti/01-08.md
+    sha256: b840fccd74e925a9f6d352bd08395129d0374c95c9054cf4eb04dc7c5261a7d2
+    bytes: 4888
+  - path: sancti/01-09.md
+    sha256: eb566bc841e6bdb58d184f3ee70605530ab30eeef97501b399d6d30d26d0607d
+    bytes: 4884
+  - path: sancti/01-10.md
+    sha256: 6e60c997f75376a50084bacb274922ac74ddddb89e29ec98e8d8e7b9edc9c231
+    bytes: 4888
+  - path: sancti/01-11.md
+    sha256: 1bfc6cfa6a232591d071db0ab7ffc0c00b90b85a3a7e980f92f5c5b03ddf42a1
+    bytes: 4892
+  - path: sancti/01-11cc.md
+    sha256: b8b4ac93ba676b213442e55c4e27d206fde68cafb8e505e48f1a32a8426805d4
+    bytes: 5315
+  - path: sancti/01-12.md
+    sha256: de82553398ad9c68d7f2a6b6030c6394166ef365ac6815b80f693ba39d4ff681
+    bytes: 4894
+  - path: sancti/01-13.md
+    sha256: f5325000642b6d700a9ffa6434fda8e9464b2bae065aa3db28b7e660d891a380
+    bytes: 4198
+  - path: sancti/01-14.md
+    sha256: 1841902fb77cdf4136fb0cb05f3af55db2c95b7669056f5c19916cf713338506
+    bytes: 5531
+  - path: sancti/01-14cc.md
+    sha256: c70fe37b0b1db76d0f7a095b7a3e4dc77a992e38ee1a77960b70ef16741e695a
+    bytes: 5398
+  - path: sancti/01-15.md
+    sha256: e08c1174f2c3687abff9aaf9bdd7a454b8bf73856fd880dc09be9528d0f72afc
+    bytes: 5182
+  - path: sancti/01-15cc.md
+    sha256: fbef40610d0038f539c2fd256c44d4c86eb09a05f9417869e4066740d9587019
+    bytes: 4835
+  - path: sancti/01-16.md
+    sha256: 0ae53b5c23cc8f74a16166b6c4e76555224d9532adb0dc7af6f3b95b6eb79304
+    bytes: 5252
+  - path: sancti/01-17.md
+    sha256: a058f94b0855bcda69332f8b6143e54ddb1fb27a4e8df7396a3c36c83e8fcdae
+    bytes: 5057
+  - path: sancti/01-18r.md
+    sha256: c85d4a3a38045c2bc2534c08df252b7cdf3bdcc847cda5f959f2b8c5b1da0357
+    bytes: 5412
+  - path: sancti/01-19.md
+    sha256: a3312620958a5b99832f62d005dada3b7ad394a58d896a6bed93ea3734e0d1f8
+    bytes: 4707
+  - path: sancti/01-19o.md
+    sha256: efd98b0afe6593fac3e2800f90c8d69391e62ead5d085dc2e91c2b9de30b92b5
+    bytes: 5251
+  - path: sancti/01-20.md
+    sha256: b1bd9ecd2e8ad88ef76b633ad14815b905634f94923c3f09d198a79734f2e7a0
+    bytes: 5326
+  - path: sancti/01-21.md
+    sha256: c0a87bc490f14a34af9f1151eaa6b5e6b9b7a4d657c4fdd7bb5372c9f51e4f2c
+    bytes: 6105
+  - path: sancti/01-22.md
+    sha256: 6c1ce2fdb02eb781c602a1b9ffe70504d75e8350acb656185a2cb03684b9b03f
+    bytes: 5318
+  - path: sancti/01-23.md
+    sha256: 1b98ca6157c3aaa34e7abd628ed11163db45708e689456160343c12726f67455
+    bytes: 5077
+  - path: sancti/01-23o.md
+    sha256: 573f434b0150b8325ca661a80001ed2a7d0efbb75b364e896b2fee261cab5bb3
+    bytes: 5484
+  - path: sancti/01-24.md
+    sha256: 8d82e28bc62680f2438dab6ef9faf642869dcf7bff59de2bdfdf86d5c06c70ec
+    bytes: 5300
+  - path: sancti/01-25.md
+    sha256: 3e7ec1891ad55ec573ebb2f408e3772a73b2b0a166c89479c7d635c59021c051
+    bytes: 10528
+  - path: sancti/01-25r.md
+    sha256: 1e16d515d12ac5dc2911595a949d3668d8f5cd6964cbb3b8b928c76f33eb6931
+    bytes: 10546
+  - path: sancti/01-26.md
+    sha256: 434e47e1ad036d5ddc87f78952588345561e6e5a42f718396fd8c02b573b9c76
+    bytes: 4621
+  - path: sancti/01-27.md
+    sha256: d93ba0b17a50b1b70513ae62d6599f0de10b108f9319aedfbe90f4db3bc493c7
+    bytes: 5429
+  - path: sancti/01-28.md
+    sha256: 19f177b60a4f51340dc0ec771dbfc07463d2bf61b93f9f4dfa3460a2d7f23bde
+    bytes: 4814
+  - path: sancti/01-28t.md
+    sha256: 93827dfc82810a99f7da86fbcc55df495c2b37ec8bbbe68a615f3cef05fcef6a
+    bytes: 5371
+  - path: sancti/01-29.md
+    sha256: e070377856ee4bbdb4788ee6e3c024f3d6cf6215fcd38a06be4c447e24e64fda
+    bytes: 5645
+  - path: sancti/01-30.md
+    sha256: 6f59cfee9decdaa9d6ff05f56cedc642514ff0cbd3adcb014088868d51d01ff5
+    bytes: 5928
+  - path: sancti/01-31.md
+    sha256: 4379605ba3130c8f9ab989c07cb0c8e6c29e6a1ce436e8cbb7cc9d951aed282d
+    bytes: 4680
+  - path: sancti/02-01.md
+    sha256: 317d2125fd38adfe40a330f8cd1b043c1c69e3e16270df212cb7e12658bf5792
+    bytes: 4680
+  - path: sancti/02-02.md
+    sha256: e33c464fc906897f7c78cf24ccd2ca0830f9895f8e69379ac2ada2d6a6a354ec
+    bytes: 13823
+  - path: sancti/02-03.md
+    sha256: 6ac9ffd2cb2913adf14c52efda92ecc4ec70659556ee9d84db0d29e0c3b29c60
+    bytes: 4424
+  - path: sancti/02-04.md
+    sha256: 740347c8a193665923b70c8e82307add821580ae8b2c892dfb4f0a6192af2079
+    bytes: 5670
+  - path: sancti/02-05.md
+    sha256: 39abb242bf9076261825ac6c85d75ce1c5db4d9d539854b5cf2d80e6df3330d7
+    bytes: 5519
+  - path: sancti/02-06.md
+    sha256: 28841dc17ec375b0f9cddeb3b7f0189b21a45014b7cede245faa2d443a756da8
+    bytes: 5417
+  - path: sancti/02-06o.md
+    sha256: 793b8cae8ed03b35b584bef3a6ba0cef0a53705b71c99ee6b6b9e178e3f29a3d
+    bytes: 5469
+  - path: sancti/02-07.md
+    sha256: 1e78a536e2a96823370b91c01d3f3225c39c4802c571476a7c326681467c1d94
+    bytes: 4829
+  - path: sancti/02-08.md
+    sha256: a1a2884f09b6adb8ba50a3244c5858c53c482e091682dcd7170154f99cea5519
+    bytes: 5081
+  - path: sancti/02-09.md
+    sha256: 05aee67721c44d609d409eaed2f5846c67107dfa6247807176bea3ebaac353ce
+    bytes: 5665
+  - path: sancti/02-09o.md
+    sha256: ecb3a9ad463d1dd2927a14d45228b1edd878a89858f22ac16df4176d6bbfff80
+    bytes: 5950
+  - path: sancti/02-10.md
+    sha256: 3eb2a4c49fbd33ba3ed2caaecfe0c230d32bf0ee7b73b234b338c60d9d59cfab
+    bytes: 5542
+  - path: sancti/02-11.md
+    sha256: 7ae2b1e5452c361db21add51efa4e7115d0bf3c27cc08517e98d32ff30ec0008
+    bytes: 4896
+  - path: sancti/02-12.md
+    sha256: e79805cef6024491e55db79e3e381c3bfb12e31f8c3638131696fa2c47a83008
+    bytes: 6033
+  - path: sancti/02-14.md
+    sha256: b60d204ac9331bd58e6dab2078c4cf7ee96d72de9b9668e199f629e57786b8bc
+    bytes: 5430
+  - path: sancti/02-15.md
+    sha256: 18c1b105c37dc17ff2ce64121164a12d7f096d1dfe6c9ac0de5e129b2c50b0ad
+    bytes: 4958
+  - path: sancti/02-18.md
+    sha256: 9c1e0714f2f34192d35b7fd4d9cfa7724c22d7a9c6c19a7be9a9eaaa9172a84f
+    bytes: 5322
+  - path: sancti/02-22.md
+    sha256: 24475c005d3c839e7397ab95539aceace1b61591885857cf2b65ac322daf2c03
+    bytes: 9242
+  - path: sancti/02-23r.md
+    sha256: 87007995ff861f405177e8769518772457ddec3d1d81637de9ffe1817bfe8f08
+    bytes: 5553
+  - path: sancti/02-24.md
+    sha256: 5ee7fb54e7f17ef0e478aadfcfe389033a0fd3d363ddb5ef694c3782f5b03631
+    bytes: 5169
+  - path: sancti/02-27.md
+    sha256: e8eef415b8de90f777988999e2551ce13cb9ad539a7c10ad41af152d39213eb4
+    bytes: 5802
+  - path: sancti/03-04.md
+    sha256: a3660f5e87203eb1b48e5b4c7847eefba86c3eabf585cffdcfa3a5b1514df0bf
+    bytes: 5007
+  - path: sancti/03-04cc.md
+    sha256: 7eb1f67396b28367beedf3b716ed8264fa450414bbb7b1e5cfd5ed61866ff413
+    bytes: 5316
+  - path: sancti/03-06.md
+    sha256: 45d7ce0a716e9b79c6bba62615ecdbb543b73dbc45cce6dd15cb72bebc8164d7
+    bytes: 6127
+  - path: sancti/03-07.md
+    sha256: c5ddb1270b6fee50afbe5a296150d04b459f7b158e788596fcbcfa00ae3c2512
+    bytes: 5624
+  - path: sancti/03-08.md
+    sha256: 6c642571460f36d74218c63acf1430943c96c584d6289fff9ddc46c9d927dd0e
+    bytes: 5220
+  - path: sancti/03-09.md
+    sha256: 95af97f42a668b1b03892e78698d3eb5618346c0a9fe323431ab45be94ed93bc
+    bytes: 6555
+  - path: sancti/03-10.md
+    sha256: bb711fbbc2cd705a640189e0b7b624267131c6cd2120a72c68887a5da5684da7
+    bytes: 5061
+  - path: sancti/03-12.md
+    sha256: 4d93ca9103da4390fafda4a57dde8e5f0ad8f0048fca387e2f81ad97690a8690
+    bytes: 5573
+  - path: sancti/03-17.md
+    sha256: c86ffb63da499604ca27d7602e46d7a8e038d48a1e860f8a82b9a18e1a9f7e9a
+    bytes: 5710
+  - path: sancti/03-18.md
+    sha256: 283d359f8e2b78adade52ffbb0d78eac05edfa5216cc18576a6a3a560f89671d
+    bytes: 5436
+  - path: sancti/03-19.md
+    sha256: 00099a4a4da78df4c4d77b839c45c30d36f47f8804452d58f49c87a59f6521a8
+    bytes: 4494
+  - path: sancti/03-21.md
+    sha256: e0ac1bcf66fac21d8d22b2f7eeb8ac4fa9e9ae206827848ce7c904fb1cd8178c
+    bytes: 4833
+  - path: sancti/03-24.md
+    sha256: 9336d0c951f637880dd07c63388d99ed4273624a3c737b2a57c9de763717910d
+    bytes: 6483
+  - path: sancti/03-25.md
+    sha256: 4799f198d7ce356e2b28a4e986c9965e615e892de7cc12ec99f679697c19f385
+    bytes: 5949
+  - path: sancti/03-27.md
+    sha256: 7daa74d908eca540b696d474d9d023820b2b0a732dade0adecca2c81b149922f
+    bytes: 5216
+  - path: sancti/03-28.md
+    sha256: 5428322922b1a5664031922a14622e0b33a4918619f719300afb72c0b44ab58c
+    bytes: 5239
+  - path: sancti/04-02.md
+    sha256: 1b03faeb8679866d5006a9d28c552188a089cde9051ca0f9f023958db7101101
+    bytes: 4951
+  - path: sancti/04-04.md
+    sha256: ab49c6e653db7a6e4c1c705cc882dd65fafe554bf4ed8682aa6ee0b9df917c35
+    bytes: 5537
+  - path: sancti/04-05.md
+    sha256: d756b17f63b7d8d71d740984c3a011e73e22d3a167a15f0635275a03e20df320
+    bytes: 5048
+  - path: sancti/04-11.md
+    sha256: d0de739797dd58fdb6756b68d17614b0d771d8bea564c8355c3862fa4cffb846
+    bytes: 5317
+  - path: sancti/04-13.md
+    sha256: 0a8b7459bff2402a3da639918d8b284d71a02a08ba492033735e2ce951ff4ba3
+    bytes: 5352
+  - path: sancti/04-14.md
+    sha256: ab8625ed1ec23474e80f9c087f2fc84dea363998382d14016c820e364987e32c
+    bytes: 5823
+  - path: sancti/04-14t.md
+    sha256: c8488cf8624ee7a7f960d1515f5b179226f32d514ffdfce00c278eb21ba6ce80
+    bytes: 4694
+  - path: sancti/04-17.md
+    sha256: 091183b9cb98f54a75f99da884353ada00a91791594007f6e2958d33da3fb862
+    bytes: 5294
+  - path: sancti/04-21.md
+    sha256: e5548c173c1851807a389b387460517f5901d8f08b15355f6b53fe24d5fa9d7e
+    bytes: 5537
+  - path: sancti/04-22.md
+    sha256: 264a60f4589ddcacc5e382450fdc17a17d7d9dcacf7f449bb3dfc3240f985cc5
+    bytes: 5367
+  - path: sancti/04-23.md
+    sha256: bdac79b59ab6d45cd78fd5b836283d38ae8a0dc5e7885b7c580675c34906cd9b
+    bytes: 5367
+  - path: sancti/04-24.md
+    sha256: 9432d1a44eb90ef9410fc92ff22dd5324a5cb7ae1a3942a1c637e19fe3635a9c
+    bytes: 5527
+  - path: sancti/04-25.md
+    sha256: d5f8c07428fa6f40be5d5424605b0c788eb9a8643e90c7864ee2e6cfbeb2abc0
+    bytes: 5776
+  - path: sancti/04-26.md
+    sha256: 97b3e332979a0bbd8334b2bd40abf54f531a59bae5960fe3f457fa94e3403260
+    bytes: 5385
+  - path: sancti/04-27.md
+    sha256: 42454f76032fa7567e3a65fd1e9ccdc9e2d6e7b6bc4e05bb0d828a2c1bd48484
+    bytes: 5582
+  - path: sancti/04-28.md
+    sha256: 23acb814977e29b431f42c132490c83b4297a7026ce0e2532a203a2682cb3336
+    bytes: 6026
+  - path: sancti/04-29.md
+    sha256: fa2a2ca26d74f8c328bd9a30c605762367d57a100301202fa9a7e5c5d36642f5
+    bytes: 5092
+  - path: sancti/04-30.md
+    sha256: eab47b62c4751a85b44baa93cb0a70c5e2d9f235a0a27b2586757622b5dddf36
+    bytes: 5476
+  - path: sancti/05-01r.md
+    sha256: 29ba225071e2d86f6a8950c30d9311a682cf918a6271e66d4c589ab4fdaacc23
+    bytes: 3934
+  - path: sancti/05-02.md
+    sha256: 960fdf13f8681b88c98733c06c9415bbc579acca83f03a65754b5e7fcc32bf6f
+    bytes: 5830
+  - path: sancti/05-03.md
+    sha256: c6a45ef43615b7f6ec4eda8bbf19cfb2005ff9320ec7963f79cdb2603e9472a4
+    bytes: 5165
+  - path: sancti/05-03r.md
+    sha256: d308fb7009e6b9f58334bb5a3c6ccc17385c842baf83548a5c1aa201fa2c2e81
+    bytes: 5462
+  - path: sancti/05-04.md
+    sha256: 29026d903b6e9416deee60f03453af09bd1c8d38ae5d45f531ba4fee1d81053c
+    bytes: 5466
+  - path: sancti/05-05.md
+    sha256: bf6c6463cfe726fbdeca2c008ef024f987709f1e2b878029288080644aa53c6d
+    bytes: 5375
+  - path: sancti/05-07.md
+    sha256: 3a9a71b5a3abda38d4898ba1a40ae9c810915b753c249a5be3f884a0e65808d5
+    bytes: 4447
+  - path: sancti/05-08.md
+    sha256: 0cc3a675f7a57b00cc43e2edc435a36e89f7b001ffd167403e66f1df78fc27d8
+    bytes: 4860
+  - path: sancti/05-09.md
+    sha256: a5df8f33175eb1f68e855eb6540c0dd976d5056fd79a578b4ec0a6a418cb768a
+    bytes: 5483
+  - path: sancti/05-10.md
+    sha256: 69205f37e06f40d26495d60199662b4f4af6db6cb5d8979500572bf2eb0271f8
+    bytes: 5648
+  - path: sancti/05-10o.md
+    sha256: 77ab6c4163b03d0eebb6115567e6b5b28bd8c663e121c2adb5562a86c39c4b3a
+    bytes: 5380
+  - path: sancti/05-11r.md
+    sha256: d0baa4cb7aaf868162ebaa379ddef886c2d11621b4adcd91dd7d8ab557fb3a22
+    bytes: 4669
+  - path: sancti/05-12.md
+    sha256: 84b9351c9740604fea6591b904af55af6503fd531294f98f3dd270d804a1bea2
+    bytes: 4853
+  - path: sancti/05-13.md
+    sha256: 61ac7aab2b5721adf99a9c93cfcad865aac52eebb35e87117f3045c040068645
+    bytes: 5680
+  - path: sancti/05-14.md
+    sha256: c217dcf683f0ae8e6fdf0f412e5b6039a2eb3c6170265c90872b760fe3f71246
+    bytes: 5330
+  - path: sancti/05-15.md
+    sha256: 6a53fcfca5f7e017940c9b7cfdd98fc491b5faaf8a1cd0b80c0c2123663264ac
+    bytes: 4775
+  - path: sancti/05-16.md
+    sha256: 3c6eee49024b82a8b59e540c8bdfd881fa1c29c87376a4593fe30af9b8df30a9
+    bytes: 5684
+  - path: sancti/05-17.md
+    sha256: a62d9f70aa7ab4f8441a7efecb264804542d06d081f58b73e6d22ced29f8b4cf
+    bytes: 5029
+  - path: sancti/05-18.md
+    sha256: ba78dd8fe612f0bd95f06dd0f0d8c69729b76a1051281950b5ed97e2e3826dc2
+    bytes: 5396
+  - path: sancti/05-19.md
+    sha256: bda254e6f3ef9ed0663e4270e8700f614fa258dea1294149946d9b1fab984dc9
+    bytes: 5373
+  - path: sancti/05-19o.md
+    sha256: d1b2f37bf21dd5783f8989ddfd1f5bb544693a182c85a94a0b90028735db0b1e
+    bytes: 5460
+  - path: sancti/05-20.md
+    sha256: c68061e2e9e709613fe331659f7a2437bb5692932a19f999eda8ad937af7c88d
+    bytes: 4744
+  - path: sancti/05-25.md
+    sha256: 94ad9b2d0fa3c9708413be815a7936e3752073b3367d9925a835dc08f9cae5b4
+    bytes: 5355
+  - path: sancti/05-25o.md
+    sha256: 9bdb439dad97e95cada6c1223c4d93a6ece563ca66af0a1b1ea82e3fc294240d
+    bytes: 5352
+  - path: sancti/05-26.md
+    sha256: a9dab2e65f4bfb29708f38e8266c327fb245b86b7b17e38bdf703367e8dfc45c
+    bytes: 5280
+  - path: sancti/05-26o.md
+    sha256: 65cda0202d392fa24ce3e9f2e2fc68d63f618cb00acc7e1f43d61276bc3c2cef
+    bytes: 5315
+  - path: sancti/05-27.md
+    sha256: 3d549716c18990419bde3e811a60ed52da0226bfd07104e6d0842daa8da7bb98
+    bytes: 5530
+  - path: sancti/05-27o.md
+    sha256: ee20cff81472bd5dbe0fead4648f08bb5dc5a685dc18a5fe067077ddb4f5c5c6
+    bytes: 5305
+  - path: sancti/05-28.md
+    sha256: a02df95316c55de4f13dbd7f8dbb253f70fe9be012ea7c7c7a5d046afc834979
+    bytes: 5728
+  - path: sancti/05-29.md
+    sha256: f57ee3e29b0fae550536d02eab8f0df418a6c9508aac3ac4aa7d8aa65fff0fca
+    bytes: 5535
+  - path: sancti/05-30.md
+    sha256: 967f2a0ccf1ebb7fe364c7250362c75cc90dcd7a2f8941380a77adec84dc0dc3
+    bytes: 5297
+  - path: sancti/05-31.md
+    sha256: d534fb950b669bbb06b845412729cd5c4496c7b734c08025cd151b73862b3310
+    bytes: 4703
+  - path: sancti/05-31o.md
+    sha256: ac85949c2db35f14306d97ed6465f5b38fff8c2c0557ada1c6123d421ad02722
+    bytes: 5956
+  - path: sancti/06-01.md
+    sha256: 3d2e085d7446e66188333702e685225a84720250e134a488eb940af08c9d12c4
+    bytes: 5584
+  - path: sancti/06-02.md
+    sha256: 86fe9742ef01004f13d06731cd21feea75c768fe824582abb9ab52314a2a902c
+    bytes: 5444
+  - path: sancti/06-04.md
+    sha256: fdb0c580ba8530704d93f01d726657de684742eb3eb3a649a983ada49d32a9b6
+    bytes: 5190
+  - path: sancti/06-05.md
+    sha256: 6ba2c7a229118293b445bd66ab3c77cea9c2c190abc69584b38ecaf0b26b5c37
+    bytes: 6476
+  - path: sancti/06-06.md
+    sha256: bdb50c0be3c35936087ea86c491f9717150fd153807aa0646fe9aeb937d68203
+    bytes: 5762
+  - path: sancti/06-09.md
+    sha256: ed3650d01d719f869da09d4775443b24aa993ac9dddab8ea171357a3af02c306
+    bytes: 4759
+  - path: sancti/06-10.md
+    sha256: 6bea0f42a87628fa71573dac33067eb2a789fefe0bddb525c12f573f20146b2f
+    bytes: 6520
+  - path: sancti/06-11.md
+    sha256: 3d5fdc9fa80d3c912dafc3a328db111e4ebf966fef366d8bbd87d273303c1571
+    bytes: 4732
+  - path: sancti/06-12.md
+    sha256: ced2e942fd3c8daac1cd3eb8a36ff638669c5eda223992eef86ae8b6bc247728
+    bytes: 5066
+  - path: sancti/06-12o.md
+    sha256: 277eee2076760952b72799a584560042283f725e7630d8b78ea14c457bbd11b0
+    bytes: 5524
+  - path: sancti/06-13.md
+    sha256: 120323cc0287e1438219ad1ffeb1235d7fd195858184fabf309b1c324b431ef0
+    bytes: 5468
+  - path: sancti/06-14.md
+    sha256: cb03de712262cc0b142fa103b456c6f0d5e6d4ae5cb9edafc3806dde4c37d7da
+    bytes: 5908
+  - path: sancti/06-15.md
+    sha256: 75a2bbbdf30a832489c0c198b28636d54eea5fa7b3e7f875f667a719cf3605ba
+    bytes: 4844
+  - path: sancti/06-17r.md
+    sha256: d56fb769427cfabe28a0851635dac25ef0cc26f809d45ef12237f7333f5a13ad
+    bytes: 5730
+  - path: sancti/06-18.md
+    sha256: 9f1345319a24cd86b87a3da796c31f978b6860f440ba14e00ed78cceabe3786c
+    bytes: 5606
+  - path: sancti/06-18t.md
+    sha256: 74e5253cc354162cfb595492022d306fa7f8e236e51e7957b6063bb788b1a47a
+    bytes: 4856
+  - path: sancti/06-19.md
+    sha256: 03058ea98bf7eb863eb88e84445512e39996600d3bd9d07f186cd9e2faede0cc
+    bytes: 5617
+  - path: sancti/06-19o.md
+    sha256: 20c21ca89880718891d6a1474e1f14a20c7385a4b984ddff6b58da54c1e5c5eb
+    bytes: 5116
+  - path: sancti/06-20.md
+    sha256: 666b81be94a40f6aef4bfa988c17e224f881c58fad98219664d1199aac106806
+    bytes: 5165
+  - path: sancti/06-21.md
+    sha256: 1aa0732ecdbde51fa4ff5f6fb51919454a55d6fd92580a90430d2056f948cd6d
+    bytes: 5021
+  - path: sancti/06-22.md
+    sha256: 77e54ca9d6a7026bb94ad2f50daea0b12246db7259013501587f1207414bd491
+    bytes: 5076
+  - path: sancti/06-23.md
+    sha256: 5ce8d66feb685f08ef065735b0153d9fcf58da9d84aeba0599bac0541322958c
+    bytes: 5010
+  - path: sancti/06-24.md
+    sha256: 184fe54082a3c8d6d7e4a941ae727c6d064a24317f3febba10f0586c4194a711
+    bytes: 4969
+  - path: sancti/06-25.md
+    sha256: dc9258fceb35a63571cef249a6515cdc2c47f15512f09b6f35c860f39b607e8a
+    bytes: 4918
+  - path: sancti/06-26.md
+    sha256: 9e35216969be300f0c1ba921a3ccea66b0a0f58bbba5c2027a3bf948924fc143
+    bytes: 4912
+  - path: sancti/06-28r.md
+    sha256: 767e8af9f76e172b2aed7cc3a0b7c4e77d27a3d54e8b5cfadda438e2bcb710e7
+    bytes: 4659
+  - path: sancti/06-29.md
+    sha256: c583a0fac4af5bd2cb9bb472af0f6f06eee6c66d5a9bdc4aa53ad12576ed2c76
+    bytes: 5111
+  - path: sancti/06-30.md
+    sha256: dee7a38fdac93770f3f229e7a199397a8a00c02d9ada9ceb0e61c6b8b9388873
+    bytes: 7365
+  - path: sancti/07-01.md
+    sha256: a30c777326f2edb014a63c693360d0f8f715474c91e1bbe2dc24b4d6514f675f
+    bytes: 5702
+  - path: sancti/07-02.md
+    sha256: 04ef89b5eff0faf329d5a036109252dfb0c74afb721aac3a731230f41486c899
+    bytes: 5256
+  - path: sancti/07-02cc.md
+    sha256: 50ca66ee97ac889225adda5179b88b21086b551ff7522ceb4a5d698c294ff7bd
+    bytes: 4617
+  - path: sancti/07-03r.md
+    sha256: 93c35214b1bb2cba595a66335fb0cedd1e290aece8b6e60771c0fc084acb5dc1
+    bytes: 5532
+  - path: sancti/07-05.md
+    sha256: bc6b061269a0ffd49700c19fadeed1803e14cc2d978e8cef2e1e4031dae5e648
+    bytes: 5453
+  - path: sancti/07-07.md
+    sha256: 09956bd093843850598a9f7dfa04283dfb25c261400a2e0ac25bba9d02ef32e1
+    bytes: 5342
+  - path: sancti/07-08.md
+    sha256: 60db921cf9075cc62f8fddcf8e3f17659e44551a1fdc035f8431ed3d41d6f3f3
+    bytes: 6606
+  - path: sancti/07-10.md
+    sha256: 235eb8b4d65a8444092f6524406feab427b6b5f61f1ff3a206d5e6670c4b4192
+    bytes: 5823
+  - path: sancti/07-11.md
+    sha256: 2b44eab5eec89580c4a99199c0e1e7f9072e1cb20a5ff8d629d4e7310b86c063
+    bytes: 5285
+  - path: sancti/07-12.md
+    sha256: e8ffda6cc8f3034242c475cd24a2c060addcbed9831615aebfc2fcee1efe5d28
+    bytes: 4874
+  - path: sancti/07-12o.md
+    sha256: 1d47ddf23f97c0726d46a05b6cbffc691bfac675757133f50c497d2a02566735
+    bytes: 4990
+  - path: sancti/07-14.md
+    sha256: 2aac80e477992145a2de4bdaa8bbcc8758461e9eee8cbedcdb128ce6bb59d8f7
+    bytes: 5730
+  - path: sancti/07-15.md
+    sha256: ca287ad0a13a03a7b06bc577a55909e263782734f4b07bb9c8e006e27d3b4b5a
+    bytes: 5165
+  - path: sancti/07-16.md
+    sha256: 1b343cff9c02f1e2f8531f818a5088bbf63f3562da63f447aa96e2a033bcbc6d
+    bytes: 4814
+  - path: sancti/07-16sab.md
+    sha256: 0b8aceb6d626cf18adb61977f758df0d655ac7d0a743353ad4cd2e743cf7c78e
+    bytes: 3460
+  - path: sancti/07-17.md
+    sha256: 89e4377dc9c139f7b7c01aef6f85c473e40a9ebdb41446e8c8a2ec89cc6aeab5
+    bytes: 4990
+  - path: sancti/07-18.md
+    sha256: f88a70573fade7f8d3d899436f721e7538b1506b28a478e07ed3c5b1ebd8e185
+    bytes: 5296
+  - path: sancti/07-18o.md
+    sha256: eb72171bfc73c6a1a1553bb98ca9694b12c7d14608431c1c65c02be69543c1a0
+    bytes: 5190
+  - path: sancti/07-19.md
+    sha256: 542014952e6d86d25c487a24a1c6d7f4d353cdc924a8d213aa9e255e1347cf94
+    bytes: 5457
+  - path: sancti/07-20.md
+    sha256: e8d25b83bc0a38aac3ed5650a73ab2f93c522cf731e82afab99f5a6cf77ad44f
+    bytes: 5820
+  - path: sancti/07-20o.md
+    sha256: ae8bb5cbc5f39e487df30f11bd521a8e04f1bc9d44dc0ff3b271489b8c8e5935
+    bytes: 5464
+  - path: sancti/07-21.md
+    sha256: 58ed7690cc07fbc494f9541c8c5a613d7f2b8a25a5af98d14b1251727333faf8
+    bytes: 6044
+  - path: sancti/07-21r.md
+    sha256: f7957800bd75beba51149fea9fe1828e47ca916f63e3cc3f9d1590e203fb725b
+    bytes: 5648
+  - path: sancti/07-22.md
+    sha256: 006b3b3f7d384f8b027a34f3708e668caae8b904fdb7f10c738161c8c28f7567
+    bytes: 6391
+  - path: sancti/07-23.md
+    sha256: e6abbbcb61f2e4a885001b7f93fd35653efe75ccc03ef3097660d235571972d3
+    bytes: 5443
+  - path: sancti/07-23cc.md
+    sha256: e5d312695b4c8b654d7cbb75b4e1ffa833bfdcf28f7339b5c67511c5a2a263cc
+    bytes: 5648
+  - path: sancti/07-24r.md
+    sha256: c2386c0825bd03b4977180ebfbc36eb7be2ebf00c876ef960e93d5551cba5f2c
+    bytes: 5474
+  - path: sancti/07-25.md
+    sha256: 0e1757afd9342130274aaf9c5f5914231833d055dd46b3988af6ec86e34f713a
+    bytes: 4120
+  - path: sancti/07-25cc.md
+    sha256: 0e73623eb95cd67e801fe8e3073a4ccfa59a3c795dad62589846734fa85cd45d
+    bytes: 5357
+  - path: sancti/07-26.md
+    sha256: b8149cc1d27ab67751dff149bc5e6ea186b2bfc9f622145252be8104c5016865
+    bytes: 6545
+  - path: sancti/07-27.md
+    sha256: 1fdc2f1dfe059b7e1f34c0d836597a7721a3258e1557168407d1769ef1a370fb
+    bytes: 5113
+  - path: sancti/07-28.md
+    sha256: 8ccd7a9bfe5c9c4286b2ca8722da3e720eb4b898cd6c31973bc2345d46a02149
+    bytes: 5243
+  - path: sancti/07-29.md
+    sha256: dc76a4520bd1c0cc31a4fedf48832570f23dbcad046ff775a5d00234dbb239b0
+    bytes: 4842
+  - path: sancti/07-29cc.md
+    sha256: 0ab08122efb9a9b428ee10457da66617e43db33f0e90bc69fd3ae80334165e83
+    bytes: 4853
+  - path: sancti/07-30.md
+    sha256: 37c93afabd49958569679062a0af0540cf9b546cd6009063a5d49f6cf67d0633
+    bytes: 5361
+  - path: sancti/07-31.md
+    sha256: f33b6b0c20fa9ce3d0d47f0041fa3333e08091918202b769a2f01b8d2072e774
+    bytes: 5557
+  - path: sancti/08-01r.md
+    sha256: 89f29e463eff4fec6437e4e46d40e9a5fe60ec91e1cc08ebe46577a30f245f38
+    bytes: 5029
+  - path: sancti/08-02.md
+    sha256: 5cfe46866d81e82b70d6a36cf66c419f0025e18acfa9ceb5d8d56a6883ff797a
+    bytes: 5738
+  - path: sancti/08-02o.md
+    sha256: 612328f399e39412cc5df05717ef4e1076abf5b35765df32ce51f84e40f0963e
+    bytes: 5303
+  - path: sancti/08-04.md
+    sha256: e2f3d7fc0a973c9566d16e62ec16ce0908f0bdfe06f58b71a0d3be9f1b84c448
+    bytes: 5396
+  - path: sancti/08-05.md
+    sha256: a61adbd77cb9a000a2ccf642465f9b55bd2db1e36f66a9e3175d90f10b667e07
+    bytes: 4333
+  - path: sancti/08-06.md
+    sha256: 32df790328a6d0004032edc1d8834ba7a95881a67a1ea8ae4887df0d7c0d07ef
+    bytes: 4589
+  - path: sancti/08-06cc.md
+    sha256: be9be52adef0fa9e5f83ef6b74fb54ad4204247191c1c93658660ae94badc48d
+    bytes: 4733
+  - path: sancti/08-07.md
+    sha256: c83c101c5fce64e210d5ac3afa000fe2e9425d3b7a129bae1a87551a8d8042ac
+    bytes: 5471
+  - path: sancti/08-07o.md
+    sha256: c776b4b1818f4f916ee007f0def7681dc3a8299b09fb9d267dd312f6db50ab9b
+    bytes: 4828
+  - path: sancti/08-08.md
+    sha256: ed463f0e4196be07569acec0d0359eee7c76f34de61f8e6949b11baef154179a
+    bytes: 4726
+  - path: sancti/08-09.md
+    sha256: f8c4d5765c034c0031e6e8522a76289140eca9c3672d2294f8ccfd3d32d26ad6
+    bytes: 5115
+  - path: sancti/08-09cc.md
+    sha256: 2bc6381bf443b2b4aec1600fafeac2f1e14386230224ca359d2066e22ccd3731
+    bytes: 5093
+  - path: sancti/08-09t.md
+    sha256: 6f9d2a70da242cb090fc9b2b2da58aae107735a7d24f57feafb615faedd52f11
+    bytes: 4117
+  - path: sancti/08-10.md
+    sha256: 4f6f4fbbeaa09782dcfd8eabc498fb2d3734c1fc413e734e44c1c2385baa3efe
+    bytes: 4665
+  - path: sancti/08-11.md
+    sha256: cf3c19ca82e55165cbe50a6603fcdf91ccda0e9092a7cb2171c3b58a498a1d53
+    bytes: 5171
+  - path: sancti/08-12.md
+    sha256: 51ae8d9e06d1559c7d0138f8735ca56fe5fafa10006b32b932a91843be8c7166
+    bytes: 5432
+  - path: sancti/08-13.md
+    sha256: 838e05d328c06b031f9ae23f7df974eda41cba998c399ef87f30a27630fb064e
+    bytes: 4850
+  - path: sancti/08-14.md
+    sha256: 3bfd53b288b54160fcb91d257440b87ccd3ad816d4d73a2ccd36537208b265b2
+    bytes: 3686
+  - path: sancti/08-14cc.md
+    sha256: 847ff6e996c5967f3623de416deab6ebc071f14648b6922502c83cc1c49d01f5
+    bytes: 4975
+  - path: sancti/08-15.md
+    sha256: c573704b50b8bfe078bf314fd71ba7373c94ea5fd289dd57887158576e31c246
+    bytes: 5216
+  - path: sancti/08-16.md
+    sha256: cd59f9ac33e9c795749c553381e2348a0d8ea802042d83c2e89326ec7c6c9ea7
+    bytes: 5593
+  - path: sancti/08-17.md
+    sha256: 479d2ae8877f22563cf28a8691acb69e75c37558bd84917067b522cc14f2225e
+    bytes: 4957
+  - path: sancti/08-18r.md
+    sha256: ea777cb255ba0b3fb7420cbf184d305200a0d8f612c6fd669870327b3c2ced62
+    bytes: 4801
+  - path: sancti/08-19.md
+    sha256: a30f641156124bdfaa11ce77e8dac8f357d66d29966cdbcef73864ff6add792d
+    bytes: 5111
+  - path: sancti/08-20.md
+    sha256: 514c71641fcab9183f7b17cd7764691a61743fff288772088dc4fe45248cae34
+    bytes: 5437
+  - path: sancti/08-21.md
+    sha256: 10b12d0f621ce1efff48afd1642bda8e57316b1f213e1a3900758c306f97f145
+    bytes: 6884
+  - path: sancti/08-22.md
+    sha256: 25b6c6be05f79487ae8d5b188570e0262d1a500a307481094287609484f6e881
+    bytes: 4909
+  - path: sancti/08-22cc.md
+    sha256: aa3118bd2e65dcbc550608379a1bc1c7c1a1a7c47c50c1af074e429985ddc055
+    bytes: 5392
+  - path: sancti/08-23.md
+    sha256: 8e66df9ed1a0f3340f291ed6d9458a65df7b598aff8aa2919fdbdce7e023aa65
+    bytes: 4837
+  - path: sancti/08-24.md
+    sha256: 1b5375449982d9ebc866af308081f4c20fe73adafce1a345ef48e3ac534407b3
+    bytes: 4198
+  - path: sancti/08-25.md
+    sha256: 9a559aa1ea53b825423958bb46ccb627f83d5b6ecf1b550f57c319fbbe2485ed
+    bytes: 6072
+  - path: sancti/08-26.md
+    sha256: 0dbede70b3b4442dd4cdddbf9a26363c94cdc6efd9ab34e55f52197b4a53b057
+    bytes: 5300
+  - path: sancti/08-27.md
+    sha256: 9286648ca32616150983a060f24bc0ea8f115aeed25d041fa7c4a178f80207c9
+    bytes: 4859
+  - path: sancti/08-28.md
+    sha256: 96371eb979542b61bcc367c0730a84ccdee9f341c0848b63d1b2b0b6784e8b85
+    bytes: 5570
+  - path: sancti/08-28cc.md
+    sha256: 5b3ce7959fc8dfdbf8d2e0b42966c2668b4109da9d61d3c7fc202ed2eb5fdff0
+    bytes: 5162
+  - path: sancti/08-29.md
+    sha256: 19f0402d62c1f42796ad9dcf366600c0f03fdbf2112767703ef227a115eb24f7
+    bytes: 5584
+  - path: sancti/08-29cc.md
+    sha256: 228109a55c1cb16675a87271be9f108d49ef7574fc76f602625b442ffe0b0883
+    bytes: 5762
+  - path: sancti/08-30.md
+    sha256: cd74d91a304229784b71f13515adbe618fb33283ee9fc3cd4927d0fd3ff3805c
+    bytes: 5553
+  - path: sancti/08-30o.md
+    sha256: e02e9b7f8ca7a62f8d717390b9251d03e251d06cdf9a2b1d6c4467447820ee04
+    bytes: 4321
+  - path: sancti/08-31.md
+    sha256: 9ad8064c8412acbd980d210e8b34c932da8c076c11643796303f53cf564d2413
+    bytes: 5069
+  - path: sancti/09-01.md
+    sha256: 6f90115d0ddec4b805ec99b9461f9e1456051f274fc81c31c9b8072ab09a8842
+    bytes: 4943
+  - path: sancti/09-01cc.md
+    sha256: 86741b9a306819e19d3c7256f4f1091af7c499b47eb559dc87a60785fe3e5005
+    bytes: 5252
+  - path: sancti/09-02.md
+    sha256: 74221abf3dd617291894ca3db14bd41f69fbcfddb8c2b11ef61c2f443077da09
+    bytes: 5796
+  - path: sancti/09-03.md
+    sha256: 1de197b3a339ac2f54b5e45e5fdc431a8fdd163655f4714ad8a1e8bb3af3b5cb
+    bytes: 4994
+  - path: sancti/09-05.md
+    sha256: bd6f9a102f433b8397cd1e161beddfb786aa35894d133f57d7a6921c3bd77476
+    bytes: 5654
+  - path: sancti/09-08.md
+    sha256: be4d33cb755f706142c4699630b4639ecad3b52296907e01b63ce0ba2f1ab873
+    bytes: 6314
+  - path: sancti/09-08cc.md
+    sha256: eb968014dcef608268526dd952ddd2a15eb0e34a02dcc7fe09446f4c687f045e
+    bytes: 5345
+  - path: sancti/09-09.md
+    sha256: 3b6c67140cc8ae8db263a34da0cd5496dfa56d0a93fe776a8ac7c01f9f9ede4d
+    bytes: 4924
+  - path: sancti/09-10.md
+    sha256: f36158d6e89249b386520be7bc1a7a527076c7cfd39c4db7b24e945b8183dd61
+    bytes: 4855
+  - path: sancti/09-11.md
+    sha256: 73bbcbf83379ba3eae2876bee233a43da5549afcabaaa08d3ea2b39035f28642
+    bytes: 4905
+  - path: sancti/09-12.md
+    sha256: 53c119d650ab4b7538339ae02eff8bd9e4f13738dc0fb13a227e5717b21a5767
+    bytes: 5812
+  - path: sancti/09-14.md
+    sha256: ca61efc5698e67b865d2bd84ba529305bc8657c421645a96d72c7d7593ef0949
+    bytes: 4338
+  - path: sancti/09-15.md
+    sha256: d9219a1d415d01b875badb5f222a31b005ff811b10dd8189e7a9b9c10ad5c439
+    bytes: 6627
+  - path: sancti/09-15cc.md
+    sha256: 9cb1b5fff89ddbe84f75ccaa03d6138bc1f4f2548e37ebd7a6e67b802fdd3b8b
+    bytes: 5351
+  - path: sancti/09-16.md
+    sha256: cb3d3a6500a9a0378eb5fea0c14be7088ecafa0d740a0144c819a4a4a9bfba67
+    bytes: 5323
+  - path: sancti/09-16cc.md
+    sha256: 11971efdee2e84818f1f57ea04bb75c87739e0436cdbef34567649d30f62139e
+    bytes: 5357
+  - path: sancti/09-17.md
+    sha256: e842424fc89cfc0bd52a498260f198c4e52eb48e1ec47d94a94973306743b7fa
+    bytes: 4864
+  - path: sancti/09-18.md
+    sha256: 69debd47cdc9727d3a92923b50b72bb9db514d1771fdc22e2428ffcbd7f5c2e0
+    bytes: 6217
+  - path: sancti/09-19.md
+    sha256: 36e3dca48dff7e35b2bdf3969a1f23c742becf9dc3d289b14737c3d94c7191cf
+    bytes: 5129
+  - path: sancti/09-20.md
+    sha256: 52e5e4b723a511ff9b25c1d71166e97e1cd5bc552d9fc23adeb0476b795857b3
+    bytes: 4663
+  - path: sancti/09-21.md
+    sha256: 369974ddcece3316f06062f58f74bd7c9a60c53e5bb41d882dfde52c9df9ed1b
+    bytes: 4148
+  - path: sancti/09-22.md
+    sha256: 04e72d4a1df3d65797ee80ec477d85970dd948bfac4a228282b8e21c35211c96
+    bytes: 5842
+  - path: sancti/09-22o.md
+    sha256: d03cecda325c63289eb86d10c2f30b0543a384ac404f0b82d737e7abe65aaf45
+    bytes: 5331
+  - path: sancti/09-23.md
+    sha256: 65a0de7585b7d4c1c1c82014efd653aa0f7a9e087f3aa9826223d9fade3bebb0
+    bytes: 5284
+  - path: sancti/09-23cc.md
+    sha256: 596cd7e99a072177a4f5e5ce6331af7813b13d3a353a04f2b00a2ecbb1f236c5
+    bytes: 5887
+  - path: sancti/09-24.md
+    sha256: 4ad28ee221d82516d38e56024f5734c4410dbc7d26552adace53ef0c8818256b
+    bytes: 4471
+  - path: sancti/09-26.md
+    sha256: 070e61608a3971bd458e9cc3e5aff504b0b87ac2e4787d8defaddf703f7d2d53
+    bytes: 4983
+  - path: sancti/09-27.md
+    sha256: 9736c719b31894d0f345486c46485f8084a06342b80ac3b69fd47bf9773fc64e
+    bytes: 4738
+  - path: sancti/09-28.md
+    sha256: 00f399473f8a3ab815e277e5b6ddc6ae0895612413eac9d8108bc27644cdeed6
+    bytes: 5391
+  - path: sancti/09-29.md
+    sha256: 447dce7ee502bce1928aae3dc36c179a27d659235e452d4a31d7757c81e6158f
+    bytes: 4919
+  - path: sancti/09-30.md
+    sha256: c797b916847c6faa9a4e27b8326b9deb4af9cb8b11a02d2574a4dd81d51246c3
+    bytes: 5673
+  - path: sancti/10-01.md
+    sha256: 1c936dec2463ab382a8a6b43426461dc79710641a5d73a2041597ea20068f101
+    bytes: 5624
+  - path: sancti/10-02.md
+    sha256: af0a7743b7480831aac09df6fff121ae266c7838473500ddfc52366e34c98847
+    bytes: 5421
+  - path: sancti/10-03.md
+    sha256: a620b4ab94696002b0d3ce412b42c66110147f5e8886a27d470733936c0d543f
+    bytes: 4944
+  - path: sancti/10-04.md
+    sha256: 525cf0a04485f0e092c91c2500df7a1cb6491162af8487e55a550153586a4c68
+    bytes: 4559
+  - path: sancti/10-05.md
+    sha256: 648c28bea77703a19381246ea7be078819aa00df1f62b241018e23c5ca7b01dd
+    bytes: 5031
+  - path: sancti/10-06.md
+    sha256: 08aa54655a6aa5269770a97d5c59759c51aaa6bad6e4a2e52fa1fc360eaa9e0f
+    bytes: 5026
+  - path: sancti/10-07.md
+    sha256: 7f4da520b5f2f986e15c55b350c9984666722302c5affbbee732115f6b24f6a6
+    bytes: 5832
+  - path: sancti/10-07cc.md
+    sha256: a9f788430c1820e765cb672794ca71c5837b5169004ece18314f068f147f7e9c
+    bytes: 4651
+  - path: sancti/10-07t.md
+    sha256: 37b1d3ac2643c7f7110a775fa16fbdb5b0bd0f80f93b8a1fa016e3bfec469cd3
+    bytes: 5608
+  - path: sancti/10-08.md
+    sha256: acdd6947f7a7fad1ceb584c2e44ceb26d4fea56d1dc7db7ed2e77b79f0f139de
+    bytes: 5753
+  - path: sancti/10-09.md
+    sha256: 90943a1d909c092612440166558ebcc5873ac95aa8fa087c75f2a12fa17682e4
+    bytes: 5985
+  - path: sancti/10-09t.md
+    sha256: 58d42947efc410342db0138a2f4ffda0570b1a63be75eddeb27c2beb95ab4135
+    bytes: 6092
+  - path: sancti/10-10.md
+    sha256: 0d28d265d66d8a70c71a94e15e3487761494292374d017a4a824407051c93dbc
+    bytes: 4905
+  - path: sancti/10-11.md
+    sha256: 2c2302e7f780a828a9a4d38787ee44ee253833107219e09ce5ca31630d0af87c
+    bytes: 5140
+  - path: sancti/10-13.md
+    sha256: f0d8aca6c06728c21b9030a187cea083abac9694dba44a89cca68eadc1f44cac
+    bytes: 4979
+  - path: sancti/10-14.md
+    sha256: 462994dfdab85c0bb927eed0657043f64aa5073fb5c86c8bff4891d2a8ad2fed
+    bytes: 5091
+  - path: sancti/10-15.md
+    sha256: 09dcfe976f01bdd0b9d5bb16b265b97d614327efe6ef385cc0bc19d93cafb622
+    bytes: 5489
+  - path: sancti/10-16.md
+    sha256: 5c05ad803cf7eabe7987d084551e19ab1bed41fbbfe8e29665b776ef8139ecc3
+    bytes: 6531
+  - path: sancti/10-17.md
+    sha256: b642579110b694671b4cae0f4482bade4efe83d8a36c574839ac03f1077466dc
+    bytes: 5173
+  - path: sancti/10-18.md
+    sha256: 98fe5df3ee0310353a25d68051f4f7ed4c7a072a764bae30d0b9b767d7f90a92
+    bytes: 4809
+  - path: sancti/10-19.md
+    sha256: 5aa0e87d7cff110039c4d717042159d41fb7edf5b4830247a2d1d67dd2a8e14e
+    bytes: 4992
+  - path: sancti/10-20.md
+    sha256: 3b8bfbab96a9e043f04a43a17fe4f43cd46514338f9d88904ee06fae5e34dcc8
+    bytes: 5307
+  - path: sancti/10-21.md
+    sha256: 1d41ece16af27a30ee8184f6de3bfeb2f8e1eb4b4575e3783b3c5ee1a338cd7b
+    bytes: 4837
+  - path: sancti/10-21cc.md
+    sha256: 3f52a6c828df9cba0566856189d101b31bc70d331ec806046ffa4d263e268655
+    bytes: 6410
+  - path: sancti/10-23r.md
+    sha256: d9dfd226d59e01f103244766f12e0d693626f2964502e88fed80dcb7e1ff50a3
+    bytes: 5157
+  - path: sancti/10-24.md
+    sha256: 395892208cb0bd5f1d1cced017294d11840c1f64e25025ce7a3916957c2f48e7
+    bytes: 5062
+  - path: sancti/10-25.md
+    sha256: 77ba462002575c1d4f3ef39bfe54b668181e65fb0743112e9b6ba76acb291d5d
+    bytes: 4997
+  - path: sancti/10-26.md
+    sha256: 4c38011c39a12a00b43a9c49869ea1295989baec0f2de62dde8c06c95b422061
+    bytes: 5297
+  - path: sancti/10-28.md
+    sha256: 425468db4a973ad5003654933fcc0f0d546eced153dc47b4eaa1926a8f2e8537
+    bytes: 4532
+  - path: sancti/10-DUr.md
+    sha256: 44fefffc9bb0689db66a4f8b220354643f97ea849d4f7ad56dba552ec12d7faa
+    bytes: 5235
+  - path: sancti/11-01.md
+    sha256: f6d55084f427f66681bcb61a5b734a1ba5dae3f64ed1690c510c6f3d66ce0a4f
+    bytes: 5922
+  - path: sancti/11-02m1.md
+    sha256: 8544103767018afb3f7149e37b6b7e4f40178df8b0fc5415cf1886c5265a0dcf
+    bytes: 6350
+  - path: sancti/11-02m2.md
+    sha256: 2b5a538701c1ba9271d8dbbba684d60ef869d1a815ea98921fb2f4c2baeb6ddc
+    bytes: 6184
+  - path: sancti/11-02m3.md
+    sha256: d0323dc10e3c714b949d45d16b254c9fc30551aa0b28a176b2398a3e7b919fdd
+    bytes: 6328
+  - path: sancti/11-03secm1.md
+    sha256: 68713c94dcf12185a6d28ccb79c303f98037242d182f7591d5d03985b2cf55f2
+    bytes: 6383
+  - path: sancti/11-03secm2.md
+    sha256: 1228d2f5afecd0d11cf9ad53d0c399abd0cfa2952433fa882933d4cb45a19775
+    bytes: 6217
+  - path: sancti/11-03secm3.md
+    sha256: de1aafca31340f2d1a9df9f084570916f6a76b2075959352d1143877ba5f4271
+    bytes: 6361
+  - path: sancti/11-04.md
+    sha256: 4396100cce89bdfa1a91fc3be1c8bb199dfab5fe79aa9cc2053e38641a50b132
+    bytes: 5708
+  - path: sancti/11-04cc.md
+    sha256: bbd04109bcb34a699aad349f57cee79603679c1fd5ad939d6ab22a7d0ff50dc1
+    bytes: 4664
+  - path: sancti/11-08r.md
+    sha256: f6787903fb1e1668cbfed50275022ee913a45d345e71cba060802744294ec30f
+    bytes: 5355
+  - path: sancti/11-09.md
+    sha256: 9a07a3e60b490135e71d44cb20e812dd30ab1062fc6590fa314d3c5e1057924c
+    bytes: 5377
+  - path: sancti/11-09cc.md
+    sha256: c7ebaf7ed5896d5d04056fd2e22a96d2f71ccd12d5c1df4396331348ef5ddb74
+    bytes: 5106
+  - path: sancti/11-10.md
+    sha256: 09cd8b811357e377080775c3ecb3fb9eaf7ad1e3cae08ed351df8bd28a100900
+    bytes: 5148
+  - path: sancti/11-10o.md
+    sha256: 5d26b368d9c243af1e8d8c3978019472d72772c31560b187b19c3d643cdd3f5d
+    bytes: 4971
+  - path: sancti/11-11.md
+    sha256: 1cee2f94d6ff2c49635effc846f6aec383c0692f6c824ab57a671148d11a7ee1
+    bytes: 5135
+  - path: sancti/11-11cc.md
+    sha256: 410e9e2887a9e7b5c9579e32f1fef3d45d6988e88b668cc7b5fd4ce4eefc8854
+    bytes: 5050
+  - path: sancti/11-12.md
+    sha256: b55886e80167be2ebc54d7e19b62d92cf60272fd28df2d5cfc0bb9176347e812
+    bytes: 5294
+  - path: sancti/11-13.md
+    sha256: 3471d9b7134c802c206a0fa7d2e5d1f038073b8535861d5d4acbf818d734f900
+    bytes: 4876
+  - path: sancti/11-14.md
+    sha256: 510fb791d16d00c2ca94a7c4087c8fb4dce4228a9194e380536776bac606e35d
+    bytes: 4848
+  - path: sancti/11-15.md
+    sha256: 988098cfa8033074b0f1713d2e6e000c91a948d986fc25bfeb17893eadabf2bf
+    bytes: 5685
+  - path: sancti/11-16.md
+    sha256: c84636b72801492365a09f008948d3987a98e4ca71682895a113fbef2ed83c2f
+    bytes: 5500
+  - path: sancti/11-17.md
+    sha256: 1fc6a1a37f17bd2550ea6f73810781d59e37e62ed82c3cd640cba95924e0cd8a
+    bytes: 4807
+  - path: sancti/11-18r.md
+    sha256: 3b1fe59dce6073d3a90f8f7a2050a43870ac3bae900fbe039fb0b196ec2a3bf0
+    bytes: 5463
+  - path: sancti/11-19.md
+    sha256: d77dae69fe0b77e2dafcdef665ac350e0490c4b3f55da602a1f2142e3f0cfad4
+    bytes: 6491
+  - path: sancti/11-19o.md
+    sha256: bb3afc2790c223cbca4e48b454b5dd4bb463dbe9fa04899892855743ef164b39
+    bytes: 5309
+  - path: sancti/11-20.md
+    sha256: eb6a9ee17e1c4cae138b9ef18935ed9ddbbddca23225482099c926269a5ac6f1
+    bytes: 4903
+  - path: sancti/11-21.md
+    sha256: 8fc4497d961c87ceab330af28b507526e3c1d7af30c7f6bd70359db41e4a1aaf
+    bytes: 4367
+  - path: sancti/11-22.md
+    sha256: 42c119767c3b4c5239b84972a1cbff5cd508c164c8a705111d2c7e8e45cf85c4
+    bytes: 5653
+  - path: sancti/11-23.md
+    sha256: ff2bfb1222bb9b68e5a21c7fc266a351a2f98b50a6585835796d7282ee7082fa
+    bytes: 5645
+  - path: sancti/11-23cc.md
+    sha256: daa34203b5dffa693e1231f84895a17c95ef9796a5611c7c3b6f13a56976b296
+    bytes: 5634
+  - path: sancti/11-24.md
+    sha256: 58cdf9f211fce70eb327a588b7902cccfbe9f097e18709761f91926179f17ffc
+    bytes: 5560
+  - path: sancti/11-24o.md
+    sha256: a7754d70c9754167b2533aa9aad41aade0479a3418afa23160f1ab312a793a27
+    bytes: 5320
+  - path: sancti/11-25.md
+    sha256: c62bd8b0323f9e7d6b5fb7c2b5bdaab18b43f53217f4efa3d2deb6d9fb72926f
+    bytes: 5937
+  - path: sancti/11-26.md
+    sha256: fbba1fc2cec1e18c5429497a51aea259c75e557144825f743a81fa68399cb322
+    bytes: 5018
+  - path: sancti/11-26t.md
+    sha256: 121a3f4375449c58a79b3d3de280a8bc7461a523f29528e4dca7253655f61d0b
+    bytes: 5316
+  - path: sancti/11-29r.md
+    sha256: ad6be21322952444298e1bc922da5a90d4f36bcf1288e1cc8b8490dfdf7e804e
+    bytes: 4993
+  - path: sancti/11-30.md
+    sha256: 8f03591bbe377377adfc4f38b7fdeb18edbb47629565e6800ead1b0fb13a637a
+    bytes: 4266
+  - path: sancti/12-02.md
+    sha256: c58c0ba1e424e4d89133b4399db0db6d5e14040ef1fa44e9dec0ea6f40ecb2eb
+    bytes: 5511
+  - path: sancti/12-03.md
+    sha256: 80f59b57ed2ad8548d4eefeb985e35994689248518d86a8306ea412d486dd383
+    bytes: 5161
+  - path: sancti/12-04.md
+    sha256: eb39ec285f8773f0a92007468ae5fe5571ed97da3c35f07e122d7af369d51fb1
+    bytes: 5710
+  - path: sancti/12-04o.md
+    sha256: bf97ef6709be3777dba9d481350ca01e5afeff35029618b902fa80d59a9e3d3d
+    bytes: 5940
+  - path: sancti/12-05.md
+    sha256: f60f987439364a888a23a43f57418099cdd5647280ad53ab015e0ff56e7168ab
+    bytes: 4814
+  - path: sancti/12-06.md
+    sha256: cd5efeb6e26080a900777a855e6c280b5aec24bd8cb2c6e602d68d368783692b
+    bytes: 6082
+  - path: sancti/12-07.md
+    sha256: b70e4acadc40429d86efbdeb486384fb11307dc464491a961010ffbe7c1df291
+    bytes: 7188
+  - path: sancti/12-08.md
+    sha256: c97cf5d61b91e2f0763dd2ef0962ce27212706b1d3c5601f5a0f988e09475a0b
+    bytes: 5273
+  - path: sancti/12-10o.md
+    sha256: 568d840cba888b95f450d32929df2010e319a171537e2a7ea041c4658d2030ab
+    bytes: 5314
+  - path: sancti/12-11.md
+    sha256: 7f5da381f1aa40916f2b8bf32dcfe37fcf9775e04d498a731b419fe0f744c357
+    bytes: 5276
+  - path: sancti/12-13r.md
+    sha256: 207c44528770e5d9cb97e51ff2c337ae5ff424ce0bcb92ac7bf01ba689cfddd4
+    bytes: 5162
+  - path: sancti/12-16.md
+    sha256: 866b65250f0c6aa161025ed640789f754a4a3dd78bf77662071b119f3e203839
+    bytes: 4429
+  - path: sancti/12-21.md
+    sha256: 91aefa029256f80d75587da16b70beae1ad9b754910a3efe17454dc3548ce11a
+    bytes: 4524
+  - path: sancti/12-24.md
+    sha256: 6aa2ddd5d42c447a60e2be5f86b815f9e2e5fb71cbe53d45a6645c17c7c2caf0
+    bytes: 3702
+  - path: sancti/12-24s.md
+    sha256: a729b62b914170ddef73fc4d7bbcd2afc445823188e79c9230dc46043825b364
+    bytes: 3841
+  - path: sancti/12-25m1.md
+    sha256: 3ac85035410ff4b90ad48675221c5e51c18ceb01dfaa3f545ca86d39c598549a
+    bytes: 4455
+  - path: sancti/12-25m2.md
+    sha256: 13eab2310f21bd5a371f4dd70db01751aa107d44ec405ca5af5a1c5511030b88
+    bytes: 5374
+  - path: sancti/12-25m3.md
+    sha256: d7fb16e63f37c92680bb076facb7c684e0b09d892b4e17898604a29a137b5426
+    bytes: 5146
+  - path: sancti/12-26.md
+    sha256: d5b9adbdd51328b802a55f033a8b843536d2415f1889d29ee35f63cfcaee431c
+    bytes: 6830
+  - path: sancti/12-27.md
+    sha256: cfa5addc514517c12b71389168e9d4cf81da90e7643c7f57d50f1afdc981fe68
+    bytes: 6035
+  - path: sancti/12-28r.md
+    sha256: af7b2344b8fe203e6a570a13afd1dc968f53431224bb15dcc1d507de2ee22ad1
+    bytes: 6321
+  - path: sancti/12-29r.md
+    sha256: c98054986c3031d6398ac5575bd1a96e0199edea38d2f80210395080d940641e
+    bytes: 4467
+  - path: sancti/12-31r.md
+    sha256: bac522632d97ec8df80aacd1e0cf7fbdba11c9aedae950084c5dbb3f0e60635b
+    bytes: 5297
+  - path: commune/C10.md
+    sha256: 71f51efba87c532978e2f956787e69953eb51b17be1b50b06b74cc9716977657
+    bytes: 3419
+  - path: commune/C10Pasc.md
+    sha256: 2f8c88d669d409ff33ec3bac7106179b74d52002ec8d5ee4ffd337072f73b7e2
+    bytes: 3902
+  - path: commune/C10a.md
+    sha256: 4d436f8f865cf0c23aeba9a013e89422b61774cfdbf8971cc1e807f76d55520a
+    bytes: 4740
+  - path: commune/C10b.md
+    sha256: 52613f50f3a0110c6c5dd8b0a2f54e5314e2f0e693822e44d3a1bf66a82d9d5b
+    bytes: 4559
+  - path: commune/C10c.md
+    sha256: 2ed4be882c53bc8d36ace74e4d4e6fb6f9e7ec6d61175486bc7c84b875c8aa9f
+    bytes: 3994
+  - path: commune/C11.md
+    sha256: 3bf680124ce25bdd14f09431007b2d8586ba66d293db0e11a4cfd2a3b608b5e6
+    bytes: 4349
+  - path: commune/C2.md
+    sha256: b5417e0fd74e4d6293a9c1ee5b1745143ac4489a3a6ebcb37f1644bc04060f34
+    bytes: 5282
+  - path: commune/C2-1.md
+    sha256: 9c02e0d42e2457159939e7830421f32a8bcae714c0d854e2010df34545b419fb
+    bytes: 4415
+  - path: commune/C2a.md
+    sha256: 6ee8be308d4a9142ef7a74bdf94842265dbc95ab813aba86200377c36324655a
+    bytes: 5306
+  - path: commune/C2a-1.md
+    sha256: 59b3b6fc15915dadcf49daf5e522653b7c6fc1038c72c5b4666b84afaf7d269a
+    bytes: 5105
+  - path: commune/C2b.md
+    sha256: 5dcc3a7b6476e0952d79abf4563ca8804112312d4062e414be919b78a6989bf9
+    bytes: 5303
+  - path: commune/C2b-1.md
+    sha256: 5a67ea8365e92c9a3f9c2549eb634b9d1fad837c461779e6e64c68556085e737
+    bytes: 5309
+  - path: commune/C2p.md
+    sha256: bfe2b7db1d74892ec6e012580a18ca6cf9e5b08c4c15ad7b4df4b0617fe7d75b
+    bytes: 4123
+  - path: commune/C3.md
+    sha256: d60e9c95546958a8f7ee610221b8469f2b6638fbb1a49fa721d338d49efc8150
+    bytes: 5239
+  - path: commune/C3a.md
+    sha256: 8f4eb1d2acd1deae9419a3b2be69f1dc431cd3ae9dac775632bb5f6f60b1a585
+    bytes: 4538
+  - path: commune/C3a-1.md
+    sha256: cb0849199cf41f2b10c75bb6aba2c6ac3a6b7b6dcef4d28a7bda7268ae3ddea2
+    bytes: 4907
+  - path: commune/C3b.md
+    sha256: d30ed2c8e90fcb8ac2cc29d3838298926cd08876b499869e9a39a036ff3af7c4
+    bytes: 5311
+  - path: commune/C3p.md
+    sha256: 90182ed7bc8b5350e6e32ba8c6f72169eefd18a04bba96f55d8a42aba63711c6
+    bytes: 4094
+  - path: commune/C4.md
+    sha256: 090c9c8d327afd4e205395281d5ba2de22075b1d2c9f3dd3889d2f03ada65c98
+    bytes: 5592
+  - path: commune/C4-1.md
+    sha256: ac3f47ed7dfff1b18800865f6200aa29a309b2c9c993329dc2bf30e3787bf4bf
+    bytes: 5046
+  - path: commune/C4a.md
+    sha256: 166227795d498195bf883a55fdd5672c43d69f8846a20d62129560a9084a4b45
+    bytes: 5453
+  - path: commune/C4b.md
+    sha256: 026ba610e5e659e8d474151d3f1f8a1db2604d210fa0941d5b2b116d3e7422f2
+    bytes: 5276
+  - path: commune/C4b-2.md
+    sha256: df81d2c8e5d693c96ca183bf82476df736bd1b33bda01e12a53439b83ae72e5a
+    bytes: 5276
+  - path: commune/C5.md
+    sha256: 42a9fa0f9624759e3e237eea6bc3769146e57ffd53d65c625ae7ffdc12dc285d
+    bytes: 4945
+  - path: commune/C5-1.md
+    sha256: b146863c28e92cd4f85b6ee378ded16d48344ce2a0ab39b8afa25818b45b5f2c
+    bytes: 4841
+  - path: commune/C5a.md
+    sha256: e6f1a74d85b0e6fc0870c2f63ddfc80d005fc81916aef5f94c1c015aaa7f99d0
+    bytes: 5463
+  - path: commune/C5b.md
+    sha256: f4d7eeb598d3a6d136792c5e12af328ce79db2e531710e08d26f986fca3c1ce2
+    bytes: 4786
+  - path: commune/C5c.md
+    sha256: 83c38d300d139614b165c19482048afa7b5b2f00718563b96047b998cf7bef25
+    bytes: 4989
+  - path: commune/C6.md
+    sha256: 62d9869f0aac4f6465bc6cf71dbad3282b70dc8e5d396d99537ffe488783f454
+    bytes: 5888
+  - path: commune/C6-1.md
+    sha256: b15ac27e851bc6f2363c70488cff797f0347ab8649e73f72e6fce1b0cbc9e7e0
+    bytes: 5437
+  - path: commune/C6a.md
+    sha256: f153e9142599c3d491e39c0732462a837450ebff89e6bb9a72004f6f5882771a
+    bytes: 5426
+  - path: commune/C6a-1.md
+    sha256: 8e5ff5018812c373895588a2e47f628a77a0188339ba7a63f4dbfc12bbde1fcd
+    bytes: 5946
+  - path: commune/C6b.md
+    sha256: ecc22d6976fc9677f0274e301cfd9d91dedb3fe3f7f9da1c799423c34ab29e67
+    bytes: 6258
+  - path: commune/C7.md
+    sha256: 04ca85863c76cd25d7daa560b446c6e24aa1722f5b049023575f05c5fa6aef1c
+    bytes: 5687
+  - path: commune/C7a.md
+    sha256: 0efbbb177bf3ccc1b9fe11a6180261b6ab6ecc5ec0d377b7cb51e91b122acb9b
+    bytes: 6457
+  - path: commune/C7b.md
+    sha256: bc84360e1138113cc5430aede59c3a89af582fd68c5a17de90c13142d673b609
+    bytes: 5792
+  - path: commune/C8.md
+    sha256: 2439e81b43bd07aa7a3da23a9c74188811c9ec907151b45804203569be282580
+    bytes: 5373
+  - path: commune/C9.md
+    sha256: efa1024f8458ee4436dcd50594695dbbf5edd28c32acdc86443f020310e1fa43
+    bytes: 5814
+  - path: commune/Propaganda.md
+    sha256: 2cf636215d00cce87e73c52bc106438ad04425b4dbde947e79654f8ab4b0866d
+    bytes: 5704
+  - path: commune/V4.md
+    sha256: ba44597f5e0701db58016ad531f1908abf9b905132b41559eb5d639645127f7c
+    bytes: 4583
+  - path: commune/V6.md
+    sha256: bc9bcfcb63f6c4546d7aded5cd770badda12e4819bff5197b7a7a6b71362cd5e
+    bytes: 5840

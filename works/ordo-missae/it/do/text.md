@@ -104,6 +104,10 @@ Togli da noi, o Signore, le nostre iniquità: affinché con ànimo puro possiamo
 
 [Il sacerdote, portatosi al lato dell'Epistola, si segna e legge a voce alta l'antifona dell'Introito;]{.rubric}
 
+## Introito {#introitus .div}
+
+[Introito]{.rubric .proper-introitus}
+
 ## Kyrie {#kyrie .div}
 
 [Finita la quale si reca a mani giunte in mezzo all'Altare e, alternandosi con il ministro e i fedeli, dice:]{.rubric}
@@ -118,17 +122,27 @@ Togli da noi, o Signore, le nostre iniquità: affinché con ànimo puro possiamo
 [8]{.v} **M.** Signore, abbi pietà\
 [9]{.v} **S.** Signore, abbi pietà
 
-[! Gloria]{.rubric}
+## Gloria {#gloria .div}
 
 [Il sacerdote, in mezzo all'Altare, allargando e congiungendo le mani, col capo un po' inchinato, dice:]{.rubric}
 
-[10]{.v} Gloria a Dio nell'alto dei cieli. E pace in terra agli uomini di buona volontà. Noi Ti lodiamo. Ti benediciamo. (chiniamo il capo) Ti adoriamo. Ti glorifichiamo. (chiniamo il capo) Ti rendiamo grazie per la tua gloria immensa. Signore Iddio, Re del cielo, Dio Padre onnipotente. Signore, Figlio unigenito, (chiniamo il capo) Gesù Cristo. Signore Iddio, Agnello di Dio, Figlio del Padre. Tu che togli i peccati del mondo, abbi pietà di noi. Tu che togli i peccati del mondo, (chiniamo il capo) accogli la nostra supplica. Tu che siedi alla destra del Padre, abbi pietà di noi. Poiché Tu solo il Santo. Tu solo il Signore. Tu solo l'Altissimo, (chiniamo il capo) Gesù Cristo. Con lo Spirito Santo ✠ (ci segniamo) nella gloria di Dio Padre. Amen.
+[1]{.v} Gloria a Dio nell'alto dei cieli. E pace in terra agli uomini di buona volontà. Noi Ti lodiamo. Ti benediciamo. (chiniamo il capo) Ti adoriamo. Ti glorifichiamo. (chiniamo il capo) Ti rendiamo grazie per la tua gloria immensa. Signore Iddio, Re del cielo, Dio Padre onnipotente. Signore, Figlio unigenito, (chiniamo il capo) Gesù Cristo. Signore Iddio, Agnello di Dio, Figlio del Padre. Tu che togli i peccati del mondo, abbi pietà di noi. Tu che togli i peccati del mondo, (chiniamo il capo) accogli la nostra supplica. Tu che siedi alla destra del Padre, abbi pietà di noi. Poiché Tu solo il Santo. Tu solo il Signore. Tu solo l'Altissimo, (chiniamo il capo) Gesù Cristo. Con lo Spirito Santo ✠ (ci segniamo) nella gloria di Dio Padre. Amen.
 
 ## Colletta {#collecta .div}
 
 [Il sacerdote, baciato l'Altare in mezzo, si volge ai fedeli e dice]{.rubric}
 
 [Il sacerdote recita le orazioni, una o più come richiesto dall'Ordine dell'Ufficio:]{.rubric}
+
+[Colletta]{.rubric .proper-oratio}
+
+## Epistola {#lectio .div}
+
+[Epistola]{.rubric .proper-lectio}
+
+## Graduale {#graduale .div}
+
+[Graduale]{.rubric .proper-graduale}
 
 ## Vangelo {#evangelium .div}
 
@@ -154,6 +168,8 @@ Togli da noi, o Signore, le nostre iniquità: affinché con ànimo puro possiamo
 
 [\+  Il diacono, mentre dice: Séguito…, segna l'Evangeliario all'inizio del Vangelo e sé stesso sulla fronte, sulle labbra e sul petto; quindi incensa tre volte l'Evangeliario: in mezzo, a destra e a sinistra; poi prosegue la lettura o il canto del Vangelo a mani giunte.]{.rubric}
 
+[Vangelo]{.rubric .proper-evangelium}
+
 [Quindi il diacono incensa per tre volte il sacerdote]{.rubric}
 
 ## Vangelo {#evangelium-2 .div}
@@ -170,6 +186,8 @@ Degnati, o Signore, di benedirmi. Il Signore mi sia nel cuore e sulle labbra: af
 
 [Quindi il sacerdote, col pollice della mano destra, traccia un segno di croce, prima sul Messale, all'inizio del Vangelo che si deve leggere, poi su sé stesso: sulla fronte, sulle labbra e sul petto, dicendo:]{.rubric}
 
+[Vangelo]{.rubric .proper-evangelium}
+
 ## Vangelo {#evangelium-3 .div}
 
 [Nelle Messe dei Defunti non si dice il Munda cor meum, non si chiede la benedizione, non si portano i lumi, ed il Celebrante non bacia il libro.]{.rubric}
@@ -182,6 +200,8 @@ Degnati, o Signore, di benedirmi. Il Signore mi sia nel cuore e sulle labbra: af
 [3]{.v} R. E con il tuo spirito.
 
 [Quindi il sacerdote, col pollice della mano destra, traccia un segno di croce, prima sul Messale, all'inizio del Vangelo che si deve leggere, poi su sé stesso: sulla fronte, sulle labbra e sul petto, dicendo: Séguito (o Inizio) del santo Vangelo secondo … I fedeli si segnano anch'essi, sulla fronte, sulle labbra e sul petto, e rispondono: Gloria a Te, o Signore.  Finita la lettura o il canto del Vangelo, i fedeli dicono: Lode a Te, o Cristo. Finita la lettura o il canto del Vangelo, il sacerdote bacia il Messale all'inizio del Vangelo e dice: Per questi evangelici detti siano perdonati i nostri peccati.]{.rubric}
+
+[Vangelo]{.rubric .proper-evangelium}
 
 ## Credo {#credo .div}
 
@@ -201,6 +221,8 @@ Credo nello Spirito Santo, che è Signore e dà la vita: e procede dal Padre e d
 [Poi a mani giunte si volge all'Altare, allarga e congiunge le mani, china il capo alla Croce e dice Preghiamo e l'Antifona dell'Offertorio.]{.rubric}
 
 [3]{.v} Preghiamo
+
+[Offertorio]{.rubric .proper-offertorium}
 
 [Detta l'Antifona, il sacerdote prende la patena con l'ostia e tenendole alzate fino al petto con entrambe le mani, elevati gli occhi a Dio e subito riabbassandoli, dice:]{.rubric}
 
@@ -272,6 +294,8 @@ Credo nello Spirito Santo, che è Signore e dà la vita: e procede dal Padre e d
 
 [!Secreta]{.rubric}
 
+[Secreta]{.rubric .proper-secreta}
+
 ## Prefatio {#praefatio .div}
 
 [Quindi, allargate le mani, senza dire Oremus, récita le orazioni segrete. Giunto alla conclusione, a voce alta dice: Per tutti i secoli dei secoli. Finiti i quali, il sacerdote, in mezzo all'Altare, con le mani allargate e poggiate su di esso, dice a voce alta tutto il Prefazio. Alza le mani allargate, all'altezza del petto, con le palme che si guardano, quando dice: In alto i cuori. Congiunge le mani sul petto, china il capo, quando dice: Rendiamo grazie al Signore nostro Dio. Il sacerdote allarga le mani, con le palme che si guardano, e le tiene così fino alla fine del Prefazio. Quando dice Sanctus, congiunge le mani sul petto e prosegue a voce più bassa. Quando dice Benedictus qui venit, si rialza e si segna.]{.rubric}
@@ -283,6 +307,8 @@ Credo nello Spirito Santo, che è Signore e dà la vita: e procede dal Padre e d
 [5]{.v} V. Rendiamo grazie al Signore nostro Dio.\
 [6]{.v} R. È cosa degna e giusta.
 
+[Prefazio]{.rubric .proper-prefatio}
+
 [7]{.v} Santo, Santo, Santo il Signore Dio degli esérciti I cieli e la terra sono pieni della tua gloria. Osanna nell'alto dei cieli. Benedetto colui che viene nel nome del Signore. Osanna nell'alto dei cieli.
 
 ## Canone {#canon .div}
@@ -292,6 +318,8 @@ Credo nello Spirito Santo, che è Signore e dà la vita: e procede dal Padre e d
 [Meménto dei vivi (díttici)]{.rubric}
 
 [2]{.v} Ricordati, o Signore, dei tuoi servi e delle tue serve N. e N. (congiunge le mani e prega un po’ per coloro per i quali intende pregare; quindi stende le mani e prosegue) e di tutti i circostanti, di cui conosci la fede e la devozione, pei quali ti offriamo (o che ti offrono) questo sacrificio di lode, per sé e per tutti i loro cari, a redenzione delle loro ànime, per la sperata salute e incolumità; e rendono i loro voti a Te, o eterno Iddio vivo e vero.
+
+[Communicantes]{.rubric .proper-communicantes}
 
 [3]{.v} e di quella dei tuoi beati Apostoli e Martiri: Pietro e Paolo, Andrea, Giacomo, Giovanni, Tommaso, Giacomo, Filippo, Bartolomeo, Matteo, Simone e Taddeo, Lino, Cleto, Clemente, Sisto, Cornelio, Cipriano, Lorenzo, Crisógono, Giovanni e Paolo, Cosma e Damiano, e di tutti i tuoi Santi; per i meriti e per le preghiere dei quali concedi che in ogni cosa siamo assistiti dall'aiuto della tua protezione. (Congiunge le mani) Per il medesimo Cristo nostro Signore. Amen.
 
@@ -458,12 +486,18 @@ Agnello di Dio, che togli i peccati del mondo, dona loro il riposo eterno.
 
 [(Il sacerdote lava ed asciuga le dita, e beve l’abluzione; poi si asciuga la bocca, deterge il Calice, che copre col corporale ripiegato, e lo colloca in mezzo all’Altare.  Il ministro porta il Messale dal lato dell’Epistola.  Quindi il sacerdote, a mani giunte, legge l’antifona della Comunione.]{.rubric}
 
+## Communio {#communio .div}
+
+[Communio]{.rubric .proper-communio}
+
 ## Postcommunio {#postcommunio .div}
 
 [Bacia l'Altare]{.rubric}
 
 [1]{.v} V. Il Signore sia con voi.\
 [2]{.v} R. E con il tuo spirito.
+
+[Postcommunio]{.rubric .proper-postcommunio}
 
 ## Conclusione {#conclusio .div}
 

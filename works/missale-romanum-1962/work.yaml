@@ -1,0 +1,17 @@
+id: missale-romanum-1962
+kind: liturgy
+reference_scheme: units
+title:
+  la: Missale Romanum (1962)
+  it: Messale Romano (1962)
+  en: Roman Missal (1962)
+description:
+  en: Proper of the Mass and calendar of the Roman Missal of 1962.
+  it: Proprio della Messa e calendario del Messale Romano del 1962.
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

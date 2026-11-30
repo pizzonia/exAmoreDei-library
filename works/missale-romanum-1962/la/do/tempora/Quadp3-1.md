@@ -1,0 +1,71 @@
+---
+title: "Feria II infra Hebdomadam Quinquagesimæ"
+---
+
+# Feria II infra Hebdomadam Quinquagesimæ {#tempora-quadp3-1}
+
+## Introitus {#tempora-quadp3-1-introitus .div}
+
+[Ps 30:3-4]{.rubric}
+
+[1]{.v} Esto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias: quóniam firmaméntum meum et refúgium meum es tu: et propter nomen tuum dux mihi eris, et enútries me.
+
+[Ps 30:2]{.rubric}
+
+[2]{.v} In te, Dómine, sperávi, non confúndar in ætérnum: in justítia tua líbera me et éripe me.\
+[3]{.v} V. Glória Patri, et Fílio, et Spirítui Sancto.\
+[4]{.v} R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\
+[5]{.v} Esto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias: quóniam firmaméntum meum et refúgium meum es tu: et propter nomen tuum dux mihi eris, et enútries me.
+
+## Oratio {#tempora-quadp3-1-oratio .div}
+
+[1]{.v} Preces nostras, quǽsumus, Dómine, cleménter exáudi: atque, a peccatórum vínculis absolútos, ab omni nos adversitáte custódi.\
+Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.\
+[2]{.v} R. Amen.
+
+## Lectio {#tempora-quadp3-1-lectio .div}
+
+[1]{.v} Léctio Epístolæ beáti Pauli Apóstoli ad Corinthios
+
+[1 Cor 13:1-13]{.rubric}
+
+[2]{.v} Fratres: Si linguis hóminum loquar et Angelórum, caritátem autem non hábeam, factus sum velut æs sonans aut cýmbalum tínniens. Et si habúero prophetíam, et nóverim mystéria ómnia et omnem sciéntiam: et si habúero omnem fidem, ita ut montes tránsferam, caritátem autem non habúero, nihil sum. Et si distribúero in cibos páuperum omnes facultátes meas, et si tradídero corpus meum, ita ut árdeam, caritátem autem non habuero, nihil mihi prodest. Cáritas patiens est, benígna est: cáritas non æmulátur, non agit pérperam, non inflátur, non est ambitiósa, non quærit quæ sua sunt, non irritátur, non cógitat malum, non gaudet super iniquitáte, congáudet autem veritáti: ómnia suffert, ómnia credit, ómnia sperat, ómnia sústinet. Cáritas numquam éxcidit: sive prophétiæ evacuabúntur, sive linguæ cessábunt, sive sciéntia destruétur. Ex parte enim cognóscimus, et ex parte prophetámus. Cum autem vénerit quod perféctum est, evacuábitur quod ex parte est. Cum essem párvulus, loquébar ut párvulus, sapiébam ut párvulus, cogitábam ut párvulus. Quando autem factus sum vir, evacuávi quæ erant párvuli. Vidémus nunc per spéculum in ænígmate: tunc autem fácie ad fáciem. Nunc cognósco ex parte: tunc autem cognóscam, sicut et cógnitus sum. Nunc autem manent fides, spes, cáritas, tria hæc: major autem horum est cáritas.
+
+## Graduale {#tempora-quadp3-1-graduale .div}
+
+[Ps 76:15; 76:16]{.rubric}
+
+[1]{.v} Tu es Deus qui facis mirabília solus: notam fecísti in géntibus virtútem tuam.\
+[2]{.v} V. Liberásti in bráchio tuo pópulum tuum, fílios Israël et Joseph.
+
+## Evangelium {#tempora-quadp3-1-evangelium .div}
+
+[1]{.v} Sequéntia ++ sancti Evangélii secúndum Lucam
+
+[Luc 18:31-43]{.rubric}
+
+[2]{.v} In illo témpore: Assúmpsit Jesus duódecim, et ait illis: Ecce, ascéndimus Jerosólymam, et consummabúntur ómnia, quæ scripta sunt per Prophétas de Fílio hominis. Tradétur enim Géntibus, et illudétur, et flagellábitur, et conspuétur: et postquam flagelláverint, occídent eum, et tértia die resúrget. Et ipsi nihil horum intellexérunt, et erat verbum istud abscónditum ab eis, et non intellegébant quæ dicebántur. Factum est autem, cum appropinquáret Jéricho, cæcus quidam sedébat secus viam, mendícans. Et cum audíret turbam prætereúntem, interrogábat, quid hoc esset. Dixérunt autem ei, quod Jesus Nazarénus transíret. Et clamávit, dicens: Jesu, fili David, miserére mei. Et qui præíbant, increpábant eum, ut tacéret. Ipse vero multo magis clamábat: Fili David, miserére mei. Stans autem Jesus, jussit illum addúci ad se. Et cum appropinquásset, interrogávit illum, dicens: Quid tibi vis fáciam? At ille dixit: Dómine, ut vídeam. Et Jesus dixit illi: Réspice, fides tua te salvum fecit. Et conféstim vidit, et sequebátur illum, magníficans Deum. Et omnis plebs ut vidit, dedit laudem Deo.
+
+## Offertorium {#tempora-quadp3-1-offertorium .div}
+
+[Ps 118:12-13]{.rubric}
+
+[1]{.v} Benedíctus es, Dómine, doce me justificatiónes tuas: in lábiis meis pronuntiávi ómnia judícia oris tui.
+
+## Secreta {#tempora-quadp3-1-secreta .div}
+
+[1]{.v} Hæc hóstia, Dómine, quǽsumus, emúndet nostra delícta: et, ad sacrifícium celebrándum, subditórum tibi córpora mentésque sanctíficet.\
+Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.\
+[2]{.v} R. Amen.
+
+## Communio {#tempora-quadp3-1-communio .div}
+
+[Ps 77:29-30]{.rubric}
+
+[1]{.v} Manducavérunt, et saturári sunt nimis, et desidérium eórum áttulit eis Dóminus: non sunt fraudáti a desidério suo.
+
+## Postcommunio {#tempora-quadp3-1-postcommunio .div}
+
+[1]{.v} Quǽsumus, omnípotens Deus: ut, qui coeléstia aliménta percépimus, per hæc contra ómnia adversa muniámur.\
+Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.\
+[2]{.v} R. Amen.

@@ -1,0 +1,75 @@
+---
+title: "Friday in the Second Week after Epiphany"
+---
+
+# Friday in the Second Week after Epiphany {#tempora-epi2-5}
+
+## Introit {#tempora-epi2-5-introitus .div}
+
+[Ps 65:4]{.rubric}
+
+[1]{.v} Let all on earth worship You, O God, and sing praise to You, sing praise to Your name, Most High.
+
+[Ps 65:1-2]{.rubric}
+
+[2]{.v} Shout joyfully to God, all you on earth, sing praise to the glory of His name; proclaim His glorious praise.\
+[3]{.v} V. Glory be to the Father, and to the Son, and to the Holy Ghost.\
+[4]{.v} R. As it was in the beginning, is now, and ever shall be, world without end. Amen.\
+[5]{.v} Let all on earth worship You, O God, and sing praise to You, sing praise to Your name, Most High.
+
+## Collect {#tempora-epi2-5-oratio .div}
+
+[1]{.v} Almighty, everlasting God, You Who govern both the heavens and the earth, graciously hear the humble prayers of Your people and grant us Your peace all the days of our life.\
+Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
+[2]{.v} R. Amen.
+
+## Lesson {#tempora-epi2-5-lectio .div}
+
+[1]{.v} Lesson from the Epistle of St. Paul to the Romans
+
+[Rom 12:6-16]{.rubric}
+
+[2]{.v} Brethren: We have gifts differing according to the grace that has been given us, such as prophecy to be used according to the proportion of faith; or ministry, in ministering; or he who teaches, in teaching; he who exhorts, in exhorting; he who gives, in simplicity; he who presides, with carefulness; he who shows mercy, with cheerfulness. Let love be without pretense. Hate what is evil, hold to what is good. Love one another with honor. Be not slothful in zeal; be fervent in spirit, serving the Lord, rejoicing in hope. Be patient in tribulation, persevering in prayer. Share the needs of the saints, practicing hospitality. Bless those who persecute you; bless and do not curse. Rejoice with those who rejoice; weep with those who weep. Be of one mind towards one another. Do not set your mind on high things but condescend to the lowly.
+
+## Gradual {#tempora-epi2-5-graduale .div}
+
+[Ps 106:20-21]{.rubric}
+
+[1]{.v} The Lord sent forth His word to heal them and to snatch them from destruction.\
+[2]{.v} V. Let them give thanks to the Lord for His kindness and His wondrous deeds to the children of men. Alleluia, alleluia.
+
+[Ps 148:2]{.rubric}
+
+[3]{.v} Praise the Lord, all you His angels, praise Him, all you His hosts. Alleluia.
+
+## Gospel {#tempora-epi2-5-evangelium .div}
+
+[1]{.v} Continuation of the Holy Gospel according to John
+
+[John 2:1-11]{.rubric}
+
+[2]{.v} At that time, a marriage took place at Cana of Galilee, and the mother of Jesus was there. Now Jesus too was invited to the marriage, and also His disciples. And the wine having run short, the mother of Jesus said to Him, They have no wine. And Jesus said to her, What would you have me do, woman? My hour has not yet come. His mother said to the attendants, Do whatever He tells you. Now six stone water-jars were placed there, after the Jewish manner of purification, each holding two or three measures. Jesus said to them, Fill the jars with water. And they filled them to the brim. And Jesus said to them, Draw out now, and take to the chief steward. And they took it to him. Now when the chief steward had tasted the water after it had become wine, not knowing whence it was - though the attendants who had drawn the water knew, - the chief steward called the bridegroom, and said to him, Every man at first sets forth the good wine, and when they have drunk freely, then that which is poorer. But you have kept the good wine until now. This first of His signs Jesus worked at Cana of Galilee; and He manifested His glory, and His disciples believed in Him.
+
+## Offertory {#tempora-epi2-5-offertorium .div}
+
+[Ps 65:1-2, 16]{.rubric}
+
+[1]{.v} Shout joyfully to God, all you on earth, sing praise to the glory of His name. Hear now, all you who fear God, while I declare what the Lord has done for me. Alleluia.
+
+## Secret {#tempora-epi2-5-secreta .div}
+
+[1]{.v} Hallow our offerings, O Lord, and cleanse us from the stains of our sins.\
+Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
+[2]{.v} R. Amen.
+
+## Communion {#tempora-epi2-5-communio .div}
+
+[John 2:7-11]{.rubric}
+
+[1]{.v} The Lord said, Fill the jars with water and take to the chief steward. When the chief steward had tasted the water after it had become wine, he said to the bridegroom, You have kept the good wine until now. This first miracle Jesus worked in the presence of His disciples.
+
+## Postcommunion {#tempora-epi2-5-postcommunio .div}
+
+[1]{.v} O Lord, we beseech You that the effects of Your power may ever increase within us; and, strengthened by the divine sacrament, we may be prepared by Your grace to lay hold of what it promises.\
+Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
+[2]{.v} R. Amen.

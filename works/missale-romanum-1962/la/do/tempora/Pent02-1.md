@@ -1,0 +1,75 @@
+---
+title: "Feria II infra Hebdomadam II post Octavam Pentecostes"
+---
+
+# Feria II infra Hebdomadam II post Octavam Pentecostes {#tempora-pent02-1}
+
+## Introitus {#tempora-pent02-1-introitus .div}
+
+[Ps 17:19-20]{.rubric}
+
+[1]{.v} Factus est Dóminus protéctor meus, et edúxit me in latitúdinem: salvum me fecit, quóniam vóluit me.
+
+[Ps 17:2-3]{.rubric}
+
+[2]{.v} Díligam te. Dómine, virtus mea: Dóminus firmaméntum meum et refúgium meum et liberátor meus.\
+[3]{.v} V. Glória Patri, et Fílio, et Spirítui Sancto.\
+[4]{.v} R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\
+[5]{.v} Factus est Dóminus protéctor meus, et edúxit me in latitúdinem: salvum me fecit, quóniam vóluit me.
+
+## Oratio {#tempora-pent02-1-oratio .div}
+
+[1]{.v} Sancti nóminis tui, Dómine, timórem páriter et amórem fac nos habére perpétuum: quia numquam tua gubernatióne destítuis, quos in soliditáte tuæ dilectiónis instítuis.\
+Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.\
+[2]{.v} R. Amen.
+
+## Lectio {#tempora-pent02-1-lectio .div}
+
+[1]{.v} Léctio Epístolæ beáti Joánnis Apóstoli
+
+[1 John 3:13-18]{.rubric}
+
+[2]{.v} Caríssimi: Nolíte mirári, si odit vos mundus. Nos scimus, quóniam transláti sumus de morte ad vitam, quóniam dilígimus fratres. Qui non díligit, manet in morte: omnis, qui odit fratrem suum, homicída est. Et scitis, quóniam omnis homicída non habet vitam ætérnam in semetípso manéntem. In hoc cognóvimus caritátem Dei, quóniam ille ánimam suam pro nobis pósuit: et nos debémus pro frátribus ánimas pónere. Qui habúerit substántiam hujus mundi, et víderit fratrem suum necessitátem habére, et cláuserit víscera sua ab eo: quómodo cáritas Dei manet in eo? Filíoli mei, non diligámus verbo neque lingua, sed ópere et veritáte.
+
+## Graduale {#tempora-pent02-1-graduale .div}
+
+[Ps 119:1-2]{.rubric}
+
+[1]{.v} Ad Dóminum, cum tribulárer, clamávi, et exaudívit me.\
+[2]{.v} V. Dómine, libera ánimam meam a lábiis iníquis, et a lingua dolósa. Allelúja, allelúja.
+
+[Ps 7:2]{.rubric}
+
+[3]{.v} Dómine, Deus meus, in te sperávi: salvum me fac ex ómnibus persequéntibus me et líbera me. Allelúja.
+
+## Evangelium {#tempora-pent02-1-evangelium .div}
+
+[1]{.v} Sequéntia ++ sancti Evangélii secúndum Lucam
+
+[Luc 14:16-24]{.rubric}
+
+[2]{.v} In illo témpore: Dixit Jesus pharisǽis parábolam hanc: Homo quidam fecit cœnam magnam, et vocávit multos. Et misit servum suum hora cœnæ dícere invitátis, ut venírent, quia jam paráta sunt ómnia. Et cœpérunt simul omnes excusáre. Primus dixit ei: Villam emi, et necésse hábeo exíre et vidére illam: rogo te, habe me excusátum. Et alter dixit: Juga boum emi quinque et eo probáre illa: rogo te, habe me excusátum. Et álius dixit: Uxórem duxi, et ídeo non possum veníre. Et revérsus servus nuntiávit hæc dómino suo. Tunc irátus paterfamílias, dixit servo suo: Exi cito in pláteas et vicos civitátis: et páuperes ac débiles et cæcos et claudos íntroduc huc. Et ait servus: Dómine, factum est, ut imperásti, et adhuc locus est. Et ait dóminus servo: Exi in vias et sepes: et compélle intrare, ut impleátur domus mea. Dico autem vobis, quod nemo virórum illórum, qui vocáti sunt, gustábit cœnam meam.
+
+## Offertorium {#tempora-pent02-1-offertorium .div}
+
+[Ps 6:5]{.rubric}
+
+[1]{.v} Dómine, convértere, et éripe ánimam meam: salvum me fac propter misericórdiam tuam.
+
+## Secreta {#tempora-pent02-1-secreta .div}
+
+[1]{.v} Oblátio nos, Dómine, tuo nómini dicánda puríficet: et de die in diem ad cœléstis vitæ tránsferat actiónem.\
+Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.\
+[2]{.v} R. Amen.
+
+## Communio {#tempora-pent02-1-communio .div}
+
+[Ps 12:6]{.rubric}
+
+[1]{.v} Cantábo Dómino, qui bona tríbuit mihi: et psallam nómini Dómini altíssimi.
+
+## Postcommunio {#tempora-pent02-1-postcommunio .div}
+
+[1]{.v} Sumptis munéribus sacris, quǽsumus, Dómine: ut cum frequentatióne mystérii, crescat nostræ salútis efféctus.\
+Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.\
+[2]{.v} R. Amen.
