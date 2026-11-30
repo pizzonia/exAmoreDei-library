@@ -19,9 +19,7 @@ title: "Pro Propagatione Fidei"
 
 ## Colletta {#commune-propaganda-oratio .div}
 
-[1]{.v} O Dio, tu vuoi che tutti gli uomini siano salvi e giungano alla conoscenza della verità: manda nella tua messe gli operai che annuncino con apostolico coraggio la tua parola, il tuo vangelo si diffonda e sia accolto con onore e tutti i popoli conoscano te, unico vero Dio, e colui che tu hai mandato, Gesù Cristo, tuo Figlio e nostro Signore:\
-Lui che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
-[2]{.v} R. Amen.
+[1]{.v} O Dio, tu vuoi che tutti gli uomini siano salvi e giungano alla conoscenza della verità: manda nella tua messe gli operai che annuncino con apostolico coraggio la tua parola, il tuo vangelo si diffonda e sia accolto con onore e tutti i popoli conoscano te, unico vero Dio, e colui che tu hai mandato, Gesù Cristo, tuo Figlio e nostro Signore:
 
 ## Epistola {#commune-propaganda-lectio .div}
 
@@ -76,9 +74,7 @@ Scitóte quóniam Dóminus ipse est Deus: ipse fecit nos, et non ipsi nos. Allel
 
 ## Secreta {#commune-propaganda-secreta .div}
 
-[1]{.v} O Dio, nostro aiuto, guarda il volto del tuo Cristo, che ha dato se stesso per redimere tutti: e dall'oriente all'occidente il tuo nome sia glorificato fra tutte le genti e in ogni luogo sia sacrificata e offerta al tuo nome la vittima pura, Gesù Cristo, nostro Signore e tuo Figlio.\
-Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
-[2]{.v} R. Amen.
+[1]{.v} O Dio, nostro aiuto, guarda il volto del tuo Cristo, che ha dato se stesso per redimere tutti: e dall'oriente all'occidente il tuo nome sia glorificato fra tutte le genti e in ogni luogo sia sacrificata e offerta al tuo nome la vittima pura, Gesù Cristo, nostro Signore e tuo Figlio.
 
 ## Communio {#commune-propaganda-communio .div}
 
@@ -88,6 +84,4 @@ Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e re
 
 ## Postcommunio {#commune-propaganda-postcommunio .div}
 
-[1]{.v} Rinvigoriti dal sacramento della nostra redenzione, concedi, Signore, che questo mezzo di eterna salvezza aiuti sempre l'espansione della vera fede.\
-Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
-[2]{.v} R. Amen.
+[1]{.v} Rinvigoriti dal sacramento della nostra redenzione, concedi, Signore, che questo mezzo di eterna salvezza aiuti sempre l'espansione della vera fede.

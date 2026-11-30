@@ -11,13 +11,20 @@ source:
 notes: Proper of the Mass according to the rubrics of 1960, as Divinum Officium reads it; parts taken
   from the common or from the Sunday are copied into each Mass; a parenthesised Alleluia is said only
   in Paschaltide. Calendar data in calendar.yaml.
-source_ids:
-  divinum-officium: missa/English@d6c806624c9d
 calendar: calendar.yaml
 files:
   - path: prefationes.md
     sha256: 1c5b4410f5954575fd1378ec00f45f4739f40e8c356693235c4ffce6e45a62d0
     bytes: 16835
+  - path: tempora/093-3.md
+    sha256: bc5c3ec0cca9b3e3dab97bc30d5e5040950de1b38cd28c9a9c2c7fcbd3e034a8
+    bytes: 7429
+  - path: tempora/093-5.md
+    sha256: 766efdbb658aac46c08a946ad0d1dd80410feb9ba85b4c238eb71c17535ba957
+    bytes: 5630
+  - path: tempora/093-6.md
+    sha256: b0f5cbbdc219b456fa88e8a12cfea9a7388fc7fb2c7551128e6dedcacf2171e8
+    bytes: 14080
   - path: tempora/Adv1-0.md
     sha256: c25e73af38ae331c95aad7ebd7bb5e6099b264689e7d4903b895b477372c1f9e
     bytes: 4129
@@ -1251,6 +1258,9 @@ files:
   - path: sancti/01-14cc.md
     sha256: eb2f3da44be487c65c69b2a8cde86122d549bad17bcc03e361aa2a3319b3db3c
     bytes: 5730
+  - path: sancti/01-14cc-tp.md
+    sha256: 9209a624bdec85172ca336755f1297cc30ad784b17d88997ebfad2efe0b69247
+    bytes: 4289
   - path: sancti/01-15.md
     sha256: 2c53128942b3a291aa4717103b4369ccdac3bcdc53fd0e3a6faa98194981970e
     bytes: 5484
@@ -1272,15 +1282,24 @@ files:
   - path: sancti/01-19o.md
     sha256: 94a98e1b9479a21d65531bfaf1937841c554fe6c3b8cb589444a07eb7e86e031
     bytes: 5362
+  - path: sancti/01-19o-tp.md
+    sha256: 8d386a18b2418da220cabeacc5f6b9b2b264d2ef98fb801512ce333c079156a7
+    bytes: 4446
   - path: sancti/01-20.md
     sha256: 68f2b69adf610591f2dd2bea87c235dfed344c94e062bde97da0e9867ffb3b94
     bytes: 5329
+  - path: sancti/01-20-tp.md
+    sha256: 53ae9c19a950152bbc290c0f363a44a314094dc7032ca9fbf615c675c0c7c3c0
+    bytes: 5184
   - path: sancti/01-21.md
     sha256: d3c654a7a2d2f71acf10e1f86afbb015657a5f99b1745f96de7dd2aa8c4a73a1
     bytes: 6288
   - path: sancti/01-22.md
     sha256: d979112a3d3d493146cd190b68c8988b252666adfc13818f2102e739cc4a8668
     bytes: 5331
+  - path: sancti/01-22-tp.md
+    sha256: f758fdcdfcf6699f6b01d77532098c1d493fc169e25b7d42731f5418e7246ec6
+    bytes: 4209
   - path: sancti/01-23.md
     sha256: f755bb130bfcf0a9da990490563bfdd0815b04fa1fa19f422d9f4ef508133635
     bytes: 5252
@@ -1290,12 +1309,15 @@ files:
   - path: sancti/01-24.md
     sha256: 9332cda25429d3fd2fa1765282643dbd2ce72f2ae838b86d55a8083f3bdd07a8
     bytes: 5360
+  - path: sancti/01-24-tp.md
+    sha256: 8094097ecf69ea8b62196b7da222585e275712f4798ca412ce44358aa584a0eb
+    bytes: 4596
   - path: sancti/01-25.md
-    sha256: b14c636634e88617c5873291786ea9527cb82dd42bf0dbff38a19d34f8d8a3b5
-    bytes: 10948
+    sha256: c5675c6989c93c6a03ab0f297c3e5dab3871762b9d0e3fbcd4e292ee8f805311
+    bytes: 8270
   - path: sancti/01-25r.md
-    sha256: 6a650ab3bfc3200e5459b4778cd636d17438336d3686e232970c89bee1326e6c
-    bytes: 10686
+    sha256: db096368440c010d46d366b094dcc254638c8ecaee88ee13824176e9b2c20a35
+    bytes: 7552
   - path: sancti/01-26.md
     sha256: 0287715992d1933923e881e9026b2fe81b4289b97d565d65a4d5e66c9d7ad319
     bytes: 4535
@@ -1320,12 +1342,18 @@ files:
   - path: sancti/02-01.md
     sha256: 48315fe00b6effc8b536bf7e00a45f8e2e0ca32dfa8d547f16e4521774a4e794
     bytes: 4724
+  - path: sancti/02-01-tp.md
+    sha256: 3cc80a2b8baeecc01c5a1232d6feda29ac1df1111794d5d4e859995e8adb2ef9
+    bytes: 4760
   - path: sancti/02-02.md
     sha256: 69af5cf74b231a20f7d8815cbd3d983ed60537f4573f1ee9536e38e0abf6c1af
     bytes: 14258
   - path: sancti/02-03.md
     sha256: e1031101b6b636dd3d67d892bb1562b442edca184dab534fd85b1aefcea2d035
     bytes: 4510
+  - path: sancti/02-03-tp.md
+    sha256: 5bef45f756bf8d6db1f84b5c4cfa255999ae92fb6e09db509d90ed76353f2105
+    bytes: 4287
   - path: sancti/02-04.md
     sha256: 0f889d13ca3f6c55f562f6015b1bf2de590fc1edcf023e0aae8687091ad5ba0c
     bytes: 5831
@@ -1362,15 +1390,24 @@ files:
   - path: sancti/02-14.md
     sha256: 49c1f2f0c995eb4816f6c74e497eefc898aeb499e2ff4d63d327617b335cb183
     bytes: 5792
+  - path: sancti/02-14-tp.md
+    sha256: a88658fa8de356fde499def63c9650fa23a9a4af1c7755b10b07597f3b95cfb7
+    bytes: 4355
   - path: sancti/02-15.md
     sha256: 4887e58a20f7669ceb7940d4774d0a33536e2a3382cd8eb262dd08b3f597fcad
     bytes: 5023
+  - path: sancti/02-15-tp.md
+    sha256: eb760f70541e13bdd79b28e1ecbbf1ae7922014fbf868ae5c429cb7a373c31f0
+    bytes: 4240
   - path: sancti/02-18.md
     sha256: 7a23bd4f7586533673584e605bfe0214c5856c1984df4faee41bcf485888d7e7
     bytes: 5355
+  - path: sancti/02-18-tp.md
+    sha256: cabb5462593de006a7020e7d0c490a0c6da85f9e01519a9107a4d7ffe5a7c62a
+    bytes: 4355
   - path: sancti/02-22.md
-    sha256: e4bb766506557bc2a576360d51b5ff91fd8bed1e34d8d4832db09196b412fd7e
-    bytes: 9797
+    sha256: 3a9d39c4b54bddbbd96bbeebaa4baf737d03e16bc66fe68d0bd441d9fab789a8
+    bytes: 6670
   - path: sancti/02-23r.md
     sha256: 4cf360c94d396955a90a085b1eabf75d4ceb61f477f4bbcfb2e8406ed91c4fce
     bytes: 5886
@@ -1401,6 +1438,9 @@ files:
   - path: sancti/03-10.md
     sha256: adce3397d02882f9f8a94ba85fef4111ee316bba91952b11bdee9d27ac58dd13
     bytes: 5018
+  - path: sancti/03-10-tp.md
+    sha256: 8e14bc489abcd5934f9369aa2742f0c95122be44210681a1614eb74d48a4f734
+    bytes: 4574
   - path: sancti/03-12.md
     sha256: 680ba090dda461239c1dd445ca088275d546e8a5280171773c44869a0fa07671
     bytes: 5993
@@ -1443,12 +1483,21 @@ files:
   - path: sancti/04-13.md
     sha256: 7340b463523feb5ba2a8d666ff792cd4cdd6658338f3caec581986697270f591
     bytes: 5627
+  - path: sancti/04-13-tp.md
+    sha256: 0a0817b17a6ad53d4054dfd5a783712f6d1b92a6c465c570914fa78dbe780eb1
+    bytes: 4429
   - path: sancti/04-14.md
     sha256: 528fc0dfad619e827744da805cbd58f199b9b854a9b974548619ef2440f401dc
     bytes: 6011
+  - path: sancti/04-14-tp.md
+    sha256: 40a35eb664499e1e7321e9628f8168518760b21120ded5c6da3b0c5fe2d38dc0
+    bytes: 5668
   - path: sancti/04-14t.md
     sha256: 1678e27aa1c10415da496cc4a702ac582021cddc0ce8a0cae357b9fc54b3af1d
     bytes: 4755
+  - path: sancti/04-14t-tp.md
+    sha256: 78bc845a698094e8662909f4a88bea7d1b8ad38c58bbcd46f1067b9650777163
+    bytes: 4154
   - path: sancti/04-17.md
     sha256: 9ecf06dfc91bfb80b5ca15e09cd967c494140553fe3171726a2101d2f0899cb3
     bytes: 5823
@@ -1461,9 +1510,15 @@ files:
   - path: sancti/04-23.md
     sha256: 0a4ee82fb2960bdfc0745df9baf5b0842183630afd31a6848eeba02868774c32
     bytes: 5701
+  - path: sancti/04-23-tp.md
+    sha256: 54e42a2222928c0914c9db9e672203a3352843d43521a6b8ab84d690fcb282ee
+    bytes: 4523
   - path: sancti/04-24.md
     sha256: d5d4572ebba969643dbb6289df410e220bace3ea8a65a025568a5a324eca0258
     bytes: 5917
+  - path: sancti/04-24-tp.md
+    sha256: 6537dcef97bfdad2a488572d0e6218681e9eaedd46d90bf930f4aa20bda5bd7b
+    bytes: 4480
   - path: sancti/04-25.md
     sha256: 84ef85495d9d1f7a0361077012e94f4025a409e092bcd8654b5813e061524363
     bytes: 5838
@@ -1479,6 +1534,9 @@ files:
   - path: sancti/04-29.md
     sha256: b5c2046d311a653ad8b4daf3acb067577032a6df16ecc12bff1fa0fc4e5e6068
     bytes: 5308
+  - path: sancti/04-29-tp.md
+    sha256: facea35154538e837719e35fbf43e940ad813faf1d6ab4cd11689755d79761af
+    bytes: 4567
   - path: sancti/04-30.md
     sha256: 1eea410d15893c0c703d869f484b4a53cdb5a194aa16d2bafff4524ca4b9499a
     bytes: 5785
@@ -1494,6 +1552,9 @@ files:
   - path: sancti/05-03r.md
     sha256: 951cddb44002900ab790c09cf1e841c26327e226992427bced97b0e19c1e009e
     bytes: 5470
+  - path: sancti/05-03r-tp.md
+    sha256: 31ee89b03b2b8660a096d3b33fed51f8c71901a4f97796888212136084ddcd00
+    bytes: 4347
   - path: sancti/05-04.md
     sha256: 12fa7ea6a4d5ca0001bc855eb32915ad5d3c4c314c756d151c05324bca9e388f
     bytes: 5685
@@ -1503,6 +1564,9 @@ files:
   - path: sancti/05-07.md
     sha256: a6ddd3993d2e566515e74c4250c32e7b88ad486321aed4f7514419e271593b64
     bytes: 4522
+  - path: sancti/05-07-tp.md
+    sha256: 493d1fbccf914300720a22fdfb269a7b46d40c71661a7f33097b0ac853838564
+    bytes: 4330
   - path: sancti/05-08.md
     sha256: de1c1e47e29166ba646185a999497d58f0b008e623ba9ec656bf4ac109a61357
     bytes: 5156
@@ -1515,18 +1579,27 @@ files:
   - path: sancti/05-10o.md
     sha256: 07ceb7f0a3470f6cbfc1340826bd92cdb226e2241b9de2bfc224dcfb90129a99
     bytes: 5480
+  - path: sancti/05-10o-tp.md
+    sha256: ed81a81ea277091c3f5f484379151c3a873508748ff467e97b0ee605809a52a9
+    bytes: 4777
   - path: sancti/05-11r.md
     sha256: 6a38d26e601806743b342d65a155e829a3418fafeba9f0d0f4504863e7bdb7c2
     bytes: 4844
   - path: sancti/05-12.md
     sha256: fefe654d776a2e21881954449a84f19a50b6f32e9d8d77affc40443153855b8f
     bytes: 4886
+  - path: sancti/05-12-tp.md
+    sha256: d6c633e907471394e39002ccea5078dd267f425f46f59dc444b71792193dcfe2
+    bytes: 4434
   - path: sancti/05-13.md
     sha256: 9ec8e3fcaa303caad8b7e02eda9671d22762c6a73bd9d038a9b97200c52f065b
     bytes: 5812
   - path: sancti/05-14.md
     sha256: bdec385748c77200b78be01a757ef6c336c71281cfe978075f370d4ff4b58bdc
     bytes: 5685
+  - path: sancti/05-14-tp.md
+    sha256: 065886938ba75f6cbee6d58a5db51ed6f518c25b51a92c530665bdeb10ffad1f
+    bytes: 4248
   - path: sancti/05-15.md
     sha256: 2b987578fee87f65d8b99aa31ca8c87dd237af2555cfa7514a7847796368931b
     bytes: 4867
@@ -1539,6 +1612,9 @@ files:
   - path: sancti/05-18.md
     sha256: 6e2bbe81d4183b72e20b2d060ef0887d6fac66c4eaa292efa8eefc93cface5f4
     bytes: 5751
+  - path: sancti/05-18-tp.md
+    sha256: b42daa7945fbaed3783b5fd4ab9cde8bfce0e1e5ebce2d51705a1d18383b0ec5
+    bytes: 4314
   - path: sancti/05-19.md
     sha256: e9f0fb0a396643782a2a1074c923f30d753b5d8f12ce605026d18b7d3e8461e1
     bytes: 5907
@@ -1587,18 +1663,27 @@ files:
   - path: sancti/06-02.md
     sha256: 793ad08857025deae9b76fafbf6dadbb92ca24f0c90bed7f8eda6ccc29ad97ac
     bytes: 5592
+  - path: sancti/06-02-tp.md
+    sha256: 082cf52f30919766f30eec92646964077d59045f0823d9589a07707b33eef11f
+    bytes: 5151
   - path: sancti/06-04.md
     sha256: e7b698bcc4fa6bad4f510fd7aa964e34a9845707bb9bac8d1f54118b7217754f
     bytes: 5260
   - path: sancti/06-05.md
     sha256: 259826201d9ddae11f41a20b6d0eacd2be2eaa3ba99e4edea3f02974f3532464
     bytes: 6429
+  - path: sancti/06-05-tp.md
+    sha256: 4b0c01184bb920ab030c3fe59e0c1bba750dc3fa98fa2b5b1b67b154ff4b30c2
+    bytes: 5929
   - path: sancti/06-06.md
     sha256: a0a3342df0ac7e75636d186592c8bbff9d02c1b37e8b4af6afc7ca59e20f8b96
     bytes: 5919
   - path: sancti/06-09.md
     sha256: b38a6d9b2c56316e53eda93422beff7ee730fab9b7abca39b40ac6e8aff6ba29
     bytes: 4881
+  - path: sancti/06-09-tp.md
+    sha256: e36c263450159f224be741741f851b0accaeab535e9637046622c4a9f7ff8480
+    bytes: 4458
   - path: sancti/06-10.md
     sha256: 8971756fa3772c84dd5e20114abd622d2685f7cff94ed60f180e67b8c8200e8c
     bytes: 6539
@@ -1611,6 +1696,9 @@ files:
   - path: sancti/06-12o.md
     sha256: 3f47fd1d428121229890bcc1ffa9b91f4a8aba1e0fb89d3f1c6c92daad5919f6
     bytes: 5637
+  - path: sancti/06-12o-tp.md
+    sha256: 5c9676c4ea3f5a590be94ec682302c5c786183b2faec6feff7efc0be725d6f8f
+    bytes: 5014
   - path: sancti/06-13.md
     sha256: 2746b5c3ec61179d76ca9910cb211bde1f2d917cd03a461eb7cd35d8a3e4e543
     bytes: 5828
@@ -1620,6 +1708,9 @@ files:
   - path: sancti/06-15.md
     sha256: 3fe66a6bc5390827b62fe64ddffb91a764698c4156976f883babd5dca855bba2
     bytes: 4937
+  - path: sancti/06-15-tp.md
+    sha256: 4e2128af0ad03198697c966df2fbc4006921273d3b7ead76c394885f8c081ab4
+    bytes: 4493
   - path: sancti/06-17r.md
     sha256: ea9e718a3ac7a87c04b68262414c64d1f2ce093cc8ddbcdf726e9aa968984c75
     bytes: 5874
@@ -1629,12 +1720,18 @@ files:
   - path: sancti/06-18t.md
     sha256: 519c9599eaf1d57670c942ecdfcf93ff931dbf60a8edda85babdcb4e284f5c1f
     bytes: 4935
+  - path: sancti/06-18t-tp.md
+    sha256: 0c7f346bfe8be5a7840961eb20f5b0de63c4df64e51df609630afbee5351efbf
+    bytes: 4528
   - path: sancti/06-19.md
     sha256: 7817f60c2fc1c73dfe7bef2bbe2b0c40f57c1a0303797eec0ff0366eb3eb0715
     bytes: 5804
   - path: sancti/06-19o.md
     sha256: 3c1a0537c69e5e4a576ef70bf59411a44aed61435825d422d424734b727ffbd7
     bytes: 5333
+  - path: sancti/06-19o-tp.md
+    sha256: 43dba2998af38c5d6340a0c01e7468375618a32d39645686b389f9fe8a35a6d3
+    bytes: 4880
   - path: sancti/06-20.md
     sha256: 7057f3bbb7f8e7eac8781dee75a7ae48832168653960fa99dfc4c2775ab31883
     bytes: 5516
@@ -1656,6 +1753,9 @@ files:
   - path: sancti/06-26.md
     sha256: 772e6f34aa36453eada214fed0c104c955e989eac7616be3586b2fce0161e946
     bytes: 4942
+  - path: sancti/06-26-tp.md
+    sha256: 0842c160d1185b8024663b06835139fb622109022165d6885ce66dabb5aa2e2d
+    bytes: 4498
   - path: sancti/06-28r.md
     sha256: d2b3b5d218cb79c73f4143b190e391cff7dfbf4a7edb5c6a46c774bf4ab2617c
     bytes: 4899
@@ -1663,8 +1763,8 @@ files:
     sha256: 2a972ee22252edc398df788d75004db9d13f4ee2f7067d9d8dc9512884392afb
     bytes: 5348
   - path: sancti/06-30.md
-    sha256: 4b28fa7092f77dff91e567a8466b2f62c5997b87acb879cb661a3dc861217785
-    bytes: 7630
+    sha256: a0c100fa72c5c66fa2db1112b20b3355d1f21eb97e6951fb04d91886b3e03d18
+    bytes: 6308
   - path: sancti/07-01.md
     sha256: 7abbe62ef25677a444ebf865c23981752ef5712ba62f4989a814df7a9689acca
     bytes: 5989
@@ -1674,6 +1774,9 @@ files:
   - path: sancti/07-02cc.md
     sha256: 49642275605f07b2a2e2016eaff22021398fe3f50e4c8379167b5350586bc74e
     bytes: 4766
+  - path: sancti/07-02cc-tp.md
+    sha256: d3b1213f2f1998eb10545df932d49d2f90df62f3132abb747815d2967c10850b
+    bytes: 4243
   - path: sancti/07-03r.md
     sha256: e5eec511e2e82523fd9cc88b98d13f78930c9ab38c71f8e202a131393ec8ef2a
     bytes: 5650
@@ -1689,6 +1792,9 @@ files:
   - path: sancti/07-10.md
     sha256: 9ca3406023f8a5e7658e92c3fade8b0aaf8392f5ac075f8825f42945f7a7d104
     bytes: 5812
+  - path: sancti/07-10-tp.md
+    sha256: a383300c621f52d8d11991f7e76196ed879228b4cee275e3c4456a957d3815f3
+    bytes: 5371
   - path: sancti/07-11.md
     sha256: 3c432189d4a5bc9464d4b8345fec444048cd65ebcd45d9f0efb1310a3789501e
     bytes: 5815
@@ -1698,6 +1804,9 @@ files:
   - path: sancti/07-12o.md
     sha256: bef09ffc0647968ad3968357b60d00a528f455d86b7fdf4450c5f40cd57939f6
     bytes: 5134
+  - path: sancti/07-12o-tp.md
+    sha256: 24c65bdfa2a388f01badbd49b16a08e91252dcb435e6cc1f4d811dae3f0ab186
+    bytes: 4350
   - path: sancti/07-14.md
     sha256: 0d6c846436c58db19e46f16e85c90a772035c551f5ae194a85f2885b55cd7f93
     bytes: 6100
@@ -1719,6 +1828,9 @@ files:
   - path: sancti/07-18o.md
     sha256: 14630aed117a560f604b338f47fa956fb3b0402c781bbb2df5ce7b8a024d1dff
     bytes: 5234
+  - path: sancti/07-18o-tp.md
+    sha256: 237ac47e8180f4046e1f4d727070929657a3f4498d3a5160971fff026d6a47c0
+    bytes: 4807
   - path: sancti/07-19.md
     sha256: e3968ce37031bc18edbe2f8ff819f311809aba14c5d2a05df291fa0de64bfaa2
     bytes: 5539
@@ -1740,6 +1852,9 @@ files:
   - path: sancti/07-23.md
     sha256: d92ce623a4271bab5b03f6e43cabf57570dc79ed57a8b0108e42dc8746dd32f4
     bytes: 5660
+  - path: sancti/07-23-tp.md
+    sha256: cb1e00433fb5c76aca11c4c79b9e9b97cd3ba14249057bcf9b35f8283530a17f
+    bytes: 5072
   - path: sancti/07-23cc.md
     sha256: ed12d6af478abec99465c20272ce80f80789dd89872e9fff3289b91eb04caf12
     bytes: 5806
@@ -1752,30 +1867,48 @@ files:
   - path: sancti/07-25cc.md
     sha256: 1c854ebd0dc1de2c57ff15ae674c6929a8edbd6251d717d1ae77d97d43d3f341
     bytes: 5664
+  - path: sancti/07-25cc-tp.md
+    sha256: a5b3ac0ba2729aac04af8425f719d2fe2b3d6db8d42ef9b0463d65025011ad7e
+    bytes: 4223
   - path: sancti/07-26.md
     sha256: 0a3c37b6a43e960d1124abcd214b9168cfa5c099fd839e56ef9222e10092de2d
     bytes: 6639
   - path: sancti/07-27.md
     sha256: eb5e6bee6dcd7949518493e3b383df8222537bdfb647b734cfc7cfafd25f85d5
     bytes: 5254
+  - path: sancti/07-27-tp.md
+    sha256: b29d8303abd85ef76df691e63441df8092a85037ebbf9b0684d84fa69a817dca
+    bytes: 4398
   - path: sancti/07-28.md
     sha256: fcec879b36444dacba004fb81bf68afc00ea2bc2a8921ae5af5804a48e93aea7
     bytes: 5217
+  - path: sancti/07-28-tp.md
+    sha256: f5bc42bc81d5b9aacf62cf2506c4c763dabfde1e3e24c4c7c6f53792bb28f283
+    bytes: 4595
   - path: sancti/07-29.md
     sha256: 95c4c94e0442b372375a6a06c46223dac99da120695eac67c5a3bdf28e9f000d
     bytes: 5036
   - path: sancti/07-29cc.md
     sha256: b6cdc4eaef98a84ee94aa9ecc8235bf51e14fad1ad9e608f340dcd662e8b3ba3
     bytes: 4933
+  - path: sancti/07-29cc-tp.md
+    sha256: 0d83eb1662a459f797eec79c5610da1e66a61e08899fca3ac6889ac9396a95a5
+    bytes: 4410
   - path: sancti/07-30.md
     sha256: 448adbc6217bace0e7386969242ea53148ccbd7b715af85da7ae725525f4e0fe
     bytes: 5227
+  - path: sancti/07-30-tp.md
+    sha256: a5b6b8a02887f5b478a4d858b588876dc7ed8b40c628eeb485fb6f4c03a11d21
+    bytes: 4605
   - path: sancti/07-31.md
     sha256: 8b105a7a47da9dde7b51570b8ee317a5fdb34707b3f1466079f992167dada0d1
     bytes: 5720
   - path: sancti/08-01r.md
     sha256: 9cbf20fdea9c47731df62aff3c1d22514555d975f98d296fb3743b0c4dfa41e8
     bytes: 5070
+  - path: sancti/08-01r-tp.md
+    sha256: b962eaab5f9c614fc796e74ba5434b1387ad18674ec142e98048ae1dc206c8fd
+    bytes: 4625
   - path: sancti/08-02.md
     sha256: 2557300f05ba4b1bb2539023765b402dcc774c3cbb59e18b5a834f3deff10a83
     bytes: 5903
@@ -1794,12 +1927,18 @@ files:
   - path: sancti/08-06cc.md
     sha256: c5a9bef745719e0153169f7e9bd0023434b348cbe67c6dff19109596db086ff9
     bytes: 4903
+  - path: sancti/08-06cc-tp.md
+    sha256: e551613dbb53044cfa494c5ef7101f93eaa8f48dbf8dd62a6486f0633b71e33a
+    bytes: 4380
   - path: sancti/08-07.md
     sha256: 0d24a44d64e0006d776289168206213d49aab7ac5f0c3de069caec33934d9bcf
     bytes: 5696
   - path: sancti/08-07o.md
     sha256: fbb5cc9913e0017da3a1640a248a506a0444b50275430264650f19a1213a9747
     bytes: 5138
+  - path: sancti/08-07o-tp.md
+    sha256: f09c6ff631c446096b7a1301f1713f5cf90d0d4aa736c566b995adb0826f3f53
+    bytes: 4549
   - path: sancti/08-08.md
     sha256: 2795d0257ff09fec843eadab6f2fb8b5a0c7a634443e8a27727da01a6ac53218
     bytes: 4895
@@ -1809,21 +1948,33 @@ files:
   - path: sancti/08-09cc.md
     sha256: 2587bc7a06f1e22f0ce361db369dfe0caae233aaeaefded2b202f371bf5a4490
     bytes: 5205
+  - path: sancti/08-09cc-tp.md
+    sha256: 00ca3d679fa8645980b5102de27c97aa228f35b940dde7eaa3b9ec3d59416bf7
+    bytes: 4345
   - path: sancti/08-09t.md
     sha256: ba253f17dffbad4290cca30fc2e00f5bc0a986b082c01903a917c3e0bd6096d5
     bytes: 4190
   - path: sancti/08-10.md
     sha256: 476e0d998d75534282900ec95a5b1edfc72fd7b5ba4713b65135874156a6471f
     bytes: 4604
+  - path: sancti/08-10-tp.md
+    sha256: 510c91ceae0452cf9a7ba333b2482977c20d0243f3b13cc6a7d747a374749b5d
+    bytes: 3747
   - path: sancti/08-11.md
     sha256: ad27e043ee97a7b27b9ec9f535d3dc8c5ea56bd4824b24384f336f75729ed8c7
     bytes: 5173
+  - path: sancti/08-11-tp.md
+    sha256: cfc40490c0ae03d317edf38886f72c5fe483e0722efa3b16f27d3a4f2ca3b511
+    bytes: 4424
   - path: sancti/08-12.md
     sha256: 9e5c1bf32c34feb1fd0bce1aa41ec34273843ac982663debbba912347b6dd39c
     bytes: 5618
   - path: sancti/08-13.md
     sha256: 4824c585de09ba1fb500c0df7bea4ecef2f08f0766ccede34a3191aa76bb3332
     bytes: 4916
+  - path: sancti/08-13-tp.md
+    sha256: 980dedcb24758fc79a8c8288dfaa5bcef4d9c60b186cd70023380b6793f066e6
+    bytes: 4133
   - path: sancti/08-14.md
     sha256: 59266d777d361c6314a5e75937f90dae39ef7bd796e756c4baf68972f93c848b
     bytes: 3838
@@ -1842,6 +1993,9 @@ files:
   - path: sancti/08-18r.md
     sha256: 1852ed39c3467bd68706baf4d3539043bcc7b6f29e0a1e8b049ca8da8e2672e4
     bytes: 4757
+  - path: sancti/08-18r-tp.md
+    sha256: 201ccf4b2ccdea0a292a1b06f2ee93edcd766285a323f949f9ff30907ed42987
+    bytes: 3756
   - path: sancti/08-19.md
     sha256: 54d7ca90582fb638f9f4a2837c9fa2366b2f55de2f6321654cffa16d5cd8b7a0
     bytes: 5282
@@ -1857,6 +2011,9 @@ files:
   - path: sancti/08-22cc.md
     sha256: fb3cbeb6d11535e27efef45aae9bd8b842494e6f7052ace0eab0d7aa7514ef28
     bytes: 5444
+  - path: sancti/08-22cc-tp.md
+    sha256: 298e91f7745b3019313ef885cecb4d88ff16e82a48a389d5e4583cac16554643
+    bytes: 4320
   - path: sancti/08-23.md
     sha256: 7268ff1806d31b351b586e0cdb05e13283b86fcfb21816a3899f497c5ac5764b
     bytes: 4943
@@ -1878,9 +2035,15 @@ files:
   - path: sancti/08-28cc.md
     sha256: 8b7dc37ed81e0bc1cfc76b6f87d734363a6cd673522b25cc207ea7a2ba189616
     bytes: 5283
+  - path: sancti/08-28cc-tp.md
+    sha256: b544597a2914592ce223a1db303e88a97851248d05043c7eff7a85d3ea165f0c
+    bytes: 4365
   - path: sancti/08-29.md
     sha256: 488dfc1ae3976ae60e79686f7be70903146ae2ddc0c63c46fe135376a3667d34
     bytes: 5735
+  - path: sancti/08-29-tp.md
+    sha256: 80be7c17cf7948509d36819d26ea010f65f545d06c0f404347b0281877bc8dc7
+    bytes: 4878
   - path: sancti/08-29cc.md
     sha256: 63bf976a9eabe9c80490db45cc06e90f9635dc034980a2354fba2e4ccda01783
     bytes: 5912
@@ -1890,6 +2053,9 @@ files:
   - path: sancti/08-30o.md
     sha256: 320c267a6fcd4fde14dfd53f3135590accc04b354b32c3972f0ac30ec37a839f
     bytes: 4395
+  - path: sancti/08-30o-tp.md
+    sha256: e40fcdf92cae110cdfaeec61722f56dcf7ffbda63b6ed35aefb68874f88da15a
+    bytes: 3920
   - path: sancti/08-31.md
     sha256: 0458ff0aed667b8f1d8f35ab8d0ab219a62032e94f0a9eff2164a398e18deef5
     bytes: 5233
@@ -1899,6 +2065,9 @@ files:
   - path: sancti/09-01cc.md
     sha256: 0ca39b8c12410ffda222b28b16d1f6feb9288d5e4b0fc155cadb087e17570f7d
     bytes: 5284
+  - path: sancti/09-01cc-tp.md
+    sha256: 6981800c8b06dc42210b01358f8585c6fe4910c2593cd40ed9880cde29365067
+    bytes: 4160
   - path: sancti/09-02.md
     sha256: b2f1e410e58572dcf6695cedf7156561c269eec92b76e7873cc743bf38c24145
     bytes: 6042
@@ -1914,15 +2083,24 @@ files:
   - path: sancti/09-08cc.md
     sha256: 48a360d57a08b69c23b96aa6a5eda09280fe4ffa6d13b8005711fb8e5461306a
     bytes: 5649
+  - path: sancti/09-08cc-tp.md
+    sha256: b69f635bd02866ee3ef3601e3dc181d5d1b36e92f33309ceadb67c1e4dd5aa55
+    bytes: 4208
   - path: sancti/09-09.md
     sha256: ec64e291fc924411a0e4bee32d44b31f286f1a84ec680eef60d99ebf27744003
     bytes: 5102
+  - path: sancti/09-09-tp.md
+    sha256: 4cf44117bd5da0958e11a4b141a24fdd4bf20857937ab24a44f380be142ce0fe
+    bytes: 4188
   - path: sancti/09-10.md
     sha256: 5df1b7202e0a746576efc211dc08bba53585d604f2d7bae0a06608411350dad4
     bytes: 4958
   - path: sancti/09-11.md
     sha256: 0b9014f8ba59203d3618c2c3022713e8397f210d65f010b5b36ea5a528853c96
     bytes: 4952
+  - path: sancti/09-11-tp.md
+    sha256: c9d5a0d20b2e66a5a9f76540be133893f7664f7e03e75f0a2ee876a094e961e0
+    bytes: 4169
   - path: sancti/09-12.md
     sha256: edb3f5508e582af4a2b8b430a0eb8878c813e6c07dfd95c8c9c8b3be3a33fa7e
     bytes: 6199
@@ -1935,12 +2113,21 @@ files:
   - path: sancti/09-15cc.md
     sha256: 8bde2ad7f82473118813ffb6009336fbe17e23be194a0835bf0ca4c5cfdc6211
     bytes: 5683
+  - path: sancti/09-15cc-tp.md
+    sha256: 8fb503105ce8afbd1d74003f4252953905d0c01cd970edce7361788ab292558b
+    bytes: 4242
   - path: sancti/09-16.md
     sha256: 83a269156ab46e19ed389f437b5047929d0e9bd4b8473c2dc0f706dc1129f6d9
     bytes: 5385
+  - path: sancti/09-16-tp.md
+    sha256: a203aa5cb828928ee9ea330e6b955e90f79cffa9aa24111f2cd1e792d0c04e5f
+    bytes: 4263
   - path: sancti/09-16cc.md
     sha256: a7d209faf723aa76e3a3f149ae9f18a6b852a39e9139f0180153349735155719
     bytes: 5370
+  - path: sancti/09-16cc-tp.md
+    sha256: df1f2af5cf17b53781de6c9ce20f62be9b927b3b57f877b2514a5e17a1292792
+    bytes: 4246
   - path: sancti/09-17.md
     sha256: 37dec5690be1889b530ca5d4ee84c3910e8d9c2c87063943ffc385c8ee78dfe5
     bytes: 5090
@@ -1950,9 +2137,15 @@ files:
   - path: sancti/09-19.md
     sha256: 7b314917a1db5f9b8fb98c0b97a82dd1a82493b24f342a2cdd9cf7d2eb149bdb
     bytes: 5242
+  - path: sancti/09-19-tp.md
+    sha256: 4326f5ebfe5fdd3410750bd310749e9de6f6f1cc0a8e1f4f909ae1cc1e6318c8
+    bytes: 4670
   - path: sancti/09-20.md
     sha256: 93dc725aeeb015f5116751dda80e443c320883785407d282e892affdaa27f221
     bytes: 4825
+  - path: sancti/09-20-tp.md
+    sha256: a19931ae21d1df376b716235d027820d55da8787baa40b8827131a0c50e9cbc3
+    bytes: 4304
   - path: sancti/09-21.md
     sha256: b2573345627ecf87b96d9b91ed8ab67eb6c4c3ab1677683cdb13a207495876cd
     bytes: 4216
@@ -1962,6 +2155,9 @@ files:
   - path: sancti/09-22o.md
     sha256: 8bed577177358f52f1dca549e2de93f79f0f0cf5e7845b5438c7238c1c730c12
     bytes: 5118
+  - path: sancti/09-22o-tp.md
+    sha256: 542ffcb9cac0d0dec683e8079ee02c938951e073dfeb9ff8dfa8923654512cad
+    bytes: 4593
   - path: sancti/09-23.md
     sha256: 38bda11778f1aa867b247cb674dd82bdc2615cd21691404327833a18a30e814e
     bytes: 5814
@@ -1974,12 +2170,21 @@ files:
   - path: sancti/09-26.md
     sha256: 57876b9af99dd8862e8e9027172888a25740b2822f193bf8d529544bf765706d
     bytes: 5038
+  - path: sancti/09-26-tp.md
+    sha256: d712417801c5c922e2ca8438fb8e3d818ea680d9bab0489fea925e64ba0e5afb
+    bytes: 4255
   - path: sancti/09-27.md
     sha256: 7851faff5557eb790a161a3bcb7fbd8719eb02e474762a7cb43cedcd408de721
     bytes: 4792
+  - path: sancti/09-27-tp.md
+    sha256: 84f259b216a0f956513463d6b4441c20ffa6aaac6f184dffb16e30ed49bfebf1
+    bytes: 4366
   - path: sancti/09-28.md
     sha256: b0c5257908cf0909089375c7790026da3403ac05df706e17ed4c9638486408fc
     bytes: 5703
+  - path: sancti/09-28-tp.md
+    sha256: 3867ec21d948ff91db6cfafad03e9024f1e0ff039627412970335ed9de7269d5
+    bytes: 4266
   - path: sancti/09-29.md
     sha256: a9a94af0648701655740ec7bb72036ce352d7d022aa56723eba528183fc25005
     bytes: 5053
@@ -2001,6 +2206,9 @@ files:
   - path: sancti/10-05.md
     sha256: 186348e946e3ca668cc77c420f779d04d4619ef5176a5622fcaf966e8d31d3ca
     bytes: 5127
+  - path: sancti/10-05-tp.md
+    sha256: f92c8b2dad9d7557a74cf439141fb4ed1a1a5734c26ff2d9a9848c70e29d4834
+    bytes: 4344
   - path: sancti/10-06.md
     sha256: 83c5a5f59fd4f728efdc425bcc11cd168441d8bd67e8ff06a791e68ac39e5e3c
     bytes: 5200
@@ -2010,6 +2218,9 @@ files:
   - path: sancti/10-07cc.md
     sha256: 0b2329de64a4a4c4643301f0adeab48c8ecd34f359c64b9437ed0e4519e6ce9d
     bytes: 4820
+  - path: sancti/10-07cc-tp.md
+    sha256: 213e6262e842bfc5418e3e95da6b632e46cc19dcd8c452dd8a230665c93aa98f
+    bytes: 4297
   - path: sancti/10-07t.md
     sha256: 728c4aa7cabf6b016f8da5a8222acb6a7714eb33f9655cbe53d59bd072e554d6
     bytes: 5770
@@ -2022,6 +2233,9 @@ files:
   - path: sancti/10-09t.md
     sha256: 23389a37aeea16d788da36a452f16025cae3e16bbf1e30df3766077d7787a2d1
     bytes: 6236
+  - path: sancti/10-09t-tp.md
+    sha256: c8223248e6754513d94aaf2337631ba273816cbb3105faed4a9266919dea7673
+    bytes: 5635
   - path: sancti/10-10.md
     sha256: 0b9ebb78f1ef27d7da33fb05ce5aed1a0d181948920d6d7cf9089ce199ba0d79
     bytes: 4934
@@ -2067,6 +2281,9 @@ files:
   - path: sancti/10-25.md
     sha256: efc689a51f17e5794c60d4f856f380977b6080a32e0d4f53d41284c238c3dfed
     bytes: 4953
+  - path: sancti/10-25-tp.md
+    sha256: c655ccd5aecbe4e5b0da774eba0696feab2972d7320dd1847244dc3cfcf907c8
+    bytes: 4089
   - path: sancti/10-26.md
     sha256: 41b731d7882dcd87e11bf91dc9a92b673400c95671187cc2d3c77fd9e2948938
     bytes: 5826
@@ -2079,6 +2296,9 @@ files:
   - path: sancti/11-01.md
     sha256: 84de20251f0a383ed417de27396761de757b9d4d56d7ac59c73bce0291745ec9
     bytes: 5983
+  - path: sancti/11-01-tp.md
+    sha256: a3e890fac1a63296182571aaf93c39dc59fbe2f49f3e850eda8d99352068dac2
+    bytes: 5539
   - path: sancti/11-02m1.md
     sha256: 233aee18ad8a69295fa67a9ed643cd927fb3f110d61ac99f0e94c97a199e13a7
     bytes: 6951
@@ -2103,27 +2323,42 @@ files:
   - path: sancti/11-04cc.md
     sha256: 4de9b034ddee1e1691e90b8fa185546757539a25d0a9c8d0b5761ba268cddd04
     bytes: 4767
+  - path: sancti/11-04cc-tp.md
+    sha256: 3c57c64d1d6004d5572d6b04e22d4b85d849ae06af7fd48ae7d9d209b4f710e1
+    bytes: 4244
   - path: sancti/11-08r.md
     sha256: ed3aa9c91c9d2d26a88b21b12623eb4ef1977de3cba2d0bb8a721ff59c2dbc07
     bytes: 5281
+  - path: sancti/11-08r-tp.md
+    sha256: fbe2318303b21314ecf52fb1b9b881bce5bcf1e8795528bee899b543525e2011
+    bytes: 4658
   - path: sancti/11-09.md
     sha256: 5bf1a299944f3161ff0ec1d0e126d9c3904c8a357792dfc8d8366910c6b41b62
     bytes: 5582
   - path: sancti/11-09cc.md
     sha256: 4f8d6da505cfa90af3df3225748af0129894f89f8ed4a58137d509c8e6c28c7e
     bytes: 5195
+  - path: sancti/11-09cc-tp.md
+    sha256: ea8d3598ee1bd8713d88178962b56abfabfb19c49f3d865ace840ce077b9a6ad
+    bytes: 4277
   - path: sancti/11-10.md
     sha256: bb48790228fad80c9f7663da0f0cb02c89f8d10a8abd9f4c46dcb6784c329b89
     bytes: 5319
   - path: sancti/11-10o.md
     sha256: 2cd66d11a35a76b988d947aeccf815d4973685bcb93ffd8e408a3adb55500607
     bytes: 5052
+  - path: sancti/11-10o-tp.md
+    sha256: 74590f7e5a67723d8716ae3db5885fd43eac111133e6e6dfd7614618f28163bc
+    bytes: 4625
   - path: sancti/11-11.md
     sha256: 0720d301fc86a0addf2c108a41b69cc5aba63d8d8953165b1713d4b6ab5006dc
     bytes: 5155
   - path: sancti/11-11cc.md
     sha256: ff6c721c209bc162a541f6f7bbe4f768852cb5d2b9cac9098e715734de4a0cf2
     bytes: 5121
+  - path: sancti/11-11cc-tp.md
+    sha256: f578d4758fef4d1b53b12e40a7546b6debb9d867908f4e7f2ef59cc4b2508fc8
+    bytes: 4203
   - path: sancti/11-12.md
     sha256: bc3261e3f2a2de1f0402cc4a5163b9a51471a2ae98d7ef4a82b081ca76fb5efa
     bytes: 5821
@@ -2133,6 +2368,9 @@ files:
   - path: sancti/11-14.md
     sha256: 65afa502743033f680fa580e2748016ae28ef9f40904150cbecbc0407c3bd639
     bytes: 4881
+  - path: sancti/11-14-tp.md
+    sha256: 28f3a9d4d8ab09f9df65878b19a108b61d70b68acdc65b099044b40092a3ad26
+    bytes: 4378
   - path: sancti/11-15.md
     sha256: 2eab3d6a38ff60f13c1b0fb7fb9081526779d2e769af4ba46d9aa9c8c1c618b5
     bytes: 6083
@@ -2172,6 +2410,9 @@ files:
   - path: sancti/11-24o.md
     sha256: f68f5b623512d57c70d8fb5df0243bba4621ab77509cf92cc1c4d658efeb1f68
     bytes: 5680
+  - path: sancti/11-24o-tp.md
+    sha256: 4846888556344311e0671626a1a16ae5468ab6953ecedafed57cdbde619d7f01
+    bytes: 4241
   - path: sancti/11-25.md
     sha256: a38584b3a4c9beb51120e75c21f53258b37202de894abd11e8099984dd0906a2
     bytes: 6105
@@ -2181,9 +2422,15 @@ files:
   - path: sancti/11-26t.md
     sha256: 237f7280c359b0112da47c604318f964fd3daa88935276e08a3ab0c823ecab2b
     bytes: 5367
+  - path: sancti/11-26t-tp.md
+    sha256: 7acba89d9cf499ca0d41c2f1d1746ea8017ce9c57d038a395e77bc0887388941
+    bytes: 4366
   - path: sancti/11-29r.md
     sha256: 993fd1958516714c551f386f1a1f7bc545c75014d48ec27c523cc6dae54a1ec8
     bytes: 5159
+  - path: sancti/11-29r-tp.md
+    sha256: cba853450897eb07fe8d74cc00c0304827a63ae129dd3f292ab3d94fefb0bbe9
+    bytes: 4243
   - path: sancti/11-30.md
     sha256: d7591035a84509fa638791ad8d67b9cc6a7f510422d6f3671cd67538c9919b58
     bytes: 4402
@@ -2223,6 +2470,9 @@ files:
   - path: sancti/12-16.md
     sha256: af92fb271640bea6aa4526f4d485ce890d4b40e9740867c9e588fc5430033f26
     bytes: 4522
+  - path: sancti/12-16-tp.md
+    sha256: 85311abcf6a8f9918a1ecaa7955e728f88d0bff8377e3fe1938d01debf84f975
+    bytes: 4299
   - path: sancti/12-21.md
     sha256: 5c93c4b63f3e60b82913de5eb7462b3e685268dfbe55f5e7c7e5ce662e9dfe07
     bytes: 4697
@@ -2253,6 +2503,9 @@ files:
   - path: sancti/12-29r.md
     sha256: 731243b417ed7b2f6ab65c82c205c89e9491533633439edee1718e2482744b32
     bytes: 4551
+  - path: sancti/12-29r-tp.md
+    sha256: 3b15f5bceb4d831d7bcb262ed562ce57d81cb342aca74a4d262a28966a5a92bf
+    bytes: 4358
   - path: sancti/12-31r.md
     sha256: 5178e4e2d5c3a1da5a84c119419d569f968c5ba0a7279e88c1df7a34e3bc15a1
     bytes: 5833
@@ -2371,8 +2624,8 @@ files:
     sha256: a212e44837bd2d70490d938493cb9f1562a1170cdfbeeba5325afd2e5be4d50e
     bytes: 6271
   - path: commune/Propaganda.md
-    sha256: 2d6e49bd284b7f6600ab9afceeb01500d77426ea35d01e2ec93e6d276cd66d19
-    bytes: 5789
+    sha256: 5de6a568874640e630d5dfebb005f71c3e10e1ef2b9d3135567eae7fa4e25784
+    bytes: 5371
   - path: commune/V4.md
     sha256: bd93b8903cc11aad88ba5cb5796846e92fd5b132a442cb2bb3675a52fb388008
     bytes: 4949

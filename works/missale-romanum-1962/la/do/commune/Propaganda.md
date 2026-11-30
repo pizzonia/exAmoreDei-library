@@ -19,9 +19,7 @@ title: "Pro Propagatione Fidei"
 
 ## Oratio {#commune-propaganda-oratio .div}
 
-[1]{.v} Deus, qui omnes hómines vis salvos fíeri, et ad agnitiónem veritátis veníre: mitte, quǽsumus, operários in messem tuam, et da eis cum omni fidúcia loqui verbum tuum; ut sermo tuus currat et clarificétur, et omnes gentes cognóscant te solum Deum verum, et quem misísti Jesum Christum Fílium tuum, Dóminum nostrum.\
-Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.\
-[2]{.v} R. Amen.
+[1]{.v} Deus, qui omnes hómines vis salvos fíeri, et ad agnitiónem veritátis veníre: mitte, quǽsumus, operários in messem tuam, et da eis cum omni fidúcia loqui verbum tuum; ut sermo tuus currat et clarificétur, et omnes gentes cognóscant te solum Deum verum, et quem misísti Jesum Christum Fílium tuum, Dóminum nostrum.
 
 ## Lectio {#commune-propaganda-lectio .div}
 
@@ -76,9 +74,7 @@ Scitóte quóniam Dóminus ipse est Deus: ipse fecit nos, et non ipsi nos. Allel
 
 ## Secreta {#commune-propaganda-secreta .div}
 
-[1]{.v} Protéctor noster, áspice, Deus, et réspice in fáciem Christi tui, qui dedit redemptiónem semetípsum pro ómnibus: et fac, ut ab ortu solis usque ad occásum magnificétur nomen tuum in géntibus, ac in omni loco sacrificétur, et offerátur nómini tuo oblátio munda.\
-Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.\
-[2]{.v} R. Amen.
+[1]{.v} Protéctor noster, áspice, Deus, et réspice in fáciem Christi tui, qui dedit redemptiónem semetípsum pro ómnibus: et fac, ut ab ortu solis usque ad occásum magnificétur nomen tuum in géntibus, ac in omni loco sacrificétur, et offerátur nómini tuo oblátio munda.
 
 ## Communio {#commune-propaganda-communio .div}
 
@@ -88,6 +84,4 @@ Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et reg
 
 ## Postcommunio {#commune-propaganda-postcommunio .div}
 
-[1]{.v} Redemptiónis nostræ múnere vegetáti: quǽsumus, Dómine; ut hoc perpétuæ salútis auxílio, fides semper vera profíciat.\
-Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.\
-[2]{.v} R. Amen.
+[1]{.v} Redemptiónis nostræ múnere vegetáti: quǽsumus, Dómine; ut hoc perpétuæ salútis auxílio, fides semper vera profíciat.

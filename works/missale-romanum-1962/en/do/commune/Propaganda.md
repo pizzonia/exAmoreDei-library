@@ -19,9 +19,7 @@ title: "For the Propagation of the Faith"
 
 ## Collect {#commune-propaganda-oratio .div}
 
-[1]{.v} O God, who desirest that all men should be saved, and come to the knowledge of the truth: send forth, we beseech thee, labourers into thy harvest, and grant them grace to speak thy word with all trust, that thy words may run and be glorified, and that all nations may know thee, the one true God, and him whom thou hast sent, Jesus Christ thy Son our Lord.\
-Who livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.\
-[2]{.v} R. Amen
+[1]{.v} O God, who desirest that all men should be saved, and come to the knowledge of the truth: send forth, we beseech thee, labourers into thy harvest, and grant them grace to speak thy word with all trust, that thy words may run and be glorified, and that all nations may know thee, the one true God, and him whom thou hast sent, Jesus Christ thy Son our Lord.
 
 ## Lesson {#commune-propaganda-lectio .div}
 
@@ -76,9 +74,7 @@ Scitóte quóniam Dóminus ipse est Deus: ipse fecit nos, et non ipsi nos. Allel
 
 ## Secret {#commune-propaganda-secreta .div}
 
-[1]{.v} Turn thine eyes, O God, our protector, and look upon the face of thy Christ, who hath given himself as a ransom for all, and grant that from the rising of the sun even unto the setting thereof thy name may be great among the Gentiles, and that in every place there may be sacrifice, and a clean oblation offered to thy name.\
-Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\
-[2]{.v} R. Amen.
+[1]{.v} Turn thine eyes, O God, our protector, and look upon the face of thy Christ, who hath given himself as a ransom for all, and grant that from the rising of the sun even unto the setting thereof thy name may be great among the Gentiles, and that in every place there may be sacrifice, and a clean oblation offered to thy name.
 
 ## Communion {#commune-propaganda-communio .div}
 
@@ -88,6 +84,4 @@ Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with t
 
 ## Postcommunion {#commune-propaganda-postcommunio .div}
 
-[1]{.v} Revived by this atoning sacrifice, we beseech thee, O Lord, that by means of this help to eternal salvation true Faith may ever advance.\
-Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
-[2]{.v} R. Amen.
+[1]{.v} Revived by this atoning sacrifice, we beseech thee, O Lord, that by means of this help to eternal salvation true Faith may ever advance.
