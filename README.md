@@ -24,6 +24,7 @@ Officium is accepted (GitDocRead requirement SYS025).
 | `o-salutaris-hostia` | hymn | la, it (verse paraphrase) | Compendio della dottrina cristiana, 1905 | public domain |
 | `adoremus-in-aeternum`, `o-sanctissima`, `christus-vincit` | hymn | la, it | traditional texts (Canzoniere della Tradizione, 2014) | public domain |
 | `canti-tradizionali` | hymn | it: 16 traditional songs to Jesus and Mary (*Noi vogliam Dio*, *Mira il tuo popolo*, *O bella mia speranza*, *Andrò a vederla un dì*, …) | Canzoniere della Tradizione, 2014 | public domain |
+| `ora-santa-gemma` | prayer | **it** L’Ora Santa praticata da santa Gemma Galgani: an hour of prayer with Jesus in Gethsemane (method of Blessed Elena Guerra, from her prayer book *Preghiamo*), with two prayers composed by Saint Gemma | booklet “L’Ora Santa … praticata da s. Gemma Galgani” (soldatibva.it, 2018); only the texts of Elena Guerra († 1914) and Saint Gemma († 1903), not the additions of the booklet | public domain |
 | `baltimore-catechism` | catechism | en (No. 1, 1885) | [Project Gutenberg #14551](https://github.com/GITenberg/A-Catechism-of-Christian-Doctrine_14551) | public domain |
 | `pius-x-catechism-1905` | catechism | **it** Compendio della dottrina cristiana (Roma, 1905): Prime nozioni, Catechismo breve, Catechismo maggiore of Saint Pius X (993 questions), Istruzione sopra le feste, Breve storia della religione, Orazioni | [it.wikisource.org](https://it.wikisource.org/wiki/Compendio_della_dottrina_cristiana), proofread transcription; about 45 errors corrected on the scan | public domain |
 

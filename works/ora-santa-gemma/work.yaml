@@ -1,0 +1,14 @@
+id: ora-santa-gemma
+kind: prayer
+reference_scheme: units
+title:
+  it: L’Ora Santa di santa Gemma Galgani
+  en: The Holy Hour of Saint Gemma Galgani
+description:
+  it: Un’ora di orazione con Gesù agonizzante nel Getsemani, come la praticava santa Gemma Galgani (metodo della beata Elena Guerra), con due preghiere composte da santa Gemma.
+  en: An hour of prayer with Jesus in his agony in Gethsemane, as Saint Gemma Galgani practised it (method of Blessed Elena Guerra), with two prayers composed by Saint Gemma.
+authors:
+  - { name: Elena Guerra, role: author }
+  - { name: Gemma Galgani, role: author }
+editions:
+  - { language: it, id: guerra }

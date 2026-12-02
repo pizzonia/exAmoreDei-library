@@ -1,0 +1,15 @@
+language: it
+id: guerra
+title: "L’Ora Santa praticata da santa Gemma Galgani"
+format: gdr-markdown/1
+direction: ltr
+copyright: "Public domain: Elena Guerra (1835-1914), Gemma Galgani (1878-1903)."
+license: LicenseRef-PublicDomain
+source:
+  title: "L’Ora Santa praticata da s. Gemma Galgani (booklet, 2018), from “Preghiamo” of Elena Guerra"
+  url: https://www.soldatibva.it/download/2-preghiere
+notes: "Converted by gitdocread tools/import/ora_santa_gemma.py. Only the Ora Santa and the texts of Saint Gemma; the biography, indulgences, triduum, collect and imprimatur of the 2018 booklet are left out. Units: paragraphs, offerings, stanzas, points."
+files:
+  - path: text.md
+    sha256: a1c4995aa4a067f31ceaa0030ecab3cbd04afa3b62ee9585a37c26374c903aa4
+    bytes: 36580
