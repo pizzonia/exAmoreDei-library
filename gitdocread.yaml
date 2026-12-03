@@ -26,6 +26,11 @@ kinds:
     en: Spiritual writings
     it: Spiritualità
     la: Ascetica
+- id: magisterium
+  label:
+    en: Magisterium
+    it: Magistero
+    la: Magisterium
 works:
 - bible
 - our-father
@@ -79,3 +84,4 @@ works:
 - pius-x-catechism-1905
 - ora-santa-gemma
 - montfort-vera-devozione
+- denzinger-bannwart

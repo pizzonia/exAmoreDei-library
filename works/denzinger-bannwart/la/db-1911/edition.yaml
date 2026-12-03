@@ -1,0 +1,31 @@
+language: la
+id: db-1911
+title: Enchiridion symbolorum, definitionum et declarationum de rebus fidei et morum
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (H. Denzinger, ed. C. Bannwart, editio 11, Freiburg, Herder, 1911).
+license: LicenseRef-PublicDomain
+source:
+  title: archive.org, OCR of the scan of the edition of 1911
+  url: https://archive.org/details/enchiridionsymbo00denz
+source_ids:
+  archive.org: enchiridionsymbo00denz
+notes: 'Latin text; units: the DB numbers of the margins (about 95% of them read from the scan: the text
+  of a number not read is part of the preceding unit). Greek columns, notes, indexes and the appendix
+  left out; the OCR is not proofread.'
+files:
+  - path: db-0001-0499.md
+    sha256: 6773e280654d33bce9093504323dc3e459f8c62a5aff641537e6e02969db0945
+    bytes: 352229
+  - path: db-0500-0999.md
+    sha256: 497d9b34075898082d76f70fe51b7b776bac89391d729dec839db9beb8c962a2
+    bytes: 225251
+  - path: db-1000-1499.md
+    sha256: 21dffe8fd66ea86c0f9facf9ea30578aca08fb6cfece6c2b768e9bd207ab8cf6
+    bytes: 135567
+  - path: db-1500-1999.md
+    sha256: 001ee36eec79cde3113c22761fe80fd4f9e5210075017a297ab7d119ad13903c
+    bytes: 285782
+  - path: db-2000-2499.md
+    sha256: bf16a13dbc8a3047a6a6e56622eabda0905b5c5efe903cf2e8f56f74db89cc5c
+    bytes: 109566

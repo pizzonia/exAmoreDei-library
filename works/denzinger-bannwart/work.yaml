@@ -1,0 +1,20 @@
+id: denzinger-bannwart
+kind: magisterium
+reference_scheme: units
+title:
+  la: Enchiridion symbolorum (Denzinger-Bannwart, 1911)
+  it: Denzinger-Bannwart, Enchiridion symbolorum (1911)
+description:
+  it: Raccolta dei simboli, delle definizioni e delle dichiarazioni del magistero della Chiesa in materia
+    di fede e di costumi, testo latino (numeri DB).
+  en: Collection of the creeds, definitions and declarations of the Magisterium on faith and morals, Latin
+    text (DB numbers).
+authors:
+- name: Heinrich Denzinger
+  role: editor
+- name: Clemens Bannwart
+  role: editor
+date: 1854; 11th ed. 1911
+editions:
+- language: la
+  id: db-1911
