@@ -21,6 +21,11 @@ kinds:
     en: Catechism
     it: Catechismo
     la: Catechismus
+- id: spiritual
+  label:
+    en: Spiritual writings
+    it: Spiritualità
+    la: Ascetica
 works:
 - bible
 - our-father
@@ -73,3 +78,4 @@ works:
 - baltimore-catechism
 - pius-x-catechism-1905
 - ora-santa-gemma
+- montfort-vera-devozione

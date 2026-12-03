@@ -1,0 +1,19 @@
+language: fr
+id: gaume-1859
+title: Traité de la vraie dévotion à la Sainte Vierge
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (Paris, Gaume frères, 1859).
+license: LicenseRef-PublicDomain
+source:
+  title: fr.wikisource.org, Traité de la vraie dévotion à la Sainte Vierge (Paris, Gaume frères, 1859),
+    transcription proofread on the scan
+  url: https://fr.wikisource.org/wiki/Trait%C3%A9_de_la_vraie_d%C3%A9votion_%C3%A0_la_Sainte_Vierge
+  version: fetched 2026-12-03
+notes: 'Text of the first editions (1843), with the permission of the bishop of Luçon, the preface and
+  the observation of the editor, the canticle of Montfort. Units: paragraphs (the edition has no paragraph
+  numbers). Transcription errors corrected on the scan are listed in tools/import/montfort.py.'
+files:
+  - path: text.md
+    sha256: bf2d77db263db57c9d628931a797a691d8c51bb595f68352a923cab66ca1b1bb
+    bytes: 282530

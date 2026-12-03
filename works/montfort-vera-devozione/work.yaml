@@ -1,0 +1,21 @@
+id: montfort-vera-devozione
+kind: spiritual
+reference_scheme: units
+title:
+  it: Trattato della vera devozione alla Santa Vergine
+  fr: Traité de la vraie dévotion à la Sainte Vierge
+  en: Treatise on the True Devotion to the Blessed Virgin
+description:
+  it: 'San Luigi Maria Grignion de Montfort (1673-1716): la consacrazione a Gesù per le mani di Maria.'
+  en: 'St Louis-Marie Grignion de Montfort (1673-1716): the consecration to Jesus by the hands of Mary.'
+authors:
+- name: Louis-Marie Grignion de Montfort
+  role: author
+- name: Frederick William Faber
+  role: translator
+date: c. 1712
+editions:
+- language: fr
+  id: gaume-1859
+- language: en
+  id: faber-1863

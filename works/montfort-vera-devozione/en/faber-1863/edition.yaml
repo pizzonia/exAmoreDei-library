@@ -1,0 +1,19 @@
+language: en
+id: faber-1863
+title: A Treatise on the True Devotion to the Blessed Virgin
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (translated by F. W. Faber, London, Burns and Lambert, 1863).
+license: LicenseRef-PublicDomain
+source:
+  title: archive.org, OCR of three scans of the edition of 1863 (first and second edition)
+  url: https://archive.org/details/TreatiseTrueDevotionBlessedVirgin
+source_ids:
+  archive.org: TreatiseTrueDevotionBlessedVirgin, ATreatiseOnTheTrueDevotion, bub_gb_OccCAAAAQAAJ
+notes: Translation of F. W. Faber with his preface. Text established by a word-by-word vote of the OCR
+  of three scans; some OCR errors may remain, chiefly in the Latin quotations. Units aligned on the French
+  edition (a unit with a letter, e.g. 12a, has no French counterpart).
+files:
+  - path: text.md
+    sha256: a481f57bfac42f1e411f0093a47dcce3ae47dee9d93379b2a067a0957fb4e070
+    bytes: 271003
