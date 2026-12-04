@@ -1,0 +1,18 @@
+language: it
+id: do
+title: Magnificat (Cantico della Beata Vergine Maria)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/Italiano/Psalterium/Psalmorum/Psalm232.txt [canticle]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 350deaa169c58270b2b49b9cf1cd90360239389930b085c3c6ca2ac7034ce0a1
+    bytes: 1112

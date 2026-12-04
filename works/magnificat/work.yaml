@@ -1,0 +1,14 @@
+id: magnificat
+kind: hymn
+reference_scheme: units
+title:
+  la: Magnificat
+  it: Magnificat (Cantico della Beata Vergine Maria)
+  en: Magnificat (Canticle of the Blessed Virgin Mary)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do
