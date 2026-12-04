@@ -1,0 +1,21 @@
+id: sales-filotea
+kind: spiritual
+reference_scheme: units
+title:
+  it: Filotea (Introduzione alla vita devota)
+  fr: Introduction à la vie dévote
+  en: Introduction to the Devout Life
+description:
+  it: 'San Francesco di Sales (1567-1622): la vita devota alla portata di ogni stato di vita.'
+  en: 'St Francis de Sales (1567-1622): the devout life within the reach of every state of life.'
+authors:
+- name: François de Sales
+  role: author
+date: 1609; 1619
+editions:
+- language: fr
+  id: boulenger-1909
+- language: it
+  id: merolla-1851
+- language: en
+  id: pustet

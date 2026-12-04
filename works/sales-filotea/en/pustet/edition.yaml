@@ -1,0 +1,41 @@
+language: en
+id: pustet
+title: Introduction to a Devout Life
+copyright: Public domain (anonymous 19th-century Catholic translation; Ratisbon, New York, F. Pustet,
+  about 1900).
+license: LicenseRef-PublicDomain
+source:
+  title: archive.org, OCR of three scans of the Pustet edition
+  url: https://archive.org/details/introductiontodefran
+source_ids:
+  archive.org: introductiontodefran, introductiontode00franuoft, introductiontode0000fran_h2t6
+notes: The abstract of the life of the saint prefixed to the edition is left out. Text established by
+  a word-by-word vote of the OCR of three scans; OCR errors remain (about one word in a few hundred).
+  Units aligned on the French edition (a unit with a letter, e.g. 12a, has no French counterpart).
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 0-preface.md
+    title: "Dedicatory prayer and preface"
+    sha256: 603117c439811e86769f8e7f2d0cdeb3accb454acbb0e002a637afd087273161
+    bytes: 11840
+  - path: 1-partie.md
+    title: "Part I"
+    sha256: 5f129b71283caa9f814f6e0e7b831a38c55df0a60e01bb685f18e3b882a2430b
+    bytes: 80251
+  - path: 2-partie.md
+    title: "Part II"
+    sha256: d7ecf8e16a1f3601fdd798ece02360030de5a9a583e14964ede63d80a492db97
+    bytes: 80732
+  - path: 3-partie.md
+    title: "Part III"
+    sha256: 1b54b0c5bf5729ed5e6702013bda7de4bc4ae93aeee97c8cd1d8ad3021529de9
+    bytes: 245706
+  - path: 4-partie.md
+    title: "Part IV"
+    sha256: a709d5038c3e6bed1c18f8cbf6ec89eb2f006bbc67fba911a53946d746519205
+    bytes: 76174
+  - path: 5-partie.md
+    title: "Part V"
+    sha256: 4f81add74d0e464a3be3c6fcb9e27553258fa0199c677ae764a6c68d542f5a68
+    bytes: 40858

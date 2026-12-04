@@ -1,0 +1,40 @@
+language: fr
+id: boulenger-1909
+title: Introduction à la vie dévote
+copyright: Public domain (text of the edition of 1619, ed. F. Boulenger, 1909).
+license: LicenseRef-PublicDomain
+source:
+  title: fr.wikisource.org, Introduction à la vie dévote, édition Boulenger (1909), transcription proofread
+    on the scan
+  url: https://fr.wikisource.org/wiki/Introduction_%C3%A0_la_vie_d%C3%A9vote_(Boulenger)
+source_ids:
+  archive.org: introductionlavi00fran
+notes: 'Text of the last edition revised by the author (1619). The notes and the variants of the editor
+  are left out. Units: paragraphs (the edition has no paragraph numbers).'
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 0-preface.md
+    title: "Oraison dédicatoire et préface"
+    sha256: 2a908b04d8acac18247bd33788acec7a1b5671225b3337befd4c868542025488
+    bytes: 12487
+  - path: 1-partie.md
+    title: "Première partie"
+    sha256: 533da85301efe56741c1148bf03ff3a88a8abe7aaddbbb4c9c37dd19c94d126d
+    bytes: 86016
+  - path: 2-partie.md
+    title: "Seconde partie"
+    sha256: e63516db156b662f73152e0ea751bed13ab2284bb13a22c6e7f2a9507f80474d
+    bytes: 87296
+  - path: 3-partie.md
+    title: "Troisième partie"
+    sha256: 42984ee3a7daa37d67b8311a630e99f0c2ce02b477a3be9fa87f4a38a199f04e
+    bytes: 265964
+  - path: 4-partie.md
+    title: "Quatrième partie"
+    sha256: 96a9eb037b8d2048813a0df28ca289fa637fe74b36064eed5afb3e4b6df4de1e
+    bytes: 83135
+  - path: 5-partie.md
+    title: "Cinquième partie"
+    sha256: 38644280ed9f0cc3fb3ff7dc51db49c6b03cba6b3b4370760f6f196a56f95b0f
+    bytes: 43203

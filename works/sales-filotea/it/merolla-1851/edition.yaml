@@ -1,0 +1,41 @@
+language: it
+id: merolla-1851
+title: Filotea, ossia Introduzione alla vita divota
+copyright: Public domain (anonymous Italian translation; Napoli, Giustino Merolla, 1851).
+license: LicenseRef-PublicDomain
+source:
+  title: 'archive.org, OCR of three scans: Napoli 1851 (base), Napoli 1858, Brescia 1829'
+  url: https://archive.org/details/bub_gb_SFWxmKceEfAC
+source_ids:
+  archive.org: bub_gb_SFWxmKceEfAC, bub_gb_q6LqgzUkC_QC, bub_gb_kp3VTkxadpIC
+notes: The Italian translation current in the 19th century (without the dedicatory prayer). Text established
+  by a word-by-word vote of the OCR of three scans of the same translation; OCR errors remain (about one
+  word in a few hundred). Units aligned on the French edition (a unit with a letter, e.g. 12a, has no
+  French counterpart).
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 0-preface.md
+    title: "Prefazione"
+    sha256: 709bbee931ff6129905a2a6ad37fd5ff7c14c41e00d57be0defc0a8d16515b98
+    bytes: 11052
+  - path: 1-partie.md
+    title: "Prima parte"
+    sha256: 89a29fba9fa440a56596ad1162323e66cdc4cd4b33528311bb3e7738d1e5f0c8
+    bytes: 81226
+  - path: 2-partie.md
+    title: "Seconda parte"
+    sha256: 327a5a7d101380c7caf1b8dc52b5ad35d1f3480c4c6d4c948c1d2c70ce16a69a
+    bytes: 83215
+  - path: 3-partie.md
+    title: "Terza parte"
+    sha256: 56b41411bdb5c0a410180623e1b44e7b2b4175022f4a1409563efef2119e2a41
+    bytes: 254487
+  - path: 4-partie.md
+    title: "Quarta parte"
+    sha256: 8e9ac930e8614d62240de858fb1a37ea49f2a9bb304a75b9bbd26f5c246dc179
+    bytes: 79337
+  - path: 5-partie.md
+    title: "Quinta parte"
+    sha256: 095062aecdb6b5d236e69cbbb9b580d9cd59690106ad0a69312880e9d3f244e7
+    bytes: 41306
