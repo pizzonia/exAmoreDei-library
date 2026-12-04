@@ -67,6 +67,7 @@ for this version:
 
 ## Known limits
 
+- **Denzinger** (`denzinger-bannwart`): the text quality is **mediocre**. It comes from the OCR of the scans, not proofread: some numbers of the margins were not read (their text is joined to the preceding unit), there are frequent OCR errors and the Greek columns of the 1911 edition are lost. The OCR is to be redone (see the plan of gitdocread).
 - **Parts that vary by day** (introit, collect, readings, …) are not in the Ordinary of the Mass: they are in
   the Missal of 1962 (`missale-romanum-1962`, one file per Mass, with the calendar in `calendar.yaml`);
   the Ordinary marks where they go. Votive Masses: only those that Divinum Officium has (Blessed Virgin,
