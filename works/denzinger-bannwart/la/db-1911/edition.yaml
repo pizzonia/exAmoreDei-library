@@ -10,22 +10,95 @@ source:
   url: https://archive.org/details/enchiridionsymbo00denz
 source_ids:
   archive.org: enchiridionsymbo00denz
-notes: 'Text quality mediocre: OCR not proofread, to be redone. Latin text; units: the DB numbers of the margins (about 95% of them read from the scan: the text
+notes: 'Latin text; units: the DB numbers of the margins (about 95% of them read from the scan: the text
   of a number not read is part of the preceding unit). Greek columns, notes, indexes and the appendix
-  left out; the OCR is not proofread.'
+  left out. Text quality mediocre: the OCR is not proofread and is to be redone.'
 files:
-  - path: db-0001-0499.md
-    sha256: 6773e280654d33bce9093504323dc3e459f8c62a5aff641537e6e02969db0945
-    bytes: 352229
-  - path: db-0500-0999.md
-    sha256: 497d9b34075898082d76f70fe51b7b776bac89391d729dec839db9beb8c962a2
-    bytes: 225251
-  - path: db-1000-1499.md
-    sha256: 21dffe8fd66ea86c0f9facf9ea30578aca08fb6cfece6c2b768e9bd207ab8cf6
-    bytes: 135567
-  - path: db-1500-1999.md
-    sha256: 001ee36eec79cde3113c22761fe80fd4f9e5210075017a297ab7d119ad13903c
-    bytes: 285782
-  - path: db-2000-2499.md
-    sha256: bf16a13dbc8a3047a6a6e56622eabda0905b5c5efe903cf2e8f56f74db89cc5c
-    bytes: 109566
+  - path: db-0001-0099.md
+    title: "DB 1–99 · Symboli Apostolici forma occidentalis antiquior."
+    sha256: 9d91e11d5b9a2a3c5cb2d2e9e50626801ba7a9d072b4f085e4e88f84eb349f54
+    bytes: 68878
+  - path: db-0100-0199.md
+    title: "DB 100–199 · S. ZOSIMUS 417—418."
+    sha256: 8128c0136d51c18a1586bca1d9dd72a9d5039881be4b3fdb125d6c781bb93ace
+    bytes: 66078
+  - path: db-0200-0299.md
+    title: "DB 200–299 · lOHANNES II 533—535."
+    sha256: 23655ca11b05acaaf25fbfd7a95f5b5c72eaec878613050b9d44ef19a0d39aa6
+    bytes: 83369
+  - path: db-0300-0399.md
+    title: "DB 300–399 · Coiic. NICAENUM II 787."
+    sha256: 2f69c03833e3368ab94d3804d5d6cd340d15065219ea50b765381c5de4bb0d11
+    bytes: 63958
+  - path: db-0400-0499.md
+    title: "DB 400–499 · Conc. LATERANENSE III 1179."
+    sha256: 0a7bce3ed995c6043ddd5b61cf229701c5530ee324c2a6c9da878ffc3307f1e6
+    bytes: 70256
+  - path: db-0500-0599.md
+    title: "DB 500–599 · BENEBICTUS XII 1334—1342."
+    sha256: c819c99568e87ab9bf76672a9b302f6989884181203854d926218f398b0acb43
+    bytes: 23495
+  - path: db-0600-0699.md
+    title: "DB 600–699 · sive electorcs bene vel male elegerint, operibus electi debe- mus …"
+    sha256: 0ba9d8139e345b5c80549d17e5ef6f48b212775af8b6a24fa494ca8848771454
+    bytes: 32697
+  - path: db-0700-0799.md
+    title: "DB 700–799 · Sextum sacramentum est ORDINIS, cuius materia (596) gg illud, per …"
+    sha256: 568390073e9b71d7ac07abc5360c465051cf5f1a5837214a026172aca641d6ed
+    bytes: 55768
+  - path: db-0800-0899.md
+    title: "DB 800–899"
+    sha256: f91bbe5e5f910b5565bfb866eb7c9afdfddc843c2dfb9210c7988a9f5f3685fb
+    bytes: 52125
+  - path: db-0900-0999.md
+    title: "DB 900–999 · PIUS IV 1559-1565."
+    sha256: 5dd0201ecb4d5c545446f442d7d8113b367a676379d73a526a074d7531cabb8a
+    bytes: 61478
+  - path: db-1000-1099.md
+    title: "DB 1000–1099 · S. PIUS y 1566-1572."
+    sha256: 7442b2a0e318928065717c33b35b5810cc9b68f333596d32c682e95074ff7052
+    bytes: 28923
+  - path: db-1100-1199.md
+    title: "DB 1100–1199 · «Ego N. Constitutioni apostolicae INNOCENTII X, datae die 31. Maii …"
+    sha256: e78dc7aa7e2c567823b96b774ee7b1df098e83e0efc4c7fcc5b5e16520bff53d
+    bytes: 23026
+  - path: db-1200-1299.md
+    title: "DB 1200–1299"
+    sha256: 642bb49646b9ad558a6adfb4185d112576c7f99802dc8c8cda414020fc27cf0f
+    bytes: 23836
+  - path: db-1300-1399.md
+    title: "DB 1300–1399 · INNOCENTIUS' XII 1691— 1700."
+    sha256: 477b71bea294e3b3874ce2989ad3481c671ddba927adb9feb45779142ef226c4
+    bytes: 21579
+  - path: db-1400-1499.md
+    title: "DB 1400–1499 · BENEDICTUS XIV 1740-1758."
+    sha256: 0184bc4ba955d3986a169548a868c706fee8545e982f3e682114c6f923c4f270
+    bytes: 38531
+  - path: db-1500-1599.md
+    title: "DB 1500–1599 · dicimus, dum idem ille demonstrabit, poenitere se pec- caminosae suae …"
+    sha256: 977a37db1fdb161abb705e021511b4f6a0f3814e5bec348d92a49e67237f9e59
+    bytes: 63065
+  - path: db-1600-1699.md
+    title: "DB 1600–1699 · PIUS yil 1800—1823."
+    sha256: 4678a25833e55a9bba2c803f856f2b592665622b58114aca6192a4c3dc9486f9
+    bytes: 77331
+  - path: db-1700-1799.md
+    title: "DB 1700–1799 · Apostolica reprobamus, proscribimus atque damnamus, easque ab omnibus …"
+    sha256: 1560d1856d3ea016fa3aa8ca0afca3b32ea9bdcc7e53af527ed02ebfce7f04d9
+    bytes: 33337
+  - path: db-1800-1899.md
+    title: "DB 1800–1899 · LEO XIII 1878—1903."
+    sha256: 36eaa27af710ad9bf6c275522967180ec775dd1c51a0573f997b95e782a3dbb5
+    bytes: 56889
+  - path: db-1900-1999.md
+    title: "DB 1900–1999 · quotiescunque testimonium aliquod biblicum, ut ad fidei pertinens …"
+    sha256: db4b3623c9b47648899a24c4bbd4711d9680d520832e3af9c816e1833bcc0a43
+    bytes: 55488
+  - path: db-2000-2099.md
+    title: "DB 2000–2099 · quid de motivis credibilitatis, quid de externa"
+    sha256: 8a5647b22bc1072ca9a4eb9c8706fa99daf6721ab5a58e0ce41a82b3e0be908d
+    bytes: 67929
+  - path: db-2100-2199.md
+    title: "DB 2100–2199"
+    sha256: 8252ae0247e55c6b2c018aec984f08f23eb6da398d51b2da28b037fc86a0cf79
+    bytes: 41719
