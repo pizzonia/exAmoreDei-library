@@ -1,0 +1,17 @@
+language: en
+id: do
+title: St Michael the Archangel
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/English/Ordo/Ordo.txt [prayers after Low Mass]@d6c806624c9d
+notes: "Prayer of Leo XIII (1886), from the prayers after Low Mass. Units: the three clauses of the prayer, numbered as the Latin text."
+files:
+  - path: text.md
+    sha256: 778ef898532e25197c5de018ada0ef9c91935f536fb56339f4e7add2bd97786e
+    bytes: 432

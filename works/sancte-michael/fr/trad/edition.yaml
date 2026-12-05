@@ -1,0 +1,12 @@
+language: fr
+id: trad
+title: Saint Michel Archange
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (traditional French translation of the prayers after Low Mass, as printed in the missals of the first half of the 20th century).
+license: LicenseRef-PublicDomain
+notes: "Traditional French text of the prayer of Leo XIII (1886); units: the three clauses of the prayer, numbered as the Latin text."
+files:
+  - path: text.md
+    sha256: 86d9bd1644b5572ecff6b4546ea955881b47ec51e06f2efab5ee1c1cfb62217a
+    bytes: 449

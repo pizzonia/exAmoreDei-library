@@ -1,0 +1,17 @@
+language: it
+id: do
+title: San Michele Arcangelo
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/Italiano/Ordo/Ordo.txt [prayers after Low Mass]@d6c806624c9d
+notes: "Prayer of Leo XIII (1886), from the prayers after Low Mass. Units: the three clauses of the prayer, numbered as the Latin text. The stress mark of «sòggioghi» removed."
+files:
+  - path: text.md
+    sha256: d81d9142adce540efd8c1dc7fed981ad352ebff0e22d09212e86e487d56f77f1
+    bytes: 414

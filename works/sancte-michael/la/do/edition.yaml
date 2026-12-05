@@ -1,0 +1,17 @@
+language: la
+id: do
+title: Sancte Michael Archangele
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/Latin/Ordo/Ordo.txt [prayers after Low Mass]@d6c806624c9d
+notes: "Prayer of Leo XIII (1886), from the prayers after Low Mass. Units: the three clauses of the prayer, numbered as the Latin text. Capitals normalized (Sátanam, cæléstis)."
+files:
+  - path: text.md
+    sha256: d41be208bb98b9097d60269bfe844880b41e4f1cd406e80b0e6e473e504c16c5
+    bytes: 441

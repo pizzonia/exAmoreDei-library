@@ -1,0 +1,24 @@
+id: sancte-michael
+kind: prayer
+reference_scheme: units
+title:
+  la: Sancte Michael Archangele
+  it: San Michele Arcangelo
+  fr: Saint Michel Archange
+  en: St Michael the Archangel
+description:
+  it: "Preghiera di Leone XIII a san Michele Arcangelo, recitata dopo la Messa bassa (preghiere leonine)."
+  en: "Prayer of Leo XIII to St Michael the Archangel, said after Low Mass (Leonine prayers)."
+authors:
+- name: Leo XIII
+  role: author
+date: "1886"
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: fr
+  id: trad
+- language: en
+  id: do
