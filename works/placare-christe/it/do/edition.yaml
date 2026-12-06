@@ -1,0 +1,18 @@
+language: it
+id: do
+title: Placare, Christe, servulis (Tutti i Santi)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/Italiano/Sancti/11-01.txt [Hymnus Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 29f97ba15197727bade6298934a85419f07f494e1d6dabd0886e069bbd160e1d
+    bytes: 950

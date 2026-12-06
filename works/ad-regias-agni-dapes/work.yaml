@@ -1,0 +1,14 @@
+id: ad-regias-agni-dapes
+kind: hymn
+reference_scheme: units
+title:
+  la: Ad regias Agni dapes
+  it: Ad regias Agni dapes (Al banchetto regale dell’Agnello)
+  en: Ad regias Agni dapes
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

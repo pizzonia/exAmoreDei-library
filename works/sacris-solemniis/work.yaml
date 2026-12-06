@@ -1,0 +1,14 @@
+id: sacris-solemniis
+kind: hymn
+reference_scheme: units
+title:
+  la: Sacris solemniis (Panis angelicus)
+  it: Sacris solemniis (Panis angelicus)
+  en: Sacris solemniis (Panis angelicus)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

@@ -1,0 +1,18 @@
+language: en
+id: do
+title: Benedictus (Canticle of Zachary)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/English/Psalterium/Psalmorum/Psalm231.txt [canticle]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: b0d605f76e8408eca1f50d3dd6e7a6d3f1f0d05d64726a4e6025b0e533eb4f25
+    bytes: 1423

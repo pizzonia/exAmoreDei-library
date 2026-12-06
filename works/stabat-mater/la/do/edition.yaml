@@ -1,0 +1,18 @@
+language: la
+id: do
+title: Stabat Mater (sequentia)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/Latin/Sancti/09-15.txt [Sequentia]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 5dfe310f05ade54d769b87a51dfb3b974e6aab4f3561e3405c867685f2ff48c5
+    bytes: 1779

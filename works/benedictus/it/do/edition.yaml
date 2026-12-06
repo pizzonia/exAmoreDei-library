@@ -1,0 +1,18 @@
+language: it
+id: do
+title: Benedictus (Cantico di Zaccaria)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/Italiano/Psalterium/Psalmorum/Psalm231.txt [canticle]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: f9035400ff19e0a8ee7c7aec273dd580cc5ce7b170d3517f1091231aca64ae3f
+    bytes: 1470

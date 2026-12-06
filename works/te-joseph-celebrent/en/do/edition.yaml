@@ -1,0 +1,18 @@
+language: en
+id: do
+title: Te, Joseph, celebrent
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/English/Sancti/03-19.txt [Hymnus Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 76ae8371e4eddbded83b2c0a9249cf821580fcb3226cce8ccec1f642ef197325
+    bytes: 1126

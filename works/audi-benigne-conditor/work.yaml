@@ -1,0 +1,14 @@
+id: audi-benigne-conditor
+kind: hymn
+reference_scheme: units
+title:
+  la: Audi, benigne Conditor
+  it: Audi, benigne Conditor (Ascolta, o Creatore benigno)
+  en: Audi, benigne Conditor
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

@@ -1,0 +1,18 @@
+language: en
+id: do
+title: Ad regias Agni dapes
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/English/Psalterium/Special/Major Special.txt [Hymnus Pasch Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 9d0913367aa4f8105ea3eb4165f7502ae5e522cf501b7005e2cacdf054e694e6
+    bytes: 1210

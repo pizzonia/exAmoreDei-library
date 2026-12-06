@@ -1,0 +1,14 @@
+id: ubi-caritas
+kind: hymn
+reference_scheme: units
+title:
+  la: Ubi caritas
+  it: Ubi caritas (Dov’è carità e amore)
+  en: Ubi caritas
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

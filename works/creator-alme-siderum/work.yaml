@@ -1,0 +1,14 @@
+id: creator-alme-siderum
+kind: hymn
+reference_scheme: units
+title:
+  la: Creator alme siderum
+  it: Creator alme siderum (Creatore degli astri)
+  en: Creator alme siderum
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

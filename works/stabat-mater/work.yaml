@@ -1,0 +1,14 @@
+id: stabat-mater
+kind: hymn
+reference_scheme: units
+title:
+  la: Stabat Mater (sequentia)
+  it: Stabat Mater (sequenza)
+  en: Stabat Mater (sequence)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

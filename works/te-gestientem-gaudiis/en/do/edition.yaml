@@ -1,0 +1,18 @@
+language: en
+id: do
+title: Te gestientem gaudiis (Holy Rosary)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/English/Sancti/10-07.txt [Hymnus Vespera 3]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 63f71719e6e548e809c303f9c887b3b15f17678058c204a48c0f7eed845d305d
+    bytes: 1004

@@ -1,0 +1,18 @@
+language: it
+id: do
+title: Jesu, dulcis memoria (Gesù, dolce ricordo)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/Italiano/Tempora/Nat2-0.txt [Hymnus Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 98eac04cf96549543b11c9dc0247f5b12baa58e3116cfc8239644988a3176f63
+    bytes: 744

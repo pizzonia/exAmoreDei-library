@@ -1,0 +1,18 @@
+language: it
+id: do
+title: Victimae paschali laudes (sequenza di Pasqua)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/Italiano/Tempora/Pasc0-0.txt [Sequentia]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: ba1cf976de3aa9c15e63574f4a7b1c8a90f3fa516205fcf3e7a1473634a2738b
+    bytes: 768

@@ -1,0 +1,14 @@
+id: te-gestientem-gaudiis
+kind: hymn
+reference_scheme: units
+title:
+  la: Te gestientem gaudiis (Ss. Rosarii)
+  it: Te gestientem gaudiis (Santo Rosario)
+  en: Te gestientem gaudiis (Holy Rosary)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

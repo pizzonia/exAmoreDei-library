@@ -1,0 +1,14 @@
+id: te-saeculorum-principem
+kind: hymn
+reference_scheme: units
+title:
+  la: Te saeculorum Principem (Christi Regis)
+  it: Te saeculorum Principem (Cristo Re)
+  en: Te saeculorum Principem (Christ the King)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

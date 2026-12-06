@@ -1,0 +1,14 @@
+id: lauda-sion
+kind: hymn
+reference_scheme: units
+title:
+  la: Lauda, Sion (sequentia; Ecce panis Angelorum)
+  it: Lauda, Sion (sequenza; Ecce panis Angelorum)
+  en: Lauda, Sion (sequence; Ecce panis Angelorum)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

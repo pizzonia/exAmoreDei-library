@@ -1,0 +1,14 @@
+id: te-joseph-celebrent
+kind: hymn
+reference_scheme: units
+title:
+  la: Te, Joseph, celebrent
+  it: Te, Joseph, celebrent (Te, Giuseppe, celebrino)
+  en: Te, Joseph, celebrent
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

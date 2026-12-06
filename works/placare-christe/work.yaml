@@ -1,0 +1,14 @@
+id: placare-christe
+kind: hymn
+reference_scheme: units
+title:
+  la: Placare, Christe, servulis (Omnium Sanctorum)
+  it: Placare, Christe, servulis (Tutti i Santi)
+  en: Placare, Christe, servulis (All Saints)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

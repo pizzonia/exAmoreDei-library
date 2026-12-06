@@ -1,0 +1,18 @@
+language: it
+id: do
+title: Te splendor et virtus Patris (a san Michele)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/Italiano/Sancti/05-08.txt [Hymnus Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: e6a29d364e5bb9549c8b0b218e00be2fea95749e4d036deec85d14ec02bcd60f
+    bytes: 808

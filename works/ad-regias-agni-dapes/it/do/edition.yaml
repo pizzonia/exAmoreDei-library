@@ -1,0 +1,18 @@
+language: it
+id: do
+title: Ad regias Agni dapes (Al banchetto regale dell’Agnello)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/Italiano/Psalterium/Special/Major Special.txt [Hymnus Pasch Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 55757e627c9a69cee41b78223501cc91a4cb508b1a6790925fe8c2cf495bfc45
+    bytes: 1201

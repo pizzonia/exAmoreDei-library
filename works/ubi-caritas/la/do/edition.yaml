@@ -1,0 +1,18 @@
+language: la
+id: do
+title: Ubi caritas
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/Latin/Tempora/Quad6-4.txt [Post Missam|Ubi c.ritas|Dov'è carità|Where charity]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 4540141e2b32bdca1cf130a705fcf4f37dcf591059dbedcbf574bd2ab4d595a6
+    bytes: 655

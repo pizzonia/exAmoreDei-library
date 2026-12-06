@@ -1,0 +1,14 @@
+id: jesu-dulcis-memoria
+kind: hymn
+reference_scheme: units
+title:
+  la: Jesu, dulcis memoria
+  it: Jesu, dulcis memoria (Gesù, dolce ricordo)
+  en: Jesu, dulcis memoria
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

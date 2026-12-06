@@ -1,0 +1,14 @@
+id: jesu-redemptor-omnium
+kind: hymn
+reference_scheme: units
+title:
+  la: Jesu, Redemptor omnium
+  it: Jesu, Redemptor omnium (Gesù, Redentore di tutti)
+  en: Jesu, Redemptor omnium
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

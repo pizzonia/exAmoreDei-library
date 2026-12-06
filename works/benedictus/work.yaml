@@ -1,0 +1,14 @@
+id: benedictus
+kind: hymn
+reference_scheme: units
+title:
+  la: Benedictus
+  it: Benedictus (Cantico di Zaccaria)
+  en: Benedictus (Canticle of Zachary)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

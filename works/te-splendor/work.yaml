@@ -1,0 +1,14 @@
+id: te-splendor
+kind: hymn
+reference_scheme: units
+title:
+  la: Te splendor et virtus Patris (S. Michael)
+  it: Te splendor et virtus Patris (a san Michele)
+  en: Te splendor et virtus Patris (St Michael)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

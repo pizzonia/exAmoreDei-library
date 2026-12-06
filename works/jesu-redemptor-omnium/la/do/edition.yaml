@@ -1,0 +1,18 @@
+language: la
+id: do
+title: Jesu, Redemptor omnium
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/Latin/Sancti/12-25.txt [Hymnus Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: b094194ea695662895002f16f204445a2d232048625136efc790f30bf2273016
+    bytes: 905

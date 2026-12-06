@@ -1,0 +1,18 @@
+language: en
+id: do
+title: O gloriosa virginum
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/English/Commune/C11.txt [Hymnus Laudes]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 62b12afca187ff1f22592064e86e6d7cfa8d6dc6dc59d516e50752906f744910
+    bytes: 662

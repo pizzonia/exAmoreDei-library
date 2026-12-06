@@ -1,0 +1,18 @@
+language: la
+id: do
+title: Benedictus
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/Latin/Psalterium/Psalmorum/Psalm231.txt [canticle]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: ef168df00c7b67499298a4a2ebb070e47416b0add167bc42ed859d46911c0a4c
+    bytes: 1320

@@ -1,0 +1,18 @@
+language: la
+id: do
+title: Lauda, Sion (sequentia; Ecce panis Angelorum)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: missa/Latin/Tempora/Pent01-4.txt [Sequentia]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 4071e77cab5298f2e38114eb6ae22cd507eb566286a6f715940bb22e6b7a5162
+    bytes: 2522

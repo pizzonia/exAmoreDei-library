@@ -1,0 +1,18 @@
+language: en
+id: do
+title: Te saeculorum Principem (Christ the King)
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/English/Sancti/10-DU.txt [Hymnus Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 41b78489a43121906b9afededef9361db94faf3955eed270b8c0b14540b0ffe5
+    bytes: 1175

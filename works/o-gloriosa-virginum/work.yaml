@@ -1,0 +1,14 @@
+id: o-gloriosa-virginum
+kind: hymn
+reference_scheme: units
+title:
+  la: O gloriosa virginum
+  it: O gloriosa virginum (O gloriosa fra le vergini)
+  en: O gloriosa virginum
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do

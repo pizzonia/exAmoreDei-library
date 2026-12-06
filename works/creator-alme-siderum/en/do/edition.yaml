@@ -1,0 +1,18 @@
+language: en
+id: do
+title: Creator alme siderum
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+source_ids:
+  divinum-officium: horas/English/Psalterium/Special/Major Special.txt [Hymnus Adv Vespera]@d6c806624c9d
+notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
+  as the Latin text.'
+files:
+  - path: text.md
+    sha256: 67407160e3332d6df82187dc4020147e94b54a0244d31de6ce4f07ade09cab7b
+    bytes: 989

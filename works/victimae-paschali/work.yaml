@@ -1,0 +1,14 @@
+id: victimae-paschali
+kind: hymn
+reference_scheme: units
+title:
+  la: Victimae paschali laudes (sequentia)
+  it: Victimae paschali laudes (sequenza di Pasqua)
+  en: Victimae paschali laudes (Easter sequence)
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: en
+  id: do
