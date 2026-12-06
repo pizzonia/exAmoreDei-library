@@ -1,0 +1,12 @@
+id: salve-caput-cruentatum
+kind: hymn
+reference_scheme: units
+title:
+  la: Salve, caput cruentatum
+  it: Salve, capo insanguinato
+  en: Hail, bloodstained Head
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

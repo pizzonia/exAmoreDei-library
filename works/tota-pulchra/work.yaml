@@ -1,0 +1,12 @@
+id: tota-pulchra
+kind: hymn
+reference_scheme: units
+title:
+  la: "Tota pulchra es, Maria"
+  it: "Tutta bella sei, Maria"
+  en: "Tota pulchra es, Maria"
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

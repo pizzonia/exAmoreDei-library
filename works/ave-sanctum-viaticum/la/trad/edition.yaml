@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: "Ave, sanctum viaticum"
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1878).
+license: LicenseRef-PublicDomain
+source:
+  title: "Joseph Mohr, Cantiones sacrae: a collection of hymns and devotional chants, Ratisbon/New York/Cincinnati: F. Pustet, 1878"
+  url: https://archive.org/details/CantionesSacrae
+notes: "Cantiones sacrae (1878), no. 163 (Missa privata IV, Ad Communionem), pp. 362-363; text read from the scan (chant/stress accents omitted). The book gives two stanzas."
+files:
+  - path: text.md
+    sha256: 7c9ac5839751ac7246dfc2ef84e2c2066437c8b07aad7f0fe7c5ab9184d3ec3f
+    bytes: 402

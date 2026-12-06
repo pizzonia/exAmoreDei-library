@@ -1,0 +1,12 @@
+id: o-esca-viatorum
+kind: hymn
+reference_scheme: units
+title:
+  la: O esca viatorum
+  it: O cibo dei pellegrini
+  en: O esca viatorum
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

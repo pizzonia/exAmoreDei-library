@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Languentibus in purgatorio
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1920).
+license: LicenseRef-PublicDomain
+source:
+  title: The St. Gregory Hymnal and Catholic Choir Book, ed. Nicola A. Montani, Philadelphia, 1920
+  url: https://archive.org/details/thestgregoryhymn23673gut
+notes: "St. Gregory Hymnal (1920), No. 249, p. 434 (\"Solesmes chant\", sixth mode); checked on the page image of the scan (Project Gutenberg ebook 23673). The book prints \"lanquent\" in stanza 2, corrected here to \"languent\"; \"AEternisque\" written \"Aeternisque\"."
+files:
+  - path: text.md
+    sha256: fa6021f64a9f8737d6747e37e91e5912a5c789dd31b83d9e8ab22a6e1ae8664b
+    bytes: 642

@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Media vita
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
+  url: https://archive.org/details/7liber-usualis-1913
+notes: "Liber Usualis 1913, Variae preces pro diversis temporibus, Tempore Septuagesimae, pp. 53*-54* (Responsorium); checked on the scan (accents of the chant omitted; the repetendum \"Sancte etc.\" given as \"R. Sancte.\")."
+files:
+  - path: text.md
+    sha256: 69373b738e3d1df86acfea31d7fd6bd2d8b1ff3468c9199ff76309f4fc775eed
+    bytes: 501

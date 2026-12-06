@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Parce Domine
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
+  url: https://archive.org/details/7liber-usualis-1913
+notes: "Liber Usualis 1913, Supplicatio, p. 22*; checked on the scan (accents of the chant omitted). The book prints only the antiphon, without the later verses (Flectamus iram vindicem etc.), which are therefore not included."
+files:
+  - path: text.md
+    sha256: 23b134c3f4ff6af26a7c78c2d46a3c09deeb63dbb436bc08a28f05627d4939af
+    bytes: 127

@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Adeste fideles
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
+  url: https://archive.org/details/7liber-usualis-1913
+notes: "Liber Usualis 1913, Variae preces pro diversis temporibus, pp. 52*-53* (four stanzas); checked on the scan (accents of the chant and the asterisks of the repeats omitted; the abbreviated refrain \"Venite, adoremus, etc.\" kept as cue)."
+files:
+  - path: text.md
+    sha256: ddca594d635304124ac3f6fe21ca553168241af2158a6296f04c975fb9798f61
+    bytes: 611

@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Pone luctum, Magdalena
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1908).
+license: LicenseRef-PublicDomain
+source:
+  title: Readings from Latin Verse, with Notes, ed. Curtis C. Bushnell, Boston, Allyn and Bacon, 1908
+  url: https://archive.org/details/readingsfromlat00bushgoog
+notes: "Readings from Latin Verse (1908), pp. 42-43, \"Pone Luctum, Magdalena\" (Anonymous); checked on the scan."
+files:
+  - path: text.md
+    sha256: 7607d3fb6ce2d7038bfe7db46731496eb5f5896b8c9ad277dbc8901c9b889b27
+    bytes: 933

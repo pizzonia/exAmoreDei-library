@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Homo quidam
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
+  url: https://archive.org/details/7liber-usualis-1913
+notes: "Liber Usualis 1913, Variae preces in honorem Ss. Sacramenti, pp. 30*-31* (Responsorium); checked on the scan (accents of the chant omitted; the repetendum \"Quia\" given as \"R. Quia.\")."
+files:
+  - path: text.md
+    sha256: 11de865989a02539e6ee6f8af3cef203c139d7441b13ab8fe0aa0b942e79d7e3
+    bytes: 334

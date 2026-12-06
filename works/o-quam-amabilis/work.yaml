@@ -1,0 +1,12 @@
+id: o-quam-amabilis
+kind: hymn
+reference_scheme: units
+title:
+  la: O quam amabilis
+  it: O quanto sei amabile
+  en: O quam amabilis
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: "O via, vita, veritas"
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1878).
+license: LicenseRef-PublicDomain
+source:
+  title: "Joseph Mohr, Cantiones sacrae: a collection of hymns and devotional chants, Ratisbon/New York/Cincinnati: F. Pustet, 1878"
+  url: https://archive.org/details/CantionesSacrae
+notes: "Cantiones sacrae (1878), no. 152 (Missa privata III, Ad Epistolam; music J. B. Benz), pp. 342-343; text read from the scan (chant/stress accents omitted). The same two stanzas in the Catholic Hymnal (1920), no. 49."
+files:
+  - path: text.md
+    sha256: 1de7b6f4a990d5f640058ef6ef1d2553cdef2fc70409fa7875ae47ad4dc18584
+    bytes: 439

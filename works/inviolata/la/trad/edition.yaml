@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Inviolata
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: "Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)"
+  url: https://archive.org/details/7liber-usualis-1913
+notes: "Liber Usualis 1913, Variae preces in honorem B. M. V., Inviolata (Sequentia), pp. 36*-37*; checked on the scan (accents of the chant omitted)."
+files:
+  - path: text.md
+    sha256: 8aeddbe1c07c49dcbb46219dd2cdba47da4df24cdc2651da838ace85f10b22aa
+    bytes: 440

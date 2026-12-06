@@ -1,0 +1,36 @@
+language: it
+id: varie
+title: Lodi sacre tradizionali
+format: gdr-markdown/1
+direction: ltr
+copyright: Traditional texts, public domain (authors dead for more than 70 years, or anonymous texts printed before
+  1925).
+license: LicenseRef-PublicDomain
+source:
+  title: Old printings on archive.org and other sources, one per song (see notes)
+notes: 'Songs of the index of the hymnal «Kyriale Romanum» (Priorato San Marco) missing from the library; one division
+  per song, units: stanzas; refrains are part of the first stanza. Sources: Dormi, non piangere: Collezione cattolica
+  di devotissime preghiere a Dio a Maria ed a'' Santi (Palermo, 1855), ''La ninna a Gesù Bambino'', pp. 10–11 —
+  https://archive.org/details/bub_gb_-Eu45bO-klwC/page/n13; Fermarono i cieli: Collezione cattolica di devotissime
+  preghiere a Dio a Maria ed a'' Santi (Palermo, 1855), pp. 11–12 — https://archive.org/details/bub_gb_-Eu45bO-klwC/page/n14;
+  Lieti pastori: Corona di sacre canzoni, o Laude spirituali di più divoti autori (1689), ''A'' Pastori'', pp. 270–272
+  — https://archive.org/details/bub_gb_7uL3ub6EfJYC/page/n314; Tu scendi dalle stelle: Opere complete di Santo Alfonso
+  Maria de Liguori (1831), ''A Gesù Bambino'', pp. 199–200 — https://archive.org/details/bub_gb_skkNPbDW48IC/page/n204;
+  Ave purissima fonte d''amore: L. Livi, Collana di laudi sacre con musica (Bologna, 1915), pp. 3–4 — https://archive.org/details/LiviCollanaLaudi1915/page/n2;
+  Cristo risusciti: A. Della Porta, La nostra Fede. Dottrina cristiana spiegata ai fanciulli, Classe quarta (Milano,
+  Vallardi, 1924), p. 109 — https://archive.org/details/bibl_3044_1924_FGM/page/n110; Di mille colpe reo: Divozione
+  alle tre ore dell''agonia di Gesù Cristo nostro Redentore composta in Lima nel Perù (1826), p. 18 — https://archive.org/details/bub_gb_ortcWuIkH6AC;
+  Gesù mio, con dure funi: Raccolta di canzonette spirituali (Camerino: Nazzareno Savini, 1873), ''A Gesù appassionato'',
+  pp. 18–19 — https://archive.org/details/bub_gb_oOP91PIyo5AC/page/n21; O fieri flagelli: Opere spirituali del beato
+  Alfonso de'' Liguori, Parte prima, ed. decima nona (1831), pp. 149–150 — https://archive.org/details/bub_gb_lLWE4Gw0E6oC/page/n123;
+  Lodiamo cantando: Livio Livi, Collana di laudi sacre con musica (1915), pp. 38–40 — https://archive.org/details/LiviCollanaLaudi1915/page/n37;
+  Mille volte benedetta: G. Bosco, Scelta di laudi sacre, 3rd ed. (Torino 1879), pp. 42–43 (reprint in Opere edite,
+  vol. 176) — https://www.documentacatholicaomnia.eu/03d/1815-1888,_Bosco_Giovanni,_Vol_176_scelta_di_laudi_sacre,_IT.pdf;
+  Stava Maria dolente: Opere di Evasio Leone, Tomo 1 (1825), ''Pianto di Maria'', pp. 117–120 — https://archive.org/details/bub_gb_No_O9TaYhlUC/page/n117;
+  A San Giuseppe: G. Bosco, Scelta di laudi sacre, 3rd ed. (Torino 1879), pp. 57–58 (reprint in Opere edite, vol.
+  176) — https://www.documentacatholicaomnia.eu/03d/1815-1888,_Bosco_Giovanni,_Vol_176_scelta_di_laudi_sacre,_IT.pdf;
+  La pace dei santi: Samuele Biava, Melodie sacre (6th ed., Milano 1838), p. 41 — https://archive.org/details/bub_gb_o8yrb3kXEQ4C/page/n60'
+files:
+  - path: text.md
+    sha256: 708fbb9241fc8fd760981a1a8d2a97fcd442dbace6fd0ecbaa4f62bb9c01fa28
+    bytes: 19677

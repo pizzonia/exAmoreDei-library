@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: O filii et filiae
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
+  url: https://archive.org/details/7liber-usualis-1913
+notes: "Liber Usualis 1913, Variae preces pro diversis temporibus, Tempore Paschali, pp. 64*-67* (twelve stanzas, each followed by \"R. Alleluia\"; the opening triple Alleluia, repeated by the choir, is unit 1); checked on the scan (accents of the chant and small capitals omitted)."
+files:
+  - path: text.md
+    sha256: b7ae174bdefd6d4611ebc3c303a32ced2b45b07e35953b4b49d67f41f991ba7d
+    bytes: 1368

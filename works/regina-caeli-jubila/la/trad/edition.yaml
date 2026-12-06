@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: "Regina coeli, jubila"
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1920).
+license: LicenseRef-PublicDomain
+source:
+  title: "The St. Gregory Hymnal and Catholic Choir Book, ed. Nicola A. Montani, Philadelphia 1920 (Project Gutenberg #23673)"
+  url: https://archive.org/details/thestgregoryhymn23673gut
+notes: "St. Gregory Hymnal (1920), no. 207 (\"Traditional Melody 1584\"), pp. 319-320; stanzas 1-9 checked on the page images, stanza 10 from the Project Gutenberg transcription (identical in the American Catholic Hymnal, 1913, no. 374). The refrain \"Alleluia! Laetare, O Maria!\" is printed once in the music and written out here for each stanza."
+files:
+  - path: text.md
+    sha256: 97f037b1d284f2d7a16f7c32317477d4c6cc14afbc4fdd6f7f14227148411a59
+    bytes: 1092

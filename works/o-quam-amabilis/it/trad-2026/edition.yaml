@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: O quanto sei amabile
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: f202419125d1c5ac028623f4edf18b50f161f4b9ef7d56d14b887898c0b9e2d2
+    bytes: 779

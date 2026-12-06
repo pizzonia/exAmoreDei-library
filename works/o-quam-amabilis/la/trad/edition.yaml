@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: O quam amabilis
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1878).
+license: LicenseRef-PublicDomain
+source:
+  title: "Joseph Mohr, Cantiones sacrae: a collection of hymns and devotional chants, Ratisbon/New York/Cincinnati: F. Pustet, 1878"
+  url: https://archive.org/details/CantionesSacrae
+notes: "Cantiones sacrae (1878), no. 50* (Festum SS. Nominis Jesu; melody of 1635), pp. 107-108; text read from the scan (chant/stress accents omitted)."
+files:
+  - path: text.md
+    sha256: 789642af46088609c6cca7b627c171fb64b92ecfe1066b8cbe05ed3a0b592b77
+    bytes: 680

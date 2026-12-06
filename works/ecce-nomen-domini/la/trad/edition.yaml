@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Ecce nomen Domini Emmanuel
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1920).
+license: LicenseRef-PublicDomain
+source:
+  title: The St. Gregory Hymnal and Catholic Choir Book, ed. Nicola A. Montani, Philadelphia, 1920
+  url: https://archive.org/details/thestgregoryhymn23673gut
+notes: St. Gregory Hymnal (1920), No. 157, pp. 242-243; checked on the page images of the scan (Project Gutenberg ebook 23673). Printed as one continuous chant; given here as a single unit.
+files:
+  - path: text.md
+    sha256: 4a0abd0417a64fd9a27469d120e47e2c98d1c518a1c576ce35355e74362060e3
+    bytes: 376

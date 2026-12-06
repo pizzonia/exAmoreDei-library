@@ -1,0 +1,12 @@
+id: o-cor-amoris-victima
+kind: hymn
+reference_scheme: units
+title:
+  la: O Cor amoris victima
+  it: "O Cuore, vittima d’amore"
+  en: O Cor amoris victima
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

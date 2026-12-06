@@ -1,0 +1,12 @@
+id: puer-natus
+kind: hymn
+reference_scheme: units
+title:
+  la: Puer natus in Bethlehem
+  it: Un Bambino è nato a Betlemme
+  en: A Child is born in Bethlehem
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

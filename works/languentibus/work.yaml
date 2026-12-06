@@ -1,0 +1,12 @@
+id: languentibus
+kind: hymn
+reference_scheme: units
+title:
+  la: Languentibus in purgatorio
+  it: Per chi langue nel purgatorio
+  en: For those who languish in Purgatory
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

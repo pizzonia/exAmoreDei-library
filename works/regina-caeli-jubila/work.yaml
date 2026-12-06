@@ -1,0 +1,12 @@
+id: regina-caeli-jubila
+kind: hymn
+reference_scheme: units
+title:
+  la: "Regina coeli, jubila"
+  it: "Regina del cielo, esulta"
+  en: "Regina coeli, jubila"
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

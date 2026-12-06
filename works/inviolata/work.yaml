@@ -1,0 +1,12 @@
+id: inviolata
+kind: hymn
+reference_scheme: units
+title:
+  la: Inviolata
+  it: Inviolata
+  en: Inviolata
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

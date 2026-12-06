@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Salve, caput cruentatum
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1908).
+license: LicenseRef-PublicDomain
+source:
+  title: Readings from Latin Verse, with Notes, ed. Curtis C. Bushnell, Boston, Allyn and Bacon, 1908
+  url: https://archive.org/details/readingsfromlat00bushgoog
+notes: "Readings from Latin Verse (1908), pp. 44-45, \"Salve, Caput Cruentatum\" (ascribed there to Bernard of Clairvaux; the editor notes it is a selection from the seven-part rhythm on the members of Christ, part \"Ad faciem\"); checked on the scan. Five-line stanzas as printed."
+files:
+  - path: text.md
+    sha256: d6fd274ef7bb1329b697104178ae80b1c2ab61a58707fc693a38fce2631e3c8e
+    bytes: 1405

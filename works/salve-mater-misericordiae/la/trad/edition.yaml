@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Salve mater misericordiae
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: "Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)"
+  url: https://archive.org/details/7liber-usualis-1913
+notes: "Liber Usualis 1913, Variae preces in honorem B. M. V., Salve mater, pp. 39*-41*; checked on the scan (accents of the chant omitted). Stanza 1: the print divides \"omne stransgrederis\", read as \"omnes transgrederis\". The refrain is repeated after each stanza (\"Salve\")."
+files:
+  - path: text.md
+    sha256: 2e25b7f232edd51ccd13aa0a1389cbee0418c696904cca041b7f93ad154afd4d
+    bytes: 1149

@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: "O Cuore, vittima d’amore"
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: ccecf81265f772dd120726ac0c73385fa49afbcb0f6f3f6e439dd1f35418d1b6
+    bytes: 446

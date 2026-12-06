@@ -1,0 +1,12 @@
+id: ave-sanctum-viaticum
+kind: hymn
+reference_scheme: units
+title:
+  la: "Ave, sanctum viaticum"
+  it: "Salve, santo Viatico"
+  en: "Ave, sanctum viaticum"
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

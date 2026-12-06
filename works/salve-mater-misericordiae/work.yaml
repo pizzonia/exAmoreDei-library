@@ -1,0 +1,12 @@
+id: salve-mater-misericordiae
+kind: hymn
+reference_scheme: units
+title:
+  la: Salve mater misericordiae
+  it: "Salve, Madre di misericordia"
+  en: Salve Mater misericordiae
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

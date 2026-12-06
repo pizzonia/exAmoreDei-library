@@ -1,0 +1,12 @@
+id: adeste-fideles
+kind: hymn
+reference_scheme: units
+title:
+  la: Adeste fideles
+  it: Venite, fedeli
+  en: O come, all ye faithful
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

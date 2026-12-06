@@ -1,0 +1,12 @@
+id: ecce-nomen-domini
+kind: hymn
+reference_scheme: units
+title:
+  la: Ecce nomen Domini Emmanuel
+  it: Ecco il nome del Signore, Emmanuele
+  en: Behold the name of the Lord, Emmanuel
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

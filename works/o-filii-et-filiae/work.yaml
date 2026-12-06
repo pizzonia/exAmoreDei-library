@@ -1,0 +1,12 @@
+id: o-filii-et-filiae
+kind: hymn
+reference_scheme: units
+title:
+  la: O filii et filiae
+  it: O figli e figlie
+  en: O sons and daughters
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

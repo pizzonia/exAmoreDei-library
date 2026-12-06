@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: "Salve, santo Viatico"
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: 0b6074a578954bcc23d7f1d9ce905bb6c38b36dd47dab79fc58e79b100837a01
+    bytes: 458

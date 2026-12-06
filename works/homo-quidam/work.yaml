@@ -1,0 +1,12 @@
+id: homo-quidam
+kind: hymn
+reference_scheme: units
+title:
+  la: Homo quidam
+  it: Un uomo fece una grande cena
+  en: A certain man made a great supper
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

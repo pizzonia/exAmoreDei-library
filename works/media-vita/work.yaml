@@ -1,0 +1,12 @@
+id: media-vita
+kind: hymn
+reference_scheme: units
+title:
+  la: Media vita
+  it: Nel mezzo della vita
+  en: In the midst of life
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

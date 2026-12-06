@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: O esca viatorum
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1920).
+license: LicenseRef-PublicDomain
+source:
+  title: "The St. Gregory Hymnal and Catholic Choir Book, ed. Nicola A. Montani, Philadelphia 1920 (Project Gutenberg #23673)"
+  url: https://archive.org/details/thestgregoryhymn23673gut
+notes: "St. Gregory Hymnal (1920), no. 228a, p. 379 (melody H. Isaac); checked on the page image; the syllabified \"Dulce dine\" of the print joined as \"Dulcedine\". The American Catholic Hymnal (1913) reads \"Aperta nos in coelo\" in stanza 3."
+files:
+  - path: text.md
+    sha256: deb0bcbfcf11943ce6bd1af05b5978ddb3f8fade59758275b5138d84e5646159
+    bytes: 453

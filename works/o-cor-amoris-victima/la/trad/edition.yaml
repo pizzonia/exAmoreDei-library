@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: O Cor amoris victima
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: "American Catholic Hymnal, Marist Brothers, New York 1913"
+  url: https://archive.org/details/americancatholi00mari
+notes: "American Catholic Hymnal (1913), no. 332, p. 438; checked against the full-text OCR of the scan (the same three stanzas in the Catholic Hymnal, 1920, no. 155)."
+files:
+  - path: text.md
+    sha256: a54f80cde5124154f495815a80c1aeb14e2113a9e007cf3ff4290630e810f142
+    bytes: 390

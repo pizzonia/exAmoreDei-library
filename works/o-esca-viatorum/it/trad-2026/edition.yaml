@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: O cibo dei pellegrini
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: 2c6a09f059a191f4e90709ae94f0a736493c008a8c5d3ee0c6dac9d3e75ea243
+    bytes: 559

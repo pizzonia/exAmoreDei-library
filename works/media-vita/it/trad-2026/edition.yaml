@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: Nel mezzo della vita
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: 68edb61599f9ec43eee5da15a0e57083d616f2cdb361b9bebbc3d45da1d68ae2
+    bytes: 555

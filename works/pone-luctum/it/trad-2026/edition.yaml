@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: Deponi il lutto, Maddalena
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: 68b65c05be04a6ca32c135d7bbc3c4680c84e6405fcb51c34c1506ef67342be9
+    bytes: 1086

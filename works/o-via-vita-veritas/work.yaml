@@ -1,0 +1,12 @@
+id: o-via-vita-veritas
+kind: hymn
+reference_scheme: units
+title:
+  la: "O via, vita, veritas"
+  it: "O Via, Vita, Verità"
+  en: "O via, vita, veritas"
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

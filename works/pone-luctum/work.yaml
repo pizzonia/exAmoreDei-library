@@ -1,0 +1,12 @@
+id: pone-luctum
+kind: hymn
+reference_scheme: units
+title:
+  la: Pone luctum, Magdalena
+  it: Deponi il lutto, Maddalena
+  en: Lay aside thy mourning, Magdalen
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

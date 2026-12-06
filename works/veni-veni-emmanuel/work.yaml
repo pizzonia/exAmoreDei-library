@@ -1,0 +1,12 @@
+id: veni-veni-emmanuel
+kind: hymn
+reference_scheme: units
+title:
+  la: Veni, veni Emmanuel
+  it: Vieni, vieni, Emmanuele
+  en: O come, O come, Emmanuel
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

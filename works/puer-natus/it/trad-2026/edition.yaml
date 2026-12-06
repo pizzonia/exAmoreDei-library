@@ -1,0 +1,13 @@
+language: it
+id: trad-2026
+title: Un Bambino è nato a Betlemme
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: New Italian translation of the Latin text, prepared for this library (2026); units numbered as
+  the Latin text.
+files:
+  - path: text.md
+    sha256: 117826ac5f4d150969fcc212ab628495abc037c0023a2839115bd985d50136d9
+    bytes: 1716

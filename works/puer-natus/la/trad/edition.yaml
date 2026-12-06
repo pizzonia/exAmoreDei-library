@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: Puer natus in Bethlehem
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (1913).
+license: LicenseRef-PublicDomain
+source:
+  title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
+  url: https://archive.org/details/7liber-usualis-1913
+notes: "Liber Usualis 1913, Variae preces pro diversis temporibus, pp. 49*-52* (fourteen stanzas, refrain \"In cordis jubilo\" printed in full after the first and abbreviated after the others); checked on the scan (accents of the chant omitted)."
+files:
+  - path: text.md
+    sha256: 736846fbc80e3cd7e7acf923be9b92140b9bd5551587c934925f40a9daee93fb
+    bytes: 1579

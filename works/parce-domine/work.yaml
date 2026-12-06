@@ -1,0 +1,12 @@
+id: parce-domine
+kind: hymn
+reference_scheme: units
+title:
+  la: Parce Domine
+  it: Perdona, Signore
+  en: Spare, O Lord
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026
