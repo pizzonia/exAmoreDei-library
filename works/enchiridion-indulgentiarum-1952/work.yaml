@@ -1,0 +1,19 @@
+id: enchiridion-indulgentiarum-1952
+kind: magisterium
+reference_scheme: units
+title:
+  la: Enchiridion indulgentiarum (1952)
+  it: 'Enchiridion indulgentiarum (1952): preghiere e opere pie indulgenziate'
+  en: Enchiridion of Indulgences (1952)
+description:
+  it: La raccolta ufficiale delle preghiere e delle opere pie arricchite di indulgenze prima della riforma
+    di Paolo VI, pubblicata dalla Penitenzieria Apostolica (seconda edizione, 1952).
+  en: The official collection of the prayers and pious works enriched with indulgences before the reform
+    of Paul VI, published by the Apostolic Penitentiary (second edition, 1952).
+authors:
+- name: Paenitentiaria Apostolica
+  role: author
+date: 1950; 2nd ed. 1952
+editions:
+- language: la
+  id: '1952'

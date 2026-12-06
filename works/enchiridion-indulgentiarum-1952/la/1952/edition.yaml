@@ -1,0 +1,66 @@
+language: la
+id: '1952'
+title: Enchiridion indulgentiarum. Preces et pia opera
+format: gdr-markdown/1
+direction: ltr
+copyright: 'Public domain (Sacra Paenitentiaria Apostolica, editio altera, Typis Polyglottis Vaticanis,
+  1952: anonymous official work published more than 70 years ago).'
+license: LicenseRef-PublicDomain
+source:
+  title: archive.org, two OCR of the scan of the edition of 1952
+  url: https://archive.org/details/enchiridion_indulgentiarum_1952
+source_ids:
+  archive.org: enchiridion_indulgentiarum_1952, enchiridionindulgentiarumiz1952.godine
+notes: 'Text established from the two OCR of the same scan (the first for the letters, the second for
+  the numbers and the lines the first missed); OCR errors remain. Units: the numbers of the prayers and
+  pious works (1–781; 439a and 772a stand for «439 bis» and «772 bis»); in the front matter, the paragraphs
+  of the decree, the numbered preliminary notes and the canons of the Code of 1917. Index left out.'
+files:
+  - path: 0-praenotanda.md
+    title: "Decretum, praenotanda, canones"
+    sha256: 47505054d17a26159cc679969a45b41bc7b4150f7afce5fe76d5bba11584441e
+    bytes: 15721
+  - path: pars-1-caput-01.md
+    title: "Pars I, Caput I. Ad Deum unum et Trinum"
+    sha256: 330d2c169ed11c8724828f5bfa74d2b296b4d2163b1833098593e75093bb8037
+    bytes: 28311
+  - path: pars-1-caput-02.md
+    title: "Pars I, Caput II. Ad Deum Patrem"
+    sha256: cc040cab23dbd6104c468b8bcc4780bd1dbea12c68a050c1be780d30c1b5d68e
+    bytes: 4383
+  - path: pars-1-caput-03.md
+    title: "Pars I, Caput III. Ad Deum Filium"
+    sha256: 3f014595e2799f9634e59672deaa41ef0ec9b9445abde4ed4099b47693b4064e
+    bytes: 167938
+  - path: pars-1-caput-04.md
+    title: "Pars I, Caput IV. Ad Deum Spiritum Sanctum"
+    sha256: 2d381a75bfc1e8acbeb05a4f0a2e599e24508ffc0519b0a20f98384c699af5f4
+    bytes: 13308
+  - path: pars-1-caput-05.md
+    title: "Pars I, Caput V. Ad beatissimam Virginem Mariam"
+    sha256: adc5a888aeae84fb4bc960388ed9f7549b4e96ea3a0e6886ead2289287f443af
+    bytes: 147087
+  - path: pars-1-caput-06.md
+    title: "Pars I, Caput VI. Ad Angelos"
+    sha256: da93cabf9cee43419044502c2f283888f74dfc0695061b72b3142b537e5cc66d
+    bytes: 10026
+  - path: pars-1-caput-07.md
+    title: "Pars I, Caput VII. Ad sanctos"
+    sha256: c05b3674c3c6b04126ecdecfbe73bf0dcdef56b21ca812fd8b9bd8be3e2546ab
+    bytes: 130914
+  - path: pars-1-caput-08.md
+    title: "Pars I, Caput VIII. Pro fidelibus defunctis"
+    sha256: 971de6d73ea4d9c1d69c8922a633a69f279a566d4cea9de6709e92b56e1f788b
+    bytes: 14713
+  - path: pars-1-caput-09.md
+    title: "Pars I, Caput IX. Pro peculiaribus rerum adiunctis"
+    sha256: fcff2cbf66fffcedf0d08978f19a9203cd23ba6065ca53986a46c77304cd000a
+    bytes: 101105
+  - path: pars-2.md
+    title: "Pars II. In favorem quorumdam personarum coetuum"
+    sha256: 5b2cf3becaff758ba77aef5066e25250442520693df9cc9c64186efc52e0f206
+    bytes: 39174
+  - path: appendix.md
+    title: "Appendix. De indulgentiis quorumdam Urbis piorum locorum visitationi adnexis"
+    sha256: 311b9fffb6c2589762dcdfb3c0d470eb2673bfef0cc8d016a2ac26d303a1bdd0
+    bytes: 7903
