@@ -31,6 +31,11 @@ kinds:
     en: Magisterium
     it: Magistero
     la: Magisterium
+- id: novena
+  label:
+    en: Novenas
+    it: Novene
+    la: Novendialia
 works:
 - bible
 - our-father
@@ -85,6 +90,7 @@ works:
 - baltimore-catechism
 - pius-x-catechism-1905
 - ora-santa-gemma
+- novena-immacolata
 - montfort-vera-devozione
 - sales-filotea
 - denzinger-bannwart
