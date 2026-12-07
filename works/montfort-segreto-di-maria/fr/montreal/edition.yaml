@@ -1,0 +1,22 @@
+language: fr
+id: montreal
+title: Le Secret de Marie dévoilé à l'âme pieuse
+format: gdr-markdown/1
+direction: ltr
+copyright: Public domain (Montréal, s.n., between 1888 and 1947, with the imprimatur of the archbishop of Montréal; preface signed D. S.).
+license: LicenseRef-PublicDomain
+source:
+  title: archive.org / Canadiana (CIHM 35708), microfiche of the copy of the Bibliothèque nationale du Canada
+  url: https://archive.org/details/cihm_35708
+source_ids:
+  archive.org: cihm_35708
+notes: Text established from a new OCR (tesseract) of the scan, checked page by page against the images. The
+  preface of the editor, the Secret, the Arbre de vie and the two prayers are included; the act of offering, the
+  methods for Mass, Communion and the Rosary and the act of consecration added by the editor are left out. Units
+  carry the modern paragraph numbers 1–78 (the edition has its own numbers 1°, 2° … kept in the text); a marker
+  inside a paragraph where the edition has no break; 64a, 78a have no modern counterpart; 65 (the little chain)
+  is missing from this edition. Spelling and small errors of the print kept.
+files:
+  - path: text.md
+    sha256: d4f6ea9b7d26955447fe520744435278c08ddb1e5680a0435b9ae5a56434f698
+    bytes: 54284

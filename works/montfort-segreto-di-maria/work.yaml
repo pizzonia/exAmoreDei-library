@@ -1,0 +1,16 @@
+id: montfort-segreto-di-maria
+kind: spiritual
+reference_scheme: units
+title:
+  it: Il segreto di Maria
+  fr: Le Secret de Marie
+description:
+  it: 'San Luigi Maria Grignion de Montfort (1673-1716): la santa schiavitù d''amore, compendio del Trattato
+    della vera devozione.'
+authors:
+- name: Louis-Marie Grignion de Montfort
+  role: author
+date: c. 1710
+editions:
+- language: fr
+  id: montreal
