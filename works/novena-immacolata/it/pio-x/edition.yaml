@@ -1,0 +1,15 @@
+language: it
+id: pio-x
+title: "Novena all’Immacolata Concezione con la preghiera di san Pio X"
+format: gdr-markdown/1
+direction: ltr
+copyright: "Public domain: prayer of St Pius X (1835-1914), Tota pulchra and collect of the Roman liturgy, St Alphonsus Liguori (1696-1787). Italian translations of the Latin texts and of the indulgences: new (2026)."
+license: LicenseRef-PublicDomain
+source:
+  title: "Radio Spada, «Dal 29 novembre al 7 dicembre recitiamo la novena all’Immacolata con San Pio X» (2019)"
+  url: https://www.radiospada.org/2019/11/dal-29-novembre-al-7-dicembre-recitiamo-la-novena-allimmacolata-con-san-pio-x/
+notes: "The prayers as on the page of Radio Spada, recited each day of the novena (29 November - 7 December). Italian translations of the Tota pulchra, versicle and collect added. Indulgences translated from the Enchiridion indulgentiarum of 1952, n. 361 (in this library), not from the summary of the page."
+files:
+  - path: text.md
+    sha256: 378292cbdd99a4fbdd62ad63358af6efbabad04ac047b896121ac8b89e5804e9
+    bytes: 4489

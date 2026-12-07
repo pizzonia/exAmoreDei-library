@@ -1,0 +1,13 @@
+id: novena-immacolata
+kind: novena
+reference_scheme: units
+title:
+  it: Novena all’Immacolata Concezione (29 novembre – 7 dicembre)
+  en: Novena to the Immaculate Conception (29 November – 7 December)
+description:
+  it: Novena in preparazione alla festa dell’Immacolata Concezione (8 dicembre), con la preghiera di san Pio X, il Tota pulchra, il versetto e l’orazione della festa; le indulgenze dell’Enchiridion del 1952.
+  en: Novena in preparation for the feast of the Immaculate Conception (8 December), with the prayer of St Pius X, the Tota pulchra, the versicle and the collect of the feast; the indulgences of the Enchiridion of 1952.
+authors:
+  - { name: Pius X, role: author }
+editions:
+  - { language: it, id: pio-x }
