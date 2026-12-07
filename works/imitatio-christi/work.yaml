@@ -1,0 +1,23 @@
+id: imitatio-christi
+kind: spiritual
+reference_scheme: units
+title:
+  la: De imitatione Christi
+  it: Imitazione di Cristo
+  en: The Imitation of Christ
+description:
+  it: 'Tommaso da Kempis (1380 circa – 1471): i quattro libri dell’Imitazione di Cristo, il libro di devozione più
+    letto dopo la Sacra Scrittura.'
+  en: 'Thomas à Kempis (about 1380 – 1471): the four books of the Imitation of Christ, the most read book of devotion
+    after Holy Scripture.'
+authors:
+- name: Thomas a Kempis
+  role: author
+date: about 1418-1427
+editions:
+- language: la
+  id: wikisource
+- language: it
+  id: cesari-1815
+- language: en
+  id: anon-1901

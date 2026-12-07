@@ -1,0 +1,29 @@
+language: la
+id: wikisource
+title: De imitatione Christi libri quatuor
+copyright: Public domain.
+license: LicenseRef-PublicDomain
+source:
+  title: la.wikisource.org, De imitatione Christi
+  url: https://la.wikisource.org/wiki/De_imitatione_Christi
+notes: 'Converted by gitdocread tools/import/imitazione.py. Units: the numbered paragraphs of the source; the headings
+  of the prayers inside some chapters kept.'
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 1-liber.md
+    title: "Liber primus. Admonitiones ad vitam spiritualem utiles"
+    sha256: 7d2a06cdc843a7c8060e6f3d2cbd2051ca7af2a71854fcf2f0f5d94a1497aa96
+    bytes: 58866
+  - path: 2-liber.md
+    title: "Liber secundus. Admonitiones ad interna trahentes"
+    sha256: 7bda210671dc733deb1ad5c66c72ed99c32a9cff1f7a68d86f8ff333ddb581cd
+    bytes: 34060
+  - path: 3-liber.md
+    title: "Liber tertius. De interna consolatione"
+    sha256: cba13e01ae692aa4f53dc58b3d9bcacc448354415df658c28e9908102e887a8e
+    bytes: 137531
+  - path: 4-liber.md
+    title: "Liber quartus. De sacramento"
+    sha256: 9e7ea20faeaa95c799dfc3d4bf6a269a92da2920d2d00b592c906ffaca660155
+    bytes: 54086

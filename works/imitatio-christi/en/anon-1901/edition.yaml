@@ -1,0 +1,29 @@
+language: en
+id: anon-1901
+title: Of the Imitation of Christ
+copyright: Public domain (anonymous translation, 1901).
+license: LicenseRef-PublicDomain
+source:
+  title: en.wikisource.org, Of the Imitation of Christ (1901; proofread on the scan)
+  url: https://en.wikisource.org/wiki/Of_the_Imitation_of_Christ
+notes: 'Converted by gitdocread tools/import/imitazione.py. Units: the numbered paragraphs of the source (the first,
+  unnumbered, is unit 1), with their subdivisions as paragraphs. The preface is left out.'
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 1-liber.md
+    title: "Book I. Admonitions profitable for the spiritual life"
+    sha256: 14159be0c3ba3bb95c894de58a4ab6ffd460e303a535a70a1503411aa5061652
+    bytes: 69677
+  - path: 2-liber.md
+    title: "Book II. Admonitions concerning the inner life"
+    sha256: e1b28281df21ce29e768772d7f6fbde77ae2e6e5c20f94f0d5063b03cda34eb3
+    bytes: 40924
+  - path: 3-liber.md
+    title: "Book III. On inward consolation"
+    sha256: e39aa7bd48e71f48c32764e5d498a4f612f7df45ebd5b9d3bcc1e38468bc91d6
+    bytes: 163424
+  - path: 4-liber.md
+    title: "Book IV. Of the Sacrament of the altar"
+    sha256: 487daf8d9a4bee12a8c75e39a8729d9368069fbdd19d28e55836978926c438fb
+    bytes: 62075

@@ -1,0 +1,30 @@
+language: it
+id: cesari-1815
+title: Della imitazione di Cristo (traduzione di Antonio Cesari)
+copyright: Public domain (Antonio Cesari, 1762-1828; Verona, 1815).
+license: LicenseRef-PublicDomain
+source:
+  title: it.wikisource.org, Della imitazione di Cristo (Cesari), Verona, 1815 (proofread on the scan)
+  url: https://it.wikisource.org/wiki/Della_imitazione_di_Cristo_(Cesari)
+notes: 'Converted by gitdocread tools/import/imitazione.py. Units: the numbered paragraphs of the 1815 edition,
+  which in about a dozen chapters are divided otherwise than in the Latin edition; the words of the speakers (Voce
+  di Cristo, del discepolo) as rubrics. The dedication to the reader is left out.'
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 1-liber.md
+    title: "Libro primo. Avvertimenti utili per la vita spirituale"
+    sha256: 0fcc40e8cde97a54ebe3499943fa8fc1282020dd3a8ec022841fa3569aeebb93
+    bytes: 72281
+  - path: 2-liber.md
+    title: "Libro secondo. Ammonizioni che inducono alle cose interne"
+    sha256: a2cda5e2a00033f23660f40e4fc5d55b695157ed64e85f4bd92d8e81d0227aab
+    bytes: 40339
+  - path: 3-liber.md
+    title: "Libro terzo. Della interna consolazione"
+    sha256: 8029b0c4e036fbd531a82d87fc56eb9d13a21934309f8f831ea8e6cb512463de
+    bytes: 166563
+  - path: 4-liber.md
+    title: "Libro quarto. Del Sacramento dell’altare"
+    sha256: ab137f04caf560f9a04d6fcfc74ab8076578b1cfc0a8db807e2f2a58a6ec9e28
+    bytes: 64790
