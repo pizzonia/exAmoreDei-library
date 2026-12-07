@@ -1,0 +1,12 @@
+language: it
+id: trad-2026
+title: "Novena di Natale"
+format: gdr-markdown/1
+direction: ltr
+copyright: "New Italian translation (2026), dedicated to the public domain (CC0); Magnificat from Divinum Officium (public domain)."
+license: CC0-1.0
+notes: "Translation of the Latin edition, unit by unit. Magnificat taken from the work magnificat (Divinum Officium)."
+files:
+  - path: text.md
+    sha256: 134b4e8ee0c825bb4e119b086348f1f5e9b8a5ffe52df0e12c0f11c67e14bca4
+    bytes: 8086

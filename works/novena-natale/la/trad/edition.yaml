@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: "Novena Nativitatis Domini"
+format: gdr-markdown/1
+direction: ltr
+copyright: "Public domain (traditional text, Turin 1720; texts of the Roman liturgy)."
+license: LicenseRef-PublicDomain
+source:
+  title: "Orbis Catholicus Secundus, «Christmas Novena: Exercitium novemdiale ad praeparandum Natalem» (2017), checked against cantualeantonianum.com (2008), citazionidispiritualita.altervista.org and ordo-militiae-templi.org"
+  url: https://orbiscatholicussecundus.blogspot.com/2017/12/christmas-novena-exercitium-novemdiale.html
+notes: "Text of the source, with typos corrected on the other sources (lux magna, misericordiam, plebi tuae); spelling and accents normalized as in the Breviary texts of the library (j, æ). Magnificat taken from the work magnificat (Divinum Officium). Units of the Magnificat antiphons numbered as the day of December (16-24)."
+files:
+  - path: text.md
+    sha256: e42d5d4ee1c9212db25a1d19754b4774a11fa992587e6b16a3c7428ef36f560e
+    bytes: 7657

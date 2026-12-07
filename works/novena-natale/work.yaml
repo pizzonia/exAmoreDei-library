@@ -1,0 +1,14 @@
+id: novena-natale
+kind: novena
+reference_scheme: units
+title:
+  la: Novena Nativitatis Domini (16-24 decembris)
+  it: Novena di Natale tradizionale (16 – 24 dicembre)
+  en: Traditional Christmas Novena (16 – 24 December)
+description:
+  it: La novena tradizionale in preparazione al Santo Natale, cantata in latino dal 1720 (Torino) – profezie con l’invitatorio «Regem venturum Dominum», salmo «Laetentur caeli», lettura breve, inno «En clara vox», antifona del giorno al Magnificat, orazione – con una traduzione italiana.
+  en: The traditional novena in preparation for Christmas, sung in Latin since 1720 (Turin) – prophecies with the invitatory «Regem venturum Dominum», psalm «Laetentur caeli», chapter, hymn «En clara vox», antiphon of the day at the Magnificat, collect – with an Italian translation.
+date: '1720'
+editions:
+  - { language: la, id: trad }
+  - { language: it, id: trad-2026 }
