@@ -10,6 +10,16 @@ source:
   url: https://archive.org/details/7liber-usualis-1913
 notes: Liber Usualis 1913, Variae preces, Tempore Adventus, pp. 44*-46*; checked on the scan (accents
   of the chant omitted).
+scores:
+  - id: rorate-caeli
+    title: "Rorate caeli"
+    path: "scores/rorate-caeli.svg"
+    sources: ["scores/rorate-caeli-1.gabc", "scores/rorate-caeli-2.gabc", "scores/rorate-caeli-3.gabc", "scores/rorate-caeli-4.gabc", "scores/rorate-caeli-5.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1868 (GregoBase 2719)", url: "https://gregobase.selapa.net/chant.php?id=2719" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 3433cb06e0c8e1d2bc720c5108ccb1d6f40a55f925f1cbf8163bd6f6f9199324
+    bytes: 210208
 files:
   - path: text.md
     sha256: 6382b1eeaaf580850dae3f63f25e97f4f1e7ae2a55085dfafb02582f8e121b51

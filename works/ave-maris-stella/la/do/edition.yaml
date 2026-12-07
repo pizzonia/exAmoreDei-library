@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Commune/C11.txt [Hymnus Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: ave-maris-stella
+    title: "Ave maris stella"
+    path: "scores/ave-maris-stella.svg"
+    sources: ["scores/ave-maris-stella.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1259 (GregoBase 2232)", url: "https://gregobase.selapa.net/chant.php?id=2232" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: da2a57210b65b7734874ae4ab6048d3aa314e488108486e2066a03604ea92936
+    bytes: 172270
 files:
   - path: text.md
     sha256: 94050c794b378f6e0158d980a2e0f35e026f67a3b51d9f8091573d219f8f76f3
