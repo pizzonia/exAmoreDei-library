@@ -20,8 +20,8 @@ scores:
     source: { title: "The Liber Usualis, 1961, p. 1855 (GregoBase 3020)", url: "https://gregobase.selapa.net/chant.php?id=3020" }
     copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
     license: "CC0-1.0"
-    sha256: e5bb631f37fd423daeac1e675885342d6794f71799009a8cbf80032e62615075
-    bytes: 225951
+    sha256: 38a983e2c29b72d08f7e01910c1e594a1b48cb4988e9ef2c6986ae106527c294
+    bytes: 602645
 files:
   - path: text.md
     sha256: 0fb7d2d340b38050efbe755be712265fc17ec60589dfe75c0c8db9157769df94
