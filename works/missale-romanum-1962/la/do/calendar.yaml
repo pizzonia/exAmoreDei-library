@@ -5750,6 +5750,7 @@ masses:
     - sancti/12-25m1
     - sancti/12-25m2
     - sancti/12-25m3
+    default: sancti/12-25m3
     title: In Nativitate Domini
   sancti/12-25m1:
     file: sancti/12-25m1.md
@@ -9411,6 +9412,7 @@ masses:
     masses:
     - tempora/Quad6-4rm1
     - tempora/Quad6-4rm2
+    default: tempora/Quad6-4rm2
     title: Feria Quinta in Cœna Domini
   tempora/Quad6-4rm1:
     file: tempora/Quad6-4rm1.md
