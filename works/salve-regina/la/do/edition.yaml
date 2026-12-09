@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Psalterium/Mariaant.txt [Postpentecost]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas; lines of psalmodic texts
   and versicles/responses; numbered as the Latin text (units with a letter, e.g. 3a, have no Latin counterpart).'
+scores:
+  - id: salve-regina
+    title: "Salve Regina"
+    path: "scores/salve-regina.svg"
+    sources: ["scores/salve-regina.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 276 (GregoBase 2715)", url: "https://gregobase.selapa.net/chant.php?id=2715" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: db268a93e1092e8e4979e040667883288572a1846223c298e65003d8b9b012ed
+    bytes: 260948
 files:
   - path: text.md
     sha256: 5149ec39cbf0611404b417f2d0f7fc9bdbcf3603e6ee43c231b015384faf686f

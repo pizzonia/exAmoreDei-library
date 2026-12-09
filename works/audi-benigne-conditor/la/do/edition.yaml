@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Psalterium/Special/Major Special.txt [Hymnus Quad Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: audi-benigne-conditor
+    title: "Audi, benigne Conditor"
+    path: "scores/audi-benigne-conditor.svg"
+    sources: ["scores/audi-benigne-conditor.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 539 (GregoBase 1830)", url: "https://gregobase.selapa.net/chant.php?id=1830" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 87025018403ecd3de86fe12bf58a7b81b04466706a7f1e0fea6d858f6fde60b9
+    bytes: 322165
 files:
   - path: text.md
     sha256: ceb551e76869282c2e338bb6a7b8ab337326987df0028280c0fca483e35f57e1

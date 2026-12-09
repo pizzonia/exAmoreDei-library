@@ -9,6 +9,16 @@ source:
   title: "Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)"
   url: https://archive.org/details/7liber-usualis-1913
 notes: "Liber Usualis 1913, Variae preces in honorem B. M. V., Inviolata (Sequentia), pp. 36*-37*; checked on the scan (accents of the chant omitted)."
+scores:
+  - id: inviolata
+    title: "Inviolata"
+    path: "scores/inviolata.svg"
+    sources: ["scores/inviolata.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1861 (GregoBase 3027)", url: "https://gregobase.selapa.net/chant.php?id=3027" }
+    copyright: "Transcription by Benjamin George for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 454e4db5173bb2b22e536a69a1917681a29c9bde598c54da7a5037daa827031f
+    bytes: 235390
 files:
   - path: text.md
     sha256: 8aeddbe1c07c49dcbb46219dd2cdba47da4df24cdc2651da838ace85f10b22aa

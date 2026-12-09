@@ -10,6 +10,16 @@ source:
   url: https://archive.org/details/7liber-usualis-1913
 notes: Liber Usualis 1913, Variae preces, Tempore Quadragesimae, pp. 59*-60*; checked on the scan (accents
   of the chant omitted).
+scores:
+  - id: attende-domine
+    title: "Attende Domine"
+    path: "scores/attende-domine.svg"
+    sources: ["scores/attende-domine.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1871 (GregoBase 3021)", url: "https://gregobase.selapa.net/chant.php?id=3021" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 145d25d69da6038376ad4a66bbcd7a04faea4d7c78c56aaef7a415e80253798f
+    bytes: 408265
 files:
   - path: text.md
     sha256: 42b682ced4dcecfbccf8a5cc4548bf7d70a2ad26915ece193593e64d44d4ba3d

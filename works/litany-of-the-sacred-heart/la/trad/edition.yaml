@@ -10,6 +10,16 @@ source:
   url: https://archive.org/details/7liber-usualis-1913
 notes: Liber Usualis 1913, Variae preces, pp. 78*-79*; checked on the scan. Approved by Leo XIII in 1899.
   Spelling «Iesu» for «Jesu» of the book; accents of the chant omitted.
+scores:
+  - id: litany-of-the-sacred-heart
+    title: "Litaniae Sacratissimi Cordis Jesu"
+    path: "scores/litany-of-the-sacred-heart.svg"
+    sources: ["scores/litany-of-the-sacred-heart-1.gabc", "scores/litany-of-the-sacred-heart-2.gabc"]
+    source: { title: "The Liber Usualis, 1961, pp. 1877–1878 (GregoBase 9699, 19726)", url: "https://gregobase.selapa.net/chant.php?id=9699" }
+    copyright: "Transcriptions by Br Michael and Nguyễn Thiện Tuấn Hoàng for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 98fe123055e0ababd68c2ddaa57d558f37c3e53cd7a6604c8c5b7676685c36a9
+    bytes: 271039
 files:
   - path: text.md
     sha256: 4ec6cae8dab1c150784b92c9ae742b49428c48e2569088fee16d581198fdbebc

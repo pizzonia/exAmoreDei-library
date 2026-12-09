@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: missa/Latin/Tempora/Pent01-4.txt [Sequentia]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: lauda-sion
+    title: "Lauda, Sion"
+    path: "scores/lauda-sion.svg"
+    sources: ["scores/lauda-sion.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 945 (GregoBase 308)", url: "https://gregobase.selapa.net/chant.php?id=308" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: e431345512df0ecd990d8fbeb391bbc7388d5067f7938aa5d629ff103dbad1c9
+    bytes: 1196589
 files:
   - path: text.md
     sha256: 4071e77cab5298f2e38114eb6ae22cd507eb566286a6f715940bb22e6b7a5162

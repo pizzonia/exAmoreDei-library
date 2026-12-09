@@ -9,6 +9,16 @@ source:
   title: "Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)"
   url: https://archive.org/details/7liber-usualis-1913
 notes: "Liber Usualis 1913, Variae preces in honorem B. M. V., Salve mater, pp. 39*-41*; checked on the scan (accents of the chant omitted). Stanza 1: the print divides \"omne stransgrederis\", read as \"omnes transgrederis\". The refrain is repeated after each stanza (\"Salve\")."
+scores:
+  - id: salve-mater-misericordiae
+    title: "Salve mater misericordiae"
+    path: "scores/salve-mater-misericordiae.svg"
+    sources: ["scores/salve-mater-misericordiae.gabc"]
+    source: { title: "Cantus Mariales, Solesmes, 1906, p. 49 (GregoBase 12111)", url: "https://gregobase.selapa.net/chant.php?id=12111" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: f892a419f2aa209ca435c66f9de848127e2ed35391f8df7bc088b4fe81a87f33
+    bytes: 579538
 files:
   - path: text.md
     sha256: 2e25b7f232edd51ccd13aa0a1389cbee0418c696904cca041b7f93ad154afd4d

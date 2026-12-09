@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Psalterium/Prayers.txt [Pater noster]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas; lines of psalmodic texts
   and versicles/responses; numbered as the Latin text (units with a letter, e.g. 3a, have no Latin counterpart).'
+scores:
+  - id: our-father
+    title: "Pater noster"
+    path: "scores/our-father.svg"
+    sources: ["scores/our-father.gabc"]
+    source: { title: "Missale Romanum, 1962, p. 312 (GregoBase 18383)", url: "https://gregobase.selapa.net/chant.php?id=18383" }
+    copyright: "Transcription by Leonardo Kimura for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 40a505ef28f0421ad7b6ffb60f0859d5fabca31c80f2fbb3f4457cae6c9a0513
+    bytes: 253477
 files:
   - path: text.md
     sha256: 9cbc0c0ce5d18fb65b89107152511f727f185b329aaede2abc68fd250de460f9

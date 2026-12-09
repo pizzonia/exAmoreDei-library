@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Tempora/Nat2-0.txt [Hymnus Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: jesu-dulcis-memoria
+    title: "Jesu, dulcis memoria"
+    path: "scores/jesu-dulcis-memoria.svg"
+    sources: ["scores/jesu-dulcis-memoria.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 452 (GregoBase 1911)", url: "https://gregobase.selapa.net/chant.php?id=1911" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 3e64b014a88c24da31b01c6111b0e78fd2a39823bdadaeec41a9125dcaedf8bf
+    bytes: 306027
 files:
   - path: text.md
     sha256: e8cfb3f5eba4f19a57efa52dd9138e8e3dfa263a62fb4c79927ef2fb5cc4d6c2

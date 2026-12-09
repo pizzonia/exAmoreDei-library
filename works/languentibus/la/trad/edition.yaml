@@ -9,6 +9,16 @@ source:
   title: The St. Gregory Hymnal and Catholic Choir Book, ed. Nicola A. Montani, Philadelphia, 1920
   url: https://archive.org/details/thestgregoryhymn23673gut
 notes: "St. Gregory Hymnal (1920), No. 249, p. 434 (\"Solesmes chant\", sixth mode); checked on the page image of the scan (Project Gutenberg ebook 23673). The book prints \"lanquent\" in stanza 2, corrected here to \"languent\"; \"AEternisque\" written \"Aeternisque\"."
+scores:
+  - id: languentibus
+    title: "Languentibus in purgatorio"
+    path: "scores/languentibus.svg"
+    sources: ["scores/languentibus.gabc"]
+    source: { title: "Chants of the Church, 1956, p. 103 (GregoBase 3029)", url: "https://gregobase.selapa.net/chant.php?id=3029" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 57c83de46e35ac5fec404800c23b5d1697be20a428999ed837ab126ca155b575
+    bytes: 596961
 files:
   - path: text.md
     sha256: fa6021f64a9f8737d6747e37e91e5912a5c789dd31b83d9e8ab22a6e1ae8664b

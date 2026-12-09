@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Sancti/05-08.txt [Hymnus Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: te-splendor
+    title: "Te splendor et virtus Patris"
+    path: "scores/te-splendor.svg"
+    sources: ["scores/te-splendor.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1463 (GregoBase 2936)", url: "https://gregobase.selapa.net/chant.php?id=2936" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 4497ca9685e4dd4329e23a03df84a0797248d8db969cf96a44604433654867b4
+    bytes: 330225
 files:
   - path: text.md
     sha256: 83c358314205805cd61052c319fac12db8c025585d541b716a6ce5d3ecb29dc8

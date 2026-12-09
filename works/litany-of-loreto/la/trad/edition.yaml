@@ -12,6 +12,16 @@ source:
 notes: Raccolta 1898, n. 139, checked on the scan. The invocations added after 1898 (Mater boni consilii,
   Regina pacis, Regina in caelum assumpta, …) are not in this edition. One unit per invocation; the response
   «ora pro nobis» is printed at the first and last of a group, as in the book.
+scores:
+  - id: litany-of-loreto
+    title: "Litaniae Lauretanae"
+    path: "scores/litany-of-loreto.svg"
+    sources: ["scores/litany-of-loreto-1.gabc", "scores/litany-of-loreto-2.gabc", "scores/litany-of-loreto-3.gabc", "scores/litany-of-loreto-4.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1857 (GregoBase 15538)", url: "https://gregobase.selapa.net/chant.php?id=15538" }
+    copyright: "Transcription for GregoBase (added by smt), released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: cc1820ed8410b2deab89f55baef23fb3878e4d9c8049a2a716752604c793b7a4
+    bytes: 241225
 files:
   - path: text.md
     sha256: 41a0f3a4940df16ec4849ee33c0008a19a5826aa952e1af2a611715fd21aeb35

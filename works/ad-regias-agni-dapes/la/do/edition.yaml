@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Psalterium/Special/Major Special.txt [Hymnus Pasch Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: ad-regias-agni-dapes
+    title: "Ad regias Agni dapes"
+    path: "scores/ad-regias-agni-dapes.svg"
+    sources: ["scores/ad-regias-agni-dapes.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 812 (GregoBase 2932)", url: "https://gregobase.selapa.net/chant.php?id=2932" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 3cf7a9abb5371919fb11690d5db7177e7443bc9f63cb3eba7c8a7f9db03e8ab0
+    bytes: 524511
 files:
   - path: text.md
     sha256: 211da8dc9e007c8991c0cfd28bf0ce4158a3e60ffb6c154df6ce7f834ee27b84

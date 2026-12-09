@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Psalterium/Special/Major Special.txt [Hymnus Adv Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: creator-alme-siderum
+    title: "Creator alme siderum"
+    path: "scores/creator-alme-siderum.svg"
+    sources: ["scores/creator-alme-siderum.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 324 (GregoBase 2134)", url: "https://gregobase.selapa.net/chant.php?id=2134" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: dca9a7c904550a622a5dc7068c46580d55e5321aa4c0e2fafde0337c7eca78e3
+    bytes: 360310
 files:
   - path: text.md
     sha256: 50574009877ccc2614334c06b8ed3afe201a3100401d04c44f9952b62d3246cc

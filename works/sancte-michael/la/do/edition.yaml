@@ -11,6 +11,16 @@ source:
 source_ids:
   divinum-officium: missa/Latin/Ordo/Ordo.txt [prayers after Low Mass]@d6c806624c9d
 notes: "Prayer of Leo XIII (1886), from the prayers after Low Mass. Units: the three clauses of the prayer, numbered as the Latin text. Capitals normalized (Sátanam, cæléstis)."
+scores:
+  - id: sancte-michael
+    title: "Sancte Michael Archangele"
+    path: "scores/sancte-michael.svg"
+    sources: ["scores/sancte-michael.gabc"]
+    source: { title: "Cantus varii romano-seraphici, Solesmes, 1902, p. 229 (GregoBase 7555)", url: "https://gregobase.selapa.net/chant.php?id=7555" }
+    copyright: "Transcription by Christopher Tatum for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 2b8cb764de27cb694a3ab78c528227a60613c0643a8f4ed3e19c102ec752b385
+    bytes: 199007
 files:
   - path: text.md
     sha256: d41be208bb98b9097d60269bfe844880b41e4f1cd406e80b0e6e473e504c16c5

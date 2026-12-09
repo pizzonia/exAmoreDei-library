@@ -10,6 +10,16 @@ source:
     Indulgenze, Roma, Tipografia Poliglotta della S. C. de Propaganda Fide, 1898
   url: https://archive.org/details/raccoltaorazioni0000less
 notes: Raccolta 1898, n. 146; checked on the scan.
+scores:
+  - id: memorare
+    title: "Memorare"
+    path: "scores/memorare.svg"
+    sources: ["scores/memorare.gabc"]
+    source: { title: "Cantus Mariales, Solesmes, 1906, p. 2 (GregoBase 13125)", url: "https://gregobase.selapa.net/chant.php?id=13125" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 650844d69041ad59aad33fc66d6a1c26c618bd756d8031de58ed077c80296ee2
+    bytes: 226726
 files:
   - path: text.md
     sha256: 73f25092262b7017317d3986c5d00182729acefdec77477554cc532e6e993db7

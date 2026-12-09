@@ -8,6 +8,16 @@ license: LicenseRef-PublicDomain
 source:
   title: Canzoniere della Tradizione, 4ª ed., Priorato San Marco, 2014 (traditional texts)
 notes: Traditional acclamations (Laudes regiae), as in the Canzoniere della Tradizione, 2014.
+scores:
+  - id: christus-vincit
+    title: "Christus vincit (Laudes)"
+    path: "scores/christus-vincit.svg"
+    sources: ["scores/christus-vincit-1.gabc", "scores/christus-vincit-2.gabc", "scores/christus-vincit-3.gabc", "scores/christus-vincit-4.gabc", "scores/christus-vincit-5.gabc", "scores/christus-vincit-6.gabc", "scores/christus-vincit-7.gabc", "scores/christus-vincit-8.gabc", "scores/christus-vincit-9.gabc", "scores/christus-vincit-10.gabc", "scores/christus-vincit-11.gabc", "scores/christus-vincit-12.gabc"]
+    source: { title: "Chants of the Church, 1956, p. 89 (GregoBase 3012)", url: "https://gregobase.selapa.net/chant.php?id=3012" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 668604181e807c8439b5c9c717039eb79814fe880d3b3653b41f43e2288d6982
+    bytes: 828407
 files:
   - path: text.md
     sha256: 952b78309cd1e9e5f5ac9bd08e3a0fedb90390305b190419b85df71936b4de70

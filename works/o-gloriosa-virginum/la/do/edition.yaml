@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Commune/C11.txt [Hymnus Laudes]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: o-gloriosa-virginum
+    title: "O gloriosa virginum"
+    path: "scores/o-gloriosa-virginum.svg"
+    sources: ["scores/o-gloriosa-virginum.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1314 (GregoBase 2885)", url: "https://gregobase.selapa.net/chant.php?id=2885" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: f23a441dd46092853b44bfe4c9c4c843111ff4a14bcdea8307777e18fe4690c3
+    bytes: 255380
 files:
   - path: text.md
     sha256: 3e1552d0a612d7fcd62294bedddf182b014a0674738d642f120a81f4d5aa0cb7

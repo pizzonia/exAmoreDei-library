@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Psalterium/Prayers.txt [Confiteor_]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas; lines of psalmodic texts
   and versicles/responses; numbered as the Latin text (units with a letter, e.g. 3a, have no Latin counterpart).'
+scores:
+  - id: confiteor
+    title: "Confiteor"
+    path: "scores/confiteor.svg"
+    sources: ["scores/confiteor.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 110 (GregoBase 4336)", url: "https://gregobase.selapa.net/chant.php?id=4336" }
+    copyright: "Transcription for GregoBase (added by Anthony Fok), released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: d5352aa704de30101899b6d6983cb0c21b3e2e4000d5894ededc2c6a2b8a28fc
+    bytes: 289077
 files:
   - path: text.md
     sha256: 11c9ea3cfd3b08e36834bcab4722130d6725ef2f068a7a6ed25e02c103c84a7d

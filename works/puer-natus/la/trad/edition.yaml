@@ -9,6 +9,16 @@ source:
   title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
   url: https://archive.org/details/7liber-usualis-1913
 notes: "Liber Usualis 1913, Variae preces pro diversis temporibus, pp. 49*-52* (fourteen stanzas, refrain \"In cordis jubilo\" printed in full after the first and abbreviated after the others); checked on the scan (accents of the chant omitted)."
+scores:
+  - id: puer-natus
+    title: "Puer natus in Bethlehem"
+    path: "scores/puer-natus.svg"
+    sources: ["scores/puer-natus.gabc"]
+    source: { title: "Chants of the Church, 1956, p. 129 (GregoBase 3039)", url: "https://gregobase.selapa.net/chant.php?id=3039" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: a950db5423b3cef9f7905f81cf0408cc681ce8dbe069fa772d87fdf7c2228f15
+    bytes: 89232
 files:
   - path: text.md
     sha256: 736846fbc80e3cd7e7acf923be9b92140b9bd5551587c934925f40a9daee93fb

@@ -10,6 +10,16 @@ source:
     Indulgenze, Roma, Tipografia Poliglotta della S. C. de Propaganda Fide, 1898
   url: https://archive.org/details/raccoltaorazioni0000less
 notes: Raccolta 1898, n. 148 (opening of the novenas); checked on the scan.
+scores:
+  - id: veni-sancte-spiritus-reple
+    title: "Veni, Sancte Spiritus, reple"
+    path: "scores/veni-sancte-spiritus-reple.svg"
+    sources: ["scores/veni-sancte-spiritus-reple.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1837 (GregoBase 2813)", url: "https://gregobase.selapa.net/chant.php?id=2813" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 47125f75e0d9ec8edd5bc738a11bada743d9758359bc8612fd83a753317bc0e5
+    bytes: 112286
 files:
   - path: text.md
     sha256: 0a7a3655626c716594e09d149b13793b22ccddc095915926fa179a6d07ac50dc

@@ -9,6 +9,16 @@ source:
   title: The St. Gregory Hymnal and Catholic Choir Book, ed. Nicola A. Montani, Philadelphia, 1920
   url: https://archive.org/details/thestgregoryhymn23673gut
 notes: "St. Gregory Hymnal (1920), No. 152, p. 236 (\"Ancient Chant\"); checked on the page image of the scan (Project Gutenberg ebook 23673, which reproduces the 1920 pages). Spelling of the book kept (exilio, coelica, supernum); the refrain \"Gaude, Gaude\" is printed once for stanzas 1-4."
+scores:
+  - id: veni-veni-emmanuel-melodia
+    title: "Veni, veni, Emmanuel"
+    path: "scores/veni-veni-emmanuel-melodia.svg"
+    sources: ["scores/veni-veni-emmanuel-melodia.musicxml"]
+    source: { title: "The St. Gregory Hymnal and Catholic Choir Book, 1920, No. 152, p. 236", url: "https://www.gutenberg.org/files/23673/23673-h/images/N152_P236.gif" }
+    copyright: "Melody (top voice, first stanza) transcribed for the library from the public-domain scan, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 5ef9c08d4a19fb21bef807eba384ee863977e1920a60daf1b78bc4e8f10230c9
+    bytes: 174878
 files:
   - path: text.md
     sha256: 067b6c896b6473fcd1d903b978c62c818b8cbe2781e4daec200ccbfff0fbc333

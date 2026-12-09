@@ -8,6 +8,16 @@ license: LicenseRef-PublicDomain
 source:
   title: Canzoniere della Tradizione, 4ª ed., Priorato San Marco, 2014 (traditional texts)
 notes: Antiphon and Psalm 116, as sung at Benediction (Canzoniere della Tradizione, 2014).
+scores:
+  - id: adoremus-in-aeternum
+    title: "Adoremus in aeternum"
+    path: "scores/adoremus-in-aeternum.svg"
+    sources: ["scores/adoremus-in-aeternum.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1853 (GregoBase 3017)", url: "https://gregobase.selapa.net/chant.php?id=3017" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: f346e5c7375343470afbd4d419c40ef9e1b3d8729cc831d1910085f97032f799
+    bytes: 212937
 files:
   - path: text.md
     sha256: 9b88c73083cf01dbc64e2f8540d8b7803d8b5ca2104fafe4def89243db337a7b

@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Sancti/11-01.txt [Hymnus Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: placare-christe
+    title: "Placare, Christe, servulis"
+    path: "scores/placare-christe.svg"
+    sources: ["scores/placare-christe.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1730 (GregoBase 2829)", url: "https://gregobase.selapa.net/chant.php?id=2829" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 1112d150e4b2a6aaeb3acff9418ea019c95a45c519958585a95ee7905cff16b8
+    bytes: 451726
 files:
   - path: text.md
     sha256: 4f98c6874121f72fff8c50c83ac1b54f41c71041ef52ec7b6477fc9325607537

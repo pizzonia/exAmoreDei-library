@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Psalterium/Prayers.txt [Te Deum]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas; lines of psalmodic texts
   and versicles/responses; numbered as the Latin text (units with a letter, e.g. 3a, have no Latin counterpart).'
+scores:
+  - id: te-deum
+    title: "Te Deum (simple tone)"
+    path: "scores/te-deum.svg"
+    sources: ["scores/te-deum.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1834 (GregoBase 2305)", url: "https://gregobase.selapa.net/chant.php?id=2305" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 19dab3d258a15d5b20bff9b123adc6bc87437dd9f078c9ee7fba4fa7ebf2c21e
+    bytes: 876768
 files:
   - path: text.md
     sha256: 897878cd25280babd885f5719bbb69a9e5beae596a15861b732c75530361f5b9

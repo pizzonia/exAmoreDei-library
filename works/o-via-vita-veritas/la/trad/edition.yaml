@@ -9,6 +9,16 @@ source:
   title: "Joseph Mohr, Cantiones sacrae: a collection of hymns and devotional chants, Ratisbon/New York/Cincinnati: F. Pustet, 1878"
   url: https://archive.org/details/CantionesSacrae
 notes: "Cantiones sacrae (1878), no. 152 (Missa privata III, Ad Epistolam; music J. B. Benz), pp. 342-343; text read from the scan (chant/stress accents omitted). The same two stanzas in the Catholic Hymnal (1920), no. 49."
+scores:
+  - id: o-via-vita-veritas-melodia
+    title: "O via, vita, veritas"
+    path: "scores/o-via-vita-veritas-melodia.svg"
+    sources: ["scores/o-via-vita-veritas-melodia.musicxml"]
+    source: { title: "Cantiones sacrae (Mohr), 1878, No. 152, pp. 342-343 (music by J. B. Benz)", url: "https://archive.org/details/CantionesSacrae" }
+    copyright: "Melody (top voice, first stanza) transcribed for the library from the public-domain scan, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: efcfb550eee0b7b3a0dc516a972aac215d91c12a6879f9652ff8d7cf33b6a571
+    bytes: 219703
 files:
   - path: text.md
     sha256: 1de7b6f4a990d5f640058ef6ef1d2553cdef2fc70409fa7875ae47ad4dc18584

@@ -9,6 +9,16 @@ source:
   title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
   url: https://archive.org/details/7liber-usualis-1913
 notes: "Liber Usualis 1913, Variae preces in honorem Ss. Sacramenti, pp. 30*-31* (Responsorium); checked on the scan (accents of the chant omitted; the repetendum \"Quia\" given as \"R. Quia.\")."
+scores:
+  - id: homo-quidam
+    title: "Homo quidam"
+    path: "scores/homo-quidam.svg"
+    sources: ["scores/homo-quidam.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1856 (GregoBase 3352)", url: "https://gregobase.selapa.net/chant.php?id=3352" }
+    copyright: "Transcription by MarkM for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 8db76c4abe94304eae74e8bd7a018344dacdbc61ee531a025be9b9d8097fd9fb
+    bytes: 184922
 files:
   - path: text.md
     sha256: 11de865989a02539e6ee6f8af3cef203c139d7441b13ab8fe0aa0b942e79d7e3

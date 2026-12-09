@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Psalterium/Mariaant.txt [Quadragesimae]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas; lines of psalmodic texts
   and versicles/responses; numbered as the Latin text (units with a letter, e.g. 3a, have no Latin counterpart).'
+scores:
+  - id: ave-regina-caelorum
+    title: "Ave Regina caelorum"
+    path: "scores/ave-regina-caelorum.svg"
+    sources: ["scores/ave-regina-caelorum.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 274 (GregoBase 2602)", url: "https://gregobase.selapa.net/chant.php?id=2602" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 8907ae42c1b419686f85131c3a1608a355098eabe134598d7de0ed1eba831e21
+    bytes: 147557
 files:
   - path: text.md
     sha256: de22ca254554b0e8f287b5c3d7f21d2d5b54cc229f5281efef08a07dc62dc45a

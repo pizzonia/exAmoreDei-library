@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Sancti/03-19.txt [Hymnus Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: te-joseph-celebrent
+    title: "Te, Joseph, celebrent"
+    path: "scores/te-joseph-celebrent.svg"
+    sources: ["scores/te-joseph-celebrent.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1447 (GregoBase 2235)", url: "https://gregobase.selapa.net/chant.php?id=2235" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 91b2517a89216a1ca5466112b54e857540240c1c2b65139163bd87bc9d60d8b9
+    bytes: 445845
 files:
   - path: text.md
     sha256: 9370a0263aae33c8725a40eeec6d87f48689839003cd4a65b3facb4b138516fc

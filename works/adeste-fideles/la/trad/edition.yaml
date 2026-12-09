@@ -9,6 +9,25 @@ source:
   title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
   url: https://archive.org/details/7liber-usualis-1913
 notes: "Liber Usualis 1913, Variae preces pro diversis temporibus, pp. 52*-53* (four stanzas); checked on the scan (accents of the chant and the asterisks of the repeats omitted; the abbreviated refrain \"Venite, adoremus, etc.\" kept as cue)."
+scores:
+  - id: adeste-fideles
+    title: "Adeste fideles"
+    path: "scores/adeste-fideles.svg"
+    sources: ["scores/adeste-fideles.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1870 (GregoBase 7660)", url: "https://gregobase.selapa.net/chant.php?id=7660" }
+    copyright: "Transcription for GregoBase (added by Scandicus), released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: fe66dc255cb65e820cd0a984ff2165ff275f5ee374638cc03328d2679bc45757
+    bytes: 116731
+  - id: adeste-fideles-melodia
+    title: "Adeste fideles"
+    path: "scores/adeste-fideles-melodia.svg"
+    sources: ["scores/adeste-fideles-melodia.musicxml"]
+    source: { title: "The St. Gregory Hymnal and Catholic Choir Book, 1920, No. 158, pp. 244-245", url: "https://www.gutenberg.org/files/23673/23673-h/images/N158_P244.gif" }
+    copyright: "Melody (top voice, first stanza) transcribed for the library from the public-domain scan, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 86165368171d2fe2cee401176c3d79ff7784cc3887ddd2bd07b7a22346030927
+    bytes: 231974
 files:
   - path: text.md
     sha256: ddca594d635304124ac3f6fe21ca553168241af2158a6296f04c975fb9798f61

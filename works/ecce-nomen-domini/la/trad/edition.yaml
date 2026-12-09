@@ -9,6 +9,16 @@ source:
   title: The St. Gregory Hymnal and Catholic Choir Book, ed. Nicola A. Montani, Philadelphia, 1920
   url: https://archive.org/details/thestgregoryhymn23673gut
 notes: St. Gregory Hymnal (1920), No. 157, pp. 242-243; checked on the page images of the scan (Project Gutenberg ebook 23673). Printed as one continuous chant; given here as a single unit.
+scores:
+  - id: ecce-nomen-domini
+    title: "Ecce nomen Domini Emmanuel"
+    path: "scores/ecce-nomen-domini.svg"
+    sources: ["scores/ecce-nomen-domini.gabc"]
+    source: { title: "Chants of the Church, 1956, p. 94 (GregoBase 3024)", url: "https://gregobase.selapa.net/chant.php?id=3024" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 18bfc9c49d8a215c26059c4805cbe79b458d8e0868651a23d9d73fe618cf3a6f
+    bytes: 173986
 files:
   - path: text.md
     sha256: 4a0abd0417a64fd9a27469d120e47e2c98d1c518a1c576ce35355e74362060e3

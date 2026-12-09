@@ -9,6 +9,25 @@ source:
   title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
   url: https://archive.org/details/7liber-usualis-1913
 notes: "Liber Usualis 1913, Variae preces pro diversis temporibus, Tempore Paschali, pp. 64*-67* (twelve stanzas, each followed by \"R. Alleluia\"; the opening triple Alleluia, repeated by the choir, is unit 1); checked on the scan (accents of the chant and small capitals omitted)."
+scores:
+  - id: o-filii-et-filiae
+    title: "O filii et filiae"
+    path: "scores/o-filii-et-filiae.svg"
+    sources: ["scores/o-filii-et-filiae-1.gabc", "scores/o-filii-et-filiae-2.gabc"]
+    source: { title: "Chants of the Church, 1956, p. 118 (GregoBase 3031)", url: "https://gregobase.selapa.net/chant.php?id=3031" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 06f1f918f158974cb8fb321cdd21c46ad7fd2ec6f8de6224cef324d6a6f0f2a9
+    bytes: 709034
+  - id: o-filii-et-filiae-melodia
+    title: "O filii et filiae"
+    path: "scores/o-filii-et-filiae-melodia.svg"
+    sources: ["scores/o-filii-et-filiae-melodia.musicxml"]
+    source: { title: "The St. Gregory Hymnal and Catholic Choir Book, 1920, No. 195, p. 297", url: "https://www.gutenberg.org/files/23673/23673-h/images/N195_P297.gif" }
+    copyright: "Melody (top voice, first stanza) transcribed for the library from the public-domain scan, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: bdd8c049f755420135c1bfbf5aad6796b5eebd856b8fd620c22b7dba751413db
+    bytes: 136845
 files:
   - path: text.md
     sha256: b7ae174bdefd6d4611ebc3c303a32ced2b45b07e35953b4b49d67f41f991ba7d

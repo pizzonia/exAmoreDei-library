@@ -9,6 +9,16 @@ source:
   title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
   url: https://archive.org/details/7liber-usualis-1913
 notes: "Liber Usualis 1913, Variae preces pro diversis temporibus, Tempore Septuagesimae, pp. 53*-54* (Responsorium); checked on the scan (accents of the chant omitted; the repetendum \"Sancte etc.\" given as \"R. Sancte.\")."
+scores:
+  - id: media-vita
+    title: "Media vita"
+    path: "scores/media-vita.svg"
+    sources: ["scores/media-vita.gabc"]
+    source: { title: "Cantus selecti, 1957, p. 41* (GregoBase 3973)", url: "https://gregobase.selapa.net/chant.php?id=3973" }
+    copyright: "Transcription by MarkM for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: b19cffde666e8ce931b603d4f011caa2904d8369b3bc76aea6ec94ca2bd02a05
+    bytes: 322066
 files:
   - path: text.md
     sha256: 69373b738e3d1df86acfea31d7fd6bd2d8b1ff3468c9199ff76309f4fc775eed

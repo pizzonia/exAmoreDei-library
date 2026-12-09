@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: missa/Latin/Sancti/09-15.txt [Sequentia]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: stabat-mater
+    title: "Stabat Mater (simple tone)"
+    path: "scores/stabat-mater.svg"
+    sources: ["scores/stabat-mater.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1424 (GregoBase 2163)", url: "https://gregobase.selapa.net/chant.php?id=2163" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: a32eb1a932f2aa4fe3953656ce01c72e457e86121684bef6e6b07d7a10232f60
+    bytes: 903370
 files:
   - path: text.md
     sha256: 5dfe310f05ade54d769b87a51dfb3b974e6aab4f3561e3405c867685f2ff48c5

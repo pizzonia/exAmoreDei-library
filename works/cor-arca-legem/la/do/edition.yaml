@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Tempora/Pent02-5.txt [Hymnus Laudes]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: cor-arca-legem
+    title: "Cor, arca legem continens"
+    path: "scores/cor-arca-legem.svg"
+    sources: ["scores/cor-arca-legem.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 967 (GregoBase 2391)", url: "https://gregobase.selapa.net/chant.php?id=2391" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 3965a3d4851cc4825530b6f12e07eef2a424dafb5f1b3927338bdfba895beaef
+    bytes: 404200
 files:
   - path: text.md
     sha256: f3e753f896d04aa21abbc50df66541cf303546aabedbc5ef82ebb1cc6038576d

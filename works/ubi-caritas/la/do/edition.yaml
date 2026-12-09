@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: missa/Latin/Tempora/Quad6-4.txt [Post Missam|Ubi c.ritas|Dov'è carità|Where charity]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: ubi-caritas
+    title: "Ubi caritas"
+    path: "scores/ubi-caritas.svg"
+    sources: ["scores/ubi-caritas.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 675 (GregoBase 1013)", url: "https://gregobase.selapa.net/chant.php?id=1013" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: cf44b9d9eef2b11a95d8c0303b112529362933ac4cfeac9a2a26c5730eb8dd6d
+    bytes: 377094
 files:
   - path: text.md
     sha256: 4540141e2b32bdca1cf130a705fcf4f37dcf591059dbedcbf574bd2ab4d595a6

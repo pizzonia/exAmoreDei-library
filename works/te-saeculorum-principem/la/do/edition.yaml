@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Sancti/10-DU.txt [Hymnus Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: te-saeculorum-principem
+    title: "Te saeculorum Principem"
+    path: "scores/te-saeculorum-principem.svg"
+    sources: ["scores/te-saeculorum-principem.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1716 (GregoBase 2654)", url: "https://gregobase.selapa.net/chant.php?id=2654" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: fe5e2dc87a653d11da6b382e45b3cd5fe5bb6ee5d2faff1d18a978836f939b64
+    bytes: 552978
 files:
   - path: text.md
     sha256: 867c67dde5e99fcbc6a4bf344234a96f69f3c04c6858ce979e7375cae4ebcb1a

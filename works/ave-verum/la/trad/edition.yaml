@@ -9,6 +9,16 @@ source:
   title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
   url: https://archive.org/details/7liber-usualis-1913
 notes: Liber Usualis 1913, Variae preces, p. 30*; checked on the scan (accents of the chant omitted).
+scores:
+  - id: ave-verum
+    title: "Ave verum Corpus"
+    path: "scores/ave-verum.svg"
+    sources: ["scores/ave-verum.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1856 (GregoBase 2441)", url: "https://gregobase.selapa.net/chant.php?id=2441" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 68d6f6a355cf5fe99a421b34f006c98a4f6de679306056c9199c7053ec32773f
+    bytes: 167891
 files:
   - path: text.md
     sha256: b6d88d0c76aae0ce6fba2457fa796dd145ed2a915b8ae2840e94e79cff954579

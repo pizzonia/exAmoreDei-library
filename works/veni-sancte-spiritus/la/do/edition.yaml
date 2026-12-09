@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: missa/Latin/Tempora/Pasc7-0.txt [Sequentia]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: veni-sancte-spiritus
+    title: "Veni, Sancte Spiritus"
+    path: "scores/veni-sancte-spiritus.svg"
+    sources: ["scores/veni-sancte-spiritus.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 880 (GregoBase 68)", url: "https://gregobase.selapa.net/chant.php?id=68" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 0756b0c1ad5be3ee9a38894947f3276f0341fd29c46f882c57d8dcc6883dfed2
+    bytes: 393122
 files:
   - path: text.md
     sha256: 8820ca771ed430002e946ce539d0e0fe88f36620e90a437e46989405565b3d5e

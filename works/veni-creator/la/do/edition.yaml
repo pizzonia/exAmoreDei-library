@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Psalterium/Special/Minor Special.txt [Hymnus Pasc7 Tertia]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: veni-creator
+    title: "Veni Creator Spiritus"
+    path: "scores/veni-creator.svg"
+    sources: ["scores/veni-creator.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 885 (GregoBase 2923)", url: "https://gregobase.selapa.net/chant.php?id=2923" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 4dd97a00385f05d4af1a002f5708cf5dc5792679ca68dd801145897f770edaae
+    bytes: 451268
 files:
   - path: text.md
     sha256: 076ab187c65a06116688cf0375e8bd95bb6a7cb664a551e9d23ff24632026eed

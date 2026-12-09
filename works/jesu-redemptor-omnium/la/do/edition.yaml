@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Sancti/12-25.txt [Hymnus Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: jesu-redemptor-omnium
+    title: "Jesu, Redemptor omnium"
+    path: "scores/jesu-redemptor-omnium.svg"
+    sources: ["scores/jesu-redemptor-omnium.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 365 (GregoBase 3001)", url: "https://gregobase.selapa.net/chant.php?id=3001" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 93f6dc701566ad96dd6fc781c59182b5ad58d5a96c15c7510bbd74856e4d287c
+    bytes: 465305
 files:
   - path: text.md
     sha256: b094194ea695662895002f16f204445a2d232048625136efc790f30bf2273016

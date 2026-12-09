@@ -10,6 +10,16 @@ source:
   url: https://archive.org/details/7liber-usualis-1913
 notes: Liber Usualis 1913, Variae preces, pp. 70*-72* (In festo S. Joseph, Litaniae); checked on the scan.
   Approved by St Pius X in 1909. Spelling «Ioseph» for «Joseph» of the book; accents of the chant omitted.
+scores:
+  - id: litany-of-st-joseph
+    title: "Litaniae Sancti Joseph"
+    path: "scores/litany-of-st-joseph.svg"
+    sources: ["scores/litany-of-st-joseph-1.gabc", "scores/litany-of-st-joseph-2.gabc"]
+    source: { title: "The Liber Usualis, 1961, pp. 1880–1881 (GregoBase 16565, 19745)", url: "https://gregobase.selapa.net/chant.php?id=16565" }
+    copyright: "Transcriptions for GregoBase (added by Wim Veth; Agnus Dei by Matthew Roth), released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 8fd54b391a541a4b9a386ba37342710be61d55c69c09bcfa567f781868d43c1a
+    bytes: 192487
 files:
   - path: text.md
     sha256: 6f6d0bf403fdaae3a686d21412ba1becbe2810ca5871328777cead0ea9f525a2

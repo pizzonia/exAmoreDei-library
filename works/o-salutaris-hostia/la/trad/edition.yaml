@@ -9,6 +9,16 @@ source:
   title: Compendio della dottrina cristiana, Roma 1905, Orazioni quotidiane (it.wikisource.org)
   url: https://it.wikisource.org/wiki/Compendio_della_dottrina_cristiana
 notes: Compendio della dottrina cristiana (1905), Inni al Santissimo Sacramento.
+scores:
+  - id: o-salutaris-hostia
+    title: "O salutaris Hostia"
+    path: "scores/o-salutaris-hostia.svg"
+    sources: ["scores/o-salutaris-hostia.gabc"]
+    source: { title: "Chants of the Church, 1956, p. 123 (GregoBase 3034)", url: "https://gregobase.selapa.net/chant.php?id=3034" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 9bcd9efa4f1945774e23c2be2950fe1efab2e3b4d5a7468e7a6ff4fd0aca3e4a
+    bytes: 125804
 files:
   - path: text.md
     sha256: 484236720b89461ce4fb77d0135c04a0730977aa242616d1846d13baf60cad01

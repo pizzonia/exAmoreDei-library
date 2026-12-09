@@ -10,6 +10,16 @@ source:
     Indulgenze, Roma, Tipografia Poliglotta della S. C. de Propaganda Fide, 1898
   url: https://archive.org/details/raccoltaorazioni0000less
 notes: Raccolta 1898, n. 134 (for the evening); checked on the scan.
+scores:
+  - id: sub-tuum-praesidium
+    title: "Sub tuum praesidium"
+    path: "scores/sub-tuum-praesidium.svg"
+    sources: ["scores/sub-tuum-praesidium.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1861 (GregoBase 2064)", url: "https://gregobase.selapa.net/chant.php?id=2064" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 0fc3f86e927048ca14dccb4bcb9f885f0230920df7ae68f6d90141ee0b3b1faf
+    bytes: 124254
 files:
   - path: text.md
     sha256: b9e78eff142a993b217466abd53bf317e130c7df626e5ba7dbacaf077b8e7087

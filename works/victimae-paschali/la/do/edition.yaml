@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: missa/Latin/Tempora/Pasc0-0.txt [Sequentia]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: victimae-paschali
+    title: "Victimae paschali laudes"
+    path: "scores/victimae-paschali.svg"
+    sources: ["scores/victimae-paschali.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 780 (GregoBase 1086)", url: "https://gregobase.selapa.net/chant.php?id=1086" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: d00843b8a527dbe8e651f4dc6ea85be1c3963162a229343403c0f57ab06d9503
+    bytes: 288973
 files:
   - path: text.md
     sha256: 6de1e793f162e505da6e721385b3daf6724b468dd7f95a94d884c331732821e7

@@ -10,6 +10,16 @@ source:
     Indulgenze, Roma, Tipografia Poliglotta della S. C. de Propaganda Fide, 1898
   url: https://archive.org/details/raccoltaorazioni0000less
 notes: Raccolta 1898, n. 75 (Invocazioni), checked on the scan.
+scores:
+  - id: anima-christi
+    title: "Anima Christi"
+    path: "scores/anima-christi.svg"
+    sources: ["scores/anima-christi.gabc"]
+    source: { title: "Chants of the Church, 1956, p. 83 (GregoBase 3022)", url: "https://gregobase.selapa.net/chant.php?id=3022" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 5a4b2f9d14fb542ef705d8d2108975e5b539aa8353765bb7fd06d7b7d7b652af
+    bytes: 231089
 files:
   - path: text.md
     sha256: 4d4e2e5c716698f8ce0050321dea2f6c835f3f350fde15a9bf6346a400579c3e

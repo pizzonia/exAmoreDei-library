@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Psalterium/Mariaant.txt [Paschalis]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas; lines of psalmodic texts
   and versicles/responses; numbered as the Latin text (units with a letter, e.g. 3a, have no Latin counterpart).'
+scores:
+  - id: regina-caeli
+    title: "Regina caeli"
+    path: "scores/regina-caeli.svg"
+    sources: ["scores/regina-caeli.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 275 (GregoBase 1976)", url: "https://gregobase.selapa.net/chant.php?id=1976" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 5415bf4bb4bbab1b61c3cce0a2098a9dc2e6688e6ebd39f08fe6bdfba3dec3d2
+    bytes: 132529
 files:
   - path: text.md
     sha256: 74cc92f0f17525b9ebd0f9036f686d01fa357e83eb998d4f5f03f7f01cebe6bf

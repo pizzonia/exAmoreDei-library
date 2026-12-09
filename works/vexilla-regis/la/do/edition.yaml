@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Psalterium/Special/Major Special.txt [Hymnus Quad5 Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: vexilla-regis
+    title: "Vexilla Regis"
+    path: "scores/vexilla-regis.svg"
+    sources: ["scores/vexilla-regis.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 575 (GregoBase 2120)", url: "https://gregobase.selapa.net/chant.php?id=2120" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 88a996185afdcd1b5cac1e151c33b8f42e105114e5fcef6615a3c8cc3ea29b6c
+    bytes: 485823
 files:
   - path: text.md
     sha256: 00b7416109963ef47503307c53f7276caf3fb2d242fc7a28e27e3d5de29a60da

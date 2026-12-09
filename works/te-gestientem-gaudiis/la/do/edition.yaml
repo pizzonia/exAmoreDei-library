@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Sancti/10-07.txt [Hymnus Vespera 3]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: te-gestientem-gaudiis
+    title: "Te gestientem gaudiis"
+    path: "scores/te-gestientem-gaudiis.svg"
+    sources: ["scores/te-gestientem-gaudiis.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1680 (GregoBase 2698)", url: "https://gregobase.selapa.net/chant.php?id=2698" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 126e50a119500d91bffabc58b39065844bf1b99836a287245e6d3547c5bbe10f
+    bytes: 388619
 files:
   - path: text.md
     sha256: bb30ba01d10158e6bf3b59b2864c34c2c59707bba23f5405e651ca2a01f51ebe

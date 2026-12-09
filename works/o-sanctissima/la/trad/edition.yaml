@@ -8,6 +8,16 @@ license: LicenseRef-PublicDomain
 source:
   title: Canzoniere della Tradizione, 4ª ed., Priorato San Marco, 2014 (traditional texts)
 notes: Traditional text (Canzoniere della Tradizione, 2014).
+scores:
+  - id: o-sanctissima-melodia
+    title: "O sanctissima"
+    path: "scores/o-sanctissima-melodia.svg"
+    sources: ["scores/o-sanctissima-melodia.musicxml"]
+    source: { title: "The St. Gregory Hymnal and Catholic Choir Book, 1920, No. 206, p. 318", url: "https://www.gutenberg.org/files/23673/23673-h/images/N206_P318.gif" }
+    copyright: "Melody (top voice, first stanza) transcribed for the library from the public-domain scan, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 033e84e59845dafd80bbc0d99effbbc3b1dae902f994249aa0d2732caec102d9
+    bytes: 137971
 files:
   - path: text.md
     sha256: 8ffa9784b1510998a8f322fea41ffad3bad7886e9e0cfd97e73bc34e5d1bf615

@@ -9,6 +9,16 @@ source:
   title: "Hymns, carols and chants for the Sunday school children of St. Ignatius' Church, Baltimore: John Murphy & Co., 1873"
   url: https://archive.org/details/hychant00stig
 notes: "Hymns, carols and chants (Baltimore 1873), \"Tota pulchra\"; checked against the full-text OCR of the scan. The book repeats the first two lines for the music; the repetition is not reproduced. The same text (without \"Intercede pro nobis\") in the American Catholic Hymnal (1913), no. 355, and the St. Gregory Hymnal (1920), no. 212. The Liber Usualis 1913 (p. 43*) has only the different antiphon \"Tota pulchra es, amica mea\"."
+scores:
+  - id: tota-pulchra
+    title: "Tota pulchra es, Maria"
+    path: "scores/tota-pulchra.svg"
+    sources: ["scores/tota-pulchra.gabc"]
+    source: { title: "Cantus varii romano-seraphici, Solesmes, 1902, p. 3 (GregoBase 7556)", url: "https://gregobase.selapa.net/chant.php?id=7556" }
+    copyright: "Transcription by Christopher Tatum for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 531ddaaff7416710425208ae9ba02d0e14c89069120713607fc4ca01a37e5f0e
+    bytes: 212431
 files:
   - path: text.md
     sha256: a12827692cbf21744a3ac169d6bdcdc8fdc868d1f3fb5ca204e61b4e32104ab0

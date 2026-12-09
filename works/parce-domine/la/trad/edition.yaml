@@ -9,6 +9,16 @@ source:
   title: Liber Usualis Missae et Officii, Desclée, 1913 (Variae preces)
   url: https://archive.org/details/7liber-usualis-1913
 notes: "Liber Usualis 1913, Supplicatio, p. 22*; checked on the scan (accents of the chant omitted). The book prints only the antiphon, without the later verses (Flectamus iram vindicem etc.), which are therefore not included."
+scores:
+  - id: parce-domine
+    title: "Parce Domine"
+    path: "scores/parce-domine.svg"
+    sources: ["scores/parce-domine.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 1868 (GregoBase 3038)", url: "https://gregobase.selapa.net/chant.php?id=3038" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: bd068c47189aeaa4f7ebb10bc39c785dc80547663a6608d10e22fb2be745f97c
+    bytes: 406340
 files:
   - path: text.md
     sha256: 23b134c3f4ff6af26a7c78c2d46a3c09deeb63dbb436bc08a28f05627d4939af

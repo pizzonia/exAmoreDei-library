@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Tempora/Pent01-4.txt [Hymnus Vespera]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: pange-lingua
+    title: "Pange lingua"
+    path: "scores/pange-lingua.svg"
+    sources: ["scores/pange-lingua.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 957 (GregoBase 1310)", url: "https://gregobase.selapa.net/chant.php?id=1310" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: 73cd865cbae8a5172b1913bdc8ea203d4e66df54d208cb2219432fd80af6d37e
+    bytes: 526410
 files:
   - path: text.md
     sha256: 629ce353a05127cceddba4de860036eafcb88e30f6961b53fed834a82b20cdef

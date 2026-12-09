@@ -12,6 +12,16 @@ source_ids:
   divinum-officium: horas/Latin/Tempora/Pent01-4.txt [Hymnus Matutinum]@d6c806624c9d
 notes: 'Converted by gitdocread tools/import/build_library.py. Units: stanzas (hymns) or paragraphs; numbered
   as the Latin text.'
+scores:
+  - id: sacris-solemniis
+    title: "Sacris solemniis"
+    path: "scores/sacris-solemniis.svg"
+    sources: ["scores/sacris-solemniis.gabc"]
+    source: { title: "The Liber Usualis, 1961, p. 920 (GregoBase 2274)", url: "https://gregobase.selapa.net/chant.php?id=2274" }
+    copyright: "Transcription by Andrew Hinkley for GregoBase, released under CC0; the melody is in the public domain"
+    license: "CC0-1.0"
+    sha256: e57b874a699c834286424542bc4713908665688cf172e1ca316aae6e95ec72dc
+    bytes: 636394
 files:
   - path: text.md
     sha256: 9eee52ec321b90f5126e660bd17be60cac12f665882f9b7e3a4306ba59918a2a
