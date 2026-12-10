@@ -1,0 +1,20 @@
+id: breviarium-romanum
+kind: liturgy
+reference_scheme: units
+title:
+  la: Breviarium Romanum
+  it: Breviario Romano
+  fr: Bréviaire romain
+  en: Roman Breviary
+description:
+  en: The Hours of the Divine Office according to the rubrics of 1960 and of Divino Afflatu.
+  it: Le Ore dell'Ufficio divino secondo le rubriche del 1960 e della Divino Afflatu.
+editions:
+- language: la
+  id: do
+- language: it
+  id: do
+- language: fr
+  id: do
+- language: en
+  id: do

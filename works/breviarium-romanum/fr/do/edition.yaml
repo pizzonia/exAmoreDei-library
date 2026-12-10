@@ -1,0 +1,17 @@
+language: fr
+id: do
+title: Bréviaire romain
+format: gdr-markdown/1
+direction: ltr
+copyright: Divinum Officium project
+license: MIT
+source:
+  title: Divinum Officium
+  url: https://github.com/DivinumOfficium/divinum-officium
+notes: The Hours as Divinum Officium renders them for every type of year (date of Easter, leap year), rubrics of 1960 and Divino Afflatu (1954); the office is in office/index.json (pieces; the plans are in the Latin edition).
+office: office/index.json
+archive:
+  path: archive.zip
+  sha256: 4f95c3310ba2f12e0f2f2923203b47f8270b1c41ac63d2c33d0fbf584ff74c94
+  bytes: 7217712
+files: []
