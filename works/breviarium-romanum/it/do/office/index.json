@@ -67,8 +67,113 @@
   },
   {
    "path": "1960/pieces/commune.md",
-   "sha256": "8db29ff5abb7293d0bbccee2f24583b742c193354a5b48cb2ed3709c2b9c57d2",
-   "bytes": 3078118
+   "sha256": "e8a977cdee2f407fc728a93a129b0849dd1f1abdc7626e38068f7def0fff3e49",
+   "bytes": 912359
+  },
+  {
+   "path": "1960/pieces/pascha-ante-02.md",
+   "sha256": "35c9a5fdbaaa6ef1851554ace383bcf69a04eece26523234ca3b9fbc45bccdc8",
+   "bytes": 280901
+  },
+  {
+   "path": "1960/pieces/pascha-ante-04.md",
+   "sha256": "8fadfd1c63943e27adcfac99d49f26794488e74df98dc2e51f97b49f2863add9",
+   "bytes": 110832
+  },
+  {
+   "path": "1960/pieces/pascha-ante-06.md",
+   "sha256": "90681f939e5b333e0c62698d4e4d1a331566db9c959b52526a0f6d255d516e35",
+   "bytes": 114367
+  },
+  {
+   "path": "1960/pieces/pascha-ante-08.md",
+   "sha256": "a22d17a849e29bd8eff9931a5559c9593d23f4564a4fce28b7fe1254e91a97dd",
+   "bytes": 122986
+  },
+  {
+   "path": "1960/pieces/pascha-ante-10.md",
+   "sha256": "cfc2cffee56af2fefdb334f98c7c16de1cdb903e23ae424974adb54b0c691c57",
+   "bytes": 70240
+  },
+  {
+   "path": "1960/pieces/pascha-post-00.md",
+   "sha256": "c05dc15486ef3481f45046412a252f892b5b76e2725d78bbcca0b32911a50ecf",
+   "bytes": 181663
+  },
+  {
+   "path": "1960/pieces/pascha-post-02.md",
+   "sha256": "1e8944f819bcfa0022d9387038d57c443ce84fa7a9c80cd5fd300c2ac39f479a",
+   "bytes": 208175
+  },
+  {
+   "path": "1960/pieces/pascha-post-04.md",
+   "sha256": "8ebc6fbad554fd1d83c93eb36ef276bed14fac19e6f60e87c6d14f51c50627f0",
+   "bytes": 175313
+  },
+  {
+   "path": "1960/pieces/pascha-post-06.md",
+   "sha256": "6d29ac22e040db334f32ce1960f4c265af4247db11ad0ec79e2ed4106de43e14",
+   "bytes": 167375
+  },
+  {
+   "path": "1960/pieces/pascha-post-08.md",
+   "sha256": "7b7dc9792b95bc7d0ffc27517467d7173bb6ba6322444cfe52818fddca888663",
+   "bytes": 217719
+  },
+  {
+   "path": "1960/pieces/pascha-post-10.md",
+   "sha256": "f43789c89bc7d4fc7dd56184bb35e74171ce3267e5e431f4ce085b51be76b059",
+   "bytes": 123191
+  },
+  {
+   "path": "1960/pieces/pascha-post-12.md",
+   "sha256": "a530201beaf39cb90c6c9ba9a903745fb121cf3facde9732600b4dbd1f69f386",
+   "bytes": 115881
+  },
+  {
+   "path": "1960/pieces/pascha-post-14.md",
+   "sha256": "d13335adb7e2a87046ccb5373f54b94dd740d8fa8f12bb22beca4476cfa7bc22",
+   "bytes": 91035
+  },
+  {
+   "path": "1960/pieces/pascha-post-16.md",
+   "sha256": "7d0cdd0177567697e257ad080f2cc7627427f9ff3608c97e974770e218a30d09",
+   "bytes": 91238
+  },
+  {
+   "path": "1960/pieces/pascha-post-18.md",
+   "sha256": "e2700255d020947e7f6a96f20b82e76b4753456f0f2f01a6c601e6f183d734b8",
+   "bytes": 38122
+  },
+  {
+   "path": "1960/pieces/pascha-post-20.md",
+   "sha256": "57bee9910c822862082b648c2325e733e1c6220d1912c04062af0be7fb474caa",
+   "bytes": 10232
+  },
+  {
+   "path": "1960/pieces/pascha-post-22.md",
+   "sha256": "19bed6d0f83cbf92755a08d496132550d812b5bda19c0a942b8cc5342c594e78",
+   "bytes": 9240
+  },
+  {
+   "path": "1960/pieces/pascha-post-24.md",
+   "sha256": "b810bda7553b04218f7449e1692fd3a6a45206250775424b83a4df0b4ab5cef8",
+   "bytes": 10364
+  },
+  {
+   "path": "1960/pieces/pascha-post-26.md",
+   "sha256": "dab7d3417074e90381456c41b9d8af60a8caff9c4cb12b79cde39e4d53c685fd",
+   "bytes": 11117
+  },
+  {
+   "path": "1960/pieces/pascha-post-28.md",
+   "sha256": "9e42994333dab54ed02977aa4797119647ebc17e622b218df821cf29cfabd28d",
+   "bytes": 11443
+  },
+  {
+   "path": "1960/pieces/pascha-post-30.md",
+   "sha256": "c171c1c41cfd35e1fd7a553fece08c96349a019d7c42e66ea3c9a47f318235d6",
+   "bytes": 5102
   },
   {
    "path": "DA/pieces/01.md",
@@ -132,8 +237,113 @@
   },
   {
    "path": "DA/pieces/commune.md",
-   "sha256": "d7b2d4867365f846bf1c36f3f964df4756abbd3999132ad65a3b623a1c0ad852",
-   "bytes": 4065612
+   "sha256": "144a953ebf70efd09a649770f9ae37e007e0171c4b04677b6806817d0e43d430",
+   "bytes": 1391118
+  },
+  {
+   "path": "DA/pieces/pascha-ante-02.md",
+   "sha256": "a72c08b1cfc87722615331f596f1f4faac29f84126304f2a8ba71f854f57872e",
+   "bytes": 351851
+  },
+  {
+   "path": "DA/pieces/pascha-ante-04.md",
+   "sha256": "eed8bd5885505f9f5f3fe5e380e827df41b39f96fa94f434f70e620820e72f06",
+   "bytes": 178653
+  },
+  {
+   "path": "DA/pieces/pascha-ante-06.md",
+   "sha256": "22927e7869fcb6fe3c1eb2190281de6affb36522f5214647e2f87004dec3fdaa",
+   "bytes": 175706
+  },
+  {
+   "path": "DA/pieces/pascha-ante-08.md",
+   "sha256": "f0c8506672c05b90f0a293b8c9cc604e81d696b43b1950c46ddeba908b9e9214",
+   "bytes": 131751
+  },
+  {
+   "path": "DA/pieces/pascha-ante-10.md",
+   "sha256": "c5c30838e0ff53773b69cc76768acac07cc9ff754391fa35c711e3dbf191ae7d",
+   "bytes": 64759
+  },
+  {
+   "path": "DA/pieces/pascha-post-00.md",
+   "sha256": "3ac07247141056b6a08c13bd1139fc058a38eabcc6289328991832c57576dfe3",
+   "bytes": 164518
+  },
+  {
+   "path": "DA/pieces/pascha-post-02.md",
+   "sha256": "73f2487a943965c125888d138a56ba6ea9806f6c8263cd2753604a5306192b6a",
+   "bytes": 250692
+  },
+  {
+   "path": "DA/pieces/pascha-post-04.md",
+   "sha256": "105be87ff7aee063a6d564b28cca81ad69eaffee43dc8b2782cd108cfb493761",
+   "bytes": 227452
+  },
+  {
+   "path": "DA/pieces/pascha-post-06.md",
+   "sha256": "491262b4c44ac2ccfa26905f46fcd391dc90ab31ab55d5d04cfe482d6d9574bc",
+   "bytes": 220919
+  },
+  {
+   "path": "DA/pieces/pascha-post-08.md",
+   "sha256": "12e068c1e31bf6fd34978e54d674d4f3532096bb7ac2e92ba8744d757b19111d",
+   "bytes": 322037
+  },
+  {
+   "path": "DA/pieces/pascha-post-10.md",
+   "sha256": "5703911f81b3dfd7faae69f1c03225df3b5be862bffcd96db52f54493f0ce9d2",
+   "bytes": 218053
+  },
+  {
+   "path": "DA/pieces/pascha-post-12.md",
+   "sha256": "e17688818b1451c8e2bf453d6035e63976a6fd8484c9a4245b4b10570998c877",
+   "bytes": 121301
+  },
+  {
+   "path": "DA/pieces/pascha-post-14.md",
+   "sha256": "b5202c1ac03a9c76f28b023e2a5ce79d9389a90830bf0fc6807c1616fb15a602",
+   "bytes": 51284
+  },
+  {
+   "path": "DA/pieces/pascha-post-16.md",
+   "sha256": "8c3511b95476acdcb895313830dd18f860650b5687089e9b15adad3c827efcc4",
+   "bytes": 42597
+  },
+  {
+   "path": "DA/pieces/pascha-post-18.md",
+   "sha256": "a32ea476894766a2d8b5efdb0d49518de1b320d543e44623a2042a0c9f13ef63",
+   "bytes": 24643
+  },
+  {
+   "path": "DA/pieces/pascha-post-20.md",
+   "sha256": "45a43a8d476d08e491fee3246a922a151a0cb70f2b1b0f5cdaa4b68a7a56783b",
+   "bytes": 24588
+  },
+  {
+   "path": "DA/pieces/pascha-post-22.md",
+   "sha256": "8476f572f7a287347d1c750d8121670f028e6d0e565a33feacd6676e6960d2a1",
+   "bytes": 22480
+  },
+  {
+   "path": "DA/pieces/pascha-post-24.md",
+   "sha256": "6e60c2f8b4e1a5ee92273a7f08a21cab79a03673ff033667143c436566b1671d",
+   "bytes": 24608
+  },
+  {
+   "path": "DA/pieces/pascha-post-26.md",
+   "sha256": "aa6bfea74dffd7d18e47c375e095c0caea7ec277ade72294e8dc7390e637e53f",
+   "bytes": 25973
+  },
+  {
+   "path": "DA/pieces/pascha-post-28.md",
+   "sha256": "1f91af829148953d06c6130190727bf5a320259854d1eb3f19e1c128a4686884",
+   "bytes": 22204
+  },
+  {
+   "path": "DA/pieces/pascha-post-30.md",
+   "sha256": "17262b6917165bf845281a61c74168eee0b85b87117e1c70af7875cc67559a6d",
+   "bytes": 9160
   }
  ]
 }
