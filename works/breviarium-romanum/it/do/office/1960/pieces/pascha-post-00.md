@@ -40,7 +40,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
+O Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -72,61 +72,6 @@ Dagli Atti degli Apostoli
 [9]{.v} \* Chi rimane in me, e io in lui, questi porta molto frutto, alleluia, alleluia\
 [10]{.v} V. Come il Padre ha amato me, così anch'io ho amato voi.\
 [11]{.v} R. Chi rimane in me, e io in lui, questi porta molto frutto, alleluia, alleluia
-
-## Capitolo Inno Verso {#o03d26885f7b .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[1 Gio. 5:4]{.rubric}
-
-[1]{.v} Carissimi: Tutto quello che è nato da Dio, vince il mondo : e questa è la vittoria che vince il mondo, la nostra fede\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Ammessi alla mensa regale dell'Agnello,\
-ornati di candide vesti,\
-dopo il passaggio del Mar Rosso,\
-inneggiamo a Cristo Principe.
-
-[4]{.v} Nella sua divina carità\
-egli ci offre da bere il sacro suo sangue\
-e, da sacerdote, immola\
-le membra del suo augusto corpo.
-
-[5]{.v} Dal sangue sparso sugli stipiti\
-rifugge l'angelo sterminatore,\
-si ritrae il mare diviso;\
-e i nemici sono sommersi nelle onde.
-
-[6]{.v} Ora la nostra Pasqua è Cristo:\
-Egli è la vittima pasquale\
-e il pane puro e salutare\
-per le anime pure.
-
-[7]{.v} [O]{.rubric} vera vittima del cielo,\
-per cui è domato l'inferno,\
-sono sciolti i vincoli della morte,\
-sono ricuperati i doni della vita.
-
-[8]{.v} Cristo vincitore, debellato l'inferno,\
-spiega il suo trofeo\
-e, riaperto il cielo,\
-riduce schiavo il re delle tenebre.
-
-[9]{.v} Affinché sempre tu sia\
-il gaudio pasquale delle anime, o Gesù,\
-libera noi rinati alla vita\
-dall'orribile morte della colpa.
-
-[10]{.v} [A]{.rubric} Dio Padre sia gloria\
-e al Figlio che risuscitò da morte,\
-e allo Spirito Santo\
-per tutti i secoli.\
-Amen.
-
-[11]{.v} V. Resta con noi, o Signore, alleluia.\
-[12]{.v} R. Perché si fa sera, alleluia.
 
 ## {#o05148bb3d1c .div}
 
@@ -235,6 +180,40 @@ Lettura del santo Vangelo secondo Giovanni
 [11]{.v} \* Ma ora egli vive, e vive per Iddio, alleluia, alleluia.\
 [12]{.v} V. Egli è morto una volta soltanto per i nostri peccati, ed è risuscitato per la nostra giustificazione\
 [13]{.v} R. Ma ora egli vive, e vive per Iddio, alleluia, alleluia.
+
+## Capitolo Inno Verso {#o0bdeaf4509b .div}
+
+[{dal Proprio dei Santi}]{.rubric}
+
+[Isa 7:14-15]{.rubric}
+
+[1]{.v} Ecco, una vergine diventerà madre e darà alla luce un figlio, che avrà nome Emanuele. Si ciberà di burro e di miele, finché sappia riprovare il male, e scegliere il bene.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} O gloriosa tra le Vergini,\
+assisa al di sopra degli astri,\
+Colui che t'ha creata\
+tu nutrì col latte del tuo seno.
+
+[4]{.v} Ciò che a noi tolse la triste Eva,\
+tu rendi colla tua augusta prole;\
+affinché i miseri trovino adito nell'empireo,\
+tu del cielo schiudi le porte.
+
+[5]{.v} Tu del gran Re sei la porta,\
+Tu sei la corte fulgente di luce.\
+O genti redente, applaudite\
+alla vita dataci dalla Vergine.
+
+[6]{.v} Sia gloria a te, o Gesù,\
+che sei nato dalla Vergine,\
+insieme col Padre e con lo Spirito Santo,\
+per tutti i secoli. Amen.
+
+[7]{.v} V. Salve, o Maria, piena di grazia. Alleluia.\
+[8]{.v} R. Il Signore è con te. Alleluia.
 
 ## {#o0c5af48a8a9 .div}
 
@@ -402,7 +381,7 @@ In questa festa dunque, sua e nostra, l'Angelo apparve in vesti bianche: perché
 [2]{.v} R. Il quale con le sue mani servì il Figlio di Dio, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
+O Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -454,7 +433,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che in questo giorno, debellata la morte per mezzo del tuo Unigenito, ci hai riaperto l'ingresso dell'eternità: i nostri voti, che precedi coll'ispirarli, seguili anche coll'assecondarli. Per lo stesso Signore.\
+O Dio, che in questo giorno, debellata la morte per mezzo del tuo Unigenito, ci hai riaperto l'ingresso dell'eternità: i nostri voti, che precedi coll'ispirarli, seguili anche coll'assecondarli. Per lo stesso Signore.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -469,7 +448,7 @@ Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e re
 
 [Inno]{.rubric}
 
-[3]{.v} [L]{.rubric}'aurora imporpora il cielo,\
+[3]{.v} L'aurora imporpora il cielo,\
 l'aria echeggia di lodi,\
 il mondo trionfante giubila,\
 l'inferno atterrito freme.
@@ -494,7 +473,7 @@ il gaudio pasquale delle anime, o Gesù,\
 libera noi rinati alla vita\
 dall'orribile morte della colpa.
 
-[8]{.v} [A]{.rubric} Dio Padre sia gloria\
+[8]{.v} A Dio Padre sia gloria\
 e al Figlio che risuscitò da morte,\
 e allo Spirito Santo\
 per tutti i secoli.\
@@ -604,6 +583,61 @@ Né ci sembri strano sentir dire che la sinagoga è figurata nel più giovane e 
 
 [1]{.v} [Ant.]{.rubric} Un Angelo del Signore discese dal cielo e, appressatosi, rovesciò la pietra e vi si pose a sedere sopra, alleluia, alleluia.
 
+## Capitolo Inno Verso {#o32949ff3cdd .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[1 Gio. 5:4]{.rubric}
+
+[1]{.v} Carissimi: Tutto quello che è nato da Dio, vince il mondo : e questa è la vittoria che vince il mondo, la nostra fede\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Ammessi alla mensa regale dell'Agnello,\
+ornati di candide vesti,\
+dopo il passaggio del Mar Rosso,\
+inneggiamo a Cristo Principe.
+
+[4]{.v} Nella sua divina carità\
+egli ci offre da bere il sacro suo sangue\
+e, da sacerdote, immola\
+le membra del suo augusto corpo.
+
+[5]{.v} Dal sangue sparso sugli stipiti\
+rifugge l'angelo sterminatore,\
+si ritrae il mare diviso;\
+e i nemici sono sommersi nelle onde.
+
+[6]{.v} Ora la nostra Pasqua è Cristo:\
+Egli è la vittima pasquale\
+e il pane puro e salutare\
+per le anime pure.
+
+[7]{.v} O vera vittima del cielo,\
+per cui è domato l'inferno,\
+sono sciolti i vincoli della morte,\
+sono ricuperati i doni della vita.
+
+[8]{.v} Cristo vincitore, debellato l'inferno,\
+spiega il suo trofeo\
+e, riaperto il cielo,\
+riduce schiavo il re delle tenebre.
+
+[9]{.v} Affinché sempre tu sia\
+il gaudio pasquale delle anime, o Gesù,\
+libera noi rinati alla vita\
+dall'orribile morte della colpa.
+
+[10]{.v} A Dio Padre sia gloria\
+e al Figlio che risuscitò da morte,\
+e allo Spirito Santo\
+per tutti i secoli.\
+Amen.
+
+[11]{.v} V. Resta con noi, o Signore, alleluia.\
+[12]{.v} R. Perché si fa sera, alleluia.
+
 ## {#o32d2ca24f1c .div}
 
 [1]{.v} [Ant.]{.rubric} Ma l'Angelo rispose \* e disse alle donne : Non temete : so bene che cercate Gesù, alleluia.
@@ -627,7 +661,7 @@ Né ci sembri strano sentir dire che la sinagoga è figurata nel più giovane e 
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che coll'abbassamento del Figlio tuo hai rialzato il mondo decaduto: concedi ai tuoi fedeli una perpetua letizia; così che, dopo averli liberati dai pericoli della morte eterna, faccia loro godere i gaudi eterni.\
+O Dio, che coll'abbassamento del Figlio tuo hai rialzato il mondo decaduto: concedi ai tuoi fedeli una perpetua letizia; così che, dopo averli liberati dai pericoli della morte eterna, faccia loro godere i gaudi eterni.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -642,7 +676,7 @@ Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e re
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, il quale volesti che il tuo Verbo, all'annunzio dell'Angelo, prendesse l'umanità nel seno della beata Vergine Maria: concedi a noi tuoi supplicanti, che, come crediamo che ella è veramente Madre di Dio, così siamo aiutati dalla sua intercessione presso di te.\
+O Dio, il quale volesti che il tuo Verbo, all'annunzio dell'Angelo, prendesse l'umanità nel seno della beata Vergine Maria: concedi a noi tuoi supplicanti, che, come crediamo che ella è veramente Madre di Dio, così siamo aiutati dalla sua intercessione presso di te.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -662,7 +696,7 @@ In quell'occasione: Gesù apparve in mezzo ai discepoli e disse loro: Pace a voi
 
 [Commento al capitolo 24 di Luca, prima della fine.]{.rubric}
 
-[7]{.v} [È]{.rubric} meraviglioso come una natura corporea si sia introdotta attraverso un corpo impenetrabile, per via invisibile, e tuttavia visibile allo sguardo; facile a toccarsi, difficile a comprendersi. Insomma i discepoli tutti turbati credevano di vedere uno spirito. E perciò il Signore per darci una prova evidente della sua risurrezione: «Palpate, disse, e osservate, perché uno spirito non ha la carne ed ossa, come vedete che ho io» [Lc 24,19]{.rubric}. Non dunque per la sua natura incorporea, ma per le doti della risurrezione egli penetrò in luoghi chiusi senza libero accesso. perché ciò che si tocca, è corpo; ciò che si palpa, è corpo.\
+[7]{.v} È meraviglioso come una natura corporea si sia introdotta attraverso un corpo impenetrabile, per via invisibile, e tuttavia visibile allo sguardo; facile a toccarsi, difficile a comprendersi. Insomma i discepoli tutti turbati credevano di vedere uno spirito. E perciò il Signore per darci una prova evidente della sua risurrezione: «Palpate, disse, e osservate, perché uno spirito non ha la carne ed ossa, come vedete che ho io» [Lc 24,19]{.rubric}. Non dunque per la sua natura incorporea, ma per le doti della risurrezione egli penetrò in luoghi chiusi senza libero accesso. perché ciò che si tocca, è corpo; ciò che si palpa, è corpo.\
 [8]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [9]{.v} R. Grazie a Dio.
 
@@ -925,7 +959,7 @@ Dal libro del Genesi
 [3]{.v} R. Amen.
 
 [4]{.v} [Lettura 5]{.rubric}\
-[E]{.rubric} perché il diavolo dopo aver ingannato l'uomo colla sua astuzia si rallegrava nel vederlo privato dei doni celesti, e spogliato del privilegio dell'immortalità, sottoposto a una terribile sentenza di morte, e d'aver così trovato una certa consolazione ai suoi mali nella compagnia d'un prevaricatore ; e che anche Dio, obbedendo alle esigenze d'una giusta severità, aveva cambiato le sue disposizioni a riguardo dell'uomo che aveva creato in stato sì onorifico ; fu necessaria, dilettissimi, 1' economia d'un profondo disegno, perché un Dio immutabile, la cui volontà non può cessare di esser buona, compisse, con un mistero ancor più profondo, le prime intenzioni del suo amore; e perché l'uomo, trascinato nella colpa dall'astuzia e malvagità del demonio, non perisse, contrariamente al fine che Dio s'era proposto.\
+E perché il diavolo dopo aver ingannato l'uomo colla sua astuzia si rallegrava nel vederlo privato dei doni celesti, e spogliato del privilegio dell'immortalità, sottoposto a una terribile sentenza di morte, e d'aver così trovato una certa consolazione ai suoi mali nella compagnia d'un prevaricatore ; e che anche Dio, obbedendo alle esigenze d'una giusta severità, aveva cambiato le sue disposizioni a riguardo dell'uomo che aveva creato in stato sì onorifico ; fu necessaria, dilettissimi, 1' economia d'un profondo disegno, perché un Dio immutabile, la cui volontà non può cessare di esser buona, compisse, con un mistero ancor più profondo, le prime intenzioni del suo amore; e perché l'uomo, trascinato nella colpa dall'astuzia e malvagità del demonio, non perisse, contrariamente al fine che Dio s'era proposto.\
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 
@@ -1371,6 +1405,61 @@ Prima che stessero insieme si scoperse che stava per esser madre per opera dello
 
 [1]{.v} [Ant.]{.rubric} Correvano tutti due insieme, \* ma quell'altro discepolo corse più lesto di Pietro, e arrivò primo al sepolcro, alleluia.
 
+## Capitolo Inno Verso {#o75b6b84e159 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[1 Pet 2:21-22]{.rubric}
+
+[1]{.v} Carissimi : Cristo ha patito per noi, lasciandovi un esempio, affinché ne seguitiate le orme. Egli che non commise mai peccato, e sulla cui bocca non si trovò mai inganno.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Ammessi alla mensa regale dell'Agnello,\
+ornati di candide vesti,\
+dopo il passaggio del Mar Rosso,\
+inneggiamo a Cristo Principe.
+
+[4]{.v} Nella sua divina carità\
+egli ci offre da bere il sacro suo sangue\
+e, da sacerdote, immola\
+le membra del suo augusto corpo.
+
+[5]{.v} Dal sangue sparso sugli stipiti\
+rifugge l'angelo sterminatore,\
+si ritrae il mare diviso;\
+e i nemici sono sommersi nelle onde.
+
+[6]{.v} Ora la nostra Pasqua è Cristo:\
+Egli è la vittima pasquale\
+e il pane puro e salutare\
+per le anime pure.
+
+[7]{.v} O vera vittima del cielo,\
+per cui è domato l'inferno,\
+sono sciolti i vincoli della morte,\
+sono ricuperati i doni della vita.
+
+[8]{.v} Cristo vincitore, debellato l'inferno,\
+spiega il suo trofeo\
+e, riaperto il cielo,\
+riduce schiavo il re delle tenebre.
+
+[9]{.v} Affinché sempre tu sia\
+il gaudio pasquale delle anime, o Gesù,\
+libera noi rinati alla vita\
+dall'orribile morte della colpa.
+
+[10]{.v} A Dio Padre sia gloria\
+e al Figlio che risuscitò da morte,\
+e allo Spirito Santo\
+per tutti i secoli.\
+Amen.
+
+[11]{.v} V. Resta con noi, o Signore, alleluia.\
+[12]{.v} R. Perché si fa sera, alleluia.
+
 ## {#o7655140e033 .div}
 
 [1]{.v} [Ant.]{.rubric} Chiesi al Padre mio, alleluia : e mi diede le Genti, alleluia, in eredità, alleluia.
@@ -1405,7 +1494,7 @@ Sermone di san Leone Papa
 [2]{.v} R. Il Signore è con te. Alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, il quale volesti che il tuo Verbo, all'annunzio dell'Angelo, prendesse l'umanità nel seno della beata Vergine Maria: concedi a noi tuoi supplicanti, che, come crediamo che ella è veramente Madre di Dio, così siamo aiutati dalla sua intercessione presso di te.\
+O Dio, il quale volesti che il tuo Verbo, all'annunzio dell'Angelo, prendesse l'umanità nel seno della beata Vergine Maria: concedi a noi tuoi supplicanti, che, come crediamo che ella è veramente Madre di Dio, così siamo aiutati dalla sua intercessione presso di te.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1535,7 +1624,7 @@ Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e re
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che nella solennità pasquale hai conferito al mondo i rimedi: accompagna il tuo popolo colla tua grazia; affinché e meriti di conseguire la perfetta libertà e di progredire nella vita eterna.\
+O Dio, che nella solennità pasquale hai conferito al mondo i rimedi: accompagna il tuo popolo colla tua grazia; affinché e meriti di conseguire la perfetta libertà e di progredire nella vita eterna.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1625,39 +1714,45 @@ Dagli Atti degli Apostoli.
 
 [{Salmi per la domenica, antifone  dal Salterio per la stagione dell'anno liturgico}]{.rubric}
 
-## Capitolo Inno Verso {#o88b3697ccaf .div}
+## Capitolo Inno Verso {#o8986275f4ce .div}
 
 [{dal Proprio dei Santi}]{.rubric}
 
-[Isa 7:14-15]{.rubric}
+[Prov 28:20; 27:18]{.rubric}
 
-[1]{.v} Ecco, una vergine diventerà madre e darà alla luce un figlio, che avrà nome Emanuele. Si ciberà di burro e di miele, finché sappia riprovare il male, e scegliere il bene.\
+[1]{.v} L'uomo fedele sarà molto lodato. E chi ha cura del suo Signore, sarà glorificato.\
 [2]{.v} R. Grazie a Dio.
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} gloriosa tra le Vergini,\
-assisa al di sopra degli astri,\
-Colui che t'ha creata\
-tu nutrì col latte del tuo seno.
+[3]{.v} Questo, che lieti noi fedeli celebriamo,\
+di cui cantiamo i gloriosi trionfi,\
+Giuseppe, quest'oggi meritò i gaudi\
+della vita eterna.
 
-[4]{.v} Ciò che a noi tolse la triste Eva,\
-tu rendi colla tua augusta prole;\
-affinché i miseri trovino adito nell'empireo,\
-tu del cielo schiudi le porte.
+[4]{.v} O sommamente felice, o sommamente beato,\
+alla cui estrema ora assistettero\
+insieme Cristo e la Vergine vegliandolo\
+con volto spirante serenità.
 
-[5]{.v} Tu del gran Re sei la porta,\
-Tu sei la corte fulgente di luce.\
-O genti redente, applaudite\
-alla vita dataci dalla Vergine.
+[5]{.v} Cosicché vincitore dell'inferno, sciolto dai lacci\
+della carne, con placido sonno\
+salì all'eterno soggiorno a cingervi il capo\
+di fulgida corona.
 
-[6]{.v} Sia gloria a te, o Gesù,\
-che sei nato dalla Vergine,\
-insieme col Padre e con lo Spirito Santo,\
-per tutti i secoli. Amen.
+[6]{.v} Ed ora che regna, supplichiamolo tutti\
+perché ci soccorra, ci ottenga il perdono\
+delle nostre colpe, e c'impetri il benefìcio\
+della pace celeste.
 
-[7]{.v} V. Salve, o Maria, piena di grazia. Alleluia.\
-[8]{.v} R. Il Signore è con te. Alleluia.
+[7]{.v} Sia a te lode, sia a te onore,\
+o Dio Trino, il quale regni e doni un'aurea corona\
+al servo fedele\
+per tutta l'eternità.\
+Amen.
+
+[8]{.v} V. La bocca del giusto parla con sapienza, alleluia.\
+[9]{.v} R. E la sua lingua dice cose giuste, alleluia.
 
 ## {#o8a102590e3c .div}
 
@@ -1870,46 +1965,6 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [1]{.v} [Ant.]{.rubric} Giunta la sera di quel giorno, il primo dopo il sabato, ed essendo chiuse le porte del luogo dove stavano riuniti i discepoli, comparve in mezzo Gesù, e disse loro: Pace a voi, alleluia.
 
-## Capitolo Inno Verso {#oa3ad013a249 .div}
-
-[{dal Proprio dei Santi}]{.rubric}
-
-[Prov 28:20; 27:18]{.rubric}
-
-[1]{.v} [L]{.rubric}'uomo fedele sarà molto lodato. E chi ha cura del suo Signore, sarà glorificato.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Questo, che lieti noi fedeli celebriamo,\
-di cui cantiamo i gloriosi trionfi,\
-Giuseppe, quest'oggi meritò i gaudi\
-della vita eterna.
-
-[4]{.v} [O]{.rubric} sommamente felice, o sommamente beato,\
-alla cui estrema ora assistettero\
-insieme Cristo e la Vergine vegliandolo\
-con volto spirante serenità.
-
-[5]{.v} Cosicché vincitore dell'inferno, sciolto dai lacci\
-della carne, con placido sonno\
-salì all'eterno soggiorno a cingervi il capo\
-di fulgida corona.
-
-[6]{.v} Ed ora che regna, supplichiamolo tutti\
-perché ci soccorra, ci ottenga il perdono\
-delle nostre colpe, e c'impetri il benefìcio\
-della pace celeste.
-
-[7]{.v} Sia a te lode, sia a te onore,\
-o Dio Trino, il quale regni e doni un'aurea corona\
-al servo fedele\
-per tutta l'eternità.\
-Amen.
-
-[8]{.v} V. La bocca del giusto parla con sapienza, alleluia.\
-[9]{.v} R. E la sua lingua dice cose giuste, alleluia.
-
 ## {#oa6cd6cfb377 .div}
 
 [1]{.v} V. Dègnati, Signore, di benedirmi.\
@@ -1970,7 +2025,7 @@ Amen.
 
 [Prov 28:20; 27:18]{.rubric}
 
-[1]{.v} [L]{.rubric}'uomo fedele sarà molto lodato. E chi ha cura del suo Signore, sarà glorificato.\
+[1]{.v} L'uomo fedele sarà molto lodato. E chi ha cura del suo Signore, sarà glorificato.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Lo costituì padrone della sua casa, \* Alleluia, alleluia.\
@@ -2230,7 +2285,7 @@ Lettura del santo Vangelo secondo Luca.
 [3]{.v} R. Amen.
 
 [4]{.v} [Lettura 5]{.rubric}\
-[E]{.rubric} se quel Giuseppe, venduto per invidia dai fratelli e condotto in Egitto, prefigurò la vendita di Cristo ; il nostro Giuseppe, fuggendo l'invidia d'Erode, portò Cristo in Egitto. Quegli per rimaner fedele al suo padrone, non volle acconsentire alle voglie della sua padrona : questi, riconoscendo vergine la sua Signora madre del suo Signore, si mantenne continente e fu il suo fedele custode. A quello fu data l'intelligenza dei sogni misteriosi ; a questo fu concesso d'essere il confidente e cooperatore dei celesti misteri.\
+E se quel Giuseppe, venduto per invidia dai fratelli e condotto in Egitto, prefigurò la vendita di Cristo ; il nostro Giuseppe, fuggendo l'invidia d'Erode, portò Cristo in Egitto. Quegli per rimaner fedele al suo padrone, non volle acconsentire alle voglie della sua padrona : questi, riconoscendo vergine la sua Signora madre del suo Signore, si mantenne continente e fu il suo fedele custode. A quello fu data l'intelligenza dei sogni misteriosi ; a questo fu concesso d'essere il confidente e cooperatore dei celesti misteri.\
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 
@@ -2246,7 +2301,7 @@ Lettura del santo Vangelo secondo Luca.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che ogni anno ci allieti colla solennità della risurrezione del Signore: concedi benigno, che, mediante le feste temporali che celebriamo, meritiamo di giungere alle gioie eterne.\
+O Dio, che ogni anno ci allieti colla solennità della risurrezione del Signore: concedi benigno, che, mediante le feste temporali che celebriamo, meritiamo di giungere alle gioie eterne.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2324,7 +2379,7 @@ Dagli Atti degli Apostoli
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che hai radunato le Nazioni diverse nella confessione del tuo nome: fa che per i rigenerati al fonte battesimale una sola sia la fede delle menti e la pietà delle azioni.\
+O Dio, che hai radunato le Nazioni diverse nella confessione del tuo nome: fa che per i rigenerati al fonte battesimale una sola sia la fede delle menti e la pietà delle azioni.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2604,7 +2659,7 @@ Nella qual cosa è da osservare con qual forza l'amor divino s'era acceso nell'a
 
 [Prov 28:20; 27:18]{.rubric}
 
-[1]{.v} [L]{.rubric}'uomo fedele sarà molto lodato. E chi ha cura del suo Signore, sarà glorificato.\
+[1]{.v} L'uomo fedele sarà molto lodato. E chi ha cura del suo Signore, sarà glorificato.\
 [2]{.v} R. Grazie a Dio.
 
 [Inno]{.rubric}
@@ -2641,61 +2696,6 @@ Amen.
 ## {#oe1134940425 .div}
 
 [1]{.v} [Ant.]{.rubric} Vi precederò in Galilea, dove mi vedrete, come vi dissi, alleluia, alleluia.
-
-## Capitolo Inno Verso {#oe21603617fe .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[1 Pet 2:21-22]{.rubric}
-
-[1]{.v} Carissimi : Cristo ha patito per noi, lasciandovi un esempio, affinché ne seguitiate le orme. Egli che non commise mai peccato, e sulla cui bocca non si trovò mai inganno.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Ammessi alla mensa regale dell'Agnello,\
-ornati di candide vesti,\
-dopo il passaggio del Mar Rosso,\
-inneggiamo a Cristo Principe.
-
-[4]{.v} Nella sua divina carità\
-egli ci offre da bere il sacro suo sangue\
-e, da sacerdote, immola\
-le membra del suo augusto corpo.
-
-[5]{.v} Dal sangue sparso sugli stipiti\
-rifugge l'angelo sterminatore,\
-si ritrae il mare diviso;\
-e i nemici sono sommersi nelle onde.
-
-[6]{.v} Ora la nostra Pasqua è Cristo:\
-Egli è la vittima pasquale\
-e il pane puro e salutare\
-per le anime pure.
-
-[7]{.v} [O]{.rubric} vera vittima del cielo,\
-per cui è domato l'inferno,\
-sono sciolti i vincoli della morte,\
-sono ricuperati i doni della vita.
-
-[8]{.v} Cristo vincitore, debellato l'inferno,\
-spiega il suo trofeo\
-e, riaperto il cielo,\
-riduce schiavo il re delle tenebre.
-
-[9]{.v} Affinché sempre tu sia\
-il gaudio pasquale delle anime, o Gesù,\
-libera noi rinati alla vita\
-dall'orribile morte della colpa.
-
-[10]{.v} [A]{.rubric} Dio Padre sia gloria\
-e al Figlio che risuscitò da morte,\
-e allo Spirito Santo\
-per tutti i secoli.\
-Amen.
-
-[11]{.v} V. Resta con noi, o Signore, alleluia.\
-[12]{.v} R. Perché si fa sera, alleluia.
 
 ## {#oe252e5062a4 .div}
 
@@ -2981,7 +2981,7 @@ Dagli Atti degli Apostoli.
 [3]{.v} R. Amen.
 
 [4]{.v} [Lettura 3]{.rubric}\
-[E]{.rubric} poiché il nostro discorso ce ne dà il destro, consideriamo perché, secondo Giovanni, gli Apostoli hanno creduto e si sono rallegrati; perché, invece, secondo Luca, sono ripresi come increduli: perché là è detto che ricevettero lo Spirito Santo, qua che ebbero ordine di restare nella città finché non siano rivestiti della forza dall'alto. Ora mi sembra che il primo, nella sua qualità d'Apostolo, abbia toccato cose più grandi e più alte, il secondo avvenimenti concatenati, più in rapporto con fatti umani: questi servendosi dell'ampiezza della storia, quegli d'un compendio: poiché non si può dubitare del primo che fa testimonianza di ciò cui fu presente, «e la sua testimonianza è veridica » [Gv 21,24]{.rubric}: ed è giusto scartare ogni sospetto di negligenza o menzogna anche dal secondo che meritò d'essere Evangelista. E perciò noi crediamo i due racconti veri, non differendo l'uno dall'altro nè per la varietà di opinioni, nè per la diversità di persone. Infatti, benché a bella prima Luca dica che non credettero, tuttavia dimostra poi che credettero: se consideriamo queste prime parole, esse sono contrarie (al racconto di Giovanni); se quelle che seguono, certamente convengono.\
+E poiché il nostro discorso ce ne dà il destro, consideriamo perché, secondo Giovanni, gli Apostoli hanno creduto e si sono rallegrati; perché, invece, secondo Luca, sono ripresi come increduli: perché là è detto che ricevettero lo Spirito Santo, qua che ebbero ordine di restare nella città finché non siano rivestiti della forza dall'alto. Ora mi sembra che il primo, nella sua qualità d'Apostolo, abbia toccato cose più grandi e più alte, il secondo avvenimenti concatenati, più in rapporto con fatti umani: questi servendosi dell'ampiezza della storia, quegli d'un compendio: poiché non si può dubitare del primo che fa testimonianza di ciò cui fu presente, «e la sua testimonianza è veridica » [Gv 21,24]{.rubric}: ed è giusto scartare ogni sospetto di negligenza o menzogna anche dal secondo che meritò d'essere Evangelista. E perciò noi crediamo i due racconti veri, non differendo l'uno dall'altro nè per la varietà di opinioni, nè per la diversità di persone. Infatti, benché a bella prima Luca dica che non credettero, tuttavia dimostra poi che credettero: se consideriamo queste prime parole, esse sono contrarie (al racconto di Giovanni); se quelle che seguono, certamente convengono.\
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 
@@ -3108,7 +3108,7 @@ Lettura del santo Vangelo secondo Marco
 [2]{.v} R. Perché si fa sera, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che coll'abbassamento del Figlio tuo hai rialzato il mondo decaduto: concedi ai tuoi fedeli una perpetua letizia; così che, dopo averli liberati dai pericoli della morte eterna, faccia loro godere i gaudi eterni.\
+O Dio, che coll'abbassamento del Figlio tuo hai rialzato il mondo decaduto: concedi ai tuoi fedeli una perpetua letizia; così che, dopo averli liberati dai pericoli della morte eterna, faccia loro godere i gaudi eterni.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 

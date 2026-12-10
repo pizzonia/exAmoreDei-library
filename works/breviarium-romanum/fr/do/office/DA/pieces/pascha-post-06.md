@@ -67,7 +67,7 @@ Don du Dieu très-haut,\
 Source vive, feu, amour,\
 Et onction spirituelle.
 
-[5]{.v} [C]{.rubric}’est Vous l’Esprit aux sept dons,\
+[5]{.v} C’est Vous l’Esprit aux sept dons,\
 Le doigt de la droite paternelle,\
 C’est Vous la promesse du Père,\
 Qui enrichissez nos langues en leur donnant la parole.
@@ -87,7 +87,7 @@ Et de connaître aussi le Fils,\
 Et qu’en Vous, Esprit de l’Un et de l’Autre\
 Nous croyions en tout temps.
 
-[9]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[9]{.v} À Dieu le Père soit la gloire,\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet,\
 Dans les siècles des siècles.\
@@ -169,7 +169,7 @@ Lorsque le temps de la Pâque fut accompli,\
 Dans le cycle sacré des jours\
 Où se fait légalement la remise des dettes.
 
-[7]{.v} [C]{.rubric}’est Vous, maintenant, Dieu très bon\
+[7]{.v} C’est Vous, maintenant, Dieu très bon\
 Que nous prions, prosternés ;\
 Accordez-nous les dons de l’Esprit,\
 Qui nous viennent du ciel.
@@ -179,7 +179,7 @@ Vous les avez remplis de Votre grâce.\
 Remettez-nous nos crimes\
 Et donnez-nous des jours paisibles.
 
-[9]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[9]{.v} À Dieu le Père soit la gloire\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet\
 Dans les siècles des siècles.\
@@ -360,7 +360,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\
@@ -383,7 +383,7 @@ Dissipez toute ardeur nuisible ;\
 Donnez à nos corps la santé,\
 Et à nos cœurs la paix véritable.
 
-[3]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[3]{.v} À Dieu le Père soit la gloire,\
 Ainsi qu’au Fils ressuscité des morts,\
 Et au Consolateur,\
 Dans les siècles des siècles.\
@@ -407,12 +407,12 @@ Où le cycle parcouru sept fois\
 Du septénaire mystérieux,\
 Annonce les temps bienheureux
 
-[3]{.v} [À]{.rubric} la troisième heure du jour,\
+[3]{.v} À la troisième heure du jour,\
 Soudain le monde tonne,\
 Aux Apôtres en prière\
 Il annonce que Dieu vient.
 
-[4]{.v} [C]{.rubric}’est donc de la lumière du Père\
+[4]{.v} C’est donc de la lumière du Père\
 Qu’est nourrit ce feu magnifique,\
 Qui remplit de la chaleur du Verbe\
 Les cœurs fidèles aux Christ.
@@ -561,7 +561,7 @@ Si le Seigneur opéra ces deux guérisons miraculeuses le jour du sabbat, cela s
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu qui, aujourd’hui, avez instruit les cœurs des fidèles par l’illumination du Saint-Esprit, donnez-nous par ce même Esprit, de goûter ce qui est bien et de jouir sans cesse de sa consolation.\
+Ô Dieu qui, aujourd’hui, avez instruit les cœurs des fidèles par l’illumination du Saint-Esprit, donnez-nous par ce même Esprit, de goûter ce qui est bien et de jouir sans cesse de sa consolation.\
 Par le même Jésus-Christ notre Seigneur, Votre Fils, Lui qui vit règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -574,7 +574,7 @@ Par le même Jésus-Christ notre Seigneur, Votre Fils, Lui qui vit règne avec V
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 9]{.rubric}\
-[C]{.rubric}’est pourquoi, mes bien chers frères, il faut que nous le suivions de cœur, là où nous sommes persuadés qu’il est monté corporellement. Fuyons les désirs terrestres ; que rien ne nous satisfasse plus dans les choses infimes, nous qui avons un père dans les cieux. Et il nous faut songer attentivement à ceci : celui qui est monté plein de douceur reviendra terrible, et tout ce qu’il nous a prescrit avec mansuétude, il nous en demandera compte avec sévérité. Que personne donc ne fasse peu de cas des temps accordés pour la pénitence, que personne ne néglige le soin de son salut tandis qu’il peut le faire : car notre Rédempteur viendra alors avec d’autant plus de rigueur pour le jugement, qu’avant le jugement il nous aura témoigné une plus grande patience.\
+C’est pourquoi, mes bien chers frères, il faut que nous le suivions de cœur, là où nous sommes persuadés qu’il est monté corporellement. Fuyons les désirs terrestres ; que rien ne nous satisfasse plus dans les choses infimes, nous qui avons un père dans les cieux. Et il nous faut songer attentivement à ceci : celui qui est monté plein de douceur reviendra terrible, et tout ce qu’il nous a prescrit avec mansuétude, il nous en demandera compte avec sévérité. Que personne donc ne fasse peu de cas des temps accordés pour la pénitence, que personne ne néglige le soin de son salut tandis qu’il peut le faire : car notre Rédempteur viendra alors avec d’autant plus de rigueur pour le jugement, qu’avant le jugement il nous aura témoigné une plus grande patience.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -685,7 +685,7 @@ Sermon de saint Maxime, Évêque
 [2]{.v} R. Et que Votre miséricorde descende sur nous.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, Vous êtes la force de ceux qui espèrent en Vous, soyez propice à nos demandes : et puisque la faiblesse de l’homme ne peut rien sans Vous, donnez-nous le secours de Votre grâce ; afin que fidèles à observer vos commandements, nous puissions Vous plaire de volonté et d’action.\
+Ô Dieu, Vous êtes la force de ceux qui espèrent en Vous, soyez propice à nos demandes : et puisque la faiblesse de l’homme ne peut rien sans Vous, donnez-nous le secours de Votre grâce ; afin que fidèles à observer vos commandements, nous puissions Vous plaire de volonté et d’action.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -990,7 +990,7 @@ Et les fantômes de la nuit.\
 Comprimez notre ennemi ;\
 Que nos corps restent purs !
 
-[3]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[3]{.v} À Dieu le Père soit la gloire,\
 Ainsi qu’au Fils ressuscité des morts,\
 Et au Consolateur,\
 Dans les siècles des siècles.\
@@ -1117,7 +1117,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 9]{.rubric}\
-[L]{.rubric}’Esprit Saint se voit donc d’une manière invisible, et, s’il n’est pas en nous, nous ne pouvons en avoir la connaissance. C’est ainsi que nous voyons aussi en nous-mêmes notre propre conscience. Nous voyons bien le visage d’un autre, et nous ne pouvons voir le nôtre. Au contraire, nous voyons notre propre conscience, et nous ne voyons pas celle d’autrui. Mais notre conscience ne peut jamais exister qu’en nous-mêmes, tandis que l’Esprit Saint peut être sans nous. Il nous est donné afin qu’il soit aussi en nous. Et, s’il n’est point en nous, il nous est impossible de le voir, de le connaître, comme il doit être vu et connu. Après avoir promis le Saint-Esprit, notre Seigneur ne voulant pas qu’on pût croire qu’il donnerait ce divin Paraclet pour le remplacer lui-même et qu’il cesserait ainsi d’être avec ses disciples, ajouta : « Je ne vous laisserai point orphelins ; je viendrai à vous. » Non content, donc, de nous avoir rendus les fils adoptifs de son Père, et d’avoir voulu que nous ayons pour Père, par un effet de la grâce, celui qui est son Père par nature, le Fils de Dieu fait preuve encore lui-même à notre égard d’une tendresse en quelque sorte paternelle, lorsqu’il dit : « Je ne vous laisserai point orphelins. »\
+L’Esprit Saint se voit donc d’une manière invisible, et, s’il n’est pas en nous, nous ne pouvons en avoir la connaissance. C’est ainsi que nous voyons aussi en nous-mêmes notre propre conscience. Nous voyons bien le visage d’un autre, et nous ne pouvons voir le nôtre. Au contraire, nous voyons notre propre conscience, et nous ne voyons pas celle d’autrui. Mais notre conscience ne peut jamais exister qu’en nous-mêmes, tandis que l’Esprit Saint peut être sans nous. Il nous est donné afin qu’il soit aussi en nous. Et, s’il n’est point en nous, il nous est impossible de le voir, de le connaître, comme il doit être vu et connu. Après avoir promis le Saint-Esprit, notre Seigneur ne voulant pas qu’on pût croire qu’il donnerait ce divin Paraclet pour le remplacer lui-même et qu’il cesserait ainsi d’être avec ses disciples, ajouta : « Je ne vous laisserai point orphelins ; je viendrai à vous. » Non content, donc, de nous avoir rendus les fils adoptifs de son Père, et d’avoir voulu que nous ayons pour Père, par un effet de la grâce, celui qui est son Père par nature, le Fils de Dieu fait preuve encore lui-même à notre égard d’une tendresse en quelque sorte paternelle, lorsqu’il dit : « Je ne vous laisserai point orphelins. »\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -1171,12 +1171,12 @@ Où le cycle parcouru sept fois\
 Du septénaire mystérieux,\
 Annonce les temps bienheureux
 
-[3]{.v} [À]{.rubric} la troisième heure du jour,\
+[3]{.v} À la troisième heure du jour,\
 Soudain le monde tonne,\
 Aux Apôtres en prière\
 Il annonce que Dieu vient.
 
-[4]{.v} [C]{.rubric}’est donc de la lumière du Père\
+[4]{.v} C’est donc de la lumière du Père\
 Qu’est nourrit ce feu magnifique,\
 Qui remplit de la chaleur du Verbe\
 Les cœurs fidèles aux Christ.
@@ -1459,7 +1459,7 @@ Don du Dieu très-haut,\
 Source vive, feu, amour,\
 Et onction spirituelle.
 
-[3]{.v} [C]{.rubric}’est Vous l’Esprit aux sept dons,\
+[3]{.v} C’est Vous l’Esprit aux sept dons,\
 Le doigt de la droite paternelle,\
 C’est Vous la promesse du Père,\
 Qui enrichissez nos langues en leur donnant la parole.
@@ -1479,7 +1479,7 @@ Et de connaître aussi le Fils,\
 Et qu’en Vous, Esprit de l’Un et de l’Autre\
 Nous croyions en tout temps.
 
-[7]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[7]{.v} À Dieu le Père soit la gloire,\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet,\
 Dans les siècles des siècles.\
@@ -1651,7 +1651,7 @@ Don du Dieu très-haut,\
 Source vive, feu, amour,\
 Et onction spirituelle.
 
-[5]{.v} [C]{.rubric}’est Vous l’Esprit aux sept dons,\
+[5]{.v} C’est Vous l’Esprit aux sept dons,\
 Le doigt de la droite paternelle,\
 C’est Vous la promesse du Père,\
 Qui enrichissez nos langues en leur donnant la parole.
@@ -1671,7 +1671,7 @@ Et de connaître aussi le Fils,\
 Et qu’en Vous, Esprit de l’Un et de l’Autre\
 Nous croyions en tout temps.
 
-[9]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[9]{.v} À Dieu le Père soit la gloire,\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet,\
 Dans les siècles des siècles.\
@@ -1679,36 +1679,6 @@ Ainsi soit-il.
 
 [10]{.v} V. Les Apôtres célébraient en diverses langues, alléluia.\
 [11]{.v} R. Les grandes œuvres de Dieu, alléluia.
-
-## Capitule Hymne Verset {#o69fa8008de7 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Rm 11:33]{.rubric}
-
-[1]{.v} [Ô]{.rubric} profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Déjà le soleil de feu s’en va :\
-Ô vous, lumière éternelle, Unité,\
-Trinité bienheureuse, versez\
-Votre amour dans nos cœurs.
-
-[4]{.v} Le matin, nous chantons vos louanges,\
-Le soir, nous vous prions encore ;\
-Daignez, nous vous en supplions,\
-Que nous vous louions parmi les habitants des cieux.
-
-[5]{.v} Au Père, en même temps au Fils,\
-Et à vous, Esprit Saint,\
-Comme autrefois, ainsi toujours\
-Gloire dans tous les siècles.\
-Ainsi soit-il.
-
-[6]{.v} V. Bénissons le Père et le Fils ainsi que l’Esprit Saint.\
-[7]{.v} R. Louons-Le et exaltons-Le souverainement dans les siècles.
 
 ## Oraison {#o6b4dc989adb .div}
 
@@ -1905,7 +1875,7 @@ Quand la nuit reprendra son tour,\
 Gardés purs par notre réserve,\
 Nous Lui chantions un hymne de gloire.
 
-[5]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[5]{.v} À Dieu le Père soit la gloire,\
 Ainsi qu’au Fils ressuscité des morts,\
 Et au Consolateur,\
 Dans les siècles des siècles.\
@@ -2120,7 +2090,7 @@ Lorsque le temps de la Pâque fut accompli,\
 Dans le cycle sacré des jours\
 Où se fait légalement la remise des dettes.
 
-[7]{.v} [C]{.rubric}’est Vous, maintenant, Dieu très bon\
+[7]{.v} C’est Vous, maintenant, Dieu très bon\
 Que nous prions, prosternés ;\
 Accordez-nous les dons de l’Esprit,\
 Qui nous viennent du ciel.
@@ -2130,7 +2100,7 @@ Vous les avez remplis de Votre grâce.\
 Remettez-nous nos crimes\
 Et donnez-nous des jours paisibles.
 
-[9]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[9]{.v} À Dieu le Père soit la gloire\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet\
 Dans les siècles des siècles.\
@@ -2162,7 +2132,7 @@ Un corps formé de terre est donc placé au plus haut des Cieux. Des ossements, 
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 9]{.rubric}\
-[C]{.rubric}’est à bon droit que le Seigneur est appelé oiseau, puisqu’il a soutenu dans les airs un corps de chair. Quiconque n’a pas cru qu’il est monté au Ciel a ignoré le chemin de l’oiseau. C’est de cette solennité que le Psalmiste a dit : « Votre magnificence est élevée au-dessus des Cieux. » C’est de cette solennité qu’il dit aussi : « Dieu est monté au milieu des acclamations de joie, et le Seigneur au son de la trompette. » C’est de cette solennité qu’il dit encore : « Montant au Ciel, il a conduit une captivité captive, il a donné des dons aux hommes. » En effet, montant au Ciel, il a conduit une captivité captive, puisqu’il a anéanti notre corruption par la vertu de son incorruption. Il a donné des dons aux hommes, car en leur envoyant d’en-haut l’Esprit Saint, il a accordé à l’un la parole de sagesse, à un autre la parole de science, à un autre la grâce de force, à un autre la grâce de guérison, à un autre diverses espèces de langues, à un autre l’interprétation des discours.\
+C’est à bon droit que le Seigneur est appelé oiseau, puisqu’il a soutenu dans les airs un corps de chair. Quiconque n’a pas cru qu’il est monté au Ciel a ignoré le chemin de l’oiseau. C’est de cette solennité que le Psalmiste a dit : « Votre magnificence est élevée au-dessus des Cieux. » C’est de cette solennité qu’il dit aussi : « Dieu est monté au milieu des acclamations de joie, et le Seigneur au son de la trompette. » C’est de cette solennité qu’il dit encore : « Montant au Ciel, il a conduit une captivité captive, il a donné des dons aux hommes. » En effet, montant au Ciel, il a conduit une captivité captive, puisqu’il a anéanti notre corruption par la vertu de son incorruption. Il a donné des dons aux hommes, car en leur envoyant d’en-haut l’Esprit Saint, il a accordé à l’un la parole de sagesse, à un autre la parole de science, à un autre la grâce de force, à un autre la grâce de guérison, à un autre diverses espèces de langues, à un autre l’interprétation des discours.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -2205,7 +2175,7 @@ Un corps formé de terre est donc placé au plus haut des Cieux. Des ossements, 
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 5]{.rubric}\
-[C]{.rubric}’est donc dans ce corps appartenant à notre nature que la mort du Christ nous a donné la vie, que sa Résurrection nous a relevés, que son Ascension nous a consacrés. C’est en ce corps, d’une origine identique à la nôtre, qu’il a placé dans le royaume céleste l’arrhe de notre condition future. C’est donc dans ce corps appartenant à notre nature que la mort du Christ nous a donné la vie, que sa Résurrection nous a relevés, que son Ascension nous a consacrés. C’est en ce corps, d’une origine identique à la nôtre, qu’il a placé dans le royaume céleste l’arrhe de notre condition future.\
+C’est donc dans ce corps appartenant à notre nature que la mort du Christ nous a donné la vie, que sa Résurrection nous a relevés, que son Ascension nous a consacrés. C’est en ce corps, d’une origine identique à la nôtre, qu’il a placé dans le royaume céleste l’arrhe de notre condition future. C’est donc dans ce corps appartenant à notre nature que la mort du Christ nous a donné la vie, que sa Résurrection nous a relevés, que son Ascension nous a consacrés. C’est en ce corps, d’une origine identique à la nôtre, qu’il a placé dans le royaume céleste l’arrhe de notre condition future.\
 Travaillons donc, très chers frères, afin que, de même que le Seigneur est en ce jour monté au Ciel avec notre chair, ainsi, autant que nous le pouvons, nous montions par notre espérance après lui et que nous le suivions de cœur. Montons après lui par notre affection, par notre avancement dans la vertu, et même au moyen de nos vices et de nos passions. Certes, si chacun de nous s’efforce de les soumettre à sa volonté, s’accoutume à se tenir debout au-dessus d’eux, il s’en fera comme un degré pour monter plus haut. Ils nous élèveront, s’ils restent au-dessous de nous.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
@@ -2674,7 +2644,7 @@ Le monde ne peut donc recevoir cet Esprit, parce qu’il ne le voit pas et ne le
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 5]{.rubric}\
-[N]{.rubric}’aurait-il pas suffi, en effet, à sa gloire, de pénétrer dans les cieux, d’y prendre rang parmi les Anges ? Mais non, elle a traversé les cieux : elle est montée au-dessus des Chérubins, elle s’est élevée plus haut que les Séraphins, elle ne s’est pas arrêtée avant d’avoir atteint le trône du Seigneur. Considérez par quel espace immense le ciel est séparé de la terre, combien à plus forte raison la terre est éloignée des enfers, combien le ciel lui-même est séparé du ciel plus élevé, quelle distance il y a de ce ciel plus élevé jusqu’aux Anges, et aussi jusqu’aux Puissances supérieures et jusqu’au trône même du Seigneur. Notre nature a été élevée au-dessus de tout cela, de façon que l’homme, qui était tenu dans un lieu si bas qu’il ne pouvait descendre davantage, s’est vu élever à une place si haute qu’il ne pouvait monter au-delà.\
+N’aurait-il pas suffi, en effet, à sa gloire, de pénétrer dans les cieux, d’y prendre rang parmi les Anges ? Mais non, elle a traversé les cieux : elle est montée au-dessus des Chérubins, elle s’est élevée plus haut que les Séraphins, elle ne s’est pas arrêtée avant d’avoir atteint le trône du Seigneur. Considérez par quel espace immense le ciel est séparé de la terre, combien à plus forte raison la terre est éloignée des enfers, combien le ciel lui-même est séparé du ciel plus élevé, quelle distance il y a de ce ciel plus élevé jusqu’aux Anges, et aussi jusqu’aux Puissances supérieures et jusqu’au trône même du Seigneur. Notre nature a été élevée au-dessus de tout cela, de façon que l’homme, qui était tenu dans un lieu si bas qu’il ne pouvait descendre davantage, s’est vu élever à une place si haute qu’il ne pouvait monter au-delà.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -2906,7 +2876,7 @@ Les hommes dont nous parlons cherchent donc le plus souvent à persuader aussi l
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 9]{.rubric}\
-[L]{.rubric}’Évangéliste poursuit : « Et eux, étant partis, prêchèrent partout, le Seigneur coopérant avec eux, et confirmant leur parole par les miracles qui l’accompagnaient. » Ici qu’avons-nous à remarquer, qu’avons-nous à confier à notre mémoire, sinon que l’obéissance suivit le précepte, et que les miracles suivirent l’obéissance ? Mais après avoir, par le secours de Dieu, parcouru la lecture du saint Évangile en l’exposant brièvement, il nous reste à dire quelque chose de la considération même de cette grande solennité.\
+L’Évangéliste poursuit : « Et eux, étant partis, prêchèrent partout, le Seigneur coopérant avec eux, et confirmant leur parole par les miracles qui l’accompagnaient. » Ici qu’avons-nous à remarquer, qu’avons-nous à confier à notre mémoire, sinon que l’obéissance suivit le précepte, et que les miracles suivirent l’obéissance ? Mais après avoir, par le secours de Dieu, parcouru la lecture du saint Évangile en l’exposant brièvement, il nous reste à dire quelque chose de la considération même de cette grande solennité.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -3080,7 +3050,7 @@ Lecture du saint Évangile selon saint Jean
 
 [{Doxology: Pent}]{.rubric}
 
-[1]{.v} [Ô]{.rubric} Dieu dont la puissance soutient tous les êtres,\
+[1]{.v} Ô Dieu dont la puissance soutient tous les êtres,\
 Toujours immuable en votre essence,\
 Vous partagez le temps\
 Par les révolutions de la lumière du jour.
@@ -3090,7 +3060,7 @@ Que notre vie ne s’éloigne jamais d’elle,\
 Et qu’une gloire immortelle\
 Soit la récompense d’une mort sainte.
 
-[3]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[3]{.v} À Dieu le Père soit la gloire,\
 Ainsi qu’au Fils ressuscité des morts,\
 Et au Consolateur,\
 Dans les siècles des siècles.\
@@ -3107,7 +3077,7 @@ Ainsi soit-il.
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu qui, aujourd’hui, avez instruit les cœurs des fidèles par l’illumination du Saint-Esprit, donnez-nous par ce même Esprit, de goûter ce qui est bien et de jouir sans cesse de sa consolation.\
+Ô Dieu qui, aujourd’hui, avez instruit les cœurs des fidèles par l’illumination du Saint-Esprit, donnez-nous par ce même Esprit, de goûter ce qui est bien et de jouir sans cesse de sa consolation.\
 Par le même Jésus-Christ notre Seigneur, Votre Fils, Lui qui vit règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -3306,7 +3276,7 @@ Lui qui avec vous vit et règne dans l’unité du même Esprit-Saint, Dieu pour
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 8]{.rubric}\
-[C]{.rubric}’est à son sujet que la voix de la même Église fait entendre ces paroles de Salomon : « Le voici qui vient, sautant sur les montagnes, franchissant les collines. » Il a considéré les sommets de si grandes œuvres, et il dit : « Le voici qui vient, sautant sur les montagnes. » En effet, venant pour nous racheter, il a fait, si je puis m’exprimer ainsi, comme des bonds. Voulez-vous, mes très chers frères, reconnaître ces bonds eux-mêmes ? Il est venu du ciel dans le sein d’une vierge, de ce sein il est venu dans la crèche, de la crèche il est venu sur la croix, de la croix au sépulcre, et du sépulcre il est retourné au ciel. Voilà les bonds que la Vérité, qui s’est manifestée dans la chair, a faits, afin que nous courions à sa suite, car le Christ « s’est élancé comme un géant pour parcourir sa carrière », afin que nous lui disions du fond-du cœur : « Entraînez-nous après vous ; nous courrons à l’odeur de vos parfums. »\
+C’est à son sujet que la voix de la même Église fait entendre ces paroles de Salomon : « Le voici qui vient, sautant sur les montagnes, franchissant les collines. » Il a considéré les sommets de si grandes œuvres, et il dit : « Le voici qui vient, sautant sur les montagnes. » En effet, venant pour nous racheter, il a fait, si je puis m’exprimer ainsi, comme des bonds. Voulez-vous, mes très chers frères, reconnaître ces bonds eux-mêmes ? Il est venu du ciel dans le sein d’une vierge, de ce sein il est venu dans la crèche, de la crèche il est venu sur la croix, de la croix au sépulcre, et du sépulcre il est retourné au ciel. Voilà les bonds que la Vérité, qui s’est manifestée dans la chair, a faits, afin que nous courions à sa suite, car le Christ « s’est élancé comme un géant pour parcourir sa carrière », afin que nous lui disions du fond-du cœur : « Entraînez-nous après vous ; nous courrons à l’odeur de vos parfums. »\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -3328,7 +3298,7 @@ Lui qui avec vous vit et règne dans l’unité du même Esprit-Saint, Dieu pour
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez donné le Saint-Esprit à vos Apôtres, accordez à Votre peuple l’objet de sa pieuse demande, afin que Vous procuriez aussi la paix à ceux que vous avez gratifiés de la foi.\
+Ô Dieu, qui avez donné le Saint-Esprit à vos Apôtres, accordez à Votre peuple l’objet de sa pieuse demande, afin que Vous procuriez aussi la paix à ceux que vous avez gratifiés de la foi.\
 Par le même Jésus-Christ notre Seigneur, Votre Fils, Lui qui vit règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -3361,7 +3331,7 @@ Mais comme la gratitude pour le bienfait de l’hospitalité est prescrite, il e
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 6]{.rubric}\
-[C]{.rubric}’est à cet ennemi que vous avez fait profession de renoncer, et dans cette profession, ce n’est pas aux hommes, mais à Dieu et à ses Anges qui l’inscrivaient, que vous avez dit : « Je renonce. » N’y renoncez pas seulement en paroles, mais encore dans votre conduite ; non seulement par le son de votre langue, mais encore par la direction de votre vie ; non seulement par le bruit des lèvres, mais encore par le témoignage des œuvres. Sachez que vous avez entrepris de combattre un ennemi rusé, ancien, et qui semble parfois assoupi. Qu’après votre renoncement il ne trouve plus en vous de ses œuvres, qu’il n’ait pas le droit de vous entraîner dans son esclavage. Tu es en effet pris sur le fait, tu es démasqué, ô chrétien, quand tu fais une chose et que tu en professes une autre, fidèle de nom, te démentant dans tes œuvres, ne gardant pas la foi de ta promesse, tantôt entrant à l’église pour y répandre des prières, et un moment après dans les spectacles pour mêler impudemment ta voix à celle des histrions. Qu’as-tu de commun avec les pompes du diable, auxquelles tu as renoncé ?\
+C’est à cet ennemi que vous avez fait profession de renoncer, et dans cette profession, ce n’est pas aux hommes, mais à Dieu et à ses Anges qui l’inscrivaient, que vous avez dit : « Je renonce. » N’y renoncez pas seulement en paroles, mais encore dans votre conduite ; non seulement par le son de votre langue, mais encore par la direction de votre vie ; non seulement par le bruit des lèvres, mais encore par le témoignage des œuvres. Sachez que vous avez entrepris de combattre un ennemi rusé, ancien, et qui semble parfois assoupi. Qu’après votre renoncement il ne trouve plus en vous de ses œuvres, qu’il n’ait pas le droit de vous entraîner dans son esclavage. Tu es en effet pris sur le fait, tu es démasqué, ô chrétien, quand tu fais une chose et que tu en professes une autre, fidèle de nom, te démentant dans tes œuvres, ne gardant pas la foi de ta promesse, tantôt entrant à l’église pour y répandre des prières, et un moment après dans les spectacles pour mêler impudemment ta voix à celle des histrions. Qu’as-tu de commun avec les pompes du diable, auxquelles tu as renoncé ?\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -3454,6 +3424,36 @@ De la première Épître du bienheureux Apôtre Jean
 [11]{.v} V. Et mangeant avec eux, il leur ordonna de ne pas s’éloigner de Jérusalem, mais d’attendre ce qu’avait promis le Père.\
 [12]{.v} R. Puis, devant leurs yeux, il s’éleva, alléluia : et une nuée le déroba à leurs regards, alléluia.
 
+## Capitule Hymne Verset {#of54b4daeb7d .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Rm 11:33]{.rubric}
+
+[1]{.v} Ô profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Déjà le soleil de feu s’en va :\
+Ô vous, lumière éternelle, Unité,\
+Trinité bienheureuse, versez\
+Votre amour dans nos cœurs.
+
+[4]{.v} Le matin, nous chantons vos louanges,\
+Le soir, nous vous prions encore ;\
+Daignez, nous vous en supplions,\
+Que nous vous louions parmi les habitants des cieux.
+
+[5]{.v} Au Père, en même temps au Fils,\
+Et à vous, Esprit Saint,\
+Comme autrefois, ainsi toujours\
+Gloire dans tous les siècles.\
+Ainsi soit-il.
+
+[6]{.v} V. Bénissons le Père et le Fils ainsi que l’Esprit Saint.\
+[7]{.v} R. Louons-Le et exaltons-Le souverainement dans les siècles.
+
 ## {#of57dd08f4e8 .div}
 
 [1]{.v} [Psaume 103 \[3\]]{.rubric}\
@@ -3518,7 +3518,7 @@ Don du Dieu très-haut,\
 Source vive, feu, amour,\
 Et onction spirituelle.
 
-[5]{.v} [C]{.rubric}’est Vous l’Esprit aux sept dons,\
+[5]{.v} C’est Vous l’Esprit aux sept dons,\
 Le doigt de la droite paternelle,\
 C’est Vous la promesse du Père,\
 Qui enrichissez nos langues en leur donnant la parole.
@@ -3538,7 +3538,7 @@ Et de connaître aussi le Fils,\
 Et qu’en Vous, Esprit de l’Un et de l’Autre\
 Nous croyions en tout temps.
 
-[9]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[9]{.v} À Dieu le Père soit la gloire,\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet,\
 Dans les siècles des siècles.\

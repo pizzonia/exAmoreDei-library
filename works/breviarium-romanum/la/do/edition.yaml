@@ -12,6 +12,6 @@ notes: The Hours as Divinum Officium renders them for every type of year (date o
 office: office/index.json
 archive:
   path: archive.zip
-  sha256: e6fb650002827cc2e8f2508a570b103a243b2678923a1bfa00fde19a10d4d637
-  bytes: 21200723
+  sha256: 2ec4a678b249b44a808180a4759d9274a81914ec28f7c1e37121b2c79bb838fb
+  bytes: 21202728
 files: []

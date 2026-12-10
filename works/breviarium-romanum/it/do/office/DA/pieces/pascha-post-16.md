@@ -240,7 +240,7 @@ Dal quarto libro dei Re
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
+O Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -298,7 +298,7 @@ Lettura del santo Vangelo secondo Luca
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
+O Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -330,7 +330,7 @@ Dal quarto libro dei Re
 [2]{.v} R. Come incenso al tuo cospetto.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
+O Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -364,7 +364,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [2]{.v} R. Si è rivestito di potenza, e si è cinto di valore.
 
 [3]{.v} Preghiamo.\
-[S]{.rubric}'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
+S'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -416,7 +416,7 @@ Dal quarto libro dei Re
 [2]{.v} R. Si è rivestito di potenza, e si è cinto di valore.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
+O Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -520,7 +520,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[S]{.rubric}'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
+S'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -640,7 +640,7 @@ Lettura del santo Vangelo secondo Luca
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 8]{.rubric}\
-[E]{.rubric} si soggiunge ancora la colpa per cui le fu inflitta la pena della sua distruzione: «Perché non hai conosciuto il tempo della tua visita» (Ibi). Infatti il Creatore degli uomini si degnò di visitare questa città col mistero della sua incarnazione; ma essa non si ricordò di rendergli rispetto e amore. Onde anche il profeta nel rimproverare il cuore umano, chiama in testimonianza gli uccelli dell'aria, dicendo: «Il nibbio nell'aria conosce il suo tempo, la tortorella e la rondine e la cicogna osservano costantemente il tempo del loro passaggio; ma il mio popolo non ha conosciuto il giudizio del Signore» [Jer. 8,7]{.rubric}.\
+E si soggiunge ancora la colpa per cui le fu inflitta la pena della sua distruzione: «Perché non hai conosciuto il tempo della tua visita» (Ibi). Infatti il Creatore degli uomini si degnò di visitare questa città col mistero della sua incarnazione; ma essa non si ricordò di rendergli rispetto e amore. Onde anche il profeta nel rimproverare il cuore umano, chiama in testimonianza gli uccelli dell'aria, dicendo: «Il nibbio nell'aria conosce il suo tempo, la tortorella e la rondine e la cicogna osservano costantemente il tempo del loro passaggio; ma il mio popolo non ha conosciuto il giudizio del Signore» [Jer. 8,7]{.rubric}.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -679,7 +679,7 @@ Lettura del santo Vangelo secondo Luca
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
+O Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -691,6 +691,6 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [2]{.v} R. Come incenso al tuo cospetto.
 
 [3]{.v} Preghiamo.\
-[S]{.rubric}'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
+S'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.

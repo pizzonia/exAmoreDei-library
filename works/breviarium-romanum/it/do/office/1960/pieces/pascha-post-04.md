@@ -696,7 +696,7 @@ Prima, o Teofilo, io ho fatto menzione di tutto quello che Gesù incominciò a f
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
+O Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -872,7 +872,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [Inno]{.rubric}
 
-[3]{.v} [L]{.rubric}'aurora imporpora il cielo,\
+[3]{.v} L'aurora imporpora il cielo,\
 l'aria echeggia di lodi,\
 il mondo trionfante giubila,\
 l'inferno atterrito freme.
@@ -897,7 +897,7 @@ il gaudio pasquale delle anime, o Gesù,\
 libera noi rinati alla vita\
 dall'orribile morte della colpa.
 
-[8]{.v} [A]{.rubric} Dio Padre sia gloria\
+[8]{.v} A Dio Padre sia gloria\
 e al Figlio che risuscitò da morte,\
 e allo Spirito Santo\
 per tutti i secoli.\
@@ -1030,7 +1030,7 @@ glorioso giudice nelle nubi,\
 allontani le pene meritateci\
 e ne renda le corone perdute.
 
-[8]{.v} [O]{.rubric} Gesù, gloria sia a te,\
+[8]{.v} O Gesù, gloria sia a te,\
 che vittorioso ritorni al cielo,\
 col Padre e collo Spirito Santo,\
 per i secoli eterni.\
@@ -1073,7 +1073,7 @@ Amen.
 [{dal Proprio del tempo}]{.rubric}
 
 [1]{.v} Atti 1:4-5\
-[E]{.rubric} trovandosi con essi a mensa, comandò loro di non allontanarsi da Gerusalemme, ma di aspettare ciò che il Padre aveva promesso, e che avete udito, disse, dalla mia bocca: poiché se Giovanni ha battezzato con acqua, voi invece, di qui a non molti giorni, sarete battezzati collo Spirito Santo.\
+E trovandosi con essi a mensa, comandò loro di non allontanarsi da Gerusalemme, ma di aspettare ciò che il Padre aveva promesso, e che avete udito, disse, dalla mia bocca: poiché se Giovanni ha battezzato con acqua, voi invece, di qui a non molti giorni, sarete battezzati collo Spirito Santo.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Ascendendo Cristo in alto, \* Alleluia, alleluia.\
@@ -1214,7 +1214,7 @@ Amen.
 [2]{.v} R. Perché si fa sera, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
+O Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1406,6 +1406,61 @@ Sermone di san Leone Papa
 [13]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
 [14]{.v} R. Colla tua potenza, alleluia.
 
+## Capitolo Inno Verso {#o7aaff8033cb .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Giac 1:22-24]{.rubric}
+
+[1]{.v} Carissimi: Mettete in pratica la parola, e non limitatevi ad ascoltarla, ingannando voi stessi. Perché, se uno ascolta la parola, e non la mette in pratica, costui si può paragonare ad un uomo che mira in uno specchio il viso avuto dalla natura, e che appena s'è mirato, se ne va, dimenticando subito com'era.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Ammessi alla mensa regale dell'Agnello,\
+ornati di candide vesti,\
+dopo il passaggio del Mar Rosso,\
+inneggiamo a Cristo Principe.
+
+[4]{.v} Nella sua divina carità\
+egli ci offre da bere il sacro suo sangue\
+e, da sacerdote, immola\
+le membra del suo augusto corpo.
+
+[5]{.v} Dal sangue sparso sugli stipiti\
+rifugge l'angelo sterminatore,\
+si ritrae il mare diviso;\
+e i nemici sono sommersi nelle onde.
+
+[6]{.v} Ora la nostra Pasqua è Cristo:\
+Egli è la vittima pasquale\
+e il pane puro e salutare\
+per le anime pure.
+
+[7]{.v} O vera vittima del cielo,\
+per cui è domato l'inferno,\
+sono sciolti i vincoli della morte,\
+sono ricuperati i doni della vita.
+
+[8]{.v} Cristo vincitore, debellato l'inferno,\
+spiega il suo trofeo\
+e, riaperto il cielo,\
+riduce schiavo il re delle tenebre.
+
+[9]{.v} Affinché sempre tu sia\
+il gaudio pasquale delle anime, o Gesù,\
+libera noi rinati alla vita\
+dall'orribile morte della colpa.
+
+[10]{.v} A Dio Padre sia gloria\
+e al Figlio che risuscitò da morte,\
+e allo Spirito Santo\
+per tutti i secoli.\
+Amen.
+
+[11]{.v} V. Resta con noi, o Signore, alleluia.\
+[12]{.v} R. Perché si fa sera, alleluia.
+
 ## {#o7ace9ef22d5 .div}
 
 [1]{.v} V. Dègnati, Signore, di benedirmi.\
@@ -1488,7 +1543,7 @@ Dalla seconda Lettera dell'Apostolo san Pietro
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
+O Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2083,61 +2138,6 @@ Lettura del santo Vangelo secondo Giovanni
 [1]{.v} V. È asceso Iddio tra voci di giubilo, alleluia.\
 [2]{.v} R. E il Signore al suono della tromba, alleluia.
 
-## Capitolo Inno Verso {#ob96fe47b28a .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Giac 1:22-24]{.rubric}
-
-[1]{.v} Carissimi: Mettete in pratica la parola, e non limitatevi ad ascoltarla, ingannando voi stessi. Perché, se uno ascolta la parola, e non la mette in pratica, costui si può paragonare ad un uomo che mira in uno specchio il viso avuto dalla natura, e che appena s'è mirato, se ne va, dimenticando subito com'era.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Ammessi alla mensa regale dell'Agnello,\
-ornati di candide vesti,\
-dopo il passaggio del Mar Rosso,\
-inneggiamo a Cristo Principe.
-
-[4]{.v} Nella sua divina carità\
-egli ci offre da bere il sacro suo sangue\
-e, da sacerdote, immola\
-le membra del suo augusto corpo.
-
-[5]{.v} Dal sangue sparso sugli stipiti\
-rifugge l'angelo sterminatore,\
-si ritrae il mare diviso;\
-e i nemici sono sommersi nelle onde.
-
-[6]{.v} Ora la nostra Pasqua è Cristo:\
-Egli è la vittima pasquale\
-e il pane puro e salutare\
-per le anime pure.
-
-[7]{.v} [O]{.rubric} vera vittima del cielo,\
-per cui è domato l'inferno,\
-sono sciolti i vincoli della morte,\
-sono ricuperati i doni della vita.
-
-[8]{.v} Cristo vincitore, debellato l'inferno,\
-spiega il suo trofeo\
-e, riaperto il cielo,\
-riduce schiavo il re delle tenebre.
-
-[9]{.v} Affinché sempre tu sia\
-il gaudio pasquale delle anime, o Gesù,\
-libera noi rinati alla vita\
-dall'orribile morte della colpa.
-
-[10]{.v} [A]{.rubric} Dio Padre sia gloria\
-e al Figlio che risuscitò da morte,\
-e allo Spirito Santo\
-per tutti i secoli.\
-Amen.
-
-[11]{.v} V. Resta con noi, o Signore, alleluia.\
-[12]{.v} R. Perché si fa sera, alleluia.
-
 ## {#ob9dd929ca8b .div}
 
 [1]{.v} V. Dègnati, Signore, di benedirmi.\
@@ -2287,7 +2287,7 @@ Dalla seconda Lettera dell'Apostolo san Pietro
 [{dal Comune o Festa}]{.rubric}
 
 [1]{.v} Atti 1:4-5\
-[E]{.rubric} trovandosi con essi a mensa, comandò loro di non allontanarsi da Gerusalemme, ma di aspettare ciò che il Padre aveva promesso, e che avete udito, disse, dalla mia bocca: poiché se Giovanni ha battezzato con acqua, voi invece, di qui a non molti giorni, sarete battezzati collo Spirito Santo.\
+E trovandosi con essi a mensa, comandò loro di non allontanarsi da Gerusalemme, ma di aspettare ciò che il Padre aveva promesso, e che avete udito, disse, dalla mia bocca: poiché se Giovanni ha battezzato con acqua, voi invece, di qui a non molti giorni, sarete battezzati collo Spirito Santo.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Ascendendo Cristo in alto, \* Alleluia, alleluia.\
@@ -2869,7 +2869,7 @@ Amen.
 
 [Inno]{.rubric}
 
-[3]{.v} [L]{.rubric}'aurora imporpora il cielo,\
+[3]{.v} L'aurora imporpora il cielo,\
 l'aria echeggia di lodi,\
 il mondo trionfante giubila,\
 l'inferno atterrito freme.
@@ -2894,7 +2894,7 @@ il gaudio pasquale delle anime, o Gesù,\
 libera noi rinati alla vita\
 dall'orribile morte della colpa.
 
-[8]{.v} [A]{.rubric} Dio Padre sia gloria\
+[8]{.v} A Dio Padre sia gloria\
 e al Figlio che risuscitò da morte,\
 e allo Spirito Santo\
 per tutti i secoli.\
@@ -3074,7 +3074,7 @@ glorioso giudice nelle nubi,\
 allontani le pene meritateci\
 e ne renda le corone perdute.
 
-[8]{.v} [O]{.rubric} Gesù, gloria sia a te,\
+[8]{.v} O Gesù, gloria sia a te,\
 che vittorioso ritorni al cielo,\
 col Padre e collo Spirito Santo,\
 per i secoli eterni.\

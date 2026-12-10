@@ -143,7 +143,7 @@ qual dei redenti non lo prediligerà,\
 e in questo Cuore sceglierà\
 l'eterna dimora?
 
-[8]{.v} [O]{.rubric} Gesù, sia gloria a te,\
+[8]{.v} O Gesù, sia gloria a te,\
 che dal Cuore effondi la grazia,\
 insieme col Padre e lo Spirito Santo\
 per i secoli eterni.\
@@ -324,7 +324,7 @@ Dalla Lettera Enciclica di Papa Pio XI
 
 [{Doxology: Heart}]{.rubric}
 
-[1]{.v} [O]{.rubric} Dio, forza conservatrice del mondo,\
+[1]{.v} O Dio, forza conservatrice del mondo,\
 che, pur rimanendo immobile in Te stesso,\
 regoli il tempo col vario succedersi\
 della luce del giorno;
@@ -347,7 +347,7 @@ Amen.
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 6]{.rubric}\
-[E]{.rubric} ben a ragione; ché in quel felicissimo segno e nella forma di devozione che ne emana, non si contiene forse tutta la sostanza della religione e la norma specialmente di una vita più perfetta, come quella che guida per via più facile le menti a conoscere intimamente Gesù Cristo e induce i cuori ad amarlo più ardentemente e più generosamente imitarlo? Nessuno dunque si ha da meravigliare, che i nostri predecessori abbiano sempre difesa questa ottima forma di culto dalle accuse dei denigratori e l'abbiano sommamente lodata e promossa col più grande impegno secondo che i tempi e le condizioni richiedevano. Certo per divina ispirazione avvenne che il pio affetto dei fedeli verso il Sacratissimo Cuore di Gesù di giorno in giorno andasse sempre crescendo.\
+E ben a ragione; ché in quel felicissimo segno e nella forma di devozione che ne emana, non si contiene forse tutta la sostanza della religione e la norma specialmente di una vita più perfetta, come quella che guida per via più facile le menti a conoscere intimamente Gesù Cristo e induce i cuori ad amarlo più ardentemente e più generosamente imitarlo? Nessuno dunque si ha da meravigliare, che i nostri predecessori abbiano sempre difesa questa ottima forma di culto dalle accuse dei denigratori e l'abbiano sommamente lodata e promossa col più grande impegno secondo che i tempi e le condizioni richiedevano. Certo per divina ispirazione avvenne che il pio affetto dei fedeli verso il Sacratissimo Cuore di Gesù di giorno in giorno andasse sempre crescendo.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -822,6 +822,25 @@ Dal libro di san Fulgenzio Vescovo, della fede a Pietro
 [11]{.v} V. Hai fatto nota fra i popoli la tua potenza: hai redento col tuo braccio il tuo popolo.\
 [12]{.v} R. Tu sei il Dio che operi meraviglie.
 
+## Capitolo Responsorio Verso {#o2357499ecd4 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
+[2]{.v} R. Grazie a Dio.
+
+[3]{.v} [℟.br.]{.rubric} Benediciamo il Padre e il Figlio \* Collo Spirito Santo.\
+[4]{.v} R. Benediciamo il Padre e il Figlio \* Collo Spirito Santo.\
+[5]{.v} V. Lodiamolo e sopraesaltiamolo per i secoli.\
+[6]{.v} R. Collo Spirito Santo.\
+[7]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
+[8]{.v} R. Benediciamo il Padre e il Figlio \* Collo Spirito Santo.
+
+[9]{.v} V. Benedetto sei tu, o Signore, nel firmamento del cielo.\
+[10]{.v} R. E degno di lode e glorioso per i secoli.
+
 ## {#o23fa1305120 .div}
 
 [1]{.v} [Ant.]{.rubric} Qual è la donna, che, se ha dieci dramme e ne perde una, non accende la lucerna, e non spazza la casa, e non cerca attentamente, finché l'abbia trovata?
@@ -1072,12 +1091,12 @@ come fiume a sette correnti,\
 affinché le anime sordide\
 vi laviamo nel sangue dell'Agnello.
 
-[7]{.v} [È]{.rubric} turpe ritornare alle colpe,\
+[7]{.v} È turpe ritornare alle colpe,\
 che lacerano questo Cuore beato:\
 emuliamo invece co' nostri cuori\
 le fiamme rivelatrici d'amore.
 
-[8]{.v} [O]{.rubric} Gesù, gloria sia a te,\
+[8]{.v} O Gesù, gloria sia a te,\
 che dal Cuore effondi la grazia,\
 insieme col Padre e lo Spirito Santo\
 per i secoli eterni.\
@@ -1105,6 +1124,40 @@ che dal Cuore effondi la grazia,\
 con il Padre e lo Spirito Santo,\
 nei secoli eterni.\
 Amen.
+
+## Capitolo Inno Verso {#o3225b348b48 .div}
+
+[{dal Proprio dei Santi}]{.rubric}
+
+[Sir 24:5; 24:7]{.rubric}
+
+[1]{.v} Io sono uscita dalla bocca dell'Altissimo, primogenita di tutta la creazione. Nel più alto dei cieli ho la mia dimora e il mio trono sulla colonna di nube.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} O gloriosa tra le Vergini,\
+assisa al di sopra degli astri,\
+Colui che t'ha creata\
+tu nutrì col latte del tuo seno.
+
+[4]{.v} Ciò che a noi tolse la triste Eva,\
+tu rendi colla tua augusta prole;\
+affinché i miseri trovino adito nell'empireo,\
+tu del cielo schiudi le porte.
+
+[5]{.v} Tu del gran Re sei la porta,\
+Tu sei la corte fulgente di luce.\
+O genti redente, applaudite\
+alla vita dataci dalla Vergine.
+
+[6]{.v} Sia gloria a te, o Gesù,\
+che sei nato dalla Vergine,\
+insieme col Padre e con lo Spirito Santo,\
+per tutti i secoli. Amen.
+
+[7]{.v} V. La Vergine Maria ascese al cielo.\
+[8]{.v} R. Con Cristo regna in eterno.
 
 ## {#o324aaf05ba8 .div}
 
@@ -1157,6 +1210,36 @@ Possessori dunque di siffatti beni, vegliamo su noi stessi, o dilettissimi: e al
 
 [1]{.v} [Ant.]{.rubric} Arricchiti dall'abbondanza \* del frumento e del vino consacrati, i fedeli riposano nella pace di Cristo.
 
+## Capitolo Inno Verso {#o352b272bc78 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Già si nasconde l'infuocato sole:\
+tu, luce perenne,\
+Unità e Trinità beata,\
+infondi luce nei nostri cuori.
+
+[4]{.v} Te al mattino con il cantico della lode,\
+te alla sera supplichiamo,\
+affinché ti degni concederci\
+di lodarti tra i celesti.
+
+[5]{.v} Al Padre, al Figlio\
+e a te , o Spirito Santo,\
+come fu in passato,\
+così sia gloria continua per tutti i secoli.\
+Amen.
+
+[6]{.v} V. Benedetto sei tu, Signore, nel firmamento del cielo.\
+[7]{.v} R. E degno di lode e glorioso per i secoli.
+
 ## Inno {#o355af694777 .div}
 
 [{Doxology: Corp}]{.rubric}
@@ -1176,7 +1259,7 @@ Sia lungi ogni demenza:\
 Temprino i cibi sobrii\
 Dei sensi l'insolenza.
 
-[4]{.v} [E]{.rubric} allor che il giorno spengasi\
+[4]{.v} E allor che il giorno spengasi\
 E l'aere si oscuri,\
 A Dio cantiamo gloria,\
 Per l'astinenza puri.
@@ -1252,7 +1335,7 @@ Dal Vangelo secondo Luca.
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 9]{.rubric}\
-[È]{.rubric} forse il tuo spirito che fa vivere il mio corpo? Il mio spirito fa vivere il mio corpo, il tuo spirito il tuo. Così il corpo di Cristo non può vivere che dello Spirito di Cristo. Ond'è che l'Apostolo Paolo, parlandoci di questo pane, dice: «Noi tutti siamo un sol pane, un sol corpo» [1Cor. 10,17]{.rubric}. O sacramento d'amore, o simbolo di unità, o vincolo di carità! Chi vuol vivere, sa dove godere la vita, dove attingere la vita. Si accosti e creda, sia incorporato onde essere vivificato. Non si distacchi dalla stretta unione colle membra, non sia un membro putrido che meriti d'esser reciso, né deforme di cui si debba arrossire. Sia bello, sia ben proporzionato, sia sano: stia unito al corpo, viva di Dio, e per Iddio. Fatichi ora sulla terra per regnare poi nel cielo.\
+È forse il tuo spirito che fa vivere il mio corpo? Il mio spirito fa vivere il mio corpo, il tuo spirito il tuo. Così il corpo di Cristo non può vivere che dello Spirito di Cristo. Ond'è che l'Apostolo Paolo, parlandoci di questo pane, dice: «Noi tutti siamo un sol pane, un sol corpo» [1Cor. 10,17]{.rubric}. O sacramento d'amore, o simbolo di unità, o vincolo di carità! Chi vuol vivere, sa dove godere la vita, dove attingere la vita. Si accosti e creda, sia incorporato onde essere vivificato. Non si distacchi dalla stretta unione colle membra, non sia un membro putrido che meriti d'esser reciso, né deforme di cui si debba arrossire. Sia bello, sia ben proporzionato, sia sano: stia unito al corpo, viva di Dio, e per Iddio. Fatichi ora sulla terra per regnare poi nel cielo.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -1374,7 +1457,7 @@ qual dei redenti non lo prediligerà,\
 e in questo Cuore sceglierà\
 l'eterna dimora?
 
-[8]{.v} [O]{.rubric} Gesù, sia gloria a te,\
+[8]{.v} O Gesù, sia gloria a te,\
 che dal Cuore effondi la grazia,\
 insieme col Padre e lo Spirito Santo\
 per i secoli eterni.\
@@ -1390,7 +1473,7 @@ Amen.
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 8]{.rubric}\
-[I]{.rubric} fedeli conoscono il corpo di Cristo, se non trascurano d'essere essi stessi il corpo di Cristo. Diventino il corpo di Cristo, se vogliono vivere dello Spirito di Cristo. Dello Spirito di Cristo non vive, se non il corpo di Cristo. Intendete, fratelli miei, quel che dico. Tu sei uomo, hai uno spirito, ed hai un corpo. Chiamo spirito quest'anima onde sei uomo; tu infatti consti di anima e di corpo. Hai uno spirito invisibile e un corpo visibile. Dimmi, qual dei due fa vivere l'altro? È il tuo corpo che comunica la vita al tuo spirito, o il tuo spirito al tuo corpo? Ogni uomo vivente può rispondere: chi poi non può rispondere, non so se vive realmente. Ora, che risponde colui che vive? Certo, il mio corpo riceve la vita dal mio spirito. Vuoi dunque anche tu vivere dello Spirito di Cristo? Fa parte del corpo di Cristo.\
+I fedeli conoscono il corpo di Cristo, se non trascurano d'essere essi stessi il corpo di Cristo. Diventino il corpo di Cristo, se vogliono vivere dello Spirito di Cristo. Dello Spirito di Cristo non vive, se non il corpo di Cristo. Intendete, fratelli miei, quel che dico. Tu sei uomo, hai uno spirito, ed hai un corpo. Chiamo spirito quest'anima onde sei uomo; tu infatti consti di anima e di corpo. Hai uno spirito invisibile e un corpo visibile. Dimmi, qual dei due fa vivere l'altro? È il tuo corpo che comunica la vita al tuo spirito, o il tuo spirito al tuo corpo? Ogni uomo vivente può rispondere: chi poi non può rispondere, non so se vive realmente. Ora, che risponde colui che vive? Certo, il mio corpo riceve la vita dal mio spirito. Vuoi dunque anche tu vivere dello Spirito di Cristo? Fa parte del corpo di Cristo.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -1433,7 +1516,7 @@ Amen.
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 6]{.rubric}\
-[E]{.rubric} perché in questo giovedì e per tutta l'Ottava seguente si faccia più degnamente memoria di sì salutare istituzione e per dare maggior splendore a questa solennità, in luogo delle distribuzioni materiali che ricevono nelle chiese cattedrali quelli che sono presenti alle Ore Canoniche notturne e diurne, il predetto Romano Pontefice, con una liberalità tutta apostolica, arricchì di larghezze spirituali tutti quelli che assisterebbero personalmente alle dette Ore; affinché così i fedeli accorressero alla solennità di sì gran festa con maggiore avidità e più numerosi.\
+E perché in questo giovedì e per tutta l'Ottava seguente si faccia più degnamente memoria di sì salutare istituzione e per dare maggior splendore a questa solennità, in luogo delle distribuzioni materiali che ricevono nelle chiese cattedrali quelli che sono presenti alle Ore Canoniche notturne e diurne, il predetto Romano Pontefice, con una liberalità tutta apostolica, arricchì di larghezze spirituali tutti quelli che assisterebbero personalmente alle dette Ore; affinché così i fedeli accorressero alla solennità di sì gran festa con maggiore avidità e più numerosi.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -1596,36 +1679,6 @@ Lettura del santo Vangelo secondo Giovanni
 [13]{.v} V. E ciò diceva per significare di qual morte doveva morire.\
 [14]{.v} R. Attirerò tutto a me stesso.
 
-## Capitolo Inno Verso {#o458f592f531 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Tu, Uno e Trino,\
-che colla tua potenza governi il mondo,\
-accogli il cantico di lode,\
-che t'innalziamo nelle nostre veglie.
-
-[4]{.v} Già splende l'aurora\
-e ci annunzia il ritorno del sole:\
-cadono le tenebre della notte:\
-che una luce santa c'illumini.
-
-[5]{.v} [A]{.rubric} Dio Padre sia gloria,\
-e al Figlio suo unigenito,\
-insieme collo Spirito Paraclito,\
-ora e per tutti i secoli.\
-Amen.
-
-[6]{.v} V. Benediciamo il Padre e il Figlio e lo Spirito Santo.\
-[7]{.v} R. Lodiamolo e sopraesaltiamolo per i secoli.
-
 ## {#o467b8d1aa5b .div}
 
 [1]{.v} V. Per il Verbo del Signore sono stati fatti i cieli.\
@@ -1756,6 +1809,51 @@ Lettura del santo Vangelo secondo Giovanni
 [13]{.v} V. Non c'è altra nazione così grande, che abbia a sé vicini i suoi dèi, come il nostro Dio è vicino a noi.\
 [14]{.v} R. Rimane in me, ed io in lui.
 
+## Capitolo Inno Verso {#o4abc055006a .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[1 Cor 11:23-24]{.rubric}
+
+[1]{.v} Fratelli; Infatti io ho appreso dal Signore, e ve l'ho anche trasmesso, che il Signore Gesù, la notte che fu tradito, prese del pane, e, dopo aver fatto il ringraziamento, lo spezzò e disse; Prendete e mangiate; questo è il mio corpo, che sarà immolato per voi; fate questo in memoria di me.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Il Verbo discendendo dal cielo,\
+ma senza lasciare la destra del Padre,\
+per compiere l'opera sua,\
+giunse alla sera della sua vita.
+
+[4]{.v} E mentre un discepolo stava per tradirlo\
+a morte presso i suoi nemici,\
+egli, prevenendolo, in cibo di vita\
+diè se stesso ai discepoli.
+
+[5]{.v} Ad essi sotto doppia specie\
+diè la sua carne e il suo sangue;\
+affinché nella sua doppia sostanza\
+tutto cibasse l'uomo.
+
+[6]{.v} Nascendo si fece nostro compagno,\
+nel suo convito si diè come alimento,\
+morendo si fece nostro prezzo,\
+nel suo regno ci si dà in premio.
+
+[7]{.v} O salutifer ostia,\
+che del cielo schiudi la porta,\
+guerre nemiche ci stringono,\
+dacci forza, portaci aiuto.
+
+[8]{.v} Al Signore uno e trino\
+sia sempiterna gloria;\
+il quale la vita senza termine\
+ci doni nella patria.\
+Amen.
+
+[9]{.v} V. Egli ha messo nei tuoi confini la pace, alleluia.\
+[10]{.v} R. E col fior di frumento ti sazia, alleluia.
+
 ## {#o4b67ea1a9eb .div}
 
 [1]{.v} [Ant.]{.rubric} Venite a me tutti voi che siete affaticati e oppressi ed io vi ristorerò.
@@ -1809,7 +1907,7 @@ Lettura del santo Vangelo secondo Giovanni
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che nel Cuore del Figlio tuo, ferito pe' nostri peccati, ti degni di effondere pietosamente gli infiniti tesori del tuo amore; concedi, che noi, prestandogli il divoto ossequio della nostra pietà, gli rendiamo anche il dovere di una condegna soddisfazione.\
+O Dio, che nel Cuore del Figlio tuo, ferito pe' nostri peccati, ti degni di effondere pietosamente gli infiniti tesori del tuo amore; concedi, che noi, prestandogli il divoto ossequio della nostra pietà, gli rendiamo anche il dovere di una condegna soddisfazione.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1817,7 +1915,7 @@ Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e re
 
 [{Doxology: Corp}]{.rubric}
 
-[1]{.v} [O]{.rubric} Dio, forza conservatrice del mondo,\
+[1]{.v} O Dio, forza conservatrice del mondo,\
 che, pur rimanendo immobile in Te stesso,\
 regoli il tempo col vario succedersi\
 della luce del giorno;
@@ -1918,7 +2016,7 @@ Chi dunque dev'essere più puro di colui che partecipa a tanto sacrificio? quant
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [Inno]{.rubric}[{Doxology: Heart}]{.rubric}\
-[O]{.rubric} Gesù, Redentore di tutti,\
+O Gesù, Redentore di tutti,\
 immortale corona dei presuli,\
 in questo giorno sii più clemente\
 e indulgente con coloro che ti pregano,
@@ -2130,7 +2228,7 @@ Sermone di san Giovanni Crisostomo
 
 [Omelia 61 al popolo d'Antiochia]{.rubric}
 
-[6]{.v} [È]{.rubric} necessario, dilettissimi, di conoscere la meraviglia dei nostri santi misteri, ciò che essa è, il suo fine e la sua utilità. «Noi diveniamo un corpo solo: delle membra, dice egli, formate della sua carne e delle sue ossa» [Eph. 5,30]{.rubric}. Noi che siamo iniziati, osserviamo ciò ch'è detto. Affine dunque di diventarlo non per la carità soltanto, ma anche in realtà, uniamoci intimamente a questa carne: e ciò si ottiene per mezzo del cibo ch'egli ci ha largito, volendo mostrarci l'ardente amore ch'egli ha per noi. Perché s'è unito lui stesso a noi, ha confuso il suo corpo col nostro, così che noi siamo una sola cosa con lui, come un corpo congiunto col suo capo; e ciò è proprio di quelli che amano ardentemente.\
+[6]{.v} È necessario, dilettissimi, di conoscere la meraviglia dei nostri santi misteri, ciò che essa è, il suo fine e la sua utilità. «Noi diveniamo un corpo solo: delle membra, dice egli, formate della sua carne e delle sue ossa» [Eph. 5,30]{.rubric}. Noi che siamo iniziati, osserviamo ciò ch'è detto. Affine dunque di diventarlo non per la carità soltanto, ma anche in realtà, uniamoci intimamente a questa carne: e ciò si ottiene per mezzo del cibo ch'egli ci ha largito, volendo mostrarci l'ardente amore ch'egli ha per noi. Perché s'è unito lui stesso a noi, ha confuso il suo corpo col nostro, così che noi siamo una sola cosa con lui, come un corpo congiunto col suo capo; e ciò è proprio di quelli che amano ardentemente.\
 [7]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [8]{.v} R. Grazie a Dio.
 
@@ -2173,7 +2271,7 @@ Infatti le delizie spirituali aumentano il desiderio nell'anima, a misura che es
 
 [{dal Proprio del tempo}]{.rubric}
 
-[1]{.v} [O]{.rubric} Padre clementissimo,\
+[1]{.v} O Padre clementissimo,\
 che governi la macchina del mondo,\
 uno nella sostanza\
 e trino nelle persone Iddio:
@@ -2183,7 +2281,7 @@ perché l'anima, risorta, sobria\
 e fervorosa la lode renda a Dio\
 e le dovute grazie.
 
-[3]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[3]{.v} A Dio Padre sia gloria,\
 e al Figlio suo unigenito,\
 insieme collo Spirito Paraclito,\
 per i secoli eterni.\
@@ -2213,76 +2311,9 @@ Amen.
 [13]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
 [14]{.v} R. Sopra questa casa giorno e notte.
 
-## Capitolo Inno Verso {#o5e333faf72e .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[1 Joann. 3:13-14]{.rubric}
-
-[1]{.v} Carissimi: Non vi stupite se il mondo vi odia. Noi sappiamo che siamo passati dalla morte alla vita, perché amiamo i fratelli.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Il Verbo discendendo dal cielo,\
-ma senza lasciare la destra del Padre,\
-per compiere l'opera sua,\
-giunse alla sera della sua vita.
-
-[4]{.v} [E]{.rubric} mentre un discepolo stava per tradirlo\
-a morte presso i suoi nemici,\
-egli, prevenendolo, in cibo di vita\
-diè se stesso ai discepoli.
-
-[5]{.v} Ad essi sotto doppia specie\
-diè la sua carne e il suo sangue;\
-affinché nella sua doppia sostanza\
-tutto cibasse l'uomo.
-
-[6]{.v} Nascendo si fece nostro compagno,\
-nel suo convito si diè come alimento,\
-morendo si fece nostro prezzo,\
-nel suo regno ci si dà in premio.
-
-[7]{.v} [O]{.rubric} salutifer ostia,\
-che del cielo schiudi la porta,\
-guerre nemiche ci stringono,\
-dacci forza, portaci aiuto.
-
-[8]{.v} Al Signore uno e trino\
-sia sempiterna gloria;\
-il quale la vita senza termine\
-ci doni nella patria.\
-Amen.
-
-[9]{.v} V. Il pane del cielo ha dato loro, alleluia.\
-[10]{.v} R. L'uomo ha mangiato il pane degli Angeli, alleluia.
-
 ## {#o5fe1451dd02 .div}
 
 [1]{.v} [Ant.]{.rubric} Voi che amate il Signore, \* celebrate la memoria della sua santità.
-
-## {#o60e2c549b24 .div}
-
-[2]{.v} V. Dègnati, padre, di benedirmi.\
-[3]{.v} [Benedizione.]{.rubric} Dio accenda nei nostri cuori il fuoco del suo amore.\
-[4]{.v} R. Amen.
-
-[5]{.v} [Lettura 6]{.rubric}\
-Dalla Lettera enciclica del papa Pio XII
-
-[Enciclica Ad caeli Reginam, 11 Ottobre1954]{.rubric}
-
-[6]{.v} Dai monumenti dell'antichità cristiana, dalle preghiere liturgiche, dall'innata devozione del popolo cristiano, dalle opere d'arte, da ogni parte abbiamo potuto raccogliere espressioni ed accenti, secondo i quali la vergine Madre di Dio consta primeggiare per la sua dignità regale; ed abbiamo anche provato come le ragioni che la sacra teologia ha dedotto dal tesoro della fede, confermino pienamente questa verità. Di tali testimonianze riportate si forma un concerto, la cui eco risuona larghissimamente per celebrare il sommo fastigio della regale dignità della Madre di Dio e degli uomini, che è al di sopra di ogni cosa creata, e che è stata «innalzata sopra i cori degli angeli, ai regni celesti». Essendoci poi fatta la convinzione, dopo mature e ponderate riflessioni, che verranno grandi vantaggi alla Chiesa, se questa verità, solidamente dimostrata, risplenderà più evidente davanti a tutti - quasi lucerna più luminosa posta sul suo candelabro - con la nostra autorità apostolica, decretiamo e istituiamo la festa di Maria Regina, da celebrarsi in tutto il mondo il giorno 31 maggio di ogni anno.\
-[7]{.v} V. E tu, o Signore, abbi pietà di noi.\
-[8]{.v} R. Grazie a Dio.
-
-[9]{.v} R. Un grande prodigio apparve in cielo:\
-[10]{.v} \* Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle.\
-[11]{.v} V. Il Figlio di lei regna in eterno.\
-[12]{.v} R. Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle.\
-[13]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
-[14]{.v} R. Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle.
 
 ## {#o613f301ea34 .div}
 
@@ -2351,7 +2382,7 @@ Sia lungi ogni demenza:\
 Temprino i cibi sobrii\
 Dei sensi l'insolenza.
 
-[4]{.v} [E]{.rubric} allor che il giorno spengasi\
+[4]{.v} E allor che il giorno spengasi\
 E l'aere si oscuri,\
 A Dio cantiamo gloria,\
 Per l'astinenza puri.
@@ -2361,6 +2392,28 @@ che dal Cuore effondi la grazia,\
 con il Padre e lo Spirito Santo,\
 nei secoli eterni.\
 Amen.
+
+## {#o69e0943045c .div}
+
+[2]{.v} V. Dègnati, padre, di benedirmi.\
+[3]{.v} [Benedizione.]{.rubric} Dio accenda nei nostri cuori il fuoco del suo amore.\
+[4]{.v} R. Amen.
+
+[5]{.v} [Lettura 6]{.rubric}\
+Dalla Lettera enciclica del papa Pio XII
+
+[Enciclica Ad caeli Reginam, 11 Ottobre1954]{.rubric}
+
+[6]{.v} Dai monumenti dell'antichità cristiana, dalle preghiere liturgiche, dall'innata devozione del popolo cristiano, dalle opere d'arte, da ogni parte abbiamo potuto raccogliere espressioni ed accenti, secondo i quali la vergine Madre di Dio consta primeggiare per la sua dignità regale; ed abbiamo anche provato come le ragioni che la sacra teologia ha dedotto dal tesoro della fede, confermino pienamente questa verità. Di tali testimonianze riportate si forma un concerto, la cui eco risuona larghissimamente per celebrare il sommo fastigio della regale dignità della Madre di Dio e degli uomini, che è al di sopra di ogni cosa creata, e che è stata «innalzata sopra i cori degli angeli, ai regni celesti». Essendoci poi fatta la convinzione, dopo mature e ponderate riflessioni, che verranno grandi vantaggi alla Chiesa, se questa verità, solidamente dimostrata, risplenderà più evidente davanti a tutti - quasi lucerna più luminosa posta sul suo candelabro - con la nostra autorità apostolica, decretiamo e istituiamo la festa di Maria Regina, da celebrarsi in tutto il mondo il giorno 31 maggio di ogni anno.\
+[7]{.v} V. E tu, o Signore, abbi pietà di noi.\
+[8]{.v} R. Grazie a Dio.
+
+[9]{.v} R. Un grande prodigio apparve in cielo:\
+[10]{.v} \* Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle.\
+[11]{.v} V. Il Figlio di lei regna in eterno.\
+[12]{.v} R. Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle.\
+[13]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
+[14]{.v} R. Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle.
 
 ## {#o6a10a42d91e .div}
 
@@ -2379,32 +2432,13 @@ Amen.
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
-## Capitolo Responsorio Verso {#o6af3858e810 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
-[2]{.v} R. Grazie a Dio.
-
-[3]{.v} [℟.br.]{.rubric} Benediciamo il Padre e il Figlio \* Collo Spirito Santo.\
-[4]{.v} R. Benediciamo il Padre e il Figlio \* Collo Spirito Santo.\
-[5]{.v} V. Lodiamolo e sopraesaltiamolo per i secoli.\
-[6]{.v} R. Collo Spirito Santo.\
-[7]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
-[8]{.v} R. Benediciamo il Padre e il Figlio \* Collo Spirito Santo.
-
-[9]{.v} V. Benedetto sei tu, o Signore, nel firmamento del cielo.\
-[10]{.v} R. E degno di lode e glorioso per i secoli.
-
 ## {#o6b18e091620 .div}
 
 [1]{.v} V. Prendete su voi il mio giogo e imparate da me.\
 [2]{.v} R. Che sono mansueto e umile di Cuore.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che nel Cuore del Figlio tuo, ferito pe' nostri peccati, ti degni di effondere pietosamente gli infiniti tesori del tuo amore; concedi, che noi, prestandogli il divoto ossequio della nostra pietà, gli rendiamo anche il dovere di una condegna soddisfazione.\
+O Dio, che nel Cuore del Figlio tuo, ferito pe' nostri peccati, ti degni di effondere pietosamente gli infiniti tesori del tuo amore; concedi, che noi, prestandogli il divoto ossequio della nostra pietà, gli rendiamo anche il dovere di una condegna soddisfazione.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2425,7 +2459,7 @@ Lettura del santo Vangelo secondo Giovanni
 
 [Tratt. 27 su Giovanni, prima della metà]{.rubric}
 
-[8]{.v} [L]{.rubric}'abbiamo detto, o fratelli, quello che il Signore ci raccomanda nel mangiare la sua. carne e nel bere il suo sangue, si è che noi dimoriamo in lui ed egli in noi. Ora noi dimoriamo in lui quando siamo sue membra; ed egli dimora in noi, quando siamo suo tempio. Ma perché noi siamo sue membra, è necessario che l'unione ci congiunga a lui: e questa unione chi la fa, se non la carità? E donde la carità di Dio? Interroga l'Apostolo: «La carità, dice egli, è diffusa nei nostri cuori per mezzo dello Spirito Santo che ci è stato dato» [Rom. 5,5]{.rubric}.\
+[8]{.v} L'abbiamo detto, o fratelli, quello che il Signore ci raccomanda nel mangiare la sua. carne e nel bere il suo sangue, si è che noi dimoriamo in lui ed egli in noi. Ora noi dimoriamo in lui quando siamo sue membra; ed egli dimora in noi, quando siamo suo tempio. Ma perché noi siamo sue membra, è necessario che l'unione ci congiunga a lui: e questa unione chi la fa, se non la carità? E donde la carità di Dio? Interroga l'Apostolo: «La carità, dice egli, è diffusa nei nostri cuori per mezzo dello Spirito Santo che ci è stato dato» [Rom. 5,5]{.rubric}.\
 [9]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [10]{.v} R. Grazie a Dio.
 
@@ -2580,7 +2614,7 @@ Se infatti, il Padre, il Figlio e lo Spirito Santo, come sono una sola sostanza,
 [2]{.v} R. Come l'incenso al tuo cospetto.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, fortezza di quelli che sperano in te, ascolta propizio le nostre preghiere: e siccome senza di te nulla può l'umana debolezza, concedici l'aiuto della tua grazia; affinché nell'eseguire i tuoi comandamenti, ti piacciamo e colla volontà e coll'opera.\
+O Dio, fortezza di quelli che sperano in te, ascolta propizio le nostre preghiere: e siccome senza di te nulla può l'umana debolezza, concedici l'aiuto della tua grazia; affinché nell'eseguire i tuoi comandamenti, ti piacciamo e colla volontà e coll'opera.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2698,7 +2732,7 @@ Amen.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[A]{.rubric} noi che celebriamo la festa della beata Vergine Maria, nostra Regina, concedi, o Dio onnipotente, che sostenuti dal suo aiuto, godiamo la pace in questa vita e la gloria nella vita eterna.\
+A noi che celebriamo la festa della beata Vergine Maria, nostra Regina, concedi, o Dio onnipotente, che sostenuti dal suo aiuto, godiamo la pace in questa vita e la gloria nella vita eterna.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2783,7 +2817,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 8]{.rubric}\
-[E]{.rubric} non diciamo, come alcuni hanno immaginato, il Figlio di Dio essere una estensione di qualche parte di Dio: né intendiamo già un verbo senza realtà come un suono di voce: ma crediamo che le tre denominazioni e le tre persone hanno una stessa essenza, una stessa maestà e potenza. Noi confessiamo dunque un Dio solo: perché l'unità della maestà ci vieta di nominare più dei. Infine, noi nominiamo distintamente, conforme al linguaggio cattolico, il Padre e il Figlio; ma non possiamo né dobbiamo dire due Dii. Non già che il Figlio di Dio non sia Dio, anzi è vero Dio da Dio vero; ma perché sappiamo che il Figlio Dio non ha altro principio che l'unico suo Padre, perciò diciamo che non c'è che un Dio. Questo è quanto ci hanno tramandato i Profeti, e gli Apostoli: questo quanto ha insegnato il Signore medesimo quando disse: «Io e il Padre mio siamo uno» [Joan. 10,20]{.rubric}. Dicendo «Uno» esprime, come dicevo, l'unità della divinità; e «Siamo» indica la pluralità delle persone.\
+E non diciamo, come alcuni hanno immaginato, il Figlio di Dio essere una estensione di qualche parte di Dio: né intendiamo già un verbo senza realtà come un suono di voce: ma crediamo che le tre denominazioni e le tre persone hanno una stessa essenza, una stessa maestà e potenza. Noi confessiamo dunque un Dio solo: perché l'unità della maestà ci vieta di nominare più dei. Infine, noi nominiamo distintamente, conforme al linguaggio cattolico, il Padre e il Figlio; ma non possiamo né dobbiamo dire due Dii. Non già che il Figlio di Dio non sia Dio, anzi è vero Dio da Dio vero; ma perché sappiamo che il Figlio Dio non ha altro principio che l'unico suo Padre, perciò diciamo che non c'è che un Dio. Questo è quanto ci hanno tramandato i Profeti, e gli Apostoli: questo quanto ha insegnato il Signore medesimo quando disse: «Io e il Padre mio siamo uno» [Joan. 10,20]{.rubric}. Dicendo «Uno» esprime, come dicevo, l'unità della divinità; e «Siamo» indica la pluralità delle persone.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -2813,36 +2847,6 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [15]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
 [16]{.v} R. Come era nel principio e ora e sempre \* nei secoli dei secoli. Amen.
 
-## Capitolo Inno Verso {#o7f9847bbe56 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Già si nasconde l'infuocato sole:\
-tu, luce perenne,\
-Unità e Trinità beata,\
-infondi luce nei nostri cuori.
-
-[4]{.v} Te al mattino con il cantico della lode,\
-te alla sera supplichiamo,\
-affinché ti degni concederci\
-di lodarti tra i celesti.
-
-[5]{.v} Al Padre, al Figlio\
-e a te , o Spirito Santo,\
-come fu in passato,\
-così sia gloria continua per tutti i secoli.\
-Amen.
-
-[6]{.v} V. Benedetto sei tu, Signore, nel firmamento del cielo.\
-[7]{.v} R. E degno di lode e glorioso per i secoli.
-
 ## {#o808dcfd0c65 .div}
 
 [1]{.v} [Ant.]{.rubric} Al vincitore io darò \* la manna nascosta e un nome nuovo, alleluia.
@@ -2854,7 +2858,7 @@ Amen.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che sotto un Sacramento mirabile ci hai lasciato il ricordo della tua passione; concedici di venerare così i sacri misteri del corpo e sangue tuo, da sentire continuamente in noi il frutto della tua redenzione;\
+O Dio, che sotto un Sacramento mirabile ci hai lasciato il ricordo della tua passione; concedici di venerare così i sacri misteri del corpo e sangue tuo, da sentire continuamente in noi il frutto della tua redenzione;\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -3039,6 +3043,22 @@ Dal primo libro dei Re
 [9]{.v} V. Ha lasciato memoria delle sue meraviglie il pietoso Signore.\
 [10]{.v} R. Ha dato un cibo a quelli che lo temono.
 
+## {#o8b4e1a5f597 .div}
+
+[2]{.v} V. Dègnati, padre, di benedirmi.\
+[3]{.v} [Benedizione.]{.rubric} Cristo ci doni le gioie della vita eterna.\
+[4]{.v} R. Amen.
+
+[5]{.v} [Lettura 5]{.rubric}\
+O prezioso e ammirabile convito, salutare e pieno di ogni soavità! Infatti che ci può essere di più prezioso di questo convito? nel quale non le carni dei vitelli e dei capretti, come una volta sotto la legge, ma ci si offre a mangiare Cristo, vero Dio. Che più mirabile di questo sacramento? Poiché in esso il pane e il vino si mutano sostanzialmente nel corpo e nel sangue di Cristo; e così che Cristo, Dio e uomo perfetto, si contiene sotto l'apparenza di un po' di pane e di un po' di vino. Egli dunque viene mangiato dai fedeli, ma per nulla lacerato; che anzi, spezzate le specie sacramentali, persevera intero sotto qualsivoglia divisa particella. Gli accidenti poi sussistono in esso senza il loro soggetto, affinché la fede abbia ad esercitarsi allorché si riceve invisibilmente questo corpo, visibile in sé, ma nascosto sotto una specie estranea; e affinché i sensi siano preservati da errore giudicando essi dagli accidenti apparenti.\
+[6]{.v} V. E tu, o Signore, abbi pietà di noi.\
+[7]{.v} R. Grazie a Dio.
+
+[8]{.v} R. Dopo aver cenato, Gesù prese il calice e disse; Questo calice è la nuova alleanza fatta col mio sangue;\
+[9]{.v} \* Fate questo in memoria di me.\
+[10]{.v} V. L'avrò di continuo nella memoria, e si struggerà in me l'anima mia.\
+[11]{.v} R. Fate questo in memoria di me.
+
 ## {#o8c2df0b6bc9 .div}
 
 [1]{.v} [Ant.]{.rubric} Al vincitore io darò la manna nascosta e un nome nuovo, alleluia.
@@ -3047,12 +3067,12 @@ Dal primo libro dei Re
 
 [{dal Comune o Festa}]{.rubric}
 
-[1]{.v} [A]{.rubric} solennità sì santa vada congiunto il gaudio,\
+[1]{.v} A solennità sì santa vada congiunto il gaudio,\
 e dall'intimo del cuore s'elevi un cantico;\
 si smetta il vecchio, tutto sia nuovo,\
 cuori, voci ed opere.
 
-[2]{.v} [L]{.rubric}'ultima cena si commemora di quella notte,\
+[2]{.v} L'ultima cena si commemora di quella notte,\
 in cui sappiamo che Cristo diede ai fratelli\
 l'agnello e gli azzimi,\
 secondo le prescrizioni date agli antichi padri.
@@ -3130,7 +3150,7 @@ Ora dunque, perché questa benedizione del Genesi in Abramo fosse degnamente cel
 [2]{.v} R. Da cui è nato Cristo, nostro Re.
 
 [3]{.v} Preghiamo.\
-[A]{.rubric} noi che celebriamo la festa della beata Vergine Maria, nostra Regina, concedi, o Dio onnipotente, che sostenuti dal suo aiuto, godiamo la pace in questa vita e la gloria nella vita eterna.
+A noi che celebriamo la festa della beata Vergine Maria, nostra Regina, concedi, o Dio onnipotente, che sostenuti dal suo aiuto, godiamo la pace in questa vita e la gloria nella vita eterna.
 
 [Commemorazione della I Domenica dopo Pentecoste]{.rubric}
 
@@ -3175,7 +3195,7 @@ Dal primo libro dei Re
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 5]{.rubric}\
-[È]{.rubric} dunque la parola di Cristo che produce questo Sacramento. Quale parola di Cristo? Quella cioè «per cui sono state fatte tutte le cose» [Joann. 1,3]{.rubric}. Il Signore comandò, ed il cielo fu: il Signore comandò, e la terra fu: il Signore comandò, e i mari furono: il Signore comandò, ed ogni creatura fu generata. Vedi dunque quanto fattiva è la parola di Cristo. Se dunque c'è tanta forza nella parola del Signore Gesù da dar l'esistenza a ciò che non era; quanto più non avrà la forza di cambiare in altre (sostanze) le sostanze che esistono? Il cielo non era, il mare non era, la terra non era. Ma ascolta la Scrittura: «Egli disse, e le cose furono: egli comandò, e furono create» [Ps. 32,10]{.rubric}. Per risponderti, ti dirò dunque che questo non era il corpo di Cristo prima della consacrazione; ma dopo la consacrazione, ti dico che allora è il corpo di Cristo. Egli stesso ha parlato, e s'è fatto: egli ha comandato, e s'è realizzato.\
+È dunque la parola di Cristo che produce questo Sacramento. Quale parola di Cristo? Quella cioè «per cui sono state fatte tutte le cose» [Joann. 1,3]{.rubric}. Il Signore comandò, ed il cielo fu: il Signore comandò, e la terra fu: il Signore comandò, e i mari furono: il Signore comandò, ed ogni creatura fu generata. Vedi dunque quanto fattiva è la parola di Cristo. Se dunque c'è tanta forza nella parola del Signore Gesù da dar l'esistenza a ciò che non era; quanto più non avrà la forza di cambiare in altre (sostanze) le sostanze che esistono? Il cielo non era, il mare non era, la terra non era. Ma ascolta la Scrittura: «Egli disse, e le cose furono: egli comandò, e furono create» [Ps. 32,10]{.rubric}. Per risponderti, ti dirò dunque che questo non era il corpo di Cristo prima della consacrazione; ma dopo la consacrazione, ti dico che allora è il corpo di Cristo. Egli stesso ha parlato, e s'è fatto: egli ha comandato, e s'è realizzato.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -3246,12 +3266,12 @@ Anche riguardo alla sua gloria, Maria è regina illustre. Il Profeta esprime ci�
 
 [{dal Proprio del tempo}]{.rubric}
 
-[1]{.v} [A]{.rubric} solennità sì santa vada congiunto il gaudio,\
+[1]{.v} A solennità sì santa vada congiunto il gaudio,\
 e dall'intimo del cuore s'elevi un cantico;\
 si smetta il vecchio, tutto sia nuovo,\
 cuori, voci ed opere.
 
-[2]{.v} [L]{.rubric}'ultima cena si commemora di quella notte,\
+[2]{.v} L'ultima cena si commemora di quella notte,\
 in cui sappiamo che Cristo diede ai fratelli\
 l'agnello e gli azzimi,\
 secondo le prescrizioni date agli antichi padri.
@@ -3523,7 +3543,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[A]{.rubric} noi che celebriamo la festa della beata Vergine Maria, nostra Regina, concedi, o Dio onnipotente, che sostenuti dal suo aiuto, godiamo la pace in questa vita e la gloria nella vita eterna.\
+A noi che celebriamo la festa della beata Vergine Maria, nostra Regina, concedi, o Dio onnipotente, che sostenuti dal suo aiuto, godiamo la pace in questa vita e la gloria nella vita eterna.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -3938,7 +3958,7 @@ Cristo Redentore di tutti,\
 Lume del lume del Padre,\
 e vero Dio da Dio:
 
-[2]{.v} [L]{.rubric}'amor tuo ti spinse\
+[2]{.v} L'amor tuo ti spinse\
 a prendere un corpo mortale,\
 per renderci, novello Adamo,\
 ciò che n'aveva tolto l'antico.
@@ -3958,7 +3978,7 @@ per questo sostenne ferite,\
 per lavarci dalle macchie corporali\
 coll'acqua e sangue che ne sgorgarono.
 
-[6]{.v} [O]{.rubric} Gesù gloria a te,\
+[6]{.v} O Gesù gloria a te,\
 che dal Cuore effondi la grazia,\
 insieme col Padre e lo Spirito Santo\
 per i secoli eterni.\
@@ -4046,7 +4066,7 @@ Sermone di san Tommaso d'Aquino
 [2]{.v} R. Il Signore s'è rivestito di forza, e s'è cinto di potenza.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, fortezza di quelli che sperano in te, ascolta propizio le nostre preghiere: e siccome senza di te nulla può l'umana debolezza, concedici l'aiuto della tua grazia; affinché nell'eseguire i tuoi comandamenti, ti piacciamo e colla volontà e coll'opera.\
+O Dio, fortezza di quelli che sperano in te, ascolta propizio le nostre preghiere: e siccome senza di te nulla può l'umana debolezza, concedici l'aiuto della tua grazia; affinché nell'eseguire i tuoi comandamenti, ti piacciamo e colla volontà e coll'opera.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -4149,7 +4169,7 @@ Prendi dunque, te ne prego, dei santi pensieri, studiati di menare una vita pura
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che sotto un Sacramento mirabile ci hai lasciato il ricordo della tua passione; concedici di venerare così i sacri misteri del corpo e sangue tuo, da sentire continuamente in noi il frutto della tua redenzione;\
+O Dio, che sotto un Sacramento mirabile ci hai lasciato il ricordo della tua passione; concedici di venerare così i sacri misteri del corpo e sangue tuo, da sentire continuamente in noi il frutto della tua redenzione;\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -4164,7 +4184,7 @@ Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per
 [2]{.v} R. Avente in sé ogni dolcezza, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che sotto un Sacramento mirabile ci hai lasciato il ricordo della tua passione; concedici di venerare così i sacri misteri del corpo e sangue tuo, da sentire continuamente in noi il frutto della tua redenzione;\
+O Dio, che sotto un Sacramento mirabile ci hai lasciato il ricordo della tua passione; concedici di venerare così i sacri misteri del corpo e sangue tuo, da sentire continuamente in noi il frutto della tua redenzione;\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -4214,7 +4234,7 @@ Fra i meravigliosi incrementi della dottrina sacra e della pietà onde i disegni
 [2]{.v} R. Da cui è nato Cristo, nostro Re.
 
 [3]{.v} Preghiamo.\
-[A]{.rubric} noi che celebriamo la festa della beata Vergine Maria, nostra Regina, concedi, o Dio onnipotente, che sostenuti dal suo aiuto, godiamo la pace in questa vita e la gloria nella vita eterna.\
+A noi che celebriamo la festa della beata Vergine Maria, nostra Regina, concedi, o Dio onnipotente, che sostenuti dal suo aiuto, godiamo la pace in questa vita e la gloria nella vita eterna.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -4237,7 +4257,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [2]{.v} R. Avente in sé ogni dolcezza, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che sotto un Sacramento mirabile ci hai lasciato il ricordo della tua passione; concedici di venerare così i sacri misteri del corpo e sangue tuo, da sentire continuamente in noi il frutto della tua redenzione;
+O Dio, che sotto un Sacramento mirabile ci hai lasciato il ricordo della tua passione; concedici di venerare così i sacri misteri del corpo e sangue tuo, da sentire continuamente in noi il frutto della tua redenzione;
 
 [Commemorazione S. Angelae Mericiae Virginis]{.rubric}
 
@@ -4417,51 +4437,6 @@ Altra volta, conversando coi Giudei, Cristo diceva: «Se non mangerete la mia ca
 [11]{.v} V. Sarà ripiena della sua maestà tutta la terra: così sia, così sia.\
 [12]{.v} R. E benedetto il nome della sua maestà in eterno.
 
-## Capitolo Inno Verso {#obabf273c02d .div}
-
-[{dal Comune o Festa}]{.rubric}
-
-[1 Cor 11:23-24]{.rubric}
-
-[1]{.v} Fratelli; Infatti io ho appreso dal Signore, e ve l'ho anche trasmesso, che il Signore Gesù, la notte che fu tradito, prese del pane, e, dopo aver fatto il ringraziamento, lo spezzò e disse; Prendete e mangiate; questo è il mio corpo, che sarà immolato per voi; fate questo in memoria di me.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Il Verbo discendendo dal cielo,\
-ma senza lasciare la destra del Padre,\
-per compiere l'opera sua,\
-giunse alla sera della sua vita.
-
-[4]{.v} [E]{.rubric} mentre un discepolo stava per tradirlo\
-a morte presso i suoi nemici,\
-egli, prevenendolo, in cibo di vita\
-diè se stesso ai discepoli.
-
-[5]{.v} Ad essi sotto doppia specie\
-diè la sua carne e il suo sangue;\
-affinché nella sua doppia sostanza\
-tutto cibasse l'uomo.
-
-[6]{.v} Nascendo si fece nostro compagno,\
-nel suo convito si diè come alimento,\
-morendo si fece nostro prezzo,\
-nel suo regno ci si dà in premio.
-
-[7]{.v} [O]{.rubric} salutifer ostia,\
-che del cielo schiudi la porta,\
-guerre nemiche ci stringono,\
-dacci forza, portaci aiuto.
-
-[8]{.v} Al Signore uno e trino\
-sia sempiterna gloria;\
-il quale la vita senza termine\
-ci doni nella patria.\
-Amen.
-
-[9]{.v} V. Egli ha messo nei tuoi confini la pace, alleluia.\
-[10]{.v} R. E col fior di frumento ti sazia, alleluia.
-
 ## {#obb6fb1b673a .div}
 
 [2]{.v} V. Dègnati, padre, di benedirmi.\
@@ -4519,7 +4494,7 @@ Dal Sermone di san Tommaso d'Aquino
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che nel Cuore del Figlio tuo, ferito pe' nostri peccati, ti degni di effondere pietosamente gli infiniti tesori del tuo amore; concedi, che noi, prestandogli il divoto ossequio della nostra pietà, gli rendiamo anche il dovere di una condegna soddisfazione.\
+O Dio, che nel Cuore del Figlio tuo, ferito pe' nostri peccati, ti degni di effondere pietosamente gli infiniti tesori del tuo amore; concedi, che noi, prestandogli il divoto ossequio della nostra pietà, gli rendiamo anche il dovere di una condegna soddisfazione.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -4834,7 +4809,7 @@ Cristo Redentore di tutti,\
 Lume del lume del Padre,\
 e vero Dio da Dio:
 
-[2]{.v} [L]{.rubric}'amor tuo ti spinse\
+[2]{.v} L'amor tuo ti spinse\
 a prendere un corpo mortale,\
 per renderci, novello Adamo,\
 ciò che n'aveva tolto l'antico.
@@ -4854,7 +4829,7 @@ per questo sostenne ferite,\
 per lavarci dalle macchie corporali\
 coll'acqua e sangue che ne sgorgarono.
 
-[6]{.v} [O]{.rubric} Gesù gloria a te,\
+[6]{.v} O Gesù gloria a te,\
 che dal Cuore effondi la grazia,\
 insieme col Padre e lo Spirito Santo\
 per i secoli eterni.\
@@ -5071,22 +5046,6 @@ Affinché dunque il popolo fedele onorasse l'istituzione di sì gran Sacramento 
 
 [1]{.v} [Ant.]{.rubric} Prenderò il calice della salvezza; e sacrificherò l'ostia di lode.
 
-## {#odb1759842c9 .div}
-
-[2]{.v} V. Dègnati, padre, di benedirmi.\
-[3]{.v} [Benedizione.]{.rubric} Cristo ci doni le gioie della vita eterna.\
-[4]{.v} R. Amen.
-
-[5]{.v} [Lettura 5]{.rubric}\
-[O]{.rubric} prezioso e ammirabile convito, salutare e pieno di ogni soavità! Infatti che ci può essere di più prezioso di questo convito? nel quale non le carni dei vitelli e dei capretti, come una volta sotto la legge, ma ci si offre a mangiare Cristo, vero Dio. Che più mirabile di questo sacramento? Poiché in esso il pane e il vino si mutano sostanzialmente nel corpo e nel sangue di Cristo; e così che Cristo, Dio e uomo perfetto, si contiene sotto l'apparenza di un po' di pane e di un po' di vino. Egli dunque viene mangiato dai fedeli, ma per nulla lacerato; che anzi, spezzate le specie sacramentali, persevera intero sotto qualsivoglia divisa particella. Gli accidenti poi sussistono in esso senza il loro soggetto, affinché la fede abbia ad esercitarsi allorché si riceve invisibilmente questo corpo, visibile in sé, ma nascosto sotto una specie estranea; e affinché i sensi siano preservati da errore giudicando essi dagli accidenti apparenti.\
-[6]{.v} V. E tu, o Signore, abbi pietà di noi.\
-[7]{.v} R. Grazie a Dio.
-
-[8]{.v} R. Dopo aver cenato, Gesù prese il calice e disse; Questo calice è la nuova alleanza fatta col mio sangue;\
-[9]{.v} \* Fate questo in memoria di me.\
-[10]{.v} V. L'avrò di continuo nella memoria, e si struggerà in me l'anima mia.\
-[11]{.v} R. Fate questo in memoria di me.
-
 ## {#odbcac43a63d .div}
 
 [1]{.v} [Ant.]{.rubric} Presso di te.
@@ -5162,6 +5121,51 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [4]{.v} R. Amen.
 
 [Commemorazione dell'Ottava del Santissimo Cuore di Gesù]{.rubric}
+
+## Capitolo Inno Verso {#oe0dcf51c52d .div}
+
+[{dal Comune o Festa}]{.rubric}
+
+[1 Cor 11:23-24]{.rubric}
+
+[1]{.v} Fratelli; Infatti io ho appreso dal Signore, e ve l'ho anche trasmesso, che il Signore Gesù, la notte che fu tradito, prese del pane, e, dopo aver fatto il ringraziamento, lo spezzò e disse; Prendete e mangiate; questo è il mio corpo, che sarà immolato per voi; fate questo in memoria di me.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Il Verbo discendendo dal cielo,\
+ma senza lasciare la destra del Padre,\
+per compiere l'opera sua,\
+giunse alla sera della sua vita.
+
+[4]{.v} E mentre un discepolo stava per tradirlo\
+a morte presso i suoi nemici,\
+egli, prevenendolo, in cibo di vita\
+diè se stesso ai discepoli.
+
+[5]{.v} Ad essi sotto doppia specie\
+diè la sua carne e il suo sangue;\
+affinché nella sua doppia sostanza\
+tutto cibasse l'uomo.
+
+[6]{.v} Nascendo si fece nostro compagno,\
+nel suo convito si diè come alimento,\
+morendo si fece nostro prezzo,\
+nel suo regno ci si dà in premio.
+
+[7]{.v} O salutifer ostia,\
+che del cielo schiudi la porta,\
+guerre nemiche ci stringono,\
+dacci forza, portaci aiuto.
+
+[8]{.v} Al Signore uno e trino\
+sia sempiterna gloria;\
+il quale la vita senza termine\
+ci doni nella patria.\
+Amen.
+
+[9]{.v} V. Egli ha messo nei tuoi confini la pace, alleluia.\
+[10]{.v} R. E col fior di frumento ti sazia, alleluia.
 
 ## {#oe17569416f1 .div}
 
@@ -5249,12 +5253,12 @@ come fiume a sette correnti,\
 affinché le anime sordide\
 vi laviamo nel sangue dell'Agnello.
 
-[7]{.v} [È]{.rubric} turpe ritornare alle colpe,\
+[7]{.v} È turpe ritornare alle colpe,\
 che lacerano questo Cuore beato:\
 emuliamo invece co' nostri cuori\
 le fiamme rivelatrici d'amore.
 
-[8]{.v} [O]{.rubric} Gesù, gloria sia a te,\
+[8]{.v} O Gesù, gloria sia a te,\
 che dal Cuore effondi la grazia,\
 insieme col Padre e lo Spirito Santo\
 per i secoli eterni.\
@@ -5283,40 +5287,6 @@ con il Padre e lo Spirito Santo,\
 nei secoli eterni.\
 Amen.
 
-## Capitolo Inno Verso {#oe3b46aabea9 .div}
-
-[{dal Proprio dei Santi}]{.rubric}
-
-[Sir 24:5; 24:7]{.rubric}
-
-[1]{.v} Io sono uscita dalla bocca dell'Altissimo, primogenita di tutta la creazione. Nel più alto dei cieli ho la mia dimora e il mio trono sulla colonna di nube.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} [O]{.rubric} gloriosa tra le Vergini,\
-assisa al di sopra degli astri,\
-Colui che t'ha creata\
-tu nutrì col latte del tuo seno.
-
-[4]{.v} Ciò che a noi tolse la triste Eva,\
-tu rendi colla tua augusta prole;\
-affinché i miseri trovino adito nell'empireo,\
-tu del cielo schiudi le porte.
-
-[5]{.v} Tu del gran Re sei la porta,\
-Tu sei la corte fulgente di luce.\
-O genti redente, applaudite\
-alla vita dataci dalla Vergine.
-
-[6]{.v} Sia gloria a te, o Gesù,\
-che sei nato dalla Vergine,\
-insieme col Padre e con lo Spirito Santo,\
-per tutti i secoli. Amen.
-
-[7]{.v} V. La Vergine Maria ascese al cielo.\
-[8]{.v} R. Con Cristo regna in eterno.
-
 ## {#oe57196e19e4 .div}
 
 [1]{.v} [Ant.]{.rubric} Rallegrati, \* o vergine Maria, perché da sola hai distrutto tutte le eresie nel mondo intero.
@@ -5331,7 +5301,7 @@ per tutti i secoli. Amen.
 [2]{.v} R. E col fior di frumento ti sazia, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che sotto un Sacramento mirabile ci hai lasciato il ricordo della tua passione; concedici di venerare così i sacri misteri del corpo e sangue tuo, da sentire continuamente in noi il frutto della tua redenzione;\
+O Dio, che sotto un Sacramento mirabile ci hai lasciato il ricordo della tua passione; concedici di venerare così i sacri misteri del corpo e sangue tuo, da sentire continuamente in noi il frutto della tua redenzione;\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -5468,6 +5438,36 @@ Ecco dunque l'insegnamento e la lezione che egli ci dà con queste misteriose pa
 
 [9]{.v} V. La Vergine Maria ascese al cielo.\
 [10]{.v} R. Con Cristo regna in eterno.
+
+## Capitolo Inno Verso {#oef75a72facc .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Tu, Uno e Trino,\
+che colla tua potenza governi il mondo,\
+accogli il cantico di lode,\
+che t'innalziamo nelle nostre veglie.
+
+[4]{.v} Già splende l'aurora\
+e ci annunzia il ritorno del sole:\
+cadono le tenebre della notte:\
+che una luce santa c'illumini.
+
+[5]{.v} A Dio Padre sia gloria,\
+e al Figlio suo unigenito,\
+insieme collo Spirito Paraclito,\
+ora e per tutti i secoli.\
+Amen.
+
+[6]{.v} V. Benediciamo il Padre e il Figlio e lo Spirito Santo.\
+[7]{.v} R. Lodiamolo e sopraesaltiamolo per i secoli.
 
 ## {#of093ff4a65f .div}
 
@@ -5779,7 +5779,7 @@ e piene di miserie le ricchezze e i beni,\
 ora possiede trionfante\
 i beni celesti.
 
-[7]{.v} [O]{.rubric} Cristo, Re pietosissimo,\
+[7]{.v} O Cristo, Re pietosissimo,\
 costui confessandoti continuamente,\
 calpestò le arti dei demoni\
 e il crudele principe dell'inferno.
@@ -5840,13 +5840,58 @@ Finalmente l'anno millesettecento sessantacinque il Sommo Pontefice Clemente XII
 [9]{.v} V. Per il Verbo del Signore sono stati fatti i cieli.\
 [10]{.v} R. E collo Spirito della sua bocca tutte le sue costellazioni.
 
+## Capitolo Inno Verso {#ofbcb5331745 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[1 Joann. 3:13-14]{.rubric}
+
+[1]{.v} Carissimi: Non vi stupite se il mondo vi odia. Noi sappiamo che siamo passati dalla morte alla vita, perché amiamo i fratelli.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Il Verbo discendendo dal cielo,\
+ma senza lasciare la destra del Padre,\
+per compiere l'opera sua,\
+giunse alla sera della sua vita.
+
+[4]{.v} E mentre un discepolo stava per tradirlo\
+a morte presso i suoi nemici,\
+egli, prevenendolo, in cibo di vita\
+diè se stesso ai discepoli.
+
+[5]{.v} Ad essi sotto doppia specie\
+diè la sua carne e il suo sangue;\
+affinché nella sua doppia sostanza\
+tutto cibasse l'uomo.
+
+[6]{.v} Nascendo si fece nostro compagno,\
+nel suo convito si diè come alimento,\
+morendo si fece nostro prezzo,\
+nel suo regno ci si dà in premio.
+
+[7]{.v} O salutifer ostia,\
+che del cielo schiudi la porta,\
+guerre nemiche ci stringono,\
+dacci forza, portaci aiuto.
+
+[8]{.v} Al Signore uno e trino\
+sia sempiterna gloria;\
+il quale la vita senza termine\
+ci doni nella patria.\
+Amen.
+
+[9]{.v} V. Il pane del cielo ha dato loro, alleluia.\
+[10]{.v} R. L'uomo ha mangiato il pane degli Angeli, alleluia.
+
 ## {#ofc0b76a6c2e .div}
 
 [1]{.v} V. Attingerete acque con gioia.\
 [2]{.v} R. Dalle fonti del Salvatore.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che nel Cuore del Figlio tuo, ferito pe' nostri peccati, ti degni di effondere pietosamente gli infiniti tesori del tuo amore; concedi, che noi, prestandogli il divoto ossequio della nostra pietà, gli rendiamo anche il dovere di una condegna soddisfazione.\
+O Dio, che nel Cuore del Figlio tuo, ferito pe' nostri peccati, ti degni di effondere pietosamente gli infiniti tesori del tuo amore; concedi, che noi, prestandogli il divoto ossequio della nostra pietà, gli rendiamo anche il dovere di una condegna soddisfazione.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -5875,7 +5920,7 @@ Se dunque noi vogliamo conseguire la vita eterna, se desideriamo aver in noi il 
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 9]{.rubric}\
-[E]{.rubric} che questa unione tra lui e noi sia vera, l'ha attestato lui stesso così: «Chi mangia la mia carne, e beve il mio sangue, dimora in me ed io in lui» [Joann. 6,57]{.rubric}. Nessuno dunque può essere in lui, se non lo possiede in sé: e solo chi mangia la sua carne può essere fatto uno con lui. Egli aveva già insegnato prima il mistero di questa perfetta unione, dicendo: «Come il Padre ch'è vivo inviò me, e io vivo per il Padre; così chi mangia la mia carne, vive per me» [Joann. 6,58]{.rubric}. Dunque egli vive per il Padre; e come lui vive per il Padre, così noi dobbiamo vivere per (mezzo) della sua carne.\
+E che questa unione tra lui e noi sia vera, l'ha attestato lui stesso così: «Chi mangia la mia carne, e beve il mio sangue, dimora in me ed io in lui» [Joann. 6,57]{.rubric}. Nessuno dunque può essere in lui, se non lo possiede in sé: e solo chi mangia la sua carne può essere fatto uno con lui. Egli aveva già insegnato prima il mistero di questa perfetta unione, dicendo: «Come il Padre ch'è vivo inviò me, e io vivo per il Padre; così chi mangia la mia carne, vive per me» [Joann. 6,58]{.rubric}. Dunque egli vive per il Padre; e come lui vive per il Padre, così noi dobbiamo vivere per (mezzo) della sua carne.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -5910,51 +5955,6 @@ Se dunque noi vogliamo conseguire la vita eterna, se desideriamo aver in noi il 
 [34]{.v} Abbi pietà di noi, o Signore, \* abbi pietà di noi.\
 [35]{.v} Scenda sopra di noi la tua misericordia, \* come abbiamo sperato in te.\
 [36]{.v} Ho sperato in te, o Signore: \* non sarò confuso in eterno.
-
-## Capitolo Inno Verso {#ofd07ccfd1df .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[1 Cor 11:23-24]{.rubric}
-
-[1]{.v} Fratelli; Infatti io ho appreso dal Signore, e ve l'ho anche trasmesso, che il Signore Gesù, la notte che fu tradito, prese del pane, e, dopo aver fatto il ringraziamento, lo spezzò e disse; Prendete e mangiate; questo è il mio corpo, che sarà immolato per voi; fate questo in memoria di me.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Il Verbo discendendo dal cielo,\
-ma senza lasciare la destra del Padre,\
-per compiere l'opera sua,\
-giunse alla sera della sua vita.
-
-[4]{.v} [E]{.rubric} mentre un discepolo stava per tradirlo\
-a morte presso i suoi nemici,\
-egli, prevenendolo, in cibo di vita\
-diè se stesso ai discepoli.
-
-[5]{.v} Ad essi sotto doppia specie\
-diè la sua carne e il suo sangue;\
-affinché nella sua doppia sostanza\
-tutto cibasse l'uomo.
-
-[6]{.v} Nascendo si fece nostro compagno,\
-nel suo convito si diè come alimento,\
-morendo si fece nostro prezzo,\
-nel suo regno ci si dà in premio.
-
-[7]{.v} [O]{.rubric} salutifer ostia,\
-che del cielo schiudi la porta,\
-guerre nemiche ci stringono,\
-dacci forza, portaci aiuto.
-
-[8]{.v} Al Signore uno e trino\
-sia sempiterna gloria;\
-il quale la vita senza termine\
-ci doni nella patria.\
-Amen.
-
-[9]{.v} V. Egli ha messo nei tuoi confini la pace, alleluia.\
-[10]{.v} R. E col fior di frumento ti sazia, alleluia.
 
 ## {#offa9d74f90a .div}
 

@@ -41,12 +41,12 @@ title: "DA pascha-post-04"
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
-[L]{.rubric}’aurore empourpre le ciel,\
+L’aurore empourpre le ciel,\
 L’air retentit de louanges,\
 Le monde triomphe dans l’allégresse,\
 L’enfer s’épouvante et frémit.
 
-[4]{.v} [C]{.rubric}’est l’heure où le Roi tout puissant,\
+[4]{.v} C’est l’heure où le Roi tout puissant,\
 Entraîne sur ses pas vers la lumière de vie,\
 L’armée des anciens pères affranchie des ténèbres,\
 Où la mort les retenait captifs.
@@ -66,7 +66,7 @@ La joie pascale de nos âmes,\
 Daignez sauver de la cruelle mort du péché\
 Ceux que vous avez fait renaître à la vie.
 
-[8]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[8]{.v} À Dieu le Père soit la gloire,\
 Ainsi qu’au Fils ressuscité des morts,\
 Et au Consolateur,\
 Durant les siècles éternels.\
@@ -234,7 +234,7 @@ Commencement de la deuxième Épître du bienheureux Apôtre Pierre
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 6]{.rubric}\
-[C]{.rubric}’est la force des grandes âmes et la lumière des cœurs vraiment fidèles de croire sans hésiter des choses que le regard corporel ne peut atteindre, et de fixer ses désirs là où l’on ne peut porter la vue. Mais d’où cette piété naîtrait-elle dans nos cœurs, et comment quelqu’un pourrait-il être justifié par la foi, si notre salut ne consistait que dans ces choses qui se trouvent placées sous nos regards ? Aussi est-ce pour cela qu’au disciple qui semblait douter de la résurrection du Christ, s’il ne voyait dans sa chair les traces de ses plaies, et s’il ne les constatait par la vue et le toucher, le Seigneur dit : « Parce que tu m’as vu, tu as cru. Heureux ceux qui n’ont point vu et qui ont cru. »\
+C’est la force des grandes âmes et la lumière des cœurs vraiment fidèles de croire sans hésiter des choses que le regard corporel ne peut atteindre, et de fixer ses désirs là où l’on ne peut porter la vue. Mais d’où cette piété naîtrait-elle dans nos cœurs, et comment quelqu’un pourrait-il être justifié par la foi, si notre salut ne consistait que dans ces choses qui se trouvent placées sous nos regards ? Aussi est-ce pour cela qu’au disciple qui semblait douter de la résurrection du Christ, s’il ne voyait dans sa chair les traces de ses plaies, et s’il ne les constatait par la vue et le toucher, le Seigneur dit : « Parce que tu m’as vu, tu as cru. Heureux ceux qui n’ont point vu et qui ont cru. »\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -251,7 +251,7 @@ Commencement de la deuxième Épître du bienheureux Apôtre Pierre
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [℟.br.]{.rubric} Dieu s’est élevé au milieu des acclamations, \* Alléluia, alléluia.\
@@ -534,7 +534,7 @@ Quand la nuit reprendra son tour,\
 Gardés purs par notre réserve,\
 Nous Lui chantions un hymne de gloire.
 
-[5]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[5]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -645,7 +645,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [Hymne]{.rubric}
@@ -670,7 +670,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\
@@ -713,7 +713,7 @@ Amen.
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 6]{.rubric}\
-[C]{.rubric}’est la patience qui nous recommande et nous garde auprès de Dieu. C’est elle qui calme la colère, enchaîne la langue, gouverne l’âme, garde la paix, règle la discipline, brise l’impétuosité des passions, comprime les emportements de l’orgueil, éteint l’incendie de l’inimitié, contient la tyrannie des riches, ranime le pauvre dans son indigence, protège la bienheureuse pureté de la vierge, la laborieuse chasteté de la veuve, la tendresse sans partage des époux. Elle inspire l’humilité dans le bonheur, le courage dans l’adversité, la douceur au milieu des injustices et des affronts. Elle nous apprend à pardonner sans délai à ceux qui ont fait le mal et si nous avons commis une faute, à en implorer longtemps et instamment le pardon. Les tentations, elle en triomphe ; les persécutions, elle les endure ; les souffrances et le martyre, elle les couronne. C’est elle qui assure la fermeté des fondements de notre foi.\
+C’est la patience qui nous recommande et nous garde auprès de Dieu. C’est elle qui calme la colère, enchaîne la langue, gouverne l’âme, garde la paix, règle la discipline, brise l’impétuosité des passions, comprime les emportements de l’orgueil, éteint l’incendie de l’inimitié, contient la tyrannie des riches, ranime le pauvre dans son indigence, protège la bienheureuse pureté de la vierge, la laborieuse chasteté de la veuve, la tendresse sans partage des époux. Elle inspire l’humilité dans le bonheur, le courage dans l’adversité, la douceur au milieu des injustices et des affronts. Elle nous apprend à pardonner sans délai à ceux qui ont fait le mal et si nous avons commis une faute, à en implorer longtemps et instamment le pardon. Les tentations, elle en triomphe ; les persécutions, elle les endure ; les souffrances et le martyre, elle les couronne. C’est elle qui assure la fermeté des fondements de notre foi.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -862,7 +862,7 @@ Lecture du saint Évangile selon saint Marc
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
+Ô Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -903,7 +903,7 @@ De la mort amère du Christ,\
 Que d’impies serviteurs\
 Avaient tué par un supplice très cruel.
 
-[4]{.v} [L]{.rubric}’ange de vérité l’avait prédit\
+[4]{.v} L’ange de vérité l’avait prédit\
 Dans son discours aux femmes :\
 Bientôt, de sa bouche, le Christ apporterait\
 La joie au troupeau de ses fidèles.
@@ -923,7 +923,7 @@ L’éternelle joie pascale des âmes,\
 Libérez de la dure mort du péché\
 Ceux qui sont renés à la vie.
 
-[8]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[8]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -1070,6 +1070,60 @@ Le grand Athanase a dit de façon remarquable : « Marie est tenue non seulement
 [10]{.v} V. Salut, Mère du Christ, associée à la passion, Reine du monde entier.\
 [11]{.v} R. Et vous-même, un glaive vous transpercera l’âme. Alléluia.
 
+## Capitule Hymne Verset {#o3de5c7c4bab .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Jc 1:22-24]{.rubric}
+
+[1]{.v} Mes bien-aimés, mettez la parole en pratique et ne vous contentez pas de l’écouter : ce serait vous tromper vous-mêmes. Celui qui écoute la parole sans la mettre en pratique, ressemble à un homme qui regarde dans un miroir son visage naturel et qui, après s’être regardé, s’en va et oublie aussitôt comment il est.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
+Au festin royal de l’Agneau,\
+Convives revêtus de robes blanches,\
+Après le passage de la Mer Rouge,\
+Chantons au Christ notre Chef,
+
+[4]{.v} Dont la divine charité\
+Nous verse à boire Son sang sacré.\
+Son amour est le prêtre\
+Qui immole les membres de Son corps divin.
+
+[5]{.v} L’Ange dévastateur recule\
+Devant le sang qui couvre les portes ;\
+La mer divisée s’enfuit ;\
+Les ennemis sombrent dans les flots.
+
+[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
+C’est Lui la victime pascale,\
+Et, pour les âmes pures,\
+Le pur azyme de sincérité.
+
+[7]{.v} Ô vraie victime envoyée du ciel,\
+Qui commande aux enfers,\
+Rompt les chaînes de la mort,\
+Nous rend les récompenses de la vie.
+
+[8]{.v} Vainqueur, les enfers terrassés,\
+Le Christ déploie ses trophées ;\
+Il ouvre le ciel\
+Et traîne en captif le roi des ténèbres.
+
+[9]{.v} Pour être toujours, ô Jésus,\
+La joie pascale de nos âmes,\
+Délivrez de la mort cruelle du péché\
+Ceux que Vous avez fait renaître à la vie.
+
+[10]{.v} À Dieu le Père soit la gloire,\
+Ainsi qu’au Fils ressuscité des morts,\
+Et au Consolateur,\
+Durant les siècles éternels.\
+Ainsi soit-il.
+
+[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
+[12]{.v} R. Car le soir tombe, alléluia.
+
 ## {#o3f4858734f7 .div}
 
 [1]{.v} [Ant.]{.rubric} Le Seigneur est dans Sion, alléluia : grand et élevé, alléluia.
@@ -1126,7 +1180,7 @@ Les liens de votre corps sacré.\
 Par la grâce du Roi du ciel,\
 Délivrez-nous aussi des attaches du monde.
 
-[6]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[6]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -1251,7 +1305,7 @@ Demeurant au ciel notre récompense,\
 Vous qui gouvernez l’univers créé,\
 Triomphant des joies du monde.
 
-[6]{.v} [D]{.rubric}’ici-bas, nous vous demandons instamment,\
+[6]{.v} D’ici-bas, nous vous demandons instamment,\
 Pardonnez toutes les offenses,\
 Élevez vers vous les cœurs,\
 Par la vertu de la céleste grâce.
@@ -1261,65 +1315,11 @@ Par la vertu de la céleste grâce.
 Vous écartiez de nous les châtiments mérités,\
 Vous rendiez les couronnes perdues.
 
-[8]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[8]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
 Ainsi soit-il.
-
-## Capitule Hymne Verset {#o517ac184ee7 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Jc 1:22-24]{.rubric}
-
-[1]{.v} Mes bien-aimés, mettez la parole en pratique et ne vous contentez pas de l’écouter : ce serait vous tromper vous-mêmes. Celui qui écoute la parole sans la mettre en pratique, ressemble à un homme qui regarde dans un miroir son visage naturel et qui, après s’être regardé, s’en va et oublie aussitôt comment il est.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
-Au festin royal de l’Agneau,\
-Convives revêtus de robes blanches,\
-Après le passage de la Mer Rouge,\
-Chantons au Christ notre Chef,
-
-[4]{.v} Dont la divine charité\
-Nous verse à boire Son sang sacré.\
-Son amour est le prêtre\
-Qui immole les membres de Son corps divin.
-
-[5]{.v} [L]{.rubric}’Ange dévastateur recule\
-Devant le sang qui couvre les portes ;\
-La mer divisée s’enfuit ;\
-Les ennemis sombrent dans les flots.
-
-[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
-C’est Lui la victime pascale,\
-Et, pour les âmes pures,\
-Le pur azyme de sincérité.
-
-[7]{.v} [Ô]{.rubric} vraie victime envoyée du ciel,\
-Qui commande aux enfers,\
-Rompt les chaînes de la mort,\
-Nous rend les récompenses de la vie.
-
-[8]{.v} Vainqueur, les enfers terrassés,\
-Le Christ déploie ses trophées ;\
-Il ouvre le ciel\
-Et traîne en captif le roi des ténèbres.
-
-[9]{.v} Pour être toujours, ô Jésus,\
-La joie pascale de nos âmes,\
-Délivrez de la mort cruelle du péché\
-Ceux que Vous avez fait renaître à la vie.
-
-[10]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
-Ainsi qu’au Fils ressuscité des morts,\
-Et au Consolateur,\
-Durant les siècles éternels.\
-Ainsi soit-il.
-
-[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
-[12]{.v} R. Car le soir tombe, alléluia.
 
 ## {#o51e000affe8 .div}
 
@@ -1393,7 +1393,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\
@@ -1537,7 +1537,7 @@ De la deuxième Épître du bienheureux Apôtre Pierre
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 2]{.rubric}\
-[C]{.rubric}’est pourquoi quand il dit : « Père, l’heure est venue, glorifiez votre Fils », il montre que le temps tout entier, et ce qu’il fera, et le moment où il fera et laissera faire, tout est disposé par celui qui n’est pas soumis au temps. Car ce qui doit arriver à chaque instant a ses causes efficientes dans la Sagesse de Dieu, dans laquelle il n’y a aucune succession de temps. Qu’on ne croie donc pas que cette heure est venue sous la pression du destin, mais au contraire par une ordonnance de Dieu. Ce n’est point non plus une nécessité imposée par les astres, qui a tissé la trame de la Passion du Christ, car il est inadmissible que les astres aient forcé de mourir le Créateur des astres.\
+C’est pourquoi quand il dit : « Père, l’heure est venue, glorifiez votre Fils », il montre que le temps tout entier, et ce qu’il fera, et le moment où il fera et laissera faire, tout est disposé par celui qui n’est pas soumis au temps. Car ce qui doit arriver à chaque instant a ses causes efficientes dans la Sagesse de Dieu, dans laquelle il n’y a aucune succession de temps. Qu’on ne croie donc pas que cette heure est venue sous la pression du destin, mais au contraire par une ordonnance de Dieu. Ce n’est point non plus une nécessité imposée par les astres, qui a tissé la trame de la Passion du Christ, car il est inadmissible que les astres aient forcé de mourir le Créateur des astres.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -1578,7 +1578,7 @@ De la deuxième Épître du bienheureux Apôtre Pierre
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 6]{.rubric}\
-[C]{.rubric}’est alors que la foi mieux instruite apprit à s’élever par une ascension spirituelle jusqu’au Fils de Dieu égal au Père, et à ne plus avoir besoin de toucher dans le Christ cette substance corporelle en laquelle il est moins grand que le Père. En effet, la substance de ce corps glorifié demeurant la même, c’est là que la foi des croyants a été appelée, là où le Fils unique égal à son Père peut être atteint, non plus par une main de chair, mais par l’intelligence spirituelle. C’est pourquoi le Seigneur, après sa résurrection, lorsque Marie-Madeleine qui représentait l’Église, se hâtait de s’approcher pour le toucher, lui dit : « Ne me touche pas, car je ne suis pas monté vers mon Père », comme s’il eût dit : Je ne veux plus que vous cherchiez ma présence corporelle, je ne veux plus me faire reconnaître par les sens charnels. Par ces délais, je vous appelle plus haut, je vous prépare des dons plus grands. Lorsque je serai monté vers mon Père, c’est alors que vous me toucherez d’une manière plus parfaite et plus vraie, devant saisir ce que vous ne touchez pas, devant croire ce que vous ne voyez pas.\
+C’est alors que la foi mieux instruite apprit à s’élever par une ascension spirituelle jusqu’au Fils de Dieu égal au Père, et à ne plus avoir besoin de toucher dans le Christ cette substance corporelle en laquelle il est moins grand que le Père. En effet, la substance de ce corps glorifié demeurant la même, c’est là que la foi des croyants a été appelée, là où le Fils unique égal à son Père peut être atteint, non plus par une main de chair, mais par l’intelligence spirituelle. C’est pourquoi le Seigneur, après sa résurrection, lorsque Marie-Madeleine qui représentait l’Église, se hâtait de s’approcher pour le toucher, lui dit : « Ne me touche pas, car je ne suis pas monté vers mon Père », comme s’il eût dit : Je ne veux plus que vous cherchiez ma présence corporelle, je ne veux plus me faire reconnaître par les sens charnels. Par ces délais, je vous appelle plus haut, je vous prépare des dons plus grands. Lorsque je serai monté vers mon Père, c’est alors que vous me toucherez d’une manière plus parfaite et plus vraie, devant saisir ce que vous ne touchez pas, devant croire ce que vous ne voyez pas.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -1667,6 +1667,40 @@ De la deuxième Épître du bienheureux Apôtre Pierre
 [9]{.v} V. Je monte vers mon Père et votre Père, alléluia,\
 [10]{.v} R. Mon Dieu et votre Dieu, alléluia.
 
+## Capitule Hymne Verset {#o6822d2e1d65 .div}
+
+[{du Propre des Saints}]{.rubric}
+
+[Si 24:5 ; 24:7]{.rubric}
+
+[1]{.v} Je suis sortie de la bouche du Très-Haut, je suis née avant toute créature ; j’ai habité sur les lieux les plus élevés et mon trône était sur une colonne de nuée.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[3]{.v} [Hymne]{.rubric}[{Doxology: Nat}]{.rubric}\
+Ô la plus glorieuse des vierges,\
+Élevée au-dessus des astres,\
+Vous nourrissez du lait de votre sein\
+Celui qui vous a créée, devenu petit enfant.
+
+[4]{.v} Vous nous rendez par votre auguste Fils,\
+Ce dont Ève nous avait malheureusement privés :\
+Vous ouvrez les portes du ciel\
+Pour y faire entrer ceux qui pleurent.
+
+[5]{.v} Vous êtes la porte du grand Roi,\
+Et son palais, éclatant de lumière :\
+Nations rachetées, célébrez toutes la vie\
+Qui nous est donnée par cette Vierge.
+
+[6]{.v} Gloire soit à vous, ô Jésus !\
+Qui êtes né de la Vierge :\
+Gloire au Père et à l’Esprit Saint,\
+Dans les siècles éternels.\
+Ainsi soit-il.
+
+[7]{.v} V. La Vierge Marie est montée aux cieux. Alléluia.\
+[8]{.v} R. Avec le Christ elle règne à jamais. Alléluia.
+
 ## {#o68f0ae1fbf7 .div}
 
 [1]{.v} [Ant.]{.rubric} Dans votre dignité et votre beauté, avancez, avancez avec succès et régnez. Alléluia.
@@ -1723,7 +1757,7 @@ Les prémices sont de la même espèce et de la même nature que le reste des fr
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [Hymne]{.rubric}
@@ -1748,7 +1782,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\
@@ -1931,7 +1965,7 @@ Ne peut-on pas résoudre cette difficulté, en disant que les autres Évangélis
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 2]{.rubric}\
-[C]{.rubric}’est pourquoi quand il dit : « Père, l’heure est venue, glorifiez votre Fils », il montre que le temps tout entier, et ce qu’il fera, et le moment où il fera et laissera faire, tout est disposé par celui qui n’est pas soumis au temps. Car ce qui doit arriver à chaque instant a ses causes efficientes dans la Sagesse de Dieu, dans laquelle il n’y a aucune succession de temps. Qu’on ne croie donc pas que cette heure est venue sous la pression du destin, mais au contraire par une ordonnance de Dieu. Ce n’est point non plus une nécessité imposée par les astres, qui a tissé la trame de la Passion du Christ, car il est inadmissible que les astres aient forcé de mourir le Créateur des astres.\
+C’est pourquoi quand il dit : « Père, l’heure est venue, glorifiez votre Fils », il montre que le temps tout entier, et ce qu’il fera, et le moment où il fera et laissera faire, tout est disposé par celui qui n’est pas soumis au temps. Car ce qui doit arriver à chaque instant a ses causes efficientes dans la Sagesse de Dieu, dans laquelle il n’y a aucune succession de temps. Qu’on ne croie donc pas que cette heure est venue sous la pression du destin, mais au contraire par une ordonnance de Dieu. Ce n’est point non plus une nécessité imposée par les astres, qui a tissé la trame de la Passion du Christ, car il est inadmissible que les astres aient forcé de mourir le Créateur des astres.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -2081,7 +2115,7 @@ Et faisant résonner les hymnes les plus doux ;
 Que nos sens ignorent entièrement\
 Toute blessure de corruption.
 
-[7]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[7]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -2190,7 +2224,7 @@ Vous-même offrez nos vœux\
 Au Dieu qui, né pour nous,\
 Voulut naître de vous.
 
-[7]{.v} [Ô]{.rubric} Vierge incomparable,\
+[7]{.v} Ô Vierge incomparable,\
 Vierge douce entre toutes,\
 Affranchis du péché,\
 Rendez-nous doux et chastes.
@@ -2262,7 +2296,7 @@ Vous qui seul faites de grandes choses,\
 À sa prière, s’il vous plaît,\
 Écoutez avec bonté nos supplications.
 
-[7]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[7]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -2277,7 +2311,7 @@ Ainsi soit-il.
 
 [1]{.v} [on omet le deuxième Seigneur, exaucez ma prière]{.rubric}\
 Prions.\
-[Ô]{.rubric} Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
+Ô Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [2]{.v} R. Ainsi soit-il.
 
@@ -2398,7 +2432,7 @@ Dissipez toute ardeur nuisible ;\
 Donnez à nos corps la santé,\
 Et à nos cœurs la paix véritable.
 
-[3]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[3]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -2591,7 +2625,7 @@ De la mort amère du Christ,\
 Que d’impies serviteurs\
 Avaient tué par un supplice très cruel.
 
-[4]{.v} [L]{.rubric}’ange de vérité l’avait prédit\
+[4]{.v} L’ange de vérité l’avait prédit\
 Dans son discours aux femmes :\
 Bientôt, de sa bouche, le Christ apporterait\
 La joie au troupeau de ses fidèles.
@@ -2611,7 +2645,7 @@ L’éternelle joie pascale des âmes,\
 Libérez de la dure mort du péché\
 Ceux qui sont renés à la vie.
 
-[8]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[8]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -2658,7 +2692,7 @@ Ses plaies étincelant comme des astres\
 Et tout ce qu’ils voient,\
 Ces témoins fidèles le prêchent.
 
-[5]{.v} [Ô]{.rubric} Christ, Roi très clément,\
+[5]{.v} Ô Christ, Roi très clément,\
 Ô Vous, possédez nos cœurs,\
 Pour que notre langue rende à Votre nom\
 Les actions de grâces qui lui sont dues.
@@ -2668,7 +2702,7 @@ L’éternelle joie pascale des âmes,\
 Libérez de la dure mort du péché\
 Ceux qui sont renés à la vie.
 
-[7]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[7]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -2687,7 +2721,7 @@ Ainsi soit-il.
 
 [Jc 1:21]{.rubric}
 
-[1]{.v} [C]{.rubric}’est pourquoi, rejetant toute impureté et tout excès de malice, recevez avec douceur la parole semée en vous et capable de sauver vos âmes.\
+[1]{.v} C’est pourquoi, rejetant toute impureté et tout excès de malice, recevez avec douceur la parole semée en vous et capable de sauver vos âmes.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [℟.br.]{.rubric} Les disciples se sont réjouis, \* Alléluia, alléluia.\
@@ -2792,7 +2826,7 @@ De la mort amère du Christ,\
 Que d’impies serviteurs\
 Avaient tué par un supplice très cruel.
 
-[2]{.v} [L]{.rubric}’ange de vérité l’avait prédit\
+[2]{.v} L’ange de vérité l’avait prédit\
 Dans son discours aux femmes :\
 Bientôt, de sa bouche, le Christ apporterait\
 La joie au troupeau de ses fidèles.
@@ -2812,7 +2846,7 @@ L’éternelle joie pascale des âmes,\
 Libérez de la dure mort du péché\
 Ceux qui sont renés à la vie.
 
-[6]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[6]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -3044,7 +3078,7 @@ Lecture du saint Évangile selon saint Jean
 [2]{.v} R. Que les cieux et la terre se réjouissent, alléluia.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
+Ô Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -3092,40 +3126,6 @@ Pour nous, frères bien-aimés, qui sommes philosophes, non dans nos paroles, ma
 [10]{.v} \* Immense est le bruit des eaux, les nuées ont fait entendre leur voix, alléluia, alléluia, alléluia.\
 [11]{.v} V. Vos éclairs ont brillé sur l’orbe de la terre ; la terre les a vus et elle a tremblé.\
 [12]{.v} R. Immense est le bruit des eaux, les nuées ont fait entendre leur voix, alléluia, alléluia, alléluia.
-
-## Capitule Hymne Verset {#obfb0a214178 .div}
-
-[{du Propre des Saints}]{.rubric}
-
-[Si 24:5 ; 24:7]{.rubric}
-
-[1]{.v} Je suis sortie de la bouche du Très-Haut, je suis née avant toute créature ; j’ai habité sur les lieux les plus élevés et mon trône était sur une colonne de nuée.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[3]{.v} [Hymne]{.rubric}[{Doxology: Nat}]{.rubric}\
-[Ô]{.rubric} la plus glorieuse des vierges,\
-Élevée au-dessus des astres,\
-Vous nourrissez du lait de votre sein\
-Celui qui vous a créée, devenu petit enfant.
-
-[4]{.v} Vous nous rendez par votre auguste Fils,\
-Ce dont Ève nous avait malheureusement privés :\
-Vous ouvrez les portes du ciel\
-Pour y faire entrer ceux qui pleurent.
-
-[5]{.v} Vous êtes la porte du grand Roi,\
-Et son palais, éclatant de lumière :\
-Nations rachetées, célébrez toutes la vie\
-Qui nous est donnée par cette Vierge.
-
-[6]{.v} Gloire soit à vous, ô Jésus !\
-Qui êtes né de la Vierge :\
-Gloire au Père et à l’Esprit Saint,\
-Dans les siècles éternels.\
-Ainsi soit-il.
-
-[7]{.v} V. La Vierge Marie est montée aux cieux. Alléluia.\
-[8]{.v} R. Avec le Christ elle règne à jamais. Alléluia.
 
 ## {#oc13173aea09 .div}
 
@@ -3339,7 +3339,7 @@ Demeurant au ciel notre récompense,\
 Vous qui gouvernez l’univers créé,\
 Triomphant des joies du monde.
 
-[6]{.v} [D]{.rubric}’ici-bas, nous vous demandons instamment,\
+[6]{.v} D’ici-bas, nous vous demandons instamment,\
 Pardonnez toutes les offenses,\
 Élevez vers vous les cœurs,\
 Par la vertu de la céleste grâce.
@@ -3349,7 +3349,7 @@ Par la vertu de la céleste grâce.
 Vous écartiez de nous les châtiments mérités,\
 Vous rendiez les couronnes perdues.
 
-[8]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[8]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -3388,7 +3388,7 @@ Publient vos louanges ;\
 Que le feu de la charité s’allume ;\
 Que son ardeur embrase tous nos frères
 
-[3]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[3]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -3484,7 +3484,7 @@ De suivre ses traces,\
 Remettez, par son intercession,\
 A vos pauvres serviteurs la dette de leurs péchés.
 
-[7]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[7]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -3511,12 +3511,12 @@ Ainsi soit-il.
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
-[L]{.rubric}’aurore empourpre le ciel,\
+L’aurore empourpre le ciel,\
 L’air retentit de louanges,\
 Le monde triomphe dans l’allégresse,\
 L’enfer s’épouvante et frémit.
 
-[4]{.v} [C]{.rubric}’est l’heure où le Roi tout puissant,\
+[4]{.v} C’est l’heure où le Roi tout puissant,\
 Entraîne sur ses pas vers la lumière de vie,\
 L’armée des anciens pères affranchie des ténèbres,\
 Où la mort les retenait captifs.
@@ -3536,7 +3536,7 @@ La joie pascale de nos âmes,\
 Daignez sauver de la cruelle mort du péché\
 Ceux que vous avez fait renaître à la vie.
 
-[8]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[8]{.v} À Dieu le Père soit la gloire,\
 Ainsi qu’au Fils ressuscité des morts,\
 Et au Consolateur,\
 Durant les siècles éternels.\
@@ -3680,7 +3680,7 @@ Et les fantômes de la nuit.\
 Comprimez notre ennemi ;\
 Que nos corps restent purs !
 
-[3]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[3]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -3775,7 +3775,7 @@ Et récompense de Vos soldats,\
 Délivrez des liens du crime ceux qui\
 Chantent les louanges de Votre Martyr.
 
-[2]{.v} [À]{.rubric} lui, les joies du monde\
+[2]{.v} À lui, les joies du monde\
 Et les attraits trompeurs dont il repaît,\
 Parurent tout remplis de fiel.\
 C’est pourquoi il est parvenu aux félicités du ciel.
@@ -3785,12 +3785,12 @@ Et les supporta virilement ; ayant répandu\
 Son sang pour Vous,\
 Il jouit de Vos dons éternels.
 
-[4]{.v} [C]{.rubric}’est pour cela que notre prière\
+[4]{.v} C’est pour cela que notre prière\
 Suppliante Vous implore, Dieu de bonté.\
 En ce triomphe de Votre Martyr,\
 Remettez leur offense aux moindres de Vos serviteurs.
 
-[5]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[5]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -3806,7 +3806,7 @@ Ainsi soit-il.
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [Hymne]{.rubric}
@@ -3831,7 +3831,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\
@@ -3850,7 +3850,7 @@ Amen.
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [℟.br.]{.rubric} Dieu s’est élevé au milieu des acclamations, \* Alléluia, alléluia.\
@@ -3875,7 +3875,7 @@ Amen.
 
 [{Doxology: Asc}]{.rubric}
 
-[1]{.v} [Ô]{.rubric} Dieu dont la puissance soutient tous les êtres,\
+[1]{.v} Ô Dieu dont la puissance soutient tous les êtres,\
 Toujours immuable en votre essence,\
 Vous partagez le temps\
 Par les révolutions de la lumière du jour.
@@ -3885,33 +3885,11 @@ Que notre vie ne s’éloigne jamais d’elle,\
 Et qu’une gloire immortelle\
 Soit la récompense d’une mort sainte.
 
-[3]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[3]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
 Ainsi soit-il.
-
-## {#oe5cc06be306 .div}
-
-[2]{.v} V. Veuillez, père, bénir.\
-[3]{.v} [Bénédiction.]{.rubric} Que Dieu daigne allumer dans nos cœurs le feu de son amour.\
-[4]{.v} R. Ainsi soit-il.
-
-[5]{.v} [Leçon 6]{.rubric}\
-De l’Encyclique du Pape Pie XII
-
-[Encyclique « Ad cæli Regínam », du 11 octobre 1954]{.rubric}
-
-[6]{.v} Les monuments de l’antiquité chrétienne, les prières de la liturgie, le sens religieux inné du peuple chrétien, les œuvres d’art, nous ont fourni des témoignages qui affirment l’excellence de la Vierge Mère de Dieu en sa dignité royale. Nous avons aussi prouvé que les raisons déduites par la théologie du trésor de la foi divine confirment pleinement cette vérité. De tant de témoignages cités, il se forme un concert dont l’écho résonne au loin pour célébrer le caractère suprême de la gloire royale de la Mère de Dieu et des hommes, « élevée désormais au royaume céleste au-dessus des chœurs angéliques ». Ayant acquis, après de mûres et longues réflexions, la conviction que de grands avantages en découleront pour l’Église si cette vérité solidement démontrée resplendit avec plus d’évidence aux yeux de tous, comme une lampe brille davantage posée sur son candélabre, par Notre Autorité Apostolique, Nous décrétons et instituons la Fête de Marie Reine, que l’on célébrera chaque année dans le monde entier le 31 mai.\
-[7]{.v} V. Et vous Seigneur, ayez pitié de nous.\
-[8]{.v} R. Rendons grâces à Dieu.
-
-[9]{.v} R. Un signe grandiose apparut au ciel :\
-[10]{.v} \* Une Femme que le soleil enveloppe, la lune est sous des pieds, et douze étoiles couronnent sa tête. Alléluia.\
-[11]{.v} V. Son Fils règne à jamais.\
-[12]{.v} R. Une Femme que le soleil enveloppe, la lune est sous des pieds, et douze étoiles couronnent sa tête. Alléluia.\
-[13]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
-[14]{.v} R. Une Femme que le soleil enveloppe, la lune est sous des pieds, et douze étoiles couronnent sa tête. Alléluia.
 
 ## {#oe5d63b67143 .div}
 
@@ -4019,7 +3997,7 @@ Et ses plus riches possessions,\
 Lui ont paru souillées d’ordure,\
 Il possède les biens célestes dans la gloire.
 
-[7]{.v} [Ô]{.rubric} Christ, Roi de miséricorde,\
+[7]{.v} Ô Christ, Roi de miséricorde,\
 C’est en confessant sans cesse Votre nom,\
 Qu’il a foulé aux pieds les pièges du démon\
 Et le cruel prince de l’enfer.
@@ -4029,12 +4007,12 @@ Empressé à Vous glorifier,\
 En présentant un corps ami du jeûne,\
 Il obtient les festins du ciel.
 
-[9]{.v} [C]{.rubric}’est pourquoi, ô très miséricordieux,\
+[9]{.v} C’est pourquoi, ô très miséricordieux,\
 Nous Vous prions tous humblement,\
 De nous remettre, par égard pour lui\
 Les peines que nous avons méritées.
 
-[10]{.v} [Ô]{.rubric} Jésus, à Vous soit la gloire,\
+[10]{.v} Ô Jésus, à Vous soit la gloire,\
 Qui rentrez en vainqueur au ciel,\
 Ainsi qu’au Père et à l’Esprit Saint,\
 Dans les siècles éternels.\
@@ -4193,7 +4171,7 @@ Remarquons combien est grave le sacrilège de ne pas croire à la résurrection.
 [2]{.v} R. Car le soir tombe, alléluia.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
+Ô Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -4256,13 +4234,35 @@ Lecture du saint Évangile selon saint Marc
 [13]{.v} V. Car, si je ne m’en vais point, le Paraclet ne viendra pas à vous. Mais si je m’en vais, je vous l’enverrai.\
 [14]{.v} R. L’Esprit de vérité, pour qu’il demeure éternellement avec vous, alléluia.
 
+## {#of5772aa165e .div}
+
+[2]{.v} V. Veuillez, père, bénir.\
+[3]{.v} [Bénédiction.]{.rubric} Que Dieu daigne allumer dans nos cœurs le feu de son amour.\
+[4]{.v} R. Ainsi soit-il.
+
+[5]{.v} [Leçon 6]{.rubric}\
+De l’Encyclique du Pape Pie XII
+
+[Encyclique « Ad cæli Regínam », du 11 octobre 1954]{.rubric}
+
+[6]{.v} Les monuments de l’antiquité chrétienne, les prières de la liturgie, le sens religieux inné du peuple chrétien, les œuvres d’art, nous ont fourni des témoignages qui affirment l’excellence de la Vierge Mère de Dieu en sa dignité royale. Nous avons aussi prouvé que les raisons déduites par la théologie du trésor de la foi divine confirment pleinement cette vérité. De tant de témoignages cités, il se forme un concert dont l’écho résonne au loin pour célébrer le caractère suprême de la gloire royale de la Mère de Dieu et des hommes, « élevée désormais au royaume céleste au-dessus des chœurs angéliques ». Ayant acquis, après de mûres et longues réflexions, la conviction que de grands avantages en découleront pour l’Église si cette vérité solidement démontrée resplendit avec plus d’évidence aux yeux de tous, comme une lampe brille davantage posée sur son candélabre, par Notre Autorité Apostolique, Nous décrétons et instituons la Fête de Marie Reine, que l’on célébrera chaque année dans le monde entier le 31 mai.\
+[7]{.v} V. Et vous Seigneur, ayez pitié de nous.\
+[8]{.v} R. Rendons grâces à Dieu.
+
+[9]{.v} R. Un signe grandiose apparut au ciel :\
+[10]{.v} \* Une Femme que le soleil enveloppe, la lune est sous des pieds, et douze étoiles couronnent sa tête. Alléluia.\
+[11]{.v} V. Son Fils règne à jamais.\
+[12]{.v} R. Une Femme que le soleil enveloppe, la lune est sous des pieds, et douze étoiles couronnent sa tête. Alléluia.\
+[13]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
+[14]{.v} R. Une Femme que le soleil enveloppe, la lune est sous des pieds, et douze étoiles couronnent sa tête. Alléluia.
+
 ## Capitule Hymne Verset {#of5f8bb3b1ae .div}
 
 [{du Propre du Temps}]{.rubric}
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [Hymne]{.rubric}
@@ -4287,7 +4287,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\

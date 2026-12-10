@@ -152,7 +152,7 @@ From the Holy Gospel according to Mark
 
 [29th on the Gospels]{.rubric}
 
-[7]{.v} [I]{.rubric} may be allowed to say that the disciples' slowness to believe that the Lord had indeed risen from the dead, was not so much their weakness as our strength. In consequence of their doubts, the fact of the Resurrection was demonstrated by many infallible proofs. These proofs we read and acknowledge. What then assureth our faith, if not their doubt? For my part, I put my trust in Thomas, who doubted long, much more than in Mary Magdalene, who believed at once. Through his doubting, he came actually to handle the holes of the Wounds, and thereby closed up any wound of doubt in our hearts.\
+[7]{.v} I may be allowed to say that the disciples' slowness to believe that the Lord had indeed risen from the dead, was not so much their weakness as our strength. In consequence of their doubts, the fact of the Resurrection was demonstrated by many infallible proofs. These proofs we read and acknowledge. What then assureth our faith, if not their doubt? For my part, I put my trust in Thomas, who doubted long, much more than in Mary Magdalene, who believed at once. Through his doubting, he came actually to handle the holes of the Wounds, and thereby closed up any wound of doubt in our hearts.\
 [8]{.v} V. But thou, O Lord, have mercy upon us.\
 [9]{.v} R. Thanks be to God.
 
@@ -826,7 +826,7 @@ Lesson from the first letter of St. Peter the Apostle
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty and everlasting God, grant that our will be ever meekly subject unto thy will, and our heart ever honestly ready to serve thy majesty.\
+O Almighty and everlasting God, grant that our will be ever meekly subject unto thy will, and our heart ever honestly ready to serve thy majesty.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1218,7 +1218,7 @@ Amen.
 [2]{.v} R. Because it is towards evening, alleluia.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
+O God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1411,6 +1411,61 @@ From the Sermons of Pope St. Leo the Great
 [13]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
 [14]{.v} R. In thine Own strength. Alleluia.
 
+## Chapter Hymn Verse {#o7aaff8033cb .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Jas 1:22-24]{.rubric}
+
+[1]{.v} My beloved: But be ye doers of the word, and not hearers only, deceiving your own selves. For if a man be a hearer of the word, and not a doer, he shall be compared to a man beholding his own countenance in a glass. For he beheld himself, and went his way, and presently forgot what manner of man he was.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} At the Lamb’s high feast we sing\
+Praise to our victorious King,\
+Who hath washed us in the tide\
+Flowing from his piercèd side.
+
+[4]{.v} Praise we him whose love divine\
+Gives the guests his blood for wine,\
+Gives his body for the feast,\
+Love the victim, love the priest.
+
+[5]{.v} Where the paschal blood is poured,\
+Death’s dark angel sheathes his sword;\
+Israel’s hosts triumphant go\
+Through the wave that drowns the foe.
+
+[6]{.v} Christ, the Lamb whose blood was shed,\
+Paschal victim, paschal bread;\
+With sincerity and love\
+Eat we manna from above.
+
+[7]{.v} Mighty victim from the sky,\
+Powers of hell beneath thee lie;\
+Death is conquered in the fight;\
+Thou hast brought us life and light.
+
+[8]{.v} Now thy banner thou dost wave;\
+Vanquished Satan and the grave;\
+Angels join his praise to tell —\
+See o’erthrown the prince of hell.
+
+[9]{.v} Paschal triumph, paschal joy,\
+Only sin can this destroy;\
+From the death of sin set free,\
+Souls re-born, dear Lord, in Thee.
+
+[10]{.v} Hymns of glory, songs of praise,\
+Father, unto thee we raise;\
+Risen Lord, all praise to thee,\
+Ever with the Spirit be.\
+Amen.
+
+[11]{.v} V. Stay with us, O Lord, alleluia.\
+[12]{.v} R. Because it is towards evening, alleluia.
+
 ## {#o7ace9ef22d5 .div}
 
 [1]{.v} V. Grant, Lord, a blessing.\
@@ -1493,7 +1548,7 @@ Lesson from the second letter of St. Peter the Apostle
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
+O God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2089,61 +2144,6 @@ From the Holy Gospel according to John
 
 [1]{.v} V. God is ascended with jubilee, alleluia.\
 [2]{.v} R. And the Lord with the sound of trumpet, alleluia.
-
-## Chapter Hymn Verse {#ob96fe47b28a .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Jas 1:22-24]{.rubric}
-
-[1]{.v} My beloved: But be ye doers of the word, and not hearers only, deceiving your own selves. For if a man be a hearer of the word, and not a doer, he shall be compared to a man beholding his own countenance in a glass. For he beheld himself, and went his way, and presently forgot what manner of man he was.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} At the Lamb’s high feast we sing\
-Praise to our victorious King,\
-Who hath washed us in the tide\
-Flowing from his piercèd side.
-
-[4]{.v} Praise we him whose love divine\
-Gives the guests his blood for wine,\
-Gives his body for the feast,\
-Love the victim, love the priest.
-
-[5]{.v} Where the paschal blood is poured,\
-Death’s dark angel sheathes his sword;\
-Israel’s hosts triumphant go\
-Through the wave that drowns the foe.
-
-[6]{.v} Christ, the Lamb whose blood was shed,\
-Paschal victim, paschal bread;\
-With sincerity and love\
-Eat we manna from above.
-
-[7]{.v} Mighty victim from the sky,\
-Powers of hell beneath thee lie;\
-Death is conquered in the fight;\
-Thou hast brought us life and light.
-
-[8]{.v} Now thy banner thou dost wave;\
-Vanquished Satan and the grave;\
-Angels join his praise to tell —\
-See o’erthrown the prince of hell.
-
-[9]{.v} Paschal triumph, paschal joy,\
-Only sin can this destroy;\
-From the death of sin set free,\
-Souls re-born, dear Lord, in Thee.
-
-[10]{.v} Hymns of glory, songs of praise,\
-Father, unto thee we raise;\
-Risen Lord, all praise to thee,\
-Ever with the Spirit be.\
-Amen.
-
-[11]{.v} V. Stay with us, O Lord, alleluia.\
-[12]{.v} R. Because it is towards evening, alleluia.
 
 ## {#ob9dd929ca8b .div}
 

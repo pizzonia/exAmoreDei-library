@@ -631,7 +631,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che ogni anno purifichi la tua Chiesa coll'osservanza Quaresimale: concedi alla tua famiglia, che raggiunga colle buone opere quel che si sforza di ottenere da te coll'astinenza.\
+O Dio, che ogni anno purifichi la tua Chiesa coll'osservanza Quaresimale: concedi alla tua famiglia, che raggiunga colle buone opere quel che si sforza di ottenere da te coll'astinenza.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1345,7 +1345,7 @@ Amen.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che rimani offeso dalla colpa, ma placato dalla penitenza: riguarda benigno le preghiere del tuo popolo supplicante; e allontana i flagelli dell'ira tua che meritiamo per i nostri peccati.\
+O Dio, che rimani offeso dalla colpa, ma placato dalla penitenza: riguarda benigno le preghiere del tuo popolo supplicante; e allontana i flagelli dell'ira tua che meritiamo per i nostri peccati.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1547,7 +1547,7 @@ agli infermi sembra tornar la salute,\
 il ladro nasconde il ferro,\
 la fede ritorna ai caduti.
 
-[9]{.v} [O]{.rubric} Gesù, volgiti a quelli che cadono\
+[9]{.v} O Gesù, volgiti a quelli che cadono\
 e, rimirandoci, correggici;\
 se tu ci guardi, cadono le macchie\
 e nelle lacrime si lava la colpa.
@@ -1557,7 +1557,7 @@ e scaccia il sonno dall'anima;\
 per Te sia la nostra prima voce,\
 a Te sciogliamo i nostri voti.
 
-[11]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[11]{.v} A Dio Padre sia gloria,\
 e al Figlio suo unigenito,\
 insieme con lo Spirito Paraclito,\
 ora e per tutti i secoli. Amen.\
@@ -1809,7 +1809,7 @@ Lettura del santo Vangelo secondo Matteo
 
 [Libr. 2 sul Sermone del Signore sul monte, cap. 12, tomo 4]{.rubric}
 
-[7]{.v} [È]{.rubric} chiaro che questi precetti tendono a dirigere tutta la nostra intenzione alle gioie interne; affinché, cercando la nostra ricompensa di fuori, non veniamo a conformarci al mondo e a perdere la promessa d'una felicità tanto più solida e sicura quanto è più intima, e colla quale «Dio ci ha scelti ad esser conformi alla immagine del Figlio suo» [Rom. 8,29]{.rubric}. Qui poi è da rilevare in modo speciale che ci può essere della vanità non solo nello splendore e nel lusso delle cose del corpo, ma anche nel vestire trascurato in segno di lutto; vanità tanto più pericolosa in quanto che inganna sotto il nome di pietà verso Dio.\
+[7]{.v} È chiaro che questi precetti tendono a dirigere tutta la nostra intenzione alle gioie interne; affinché, cercando la nostra ricompensa di fuori, non veniamo a conformarci al mondo e a perdere la promessa d'una felicità tanto più solida e sicura quanto è più intima, e colla quale «Dio ci ha scelti ad esser conformi alla immagine del Figlio suo» [Rom. 8,29]{.rubric}. Qui poi è da rilevare in modo speciale che ci può essere della vanità non solo nello splendore e nel lusso delle cose del corpo, ma anche nel vestire trascurato in segno di lutto; vanità tanto più pericolosa in quanto che inganna sotto il nome di pietà verso Dio.\
 [8]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [9]{.v} R. Grazie a Dio.
 
@@ -2172,7 +2172,7 @@ agli infermi sembra tornar la salute,\
 il ladro nasconde il ferro,\
 la fede ritorna ai caduti.
 
-[9]{.v} [O]{.rubric} Gesù, volgiti a quelli che cadono\
+[9]{.v} O Gesù, volgiti a quelli che cadono\
 e, rimirandoci, correggici;\
 se tu ci guardi, cadono le macchie\
 e nelle lacrime si lava la colpa.
@@ -2182,7 +2182,7 @@ e scaccia il sonno dall'anima;\
 per Te sia la nostra prima voce,\
 a Te sciogliamo i nostri voti.
 
-[11]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[11]{.v} A Dio Padre sia gloria,\
 e al Figlio suo unigenito,\
 insieme con lo Spirito Paraclito,\
 ora e per tutti i secoli. Amen.\

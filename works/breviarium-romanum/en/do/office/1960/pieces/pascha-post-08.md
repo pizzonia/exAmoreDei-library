@@ -43,7 +43,7 @@ At length, in the year 1765, the Supreme Pontiff Clement XIII approved the Mass 
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, the protector of all them that trust in thee, without whom nothing is strong, nothing is holy; increase and multiply upon us thy mercy, that thou being our ruler and guide, we may so pass through things temporal, that we finally lose not the things eternal.\
+O God, the protector of all them that trust in thee, without whom nothing is strong, nothing is holy; increase and multiply upon us thy mercy, that thou being our ruler and guide, we may so pass through things temporal, that we finally lose not the things eternal.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -186,6 +186,22 @@ Lesson from the first book of Samuel
 [10]{.v} V. Is not this David? Did they not sing one to another of him in dances, saying: Saul hath slain his thousands, and David his ten thousands?\
 [11]{.v} R. Because the hand of the Lord was with him, he smote the Philistine, and took away the reproach from Israel.
 
+## {#o19709ecd693 .div}
+
+[1]{.v} V. Grant, Lord, a blessing.\
+[2]{.v} [Benediction.]{.rubric} May Christ to all His people give, for ever in His sight to live.\
+[3]{.v} R. Amen.
+
+[4]{.v} [Reading 5]{.rubric}\
+How precious a thing then, how marvelous, how health-giving, how furnished with all dainties, is the Supper \[of the Lord!\] Than His Supper can anything be more precious? Therein there is put before us for meat, not, as of old time, the flesh of bulls and of goats, but Christ Himself, our very God. Than this Sacrament can anything be more marvelous? Therein it cometh to pass that bread and wine are bread and wine no more, but in the stead thereof there is the Body and there is the Blood of Christ; that is to say, Christ Himself, Perfect God and Perfect Man, Christ Himself is there, under the appearance of a little bread and wine. His faithful ones eat Him, but He is not mangled; nay, when \[the veil which shroudeth Him in\] this Sacrament is broken, in each broken piece thereof remaineth whole Christ Himself, Perfect God and Perfect Man. All that the senses can reach in this Sacrament, \[look, taste, feel, smell, and the like, all these\] abide of bread and wine, but the Thing is not bread and wine. And thus room is left for faith; Christ Who hath a Form That can be seen, is here taken and received not only unseen, but seeming to be bread and wine, and the senses, which judge by the wonted look, are warranted against error.\
+[5]{.v} V. But thou, O Lord, have mercy upon us.\
+[6]{.v} R. Thanks be to God.
+
+[7]{.v} R. Jesus took the cup, after supper, saying: This cup is the New Testament in My Blood.\
+[8]{.v} \* This do in remembrance of Me.\
+[9]{.v} V. My soul hath them still in remembrance, and is humbled in me.\
+[10]{.v} R. This do in remembrance of Me.
+
 ## {#o19fa00f65c7 .div}
 
 [1]{.v} [Ant.]{.rubric} The Lord prepareth His Table before us \* in the presence of our enemies.
@@ -247,51 +263,6 @@ Lesson from the first book of Samuel
 [12]{.v} R. Toward this house, day and night.\
 [13]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
 [14]{.v} R. Toward this house, day and night.
-
-## Chapter Hymn Verse {#o2008d5aec13 .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[1 Cor 11:23-24]{.rubric}
-
-[1]{.v} Brothers: For I have received of the Lord that which also I delivered unto you, that the Lord Jesus, the same night in which he was betrayed, took bread. And giving thanks, broke, and said: Take ye, and eat: this is my body, which shall be delivered for you: this do for the commemoration of me.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} The heav'nly Word proceeding forth,\
-Yet leaving not the Father's side,\
-And going to his work on earth\
-Had reached at length life's eventide.
-
-[4]{.v} By false disciple to be given\
-To foemen for his blood athirst,\
-Himself, the living bread from heaven,\
-He gave to his disciples first.
-
-[5]{.v} To them he gave, in twofold kind,\
-His very flesh, his very blood:\
-In love's own fullness thus designed\
-Of the whole man to be the food.
-
-[6]{.v} By birth, our fellow-man was he;\
-Our meat, while sitting at the board;\
-He died, our ransomer to be;\
-He ever reigns, our great reward.
-
-[7]{.v} [O]{.rubric} saving victim, opening wide\
-The gate of heaven to man below,\
-Our foes press on from every side,\
-Thine aid supply, thy strength bestow.
-
-[8]{.v} To thy great name be endless praise,\
-Immortal Godhead, One in Three;\
-O grant us endless length of days\
-In our true native land, with thee.\
-Amen.
-
-[9]{.v} V. He maketh peace in thy borders, alleluia.\
-[10]{.v} R. And filleth thee with the finest of wheat, alleluia.
 
 ## {#o21c5b19c6af .div}
 
@@ -702,22 +673,6 @@ Lesson from the first book of Samuel
 [13]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
 [14]{.v} R. He will deliver me out of the hand of mine enemies.
 
-## {#o42238ffa8d5 .div}
-
-[1]{.v} V. Grant, Lord, a blessing.\
-[2]{.v} [Benediction.]{.rubric} May Christ to all His people give, for ever in His sight to live.\
-[3]{.v} R. Amen.
-
-[4]{.v} [Reading 5]{.rubric}\
-How precious a thing then, how marvelous, how health-giving, how furnished with all dainties, is the Supper \[of the Lord!\] Than His Supper can anything be more precious? Therein there is put before us for meat, not, as of old time, the flesh of bulls and of goats, but Christ Himself, our very God. Than this Sacrament can anything be more marvelous? Therein it cometh to pass that bread and wine are bread and wine no more, but in the stead thereof there is the Body and there is the Blood of Christ; that is to say, Christ Himself, Perfect God and Perfect Man, Christ Himself is there, under the appearance of a little bread and wine. His faithful ones eat Him, but He is not mangled; nay, when \[the veil which shroudeth Him in\] this Sacrament is broken, in each broken piece thereof remaineth whole Christ Himself, Perfect God and Perfect Man. All that the senses can reach in this Sacrament, \[look, taste, feel, smell, and the like, all these\] abide of bread and wine, but the Thing is not bread and wine. And thus room is left for faith; Christ Who hath a Form That can be seen, is here taken and received not only unseen, but seeming to be bread and wine, and the senses, which judge by the wonted look, are warranted against error.\
-[5]{.v} V. But thou, O Lord, have mercy upon us.\
-[6]{.v} R. Thanks be to God.
-
-[7]{.v} R. Jesus took the cup, after supper, saying: This cup is the New Testament in My Blood.\
-[8]{.v} \* This do in remembrance of Me.\
-[9]{.v} V. My soul hath them still in remembrance, and is humbled in me.\
-[10]{.v} R. This do in remembrance of Me.
-
 ## {#o436cd263393 .div}
 
 [1]{.v} V. Grant, Lord, a blessing.\
@@ -793,7 +748,7 @@ Our guilt it was that drave,\
 Our wicked deeds that to its point\
 Such cruel sharpness gave.
 
-[5]{.v} [O]{.rubric} wounded heart, whence sprang\
+[5]{.v} O wounded heart, whence sprang\
 The Church, the Saviour's bride;\
 Thou door of our salvation's ark\
 Set in its mystic side.
@@ -914,6 +869,25 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} The thoughts of his Heart shall endure from generation to generation.
 
+## Chapter Responsory Verse {#o4ea2fb49414 .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!\
+[2]{.v} R. Thanks be to God.
+
+[3]{.v} [℟.br.]{.rubric} Bless we the Father, and the Son, \* and the Holy Ghost.\
+[4]{.v} R. Bless we the Father, and the Son, \* and the Holy Ghost.\
+[5]{.v} V. Let us praise and exalt Him above all for ever.\
+[6]{.v} R. And the Holy Ghost.\
+[7]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
+[8]{.v} R. Bless we the Father, and the Son, \* and the Holy Ghost.
+
+[9]{.v} V. Blessed art Thou, O Lord, in the firmament of heaven.\
+[10]{.v} R. And above all to be praised and glorified for ever.
+
 ## {#o4f1df6ac23d .div}
 
 [1]{.v} V. Grant, Lord, a blessing.\
@@ -1003,7 +977,7 @@ From the Book on the Faith, addressed to Peter by St. Fulgentius, Bishop \[of Ru
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, the Strength of all them that put their trust in thee, mercifully accept our prayers, and because through the weakness of our mortal nature we can do no good thing without thee, grant us the help of thy grace, that in keeping of thy commandments we may please thee, both in will and deed.\
+O God, the Strength of all them that put their trust in thee, mercifully accept our prayers, and because through the weakness of our mortal nature we can do no good thing without thee, grant us the help of thy grace, that in keeping of thy commandments we may please thee, both in will and deed.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1143,7 +1117,7 @@ Amen.
 
 [{from the Proper of the season}]{.rubric}
 
-[1]{.v} [O]{.rubric} God, by whose command is swayed\
+[1]{.v} O God, by whose command is swayed\
 This ordered world which thou hast made;\
 Parent of heavenly clemency,\
 In nature One, in persons Three;
@@ -1392,7 +1366,7 @@ O wondrous gift indeed!\
 The poor and lowly may\
 Upon their Lord and Master feed.
 
-[7]{.v} [O]{.rubric} Triune Deity,\
+[7]{.v} O Triune Deity,\
 To thee we meekly pray,\
 So mayst thou visit us,\
 As we our homage pay;\
@@ -1400,6 +1374,51 @@ And in thy footsteps bright\
 Conduct us on our way\
 To where thou dwell'st in cloudless light.\
 Amen.
+
+## Chapter Hymn Verse {#o6ebcbe8fa3d .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[1 Cor 11:23-24]{.rubric}
+
+[1]{.v} Brothers: For I have received of the Lord that which also I delivered unto you, that the Lord Jesus, the same night in which he was betrayed, took bread. And giving thanks, broke, and said: Take ye, and eat: this is my body, which shall be delivered for you: this do for the commemoration of me.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} The heav'nly Word proceeding forth,\
+Yet leaving not the Father's side,\
+And going to his work on earth\
+Had reached at length life's eventide.
+
+[4]{.v} By false disciple to be given\
+To foemen for his blood athirst,\
+Himself, the living bread from heaven,\
+He gave to his disciples first.
+
+[5]{.v} To them he gave, in twofold kind,\
+His very flesh, his very blood:\
+In love's own fullness thus designed\
+Of the whole man to be the food.
+
+[6]{.v} By birth, our fellow-man was he;\
+Our meat, while sitting at the board;\
+He died, our ransomer to be;\
+He ever reigns, our great reward.
+
+[7]{.v} O saving victim, opening wide\
+The gate of heaven to man below,\
+Our foes press on from every side,\
+Thine aid supply, thy strength bestow.
+
+[8]{.v} To thy great name be endless praise,\
+Immortal Godhead, One in Three;\
+O grant us endless length of days\
+In our true native land, with thee.\
+Amen.
+
+[9]{.v} V. He maketh peace in thy borders, alleluia.\
+[10]{.v} R. And filleth thee with the finest of wheat, alleluia.
 
 ## Chapter Responsory Verse {#o6feafd1024b .div}
 
@@ -1427,6 +1446,36 @@ Amen.
 ## {#o717d6afb5bc .div}
 
 [1]{.v} [Ant.]{.rubric} It is at thine Altar, O Lord, that we do feed on Christ, for Whom our heart and our flesh crieth out.
+
+## Chapter Hymn Verse {#o71a2ee944e2 .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} O thou, who dost all nature sway,\
+Dread Trinity in Unity,\
+Accept the trembling praise we pay\
+To thy eternal majesty.
+
+[4]{.v} The star that heralds in the dawn\
+Is slowly fading in the skies;\
+The darkness melts; O thou true light,\
+Upon our darkened souls arise.
+
+[5]{.v} To God the Father glory be,\
+And to the sole-begotten Son,\
+And Holy Ghost co-equally,\
+While everlasting ages run.\
+Amen.
+
+[6]{.v} V. Bless we the Father, and the Son, and the Holy Ghost.\
+[7]{.v} R. Let us praise Him and exalt Him above all for ever.
 
 ## {#o7264455e332 .div}
 
@@ -1717,36 +1766,6 @@ From the Holy Gospel according to John
 [9]{.v} V. Thou bringest forth food out of the earth, alleluia.\
 [10]{.v} R. And wine that maketh glad the heart of man, alleluia.
 
-## Chapter Hymn Verse {#o81e1b980510 .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} As fades the glowing orb of day,\
-To thee, great source of light, we pray;\
-Blest Three in One, to every heart\
-Thy beams of life and love impart.
-
-[4]{.v} At early dawn, at close of day,\
-To thee our vows we humbly pay;\
-May we, mid joys that never end,\
-With thy bright saints in homage bend.
-
-[5]{.v} To God the Father, and the Son,\
-And Holy Spirit, Three in One,\
-Be endless glory, as before\
-The world began, so evermore.\
-Amen.
-
-[6]{.v} V. Bless we the Father, and the Son, and the Holy Ghost.\
-[7]{.v} R. Let us praise Him and exalt Him above all for ever.
-
 ## {#o8235d301912 .div}
 
 [1]{.v} [Ant.]{.rubric} All the ends of the world have seen the salvation of our God.
@@ -1762,7 +1781,7 @@ Amen.
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, Who never failest to help and govern them whom Thou dost bring up in thy steadfast fear and love keep us, we beseech thee, under the protection of thy good providence, and make us to have a perpetual fear and love of thy Holy Name.\
+O Lord, Who never failest to help and govern them whom Thou dost bring up in thy steadfast fear and love keep us, we beseech thee, under the protection of thy good providence, and make us to have a perpetual fear and love of thy Holy Name.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1818,7 +1837,7 @@ Through this Oneness of nature All That the Father is is in the Son and the Holy
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, under a marvelous sacrament you have left us the memorial of thy Passion; grant us, we beseech thee, so to venerate the sacred mysteries of thy Body and Blood, that we may ever perceive within us the fruit of thy Redemption.\
+O God, under a marvelous sacrament you have left us the memorial of thy Passion; grant us, we beseech thee, so to venerate the sacred mysteries of thy Body and Blood, that we may ever perceive within us the fruit of thy Redemption.\
 Who livest and reignest with God the Father in the unity of the Holy Spirit, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2134,7 +2153,7 @@ Lesson from the first book of Samuel
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, who hast suffered the Heart of thy Son to be wounded by our sins, and in that very Heart hast bestowed on us the abundant riches of thy love: grant that the devout homage of our hearts, which we render unto him, may of thy mercy be deemed a recompence acceptable in thy sight.\
+O God, who hast suffered the Heart of thy Son to be wounded by our sins, and in that very Heart hast bestowed on us the abundant riches of thy love: grant that the devout homage of our hearts, which we render unto him, may of thy mercy be deemed a recompence acceptable in thy sight.\
 Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2241,7 +2260,7 @@ For to this end was thy side pierced, that an entry might be open unto us. To th
 [2]{.v} R. And let there descend upon us thy mercy.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, the protector of all them that trust in thee, without whom nothing is strong, nothing is holy; increase and multiply upon us thy mercy, that thou being our ruler and guide, we may so pass through things temporal, that we finally lose not the things eternal.\
+O God, the protector of all them that trust in thee, without whom nothing is strong, nothing is holy; increase and multiply upon us thy mercy, that thou being our ruler and guide, we may so pass through things temporal, that we finally lose not the things eternal.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2707,6 +2726,36 @@ Lesson from the first book of Samuel
 
 [1]{.v} [Ant.]{.rubric} One of the soldiers \* with a spear pierced his side, and forthwith came there out Blood and Water.
 
+## Chapter Hymn Verse {#oc2a83c031ee .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} As fades the glowing orb of day,\
+To thee, great source of light, we pray;\
+Blest Three in One, to every heart\
+Thy beams of life and love impart.
+
+[4]{.v} At early dawn, at close of day,\
+To thee our vows we humbly pay;\
+May we, mid joys that never end,\
+With thy bright saints in homage bend.
+
+[5]{.v} To God the Father, and the Son,\
+And Holy Spirit, Three in One,\
+Be endless glory, as before\
+The world began, so evermore.\
+Amen.
+
+[6]{.v} V. Bless we the Father, and the Son, and the Holy Ghost.\
+[7]{.v} R. Let us praise Him and exalt Him above all for ever.
+
 ## {#oc3e1937279e .div}
 
 [1]{.v} V. Grant, Lord, a blessing.\
@@ -2802,36 +2851,6 @@ It is Catholic language to say, “Father and Son,” but we cannot and must not
 [34]{.v} O Lord, let thy mercy lighten upon us, \* as our trust is in thee.\
 [35]{.v} O Lord, in thee have I trusted, \* let me never be confounded.
 
-## Chapter Hymn Verse {#oc6645c3b79a .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} [O]{.rubric} thou, who dost all nature sway,\
-Dread Trinity in Unity,\
-Accept the trembling praise we pay\
-To thy eternal majesty.
-
-[4]{.v} The star that heralds in the dawn\
-Is slowly fading in the skies;\
-The darkness melts; O thou true light,\
-Upon our darkened souls arise.
-
-[5]{.v} To God the Father glory be,\
-And to the sole-begotten Son,\
-And Holy Ghost co-equally,\
-While everlasting ages run.\
-Amen.
-
-[6]{.v} V. Bless we the Father, and the Son, and the Holy Ghost.\
-[7]{.v} R. Let us praise Him and exalt Him above all for ever.
-
 ## {#oc66add704c6 .div}
 
 [1]{.v} [Ant.]{.rubric} I am come to send Fire on the earth, and what will I, but that it be kindled?
@@ -2911,7 +2930,7 @@ But in order to establish fully and entirely the worship of the most Sacred Hear
 [2]{.v} R. And let there descend upon us thy mercy.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, Who never failest to help and govern them whom Thou dost bring up in thy steadfast fear and love keep us, we beseech thee, under the protection of thy good providence, and make us to have a perpetual fear and love of thy Holy Name.\
+O Lord, Who never failest to help and govern them whom Thou dost bring up in thy steadfast fear and love keep us, we beseech thee, under the protection of thy good providence, and make us to have a perpetual fear and love of thy Holy Name.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3024,25 +3043,6 @@ Amen.
 ## {#ocfc2d3248e6 .div}
 
 [1]{.v} [Ant.]{.rubric} The child Samuel ministered unto God \* before Eli, and the word of the Lord was precious in his sight.
-
-## Chapter Responsory Verse {#od07b5b76c0b .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!\
-[2]{.v} R. Thanks be to God.
-
-[3]{.v} [℟.br.]{.rubric} Bless we the Father, and the Son, \* and the Holy Ghost.\
-[4]{.v} R. Bless we the Father, and the Son, \* and the Holy Ghost.\
-[5]{.v} V. Let us praise and exalt Him above all for ever.\
-[6]{.v} R. And the Holy Ghost.\
-[7]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
-[8]{.v} R. Bless we the Father, and the Son, \* and the Holy Ghost.
-
-[9]{.v} V. Blessed art Thou, O Lord, in the firmament of heaven.\
-[10]{.v} R. And above all to be praised and glorified for ever.
 
 ## {#od357bce9e6d .div}
 
@@ -3273,7 +3273,7 @@ From the Holy Gospel according to St. Matthew
 
 [{from the Proper of the season}]{.rubric}
 
-[1]{.v} [O]{.rubric} Christ, the world's Creator bright,\
+[1]{.v} O Christ, the world's Creator bright,\
 Who didst mankind from sin redeem,\
 Light from the Father's glorious light,\
 True God of God, in bliss supreme.
@@ -3288,7 +3288,7 @@ The earth, the stars, and wondrous sea\
 Took pity on our parents' fall,\
 Broke all our bonds and set us free.
 
-[4]{.v} [O]{.rubric} Saviour, let thy potent love\
+[4]{.v} O Saviour, let thy potent love\
 Flow ever from thy bounteous heart;\
 To nations that pure fount above\
 The grace of pardon will impart.
@@ -3497,7 +3497,7 @@ Our guilt it was that drave,\
 Our wicked deeds that to its point\
 Such cruel sharpness gave.
 
-[5]{.v} [O]{.rubric} wounded heart, whence sprang\
+[5]{.v} O wounded heart, whence sprang\
 The Church, the Saviour's bride;\
 Thou door of our salvation's ark\
 Set in its mystic side.

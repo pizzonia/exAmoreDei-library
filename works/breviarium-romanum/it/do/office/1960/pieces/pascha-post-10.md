@@ -438,7 +438,7 @@ Dal primo libro dei Re
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che tieni preparati beni invisibili per quelli che ti amano: infondi nei nostri cuori il sentimento del tuo amore; affinché amando te in tutte e sopra tutte le cose, conseguiamo le tue promesse, che superano ogni desiderio.\
+O Dio, che tieni preparati beni invisibili per quelli che ti amano: infondi nei nostri cuori il sentimento del tuo amore; affinché amando te in tutte e sopra tutte le cose, conseguiamo le tue promesse, che superano ogni desiderio.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -513,7 +513,7 @@ Dal primo libro dei Re
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che tieni preparati beni invisibili per quelli che ti amano: infondi nei nostri cuori il sentimento del tuo amore; affinché amando te in tutte e sopra tutte le cose, conseguiamo le tue promesse, che superano ogni desiderio.\
+O Dio, che tieni preparati beni invisibili per quelli che ti amano: infondi nei nostri cuori il sentimento del tuo amore; affinché amando te in tutte e sopra tutte le cose, conseguiamo le tue promesse, che superano ogni desiderio.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 

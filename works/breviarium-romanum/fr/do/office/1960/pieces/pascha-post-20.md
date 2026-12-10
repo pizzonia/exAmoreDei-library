@@ -88,7 +88,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Seigneur, gardez votre Église par l’assistance continuelle de votre miséricorde ; et puisque, sans vous, la faiblesse humaine ne peut que faillir, daignez, par votre assistance, la préserver sans cesse de tout ce qui peut lui nuire, et la diriger vers ce qui est salutaire.\
+Ô Seigneur, gardez votre Église par l’assistance continuelle de votre miséricorde ; et puisque, sans vous, la faiblesse humaine ne peut que faillir, daignez, par votre assistance, la préserver sans cesse de tout ce qui peut lui nuire, et la diriger vers ce qui est salutaire.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -178,6 +178,6 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [2]{.v} R. Et que Votre miséricorde descende sur nous.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Seigneur, gardez votre Église par l’assistance continuelle de votre miséricorde ; et puisque, sans vous, la faiblesse humaine ne peut que faillir, daignez, par votre assistance, la préserver sans cesse de tout ce qui peut lui nuire, et la diriger vers ce qui est salutaire.\
+Ô Seigneur, gardez votre Église par l’assistance continuelle de votre miséricorde ; et puisque, sans vous, la faiblesse humaine ne peut que faillir, daignez, par votre assistance, la préserver sans cesse de tout ce qui peut lui nuire, et la diriger vers ce qui est salutaire.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.

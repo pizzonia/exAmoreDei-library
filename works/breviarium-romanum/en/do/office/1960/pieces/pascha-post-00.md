@@ -73,61 +73,6 @@ Lesson from the Acts of the Apostles
 [10]{.v} V. As the Father hath loved Me, so have I loved you.\
 [11]{.v} R. He that abideth in Me, and I in him, the same bringeth forth much fruit, alleluia, alleluia.
 
-## Chapter Hymn Verse {#o03d26885f7b .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[1 John 5:4]{.rubric}
-
-[1]{.v} My beloved: For whatsoever is born of God, overcometh the world: and this is the victory which overcometh the world, our faith.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} At the Lamb’s high feast we sing\
-Praise to our victorious King,\
-Who hath washed us in the tide\
-Flowing from his piercèd side.
-
-[4]{.v} Praise we him whose love divine\
-Gives the guests his blood for wine,\
-Gives his body for the feast,\
-Love the victim, love the priest.
-
-[5]{.v} Where the paschal blood is poured,\
-Death’s dark angel sheathes his sword;\
-Israel’s hosts triumphant go\
-Through the wave that drowns the foe.
-
-[6]{.v} Christ, the Lamb whose blood was shed,\
-Paschal victim, paschal bread;\
-With sincerity and love\
-Eat we manna from above.
-
-[7]{.v} Mighty victim from the sky,\
-Powers of hell beneath thee lie;\
-Death is conquered in the fight;\
-Thou hast brought us life and light.
-
-[8]{.v} Now thy banner thou dost wave;\
-Vanquished Satan and the grave;\
-Angels join his praise to tell —\
-See o’erthrown the prince of hell.
-
-[9]{.v} Paschal triumph, paschal joy,\
-Only sin can this destroy;\
-From the death of sin set free,\
-Souls re-born, dear Lord, in Thee.
-
-[10]{.v} Hymns of glory, songs of praise,\
-Father, unto thee we raise;\
-Risen Lord, all praise to thee,\
-Ever with the Spirit be.\
-Amen.
-
-[11]{.v} V. Stay with us, O Lord, alleluia.\
-[12]{.v} R. Because it is towards evening, alleluia.
-
 ## {#o05148bb3d1c .div}
 
 [1]{.v} [Ant.]{.rubric} When the eleven disciples \* saw the Lord in Galilee, they worshipped Him, alleluia.
@@ -235,6 +180,41 @@ Continuation of the Holy Gospel according to John
 [11]{.v} \* In that he liveth, he liveth unto God, alleluia, alleluia.\
 [12]{.v} V. He died once for the sins, and he rose for our justification.\
 [13]{.v} R. In that he liveth, he liveth unto God, alleluia, alleluia.
+
+## Chapter Hymn Verse {#o0bdeaf4509b .div}
+
+[{from the Proper of Saints}]{.rubric}
+
+[Isa 7:14-15]{.rubric}
+
+[1]{.v} Behold a virgin shall conceive, and bear a son, and his name shall be called Emmanuel. He shall eat butter and honey, that he may know to refuse the evil, and to choose the good.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} O glorious lady! throned on high\
+Above the star-illumined sky;\
+Thereto ordained, thy bosom lent\
+To thy Creator nourishment.
+
+[4]{.v} Through thy sweet offspring we receive\
+The bliss once lost through hapless Eve;\
+And heaven to mortals open lies\
+Now thou art portal of the skies.
+
+[5]{.v} Thou art the door of heaven's high King,\
+Light's gateway fair and glistering;\
+Life through a Virgin is restored;\
+Ye ransomed nations, praise the Lord!
+
+[6]{.v} All honour, laud, and glory be,\
+O Jesu, Virgin-born, to thee;\
+All glory, as is ever meet,\
+To Father and to Paraclete.\
+Amen.
+
+[7]{.v} V. Hail, Mary, full of grace. Alleluia.\
+[8]{.v} R. The Lord is with thee. Alleluia.
 
 ## {#o0c5af48a8a9 .div}
 
@@ -523,7 +503,7 @@ Amen.
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who art ever multiplying the Children of thy Church, grant unto the same thy servants that they may lead the rest of their lives according to this beginning wherein Thou hast given them faith to receive the Sacrament of the New Birth.\
+O God, Who art ever multiplying the Children of thy Church, grant unto the same thy servants that they may lead the rest of their lives according to this beginning wherein Thou hast given them faith to receive the Sacrament of the New Birth.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -604,6 +584,61 @@ Neither must ye take it as strange that the elder Apostle should represent the C
 
 [1]{.v} [Ant.]{.rubric} For an angel of the Lord descended from heaven and coming rolled back the stone and sat upon it, alleluia, alleluia.
 
+## Chapter Hymn Verse {#o32949ff3cdd .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[1 John 5:4]{.rubric}
+
+[1]{.v} My beloved: For whatsoever is born of God, overcometh the world: and this is the victory which overcometh the world, our faith.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} At the Lamb’s high feast we sing\
+Praise to our victorious King,\
+Who hath washed us in the tide\
+Flowing from his piercèd side.
+
+[4]{.v} Praise we him whose love divine\
+Gives the guests his blood for wine,\
+Gives his body for the feast,\
+Love the victim, love the priest.
+
+[5]{.v} Where the paschal blood is poured,\
+Death’s dark angel sheathes his sword;\
+Israel’s hosts triumphant go\
+Through the wave that drowns the foe.
+
+[6]{.v} Christ, the Lamb whose blood was shed,\
+Paschal victim, paschal bread;\
+With sincerity and love\
+Eat we manna from above.
+
+[7]{.v} Mighty victim from the sky,\
+Powers of hell beneath thee lie;\
+Death is conquered in the fight;\
+Thou hast brought us life and light.
+
+[8]{.v} Now thy banner thou dost wave;\
+Vanquished Satan and the grave;\
+Angels join his praise to tell —\
+See o’erthrown the prince of hell.
+
+[9]{.v} Paschal triumph, paschal joy,\
+Only sin can this destroy;\
+From the death of sin set free,\
+Souls re-born, dear Lord, in Thee.
+
+[10]{.v} Hymns of glory, songs of praise,\
+Father, unto thee we raise;\
+Risen Lord, all praise to thee,\
+Ever with the Spirit be.\
+Amen.
+
+[11]{.v} V. Stay with us, O Lord, alleluia.\
+[12]{.v} R. Because it is towards evening, alleluia.
+
 ## {#o32d2ca24f1c .div}
 
 [1]{.v} [Ant.]{.rubric} And the angel answering \* said to the women: Fear not you: for I know that you seek Jesus, alleluia.
@@ -627,7 +662,7 @@ Neither must ye take it as strange that the elder Apostle should represent the C
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Whose Son hath humbled Himself, and Who hast through Him raised up the whole world, grant to thy faithful people everlasting joy; and as Thou hast delivered them from the bitter pains of eternal death, make them to be glad for ever in thy presence.\
+O God, Whose Son hath humbled Himself, and Who hast through Him raised up the whole world, grant to thy faithful people everlasting joy; and as Thou hast delivered them from the bitter pains of eternal death, make them to be glad for ever in thy presence.\
 Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -642,7 +677,7 @@ Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with t
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who didst will that thy Word should, by the message of an Angel, take flesh in the womb of the Blessed Virgin Mary, grant unto us, we beseech thee, that all who do believe her to be in very deed the Mother of God, may be helped by her prayers in thy sight.\
+O God, Who didst will that thy Word should, by the message of an Angel, take flesh in the womb of the Blessed Virgin Mary, grant unto us, we beseech thee, that all who do believe her to be in very deed the Mother of God, may be helped by her prayers in thy sight.\
 Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1374,6 +1409,61 @@ Before they came together, she was found with child of the Holy Ghost. She was f
 
 [1]{.v} [Ant.]{.rubric} They ran both together, \* and that other disciple did outrun Peter, and came first to the Sepulchre, alleluia.
 
+## Chapter Hymn Verse {#o75b6b84e159 .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[1 Pet 2:21-22]{.rubric}
+
+[1]{.v} My beloved: Christ also suffered for us, leaving you an example that you should follow his steps. Who did no sin, neither was guile found in his mouth.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} At the Lamb’s high feast we sing\
+Praise to our victorious King,\
+Who hath washed us in the tide\
+Flowing from his piercèd side.
+
+[4]{.v} Praise we him whose love divine\
+Gives the guests his blood for wine,\
+Gives his body for the feast,\
+Love the victim, love the priest.
+
+[5]{.v} Where the paschal blood is poured,\
+Death’s dark angel sheathes his sword;\
+Israel’s hosts triumphant go\
+Through the wave that drowns the foe.
+
+[6]{.v} Christ, the Lamb whose blood was shed,\
+Paschal victim, paschal bread;\
+With sincerity and love\
+Eat we manna from above.
+
+[7]{.v} Mighty victim from the sky,\
+Powers of hell beneath thee lie;\
+Death is conquered in the fight;\
+Thou hast brought us life and light.
+
+[8]{.v} Now thy banner thou dost wave;\
+Vanquished Satan and the grave;\
+Angels join his praise to tell —\
+See o’erthrown the prince of hell.
+
+[9]{.v} Paschal triumph, paschal joy,\
+Only sin can this destroy;\
+From the death of sin set free,\
+Souls re-born, dear Lord, in Thee.
+
+[10]{.v} Hymns of glory, songs of praise,\
+Father, unto thee we raise;\
+Risen Lord, all praise to thee,\
+Ever with the Spirit be.\
+Amen.
+
+[11]{.v} V. Stay with us, O Lord, alleluia.\
+[12]{.v} R. Because it is towards evening, alleluia.
+
 ## {#o7655140e033 .div}
 
 [1]{.v} [Ant.]{.rubric} I asked my Father, alleluia, and he gave me nations, alleluia, as inheritance, alleluia.
@@ -1408,7 +1498,7 @@ From the Sermons of Pope St. Leo [the Great.]{.rubric}
 [2]{.v} R. The Lord is with thee. Alleluia.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who didst will that thy Word should, by the message of an Angel, take flesh in the womb of the Blessed Virgin Mary, grant unto us, we beseech thee, that all who do believe her to be in very deed the Mother of God, may be helped by her prayers in thy sight.\
+O God, Who didst will that thy Word should, by the message of an Angel, take flesh in the womb of the Blessed Virgin Mary, grant unto us, we beseech thee, that all who do believe her to be in very deed the Mother of God, may be helped by her prayers in thy sight.\
 Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1538,7 +1628,7 @@ Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with t
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who dost heal the sick world by the solemn gladness of the Passover, continue, we beseech thee, to pour forth thine heavenly gifts upon thy people, till the same shall bring them into perfect liberty, and finally avail them unto life everlasting.\
+O God, Who dost heal the sick world by the solemn gladness of the Passover, continue, we beseech thee, to pour forth thine heavenly gifts upon thy people, till the same shall bring them into perfect liberty, and finally avail them unto life everlasting.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1628,40 +1718,45 @@ Lesson from the Acts of the Apostles
 
 [{Psalms for Sunday & antiphons  from the Psalter for the season of the Church year}]{.rubric}
 
-## Chapter Hymn Verse {#o88b3697ccaf .div}
+## Chapter Hymn Verse {#o8986275f4ce .div}
 
 [{from the Proper of Saints}]{.rubric}
 
-[Isa 7:14-15]{.rubric}
+[Prov 28:20; 27:18]{.rubric}
 
-[1]{.v} Behold a virgin shall conceive, and bear a son, and his name shall be called Emmanuel. He shall eat butter and honey, that he may know to refuse the evil, and to choose the good.\
+[1]{.v} A faithful man shall be much praised: and he that is the keeper of his master, shall be glorified.\
 [2]{.v} R. Thanks be to God.
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} glorious lady! throned on high\
-Above the star-illumined sky;\
-Thereto ordained, thy bosom lent\
-To thy Creator nourishment.
+[3]{.v} Worshipped throughout the Church to earth's far ends\
+With prayer and solemn rite,\
+Joseph this day triumphantly ascends\
+Into the realms of light.
 
-[4]{.v} Through thy sweet offspring we receive\
-The bliss once lost through hapless Eve;\
-And heaven to mortals open lies\
-Now thou art portal of the skies.
+[4]{.v} O blest beyond the lot of mortal men!\
+O'er whose last dying sigh\
+Christ and the Virgin-Mother watched serene,\
+Soothing his agony.
 
-[5]{.v} Thou art the door of heaven's high King,\
-Light's gateway fair and glistering;\
-Life through a Virgin is restored;\
-Ye ransomed nations, praise the Lord!
+[5]{.v} Loosed from his fleshly chain, gently he fleets,\
+As in calm sleep, away;\
+And diademed with light, enters the seats\
+Of everlasting day.
 
-[6]{.v} All honour, laud, and glory be,\
-O Jesu, Virgin-born, to thee;\
-All glory, as is ever meet,\
-To Father and to Paraclete.\
+[6]{.v} There throned in power, let us his loving aid\
+With fervent prayers implore;\
+So may he gain us pardon in our need,\
+And peace forevermore.
+
+[7]{.v} Glory and praise to thee, blest Trinity!\
+One only God and Lord,\
+Who to thy faithful ones unfailingly\
+Their aureoles dost award.\
 Amen.
 
-[7]{.v} V. Hail, Mary, full of grace. Alleluia.\
-[8]{.v} R. The Lord is with thee. Alleluia.
+[8]{.v} V. The mouth of the righteous speaketh wisdom, alleluia.\
+[9]{.v} R. And his tongue talketh judgment, alleluia.
 
 ## {#o8a102590e3c .div}
 
@@ -1871,46 +1966,6 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [Ant.]{.rubric} Now when it was late the same day, the first of the week, and the doors were shut, where the disciples were gathered together, for fear of the Jews, Jesus came and stood in the midst and said to them: Peace be to you, alleluia.
 
-## Chapter Hymn Verse {#oa3ad013a249 .div}
-
-[{from the Proper of Saints}]{.rubric}
-
-[Prov 28:20; 27:18]{.rubric}
-
-[1]{.v} [A]{.rubric} faithful man shall be much praised: and he that is the keeper of his master, shall be glorified.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} Worshipped throughout the Church to earth's far ends\
-With prayer and solemn rite,\
-Joseph this day triumphantly ascends\
-Into the realms of light.
-
-[4]{.v} [O]{.rubric} blest beyond the lot of mortal men!\
-O'er whose last dying sigh\
-Christ and the Virgin-Mother watched serene,\
-Soothing his agony.
-
-[5]{.v} Loosed from his fleshly chain, gently he fleets,\
-As in calm sleep, away;\
-And diademed with light, enters the seats\
-Of everlasting day.
-
-[6]{.v} There throned in power, let us his loving aid\
-With fervent prayers implore;\
-So may he gain us pardon in our need,\
-And peace forevermore.
-
-[7]{.v} Glory and praise to thee, blest Trinity!\
-One only God and Lord,\
-Who to thy faithful ones unfailingly\
-Their aureoles dost award.\
-Amen.
-
-[8]{.v} V. The mouth of the righteous speaketh wisdom, alleluia.\
-[9]{.v} R. And his tongue talketh judgment, alleluia.
-
 ## {#oa6cd6cfb377 .div}
 
 [1]{.v} V. Grant, Lord, a blessing.\
@@ -1971,7 +2026,7 @@ Amen.
 
 [Prov 28:20; 27:18]{.rubric}
 
-[1]{.v} [A]{.rubric} faithful man shall be much praised: and he that is the keeper of his master, shall be glorified.\
+[1]{.v} A faithful man shall be much praised: and he that is the keeper of his master, shall be glorified.\
 [2]{.v} R. Thanks be to God.
 
 [3]{.v} [℟.br.]{.rubric} He made him lord of His house, \* Alleluia, alleluia.\
@@ -2247,7 +2302,7 @@ If then, that Joseph that was sold by his brethren through envy, and was brought
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who dost every year fill us with holy gladness for the rising-again of the Lord, mercifully grant that these Feast-days which we are now keeping here in time, may be to us a mean whereby in the end we may worthily attain unto those pleasures which are at thy right hand for evermore.\
+O God, Who dost every year fill us with holy gladness for the rising-again of the Lord, mercifully grant that these Feast-days which we are now keeping here in time, may be to us a mean whereby in the end we may worthily attain unto those pleasures which are at thy right hand for evermore.\
 Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2325,7 +2380,7 @@ Lesson from the Acts of the Apostles
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who dost make all nations, how diverse soever they be, to become one family in giving of praise to thy Name, grant unto all them that are born again in the fountain of baptism to live ever in oneness of faith, and godliness of works.\
+O God, Who dost make all nations, how diverse soever they be, to become one family in giving of praise to thy Name, grant unto all them that are born again in the fountain of baptism to live ever in oneness of faith, and godliness of works.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2607,7 +2662,7 @@ In connection with this matter, we ought to ponder what great store of love ther
 
 [Prov 28:20; 27:18]{.rubric}
 
-[1]{.v} [A]{.rubric} faithful man shall be much praised: and he that is the keeper of his master, shall be glorified.\
+[1]{.v} A faithful man shall be much praised: and he that is the keeper of his master, shall be glorified.\
 [2]{.v} R. Thanks be to God.
 
 [Hymn]{.rubric}
@@ -2644,61 +2699,6 @@ Amen.
 ## {#oe1134940425 .div}
 
 [1]{.v} [Ant.]{.rubric} I go before you into Galilee, there shall ye see Me, as I said unto you. Alleluia, Alleluia.
-
-## Chapter Hymn Verse {#oe21603617fe .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[1 Pet 2:21-22]{.rubric}
-
-[1]{.v} My beloved: Christ also suffered for us, leaving you an example that you should follow his steps. Who did no sin, neither was guile found in his mouth.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} At the Lamb’s high feast we sing\
-Praise to our victorious King,\
-Who hath washed us in the tide\
-Flowing from his piercèd side.
-
-[4]{.v} Praise we him whose love divine\
-Gives the guests his blood for wine,\
-Gives his body for the feast,\
-Love the victim, love the priest.
-
-[5]{.v} Where the paschal blood is poured,\
-Death’s dark angel sheathes his sword;\
-Israel’s hosts triumphant go\
-Through the wave that drowns the foe.
-
-[6]{.v} Christ, the Lamb whose blood was shed,\
-Paschal victim, paschal bread;\
-With sincerity and love\
-Eat we manna from above.
-
-[7]{.v} Mighty victim from the sky,\
-Powers of hell beneath thee lie;\
-Death is conquered in the fight;\
-Thou hast brought us life and light.
-
-[8]{.v} Now thy banner thou dost wave;\
-Vanquished Satan and the grave;\
-Angels join his praise to tell —\
-See o’erthrown the prince of hell.
-
-[9]{.v} Paschal triumph, paschal joy,\
-Only sin can this destroy;\
-From the death of sin set free,\
-Souls re-born, dear Lord, in Thee.
-
-[10]{.v} Hymns of glory, songs of praise,\
-Father, unto thee we raise;\
-Risen Lord, all praise to thee,\
-Ever with the Spirit be.\
-Amen.
-
-[11]{.v} V. Stay with us, O Lord, alleluia.\
-[12]{.v} R. Because it is towards evening, alleluia.
 
 ## {#oe252e5062a4 .div}
 
@@ -3108,7 +3108,7 @@ Continuation of the Holy Gospel according to Mark
 [2]{.v} R. Because it is towards evening, alleluia.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Whose Son hath humbled Himself, and Who hast through Him raised up the whole world, grant to thy faithful people everlasting joy; and as Thou hast delivered them from the bitter pains of eternal death, make them to be glad for ever in thy presence.\
+O God, Whose Son hath humbled Himself, and Who hast through Him raised up the whole world, grant to thy faithful people everlasting joy; and as Thou hast delivered them from the bitter pains of eternal death, make them to be glad for ever in thy presence.\
 Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 

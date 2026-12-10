@@ -27,7 +27,7 @@ Lastly, as to a soldier that hath served his full time, is apportioned a reward 
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee, grant thy people grace to withstand the temptations of the devil, and with pure hearts to follow thee the only God.\
+O Lord, we beseech thee, grant thy people grace to withstand the temptations of the devil, and with pure hearts to follow thee the only God.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -37,7 +37,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [2]{.v} R. And let there descend upon us thy mercy.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee, grant thy people grace to withstand the temptations of the devil, and with pure hearts to follow thee the only God.\
+O Lord, we beseech thee, grant thy people grace to withstand the temptations of the devil, and with pure hearts to follow thee the only God.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -66,7 +66,7 @@ We find written how the Lord raised from the dead three persons visibly, but tho
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee, let thy continual pity cleanse and defend thy Church, and because it cannot continue in safety without thy succour, preserve it evermore by thy help and goodness.\
+O Lord, we beseech thee, let thy continual pity cleanse and defend thy Church, and because it cannot continue in safety without thy succour, preserve it evermore by thy help and goodness.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -125,7 +125,7 @@ From the Holy Gospel according to Luke
 [2]{.v} R. The Lord is clothed with strength, and has girded Himself with power.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee, let thy continual pity cleanse and defend thy Church, and because it cannot continue in safety without thy succour, preserve it evermore by thy help and goodness.\
+O Lord, we beseech thee, let thy continual pity cleanse and defend thy Church, and because it cannot continue in safety without thy succour, preserve it evermore by thy help and goodness.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -361,6 +361,6 @@ Even as one that looketh upon a scroll right fairly written, and knoweth not how
 [2]{.v} R. As incense in thy sight.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee, let thy continual pity cleanse and defend thy Church, and because it cannot continue in safety without thy succour, preserve it evermore by thy help and goodness.\
+O Lord, we beseech thee, let thy continual pity cleanse and defend thy Church, and because it cannot continue in safety without thy succour, preserve it evermore by thy help and goodness.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.

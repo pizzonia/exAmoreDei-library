@@ -186,6 +186,22 @@ Du premier Livre de Samuel
 [10]{.v} V. N’est-ce pas là ce David, pour qui on chantait en dansant : Saül en a tué mille et David dix mille ?\
 [11]{.v} R. Parce que la main du Seigneur était avec lui. Il a frappé le Philistin et ôté l’opprobre d’Israël.
 
+## {#o19709ecd693 .div}
+
+[1]{.v} V. Veuillez, Seigneur, bénir.\
+[2]{.v} [Bénédiction.]{.rubric} Que le Christ nous donne les joies de l’éternelle vie.\
+[3]{.v} R. Ainsi soit-il.
+
+[4]{.v} [Leçon 5]{.rubric}\
+Ô festin précieux et admirable, salutaire et plein de toute suavité ! Que peut-il y avoir en effet de plus précieux que ce festin dans lequel on nous offre à manger, non la chair des veaux et des boucs, comme jadis sous la loi, mais le Christ, vrai Dieu ? Quoi de plus admirable que ce Sacrement ? En lui, en effet, le pain et le vin sont changés substantiellement au corps et au sang du Christ, tellement que le Christ, Dieu et homme parfait, est contenu sous l’apparence d’un peu de pain et d’un peu de vin ! Il est donc mangé par les fidèles sans être aucunement mis en pièces ; bien plus, si l’on divise le Sacrement, il demeure entier sous chacune des parties après la division. Les accidents subsistent cependant dans la chose même sans sujet, afin que la foi ait à s’exercer, alors que l’on reçoit invisiblement ce corps, visible en soi, mais caché sous une apparence étrangère ; et afin que les sens soient préservés d’erreur, eux qui jugent d’accidents dont la connaissance leur appartient.\
+[5]{.v} V. Et vous Seigneur, ayez pitié de nous.\
+[6]{.v} R. Rendons grâces à Dieu.
+
+[7]{.v} R. Jésus prit le calice après avoir soupe, disant : Ce calice est la nouvelle alliance en mon sang.\
+[8]{.v} \* Faites ceci en mémoire de moi.\
+[9]{.v} V. J’en conserverai toujours la mémoire, et mon âme sera comme défaillante d’amour à ce souvenir.\
+[10]{.v} R. Faites ceci en mémoire de moi.
+
 ## {#o19fa00f65c7 .div}
 
 [1]{.v} [Ant.]{.rubric} Elle est dressée \* pour nous, la table du Seigneur, contre tous ceux qui nous persécutent.
@@ -247,51 +263,6 @@ Du premier Livre de Samuel
 [12]{.v} R. Sur cette maison, jour et nuit.\
 [13]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
 [14]{.v} R. Sur cette maison, jour et nuit.
-
-## Capitule Hymne Verset {#o2008d5aec13 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[1 Co 11:23-24]{.rubric}
-
-[1]{.v} Mes frères : j’ai appris du Seigneur ce que je vous ai moi-même transmis : que le Seigneur Jésus, la nuit où il était livré, prit du pain, et après avoir rendu grâces, le rompit, et dit : Prenez et mangez ; ceci est mon corps, qui sera livré pour vous ; faites ceci en mémoire de moi.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Le Verbe, descendant des cieux,\
-Sans quitter la droite du Père,\
-Sortant pour accomplir son œuvre,\
-Arriva au soir de sa vie.
-
-[4]{.v} Un disciple doit le livrer\
-À ses envieux ennemis pour la mort,\
-Lui, le prévenant, se livra\
-À ses disciples comme aliment de vie.
-
-[5]{.v} [À]{.rubric} ceux-ci, sous deux apparences\
-Il donna sa chair et son sang ;\
-Afin de nourrir tout entier\
-L’homme composé de deux substances.
-
-[6]{.v} En naissant, il s’est fait compagnon,\
-Dans son repas, il s’est fait aliment,\
-En mourant, il s’est fait rançon,\
-Dans son royaume, il se fait récompense.
-
-[7]{.v} [Ô]{.rubric} victime salutaire,\
-Qui ouvrez la porte du ciel,\
-L’ennemi nous presse par ses attaques ;\
-Donnez la force, apportez le secours.
-
-[8]{.v} Au Seigneur unique et trine\
-Soit une gloire éternelle :\
-Qu’il nous donne en la patrie\
-La vie qui n’aura pas de fin.\
-Amen.
-
-[9]{.v} V. Il a établi la paix sur tes frontières, alléluia.\
-[10]{.v} R. Qu’il te rassasie de la fleur du froment, alléluia.
 
 ## {#o21c5b19c6af .div}
 
@@ -702,22 +673,6 @@ Du premier Livre de Samuel
 [13]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
 [14]{.v} R. Lui-même m’arrachera des mains de mes ennemis.
 
-## {#o42238ffa8d5 .div}
-
-[1]{.v} V. Veuillez, Seigneur, bénir.\
-[2]{.v} [Bénédiction.]{.rubric} Que le Christ nous donne les joies de l’éternelle vie.\
-[3]{.v} R. Ainsi soit-il.
-
-[4]{.v} [Leçon 5]{.rubric}\
-[Ô]{.rubric} festin précieux et admirable, salutaire et plein de toute suavité ! Que peut-il y avoir en effet de plus précieux que ce festin dans lequel on nous offre à manger, non la chair des veaux et des boucs, comme jadis sous la loi, mais le Christ, vrai Dieu ? Quoi de plus admirable que ce Sacrement ? En lui, en effet, le pain et le vin sont changés substantiellement au corps et au sang du Christ, tellement que le Christ, Dieu et homme parfait, est contenu sous l’apparence d’un peu de pain et d’un peu de vin ! Il est donc mangé par les fidèles sans être aucunement mis en pièces ; bien plus, si l’on divise le Sacrement, il demeure entier sous chacune des parties après la division. Les accidents subsistent cependant dans la chose même sans sujet, afin que la foi ait à s’exercer, alors que l’on reçoit invisiblement ce corps, visible en soi, mais caché sous une apparence étrangère ; et afin que les sens soient préservés d’erreur, eux qui jugent d’accidents dont la connaissance leur appartient.\
-[5]{.v} V. Et vous Seigneur, ayez pitié de nous.\
-[6]{.v} R. Rendons grâces à Dieu.
-
-[7]{.v} R. Jésus prit le calice après avoir soupe, disant : Ce calice est la nouvelle alliance en mon sang.\
-[8]{.v} \* Faites ceci en mémoire de moi.\
-[9]{.v} V. J’en conserverai toujours la mémoire, et mon âme sera comme défaillante d’amour à ce souvenir.\
-[10]{.v} R. Faites ceci en mémoire de moi.
-
 ## {#o436cd263393 .div}
 
 [1]{.v} V. Veuillez, Seigneur, bénir.\
@@ -803,7 +758,7 @@ Comme un fleuve septiforme,\
 Pour que nous y lavions nos robes\
 Dans le sang de l’Agneau.
 
-[7]{.v} [C]{.rubric}’est une honte de revenir aux crimes\
+[7]{.v} C’est une honte de revenir aux crimes\
 Qui blesseraient ce Cœur bienheureux :\
 Attisons plutôt dans nos cœurs\
 Les flammes, indices de l’amour.
@@ -914,6 +869,25 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} Les pensées de son Cœur subsistent de génération en génération.
 
+## Capitule Répons Verset {#o4ea2fb49414 .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Rm 11:33]{.rubric}
+
+[1]{.v} Ô profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[3]{.v} [℟.br.]{.rubric} Bénissons le Père et le Fils \* Avec le Saint-Esprit.\
+[4]{.v} R. Bénissons le Père et le Fils \* Avec le Saint-Esprit.\
+[5]{.v} V. Louons-le et glorifions-le à jamais.\
+[6]{.v} R. Avec le Saint-Esprit.\
+[7]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
+[8]{.v} R. Bénissons le Père et le Fils \* Avec le Saint-Esprit.
+
+[9]{.v} V. Vous êtes béni, Seigneur, dans le firmament du ciel.\
+[10]{.v} R. Et louable et glorieux dans les siècles.
+
 ## {#o4f1df6ac23d .div}
 
 [1]{.v} V. Veuillez, Seigneur, bénir.\
@@ -1003,7 +977,7 @@ Du livre de saint Fulgence, Évêque : De la foi, à Pierre
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, Vous êtes la force de ceux qui espèrent en Vous, soyez propice à nos demandes : et puisque la faiblesse de l’homme ne peut rien sans Vous, donnez-nous le secours de Votre grâce ; afin que fidèles à observer Vos commandements, nous puissions Vous plaire de volonté et d’action.\
+Ô Dieu, Vous êtes la force de ceux qui espèrent en Vous, soyez propice à nos demandes : et puisque la faiblesse de l’homme ne peut rien sans Vous, donnez-nous le secours de Votre grâce ; afin que fidèles à observer Vos commandements, nous puissions Vous plaire de volonté et d’action.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1046,7 +1020,7 @@ Le Christ Prêtre, ayant souffert\
 De façon sanglante et mystique,\
 Offrit un double sacrifice.
 
-[7]{.v} [À]{.rubric} Celui qui nous aime qui ne rendrait son amour ?\
+[7]{.v} À Celui qui nous aime qui ne rendrait son amour ?\
 Quel racheté ne le chérirait pas\
 Et dans ce Cœur ne se choisirait pas\
 Une demeure éternelle ?
@@ -1364,7 +1338,7 @@ Aux tristes, il donna son sang en boisson,\
 Disant : Prenez la coupe que je livre ;\
 Buvez-en tous.
 
-[5]{.v} [C]{.rubric}’est ainsi qu’il institua ce sacrifice\
+[5]{.v} C’est ainsi qu’il institua ce sacrifice\
 Dont il a voulu que le ministère\
 Fût confié aux seuls prêtres : à eux il appartient\
 De s’en nourrir et d’en donner aux autres.
@@ -1374,11 +1348,56 @@ Le pain du ciel met fin aux figures ;\
 Ô prodige admirable : il mange son Seigneur,\
 Le pauvre, l’esclave, le tout petit.
 
-[7]{.v} [Ô]{.rubric} Dieu Unique et Trine, nous vous le demandons ;\
+[7]{.v} Ô Dieu Unique et Trine, nous vous le demandons ;\
 Visitez-nous en ce jour où nous vous honorons ;\
 Et, par vos sentiers, conduisez-nous au but auquel nous tendons,\
 Vers la lumière que vous habitez !\
 Amen.
+
+## Capitule Hymne Verset {#o6ebcbe8fa3d .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[1 Co 11:23-24]{.rubric}
+
+[1]{.v} Mes frères : j’ai appris du Seigneur ce que je vous ai moi-même transmis : que le Seigneur Jésus, la nuit où il était livré, prit du pain, et après avoir rendu grâces, le rompit, et dit : Prenez et mangez ; ceci est mon corps, qui sera livré pour vous ; faites ceci en mémoire de moi.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Le Verbe, descendant des cieux,\
+Sans quitter la droite du Père,\
+Sortant pour accomplir son œuvre,\
+Arriva au soir de sa vie.
+
+[4]{.v} Un disciple doit le livrer\
+À ses envieux ennemis pour la mort,\
+Lui, le prévenant, se livra\
+À ses disciples comme aliment de vie.
+
+[5]{.v} À ceux-ci, sous deux apparences\
+Il donna sa chair et son sang ;\
+Afin de nourrir tout entier\
+L’homme composé de deux substances.
+
+[6]{.v} En naissant, il s’est fait compagnon,\
+Dans son repas, il s’est fait aliment,\
+En mourant, il s’est fait rançon,\
+Dans son royaume, il se fait récompense.
+
+[7]{.v} Ô victime salutaire,\
+Qui ouvrez la porte du ciel,\
+L’ennemi nous presse par ses attaques ;\
+Donnez la force, apportez le secours.
+
+[8]{.v} Au Seigneur unique et trine\
+Soit une gloire éternelle :\
+Qu’il nous donne en la patrie\
+La vie qui n’aura pas de fin.\
+Amen.
+
+[9]{.v} V. Il a établi la paix sur tes frontières, alléluia.\
+[10]{.v} R. Qu’il te rassasie de la fleur du froment, alléluia.
 
 ## Capitule Répons Verset {#o6feafd1024b .div}
 
@@ -1406,6 +1425,36 @@ Amen.
 ## {#o717d6afb5bc .div}
 
 [1]{.v} [Ant.]{.rubric} À votre autel, Seigneur, nous recevons le Christ, en qui exultent notre cœur et notre chair.
+
+## Capitule Hymne Verset {#o71a2ee944e2 .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Rm 11:33]{.rubric}
+
+[1]{.v} Ô profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Ô Vous, Unité de la Trinité,\
+Qui gouvernez le monde dans votre puissance,\
+Daignez prêter attention aux cantiques de louange\
+Que nous vous chantons à notre réveil.
+
+[4]{.v} Déjà levé, brille Lucifer,\
+Messager qui devance le soleil :\
+Les ténèbres de la nuit disparaissent :\
+Qu’une lumière sainte nous éclaire.
+
+[5]{.v} Gloire soit à Dieu le Père\
+Et à son Fils unique,\
+Ainsi qu’à l’Esprit Paraclet,\
+Maintenant et dans tous les siècles.\
+Ainsi soit-il.
+
+[6]{.v} V. Bénissons le Père et le Fils ainsi que l’Esprit Saint.\
+[7]{.v} R. Louons-Le et exaltons-Le souverainement dans les siècles.
 
 ## {#o7264455e332 .div}
 
@@ -1695,36 +1744,6 @@ Celui qui mange ma chair et boit mon sang demeure en moi et moi en lui. » Mange
 
 [9]{.v} V. Faites sortir le pain de la terre, alléluia.\
 [10]{.v} R. Et que le vin réjouisse le cœur de l’homme, alléluia.
-
-## Capitule Hymne Verset {#o81e1b980510 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Rm 11:33]{.rubric}
-
-[1]{.v} [Ô]{.rubric} profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Déjà le soleil de feu s’en va :\
-Ô vous, lumière éternelle, Unité,\
-Trinité bienheureuse, versez\
-Votre amour dans nos cœurs.
-
-[4]{.v} Le matin, nous chantons vos louanges,\
-Le soir, nous vous prions encore ;\
-Daignez, nous vous en supplions,\
-Que nous vous louions parmi les habitants des cieux.
-
-[5]{.v} Au Père, en même temps au Fils,\
-Et à vous, Esprit Saint,\
-Comme autrefois, ainsi toujours\
-Gloire dans tous les siècles.\
-Ainsi soit-il.
-
-[6]{.v} V. Vous êtes béni, Seigneur, dans le firmament du ciel.\
-[7]{.v} R. Et louable et glorieux dans les siècles.
 
 ## {#o8235d301912 .div}
 
@@ -2686,6 +2705,36 @@ Du premier Livre de Samuel
 
 [1]{.v} [Ant.]{.rubric} Un des soldats \* lui ouvrit le côté avec une lance, et aussitôt il en sortit du sang et de l’eau.
 
+## Capitule Hymne Verset {#oc2a83c031ee .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Rm 11:33]{.rubric}
+
+[1]{.v} Ô profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Déjà le soleil de feu s’en va :\
+Ô vous, lumière éternelle, Unité,\
+Trinité bienheureuse, versez\
+Votre amour dans nos cœurs.
+
+[4]{.v} Le matin, nous chantons vos louanges,\
+Le soir, nous vous prions encore ;\
+Daignez, nous vous en supplions,\
+Que nous vous louions parmi les habitants des cieux.
+
+[5]{.v} Au Père, en même temps au Fils,\
+Et à vous, Esprit Saint,\
+Comme autrefois, ainsi toujours\
+Gloire dans tous les siècles.\
+Ainsi soit-il.
+
+[6]{.v} V. Vous êtes béni, Seigneur, dans le firmament du ciel.\
+[7]{.v} R. Et louable et glorieux dans les siècles.
+
 ## {#oc3e1937279e .div}
 
 [1]{.v} V. Veuillez, Seigneur, bénir.\
@@ -2780,36 +2829,6 @@ Enfin nous nommons distinctement, conformément aux règles catholiques du langa
 [33]{.v} Ayez pitié de nous Seigneur, \* ayez pitié de nous.\
 [34]{.v} Que Votre miséricorde, Seigneur se répande sur nous, \* selon que nous avons espéré en Vous.\
 [35]{.v} J’ai espéré en Vous Seigneur ; \* que je ne sois pas confondu à jamais.
-
-## Capitule Hymne Verset {#oc6645c3b79a .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Rm 11:33]{.rubric}
-
-[1]{.v} [Ô]{.rubric} profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [Ô]{.rubric} Vous, Unité de la Trinité,\
-Qui gouvernez le monde dans votre puissance,\
-Daignez prêter attention aux cantiques de louange\
-Que nous vous chantons à notre réveil.
-
-[4]{.v} Déjà levé, brille Lucifer,\
-Messager qui devance le soleil :\
-Les ténèbres de la nuit disparaissent :\
-Qu’une lumière sainte nous éclaire.
-
-[5]{.v} Gloire soit à Dieu le Père\
-Et à son Fils unique,\
-Ainsi qu’à l’Esprit Paraclet,\
-Maintenant et dans tous les siècles.\
-Ainsi soit-il.
-
-[6]{.v} V. Bénissons le Père et le Fils ainsi que l’Esprit Saint.\
-[7]{.v} R. Louons-Le et exaltons-Le souverainement dans les siècles.
 
 ## {#oc66add704c6 .div}
 
@@ -3004,25 +3023,6 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} Le jeune Samuel \* servait le Seigneur en présence d’Heli et la parole du Seigneur avec lui était précieuse.
 
-## Capitule Répons Verset {#od07b5b76c0b .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Rm 11:33]{.rubric}
-
-[1]{.v} [Ô]{.rubric} profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[3]{.v} [℟.br.]{.rubric} Bénissons le Père et le Fils \* Avec le Saint-Esprit.\
-[4]{.v} R. Bénissons le Père et le Fils \* Avec le Saint-Esprit.\
-[5]{.v} V. Louons-le et glorifions-le à jamais.\
-[6]{.v} R. Avec le Saint-Esprit.\
-[7]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
-[8]{.v} R. Bénissons le Père et le Fils \* Avec le Saint-Esprit.
-
-[9]{.v} V. Vous êtes béni, Seigneur, dans le firmament du ciel.\
-[10]{.v} R. Et louable et glorieux dans les siècles.
-
 ## {#od357bce9e6d .div}
 
 [1]{.v} [Ant.]{.rubric} Le Père, le Fils et le Saint-Esprit sont une seule substance, ô bienheureuse Trinité.
@@ -3154,7 +3154,7 @@ Lecture du saint Évangile selon saint Matthieu
 
 [Ep 3:14-17]{.rubric}
 
-[1]{.v} [C]{.rubric}’est pourquoi je fléchis les genoux devant le Père de notre Seigneur Jésus-Christ, pour qu’il vous donne, selon la richesse de sa gloire, d’être armés de puissance, par son Esprit, pour que se fortifie en vous l’homme intérieur. Que le Christ habite dans vos cœurs par la foi.\
+[1]{.v} C’est pourquoi je fléchis les genoux devant le Père de notre Seigneur Jésus-Christ, pour qu’il vous donne, selon la richesse de sa gloire, d’être armés de puissance, par son Esprit, pour que se fortifie en vous l’homme intérieur. Que le Christ habite dans vos cœurs par la foi.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [℟.br.]{.rubric} Moi, j’ai dit : Seigneur, \* Ayez pitié de moi.\
@@ -3257,7 +3257,7 @@ Christ, universel rédempteur,\
 Lumière jaillie de la lumière du Père,\
 Dieu vrai sorti de Dieu.
 
-[2]{.v} [C]{.rubric}’est votre amour qui vous a contraint\
+[2]{.v} C’est votre amour qui vous a contraint\
 À prendre un corps mortel,\
 Pour nous rendre, nouvel Adam,\
 Ce que l’ancien nous avait pris.
@@ -3486,7 +3486,7 @@ Comme un fleuve septiforme,\
 Pour que nous y lavions nos robes\
 Dans le sang de l’Agneau.
 
-[7]{.v} [C]{.rubric}’est une honte de revenir aux crimes\
+[7]{.v} C’est une honte de revenir aux crimes\
 Qui blesseraient ce Cœur bienheureux :\
 Attisons plutôt dans nos cœurs\
 Les flammes, indices de l’amour.

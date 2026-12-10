@@ -274,7 +274,7 @@ Lecture du saint Évangile selon saint Luc
 
 [Épître 151 à Algasius, question 6, tome 3]{.rubric}
 
-[7]{.v} [L]{.rubric}’intendant de richesses malhonnêtes reçoit un éloge de la bouche de son maître pour s’être préparé une sorte de justice avec le fruit même de sa malhonnêteté, et le maître lésé loue la prudence de l’intendant parce qu’en portant préjudice à son maître, il a, dans son intérêt personnel, agi prudemment. Le Christ ne peut subir aucun dommage et toujours incline à la clémence. Combien plus ne louera-t-il pas ses disciples s’ils ont exercé la miséricorde à l’égard de ceux qui croiront en lui ?\
+[7]{.v} L’intendant de richesses malhonnêtes reçoit un éloge de la bouche de son maître pour s’être préparé une sorte de justice avec le fruit même de sa malhonnêteté, et le maître lésé loue la prudence de l’intendant parce qu’en portant préjudice à son maître, il a, dans son intérêt personnel, agi prudemment. Le Christ ne peut subir aucun dommage et toujours incline à la clémence. Combien plus ne louera-t-il pas ses disciples s’ils ont exercé la miséricorde à l’égard de ceux qui croiront en lui ?\
 [8]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [9]{.v} R. Rendons grâces à Dieu.
 

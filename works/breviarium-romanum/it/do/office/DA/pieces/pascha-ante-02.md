@@ -31,7 +31,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} Vergine, la più illustre delle Vergini,\
+[3]{.v} O Vergine, la più illustre delle Vergini,\
 non volermi esser dura,\
 fammi piangere con te.
 
@@ -47,11 +47,11 @@ e del sangue del Figlio \[tuo\].
 che sia difeso da te, o Vergine,\
 nel di' del giudizio.
 
-[7]{.v} [O]{.rubric} Cristo, quando bisognerà partire di qui,\
+[7]{.v} O Cristo, quando bisognerà partire di qui,\
 dammi di venire, per mezzo di tua Madre,\
 alla palma della vittoria.
 
-[8]{.v} [E]{.rubric} quando il corpo morrà,\
+[8]{.v} E quando il corpo morrà,\
 fa che all'anima venga donata\
 la gloria del paradiso.\
 Amen.
@@ -318,7 +318,7 @@ Chiunque tu sia che vuoi essere anima fedele, ungi con Maria i piedi del Signore
 
 [Tratt. 50 su Giovanni, in fine]{.rubric}
 
-[9]{.v} [I]{.rubric} Giudei, visto Lazzaro risuscitato, e che sì gran miracolo del Signore s'era sparso con tale evidenza e manifestato sì notoriamente da non potersi né dissimulare né negare: guardate che cosa trovarono. «I capi sacerdoti deliberarono d'ammazzare anche Lazzaro» [Joann. 12,10]{.rubric}. O stolto disegno e cieca crudeltà! Quasi che Cristo Signore, che poté risuscitare quest'uomo morto, non poteva risuscitarlo ucciso! Facendo morir Lazzaro, toglievate forse al Signore il suo potere? Se altra cosa è per voi risuscitare uno morto, altra uno ucciso, ecco che il Signore ha fatto l'uno e l'altro, risuscitò Lazzaro morto e se stesso ucciso.\
+[9]{.v} I Giudei, visto Lazzaro risuscitato, e che sì gran miracolo del Signore s'era sparso con tale evidenza e manifestato sì notoriamente da non potersi né dissimulare né negare: guardate che cosa trovarono. «I capi sacerdoti deliberarono d'ammazzare anche Lazzaro» [Joann. 12,10]{.rubric}. O stolto disegno e cieca crudeltà! Quasi che Cristo Signore, che poté risuscitare quest'uomo morto, non poteva risuscitarlo ucciso! Facendo morir Lazzaro, toglievate forse al Signore il suo potere? Se altra cosa è per voi risuscitare uno morto, altra uno ucciso, ecco che il Signore ha fatto l'uno e l'altro, risuscitò Lazzaro morto e se stesso ucciso.\
 [10]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [11]{.v} R. Grazie a Dio.
 
@@ -793,6 +793,58 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [1]{.v} [Ant.]{.rubric} Degli stranieri sono insorti contro di me, e dei prepotenti han cercato l'anima mia.
 
+## Capitolo Inno Verso {#o2ae5e0f9439 .div}
+
+[{dal Salterio per il giorno della settimana}]{.rubric}
+
+[Ger 11:20]{.rubric}
+
+[1]{.v} Tu, o Signore degli eserciti, che giudichi con giustizia e scruti l'intimo dei cuori, fammi vedere la tua vendetta sopra di loro, poiché a Te, o Signore Dio mio, io ho affidato la mia causa.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Ecco, i vessilli del Re avanzano;\
+splende il mistero della croce,\
+dove il Cristo sacrificandosi\
+ci diede la vita.
+
+[4]{.v} Dal suo cuore trafitto\
+dalla lancia crudele,\
+sgorgano acqua e sangue\
+che lavano lo spirito colpevole.
+
+[5]{.v} E in tal modo si avvera\
+quanto David cantò\
+dicendo alle nazioni:\
+Iddio regnò dall'albero (Ps. 95,10).
+
+[6]{.v} Albero leggiadro e fulgido,\
+colorito di porpora regale\
+che, col suo stipite, fu eletto\
+a sostenere le sante membra.
+
+[7]{.v} Albero beato, alle cui braccia\
+stette appeso il riscatto del mondo\
+e fatto stadera del corpo di Cristo\
+tolse all'inferno la preda.
+
+[in ginocchio]{.rubric}
+
+[8]{.v} Ave, Croce, unica speranza!\
+In questo tempo di dolore,\
+ai giusti accresci la grazia\
+ed ai peccatori concedi il perdono.
+
+[9]{.v} Te, Trinità sorgente di salute,\
+tutti i popoli adorino;\
+e a quelli cui hai data la vittoria della croce,\
+dona il premio.\
+Amen.
+
+[10]{.v} V. Liberami, o Signore, dall'uomo cattivo.\
+[11]{.v} R. Liberami dall'uomo iniquo.
+
 ## {#o2b2a52c130e .div}
 
 [2]{.v} V. Dègnati, padre, di benedirmi.\
@@ -971,61 +1023,6 @@ Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e re
 ## {#o2ff23d65e85 .div}
 
 [1]{.v} [Ant.]{.rubric} Ora si avvicinava \* la festa dei Giudei; e i capi dei sacerdoti cercavano come uccidere Gesù, ma avevano paura del popolo.
-
-## Capitolo Inno Verso {#o30935867bd8 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Isa 53:1-2]{.rubric}
-
-[1]{.v} Chi ha creduto alla nostra parola? e il braccio del Signore a chi s'è fatto vedere? Egli spunterà dinanzi a lui come un virgulto, e come un germoglio da arida terra.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Stava la Madre addolorata\
-e in pianto accanto alla croce,\
-mentre vi pendeva il Figlio.
-
-[4]{.v} [L]{.rubric}'anima sua gemente,\
-contristata e dolente,\
-era trafitta come da spada.
-
-[5]{.v} Oh quanto triste e afflitta\
-fu quella benedetta\
-Madre dell'Unigenito!
-
-[6]{.v} Ella gemeva e dolorava,\
-la tenera Madre, nel vedere\
-le pene del Figlio augusto.
-
-[7]{.v} Chi è quell'uomo che non piangerebbe\
-al vedere Madre di Cristo\
-in tanto supplizio?
-
-[8]{.v} Chi potrebbe non rattristarsi\
-nel contemplare la Madre di Cristo\
-dolorante col Figlio?
-
-[9]{.v} Per i peccati del suo popolo\
-vide Gesù fra i tormenti,\
-e sottoposto ai flagelli.
-
-[10]{.v} Vide il suo dolce figlio\
-morire desolato\
-quando esalò lo spirito.
-
-[11]{.v} Deh! Madre, fonte dell'amore,\
-fammi sentire la veemenza del tuo dolore,\
-ond'io pianga con te.
-
-[12]{.v} Fa che arda così il mio cuore\
-nell'amare Cristo Dio,\
-ch'io gli piaccia.\
-Amen.
-
-[13]{.v} V. Prega per noi, Vergine addoloratissima.\
-[14]{.v} R. Affinché siam fatti degni delle promesse di Cristo.
 
 ## {#o30fef1518dd .div}
 
@@ -1326,7 +1323,7 @@ Lettura del santo Vangelo secondo Giovanni
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, nella cui passione, secondo la profezia di Simeone, la spada del dolore trapassò la dolcissima anima della gloriosa Vergine e Madre Maria: concedi benigno, che, come ne celebriamo con venerazione la sua trafittura e passione, così per l'intercessione dei gloriosi meriti e delle preghiere di tutti i Santi che stettero fedelmente accanto alla Croce, conseguiamo abbondante il frutto della tua passione;\
+O Dio, nella cui passione, secondo la profezia di Simeone, la spada del dolore trapassò la dolcissima anima della gloriosa Vergine e Madre Maria: concedi benigno, che, come ne celebriamo con venerazione la sua trafittura e passione, così per l'intercessione dei gloriosi meriti e delle preghiere di tutti i Santi che stettero fedelmente accanto alla Croce, conseguiamo abbondante il frutto della tua passione;\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -1661,7 +1658,7 @@ Ci conceda l'onnipotente ✠ e misericordioso Signore indulgenza, assoluzione, e
 
 [Trattato 49 su Giovanni, alla fine.]{.rubric}
 
-[9]{.v} [I]{.rubric} capi dei sacerdoti e i farisei deliberavano fra di loro. Non dicevano però : « Crediamo ». Questi uomini perversi pensavano più in che modo nuocere al Signore per perderlo evitare la propria perdizione. E non di meno temevano e si consultavano. E dicevano: « Che cosa facciamo di quest'uomo che continua a far miracoli ? Se lo lasciamo fare, tutti crederanno in lui; e verranno i Romani e ci distruggeranno città e nazione ». Temettero di perdere i beni temporali e non si curarono della vita eterna e così persero gli uni e l'altra.\
+[9]{.v} I capi dei sacerdoti e i farisei deliberavano fra di loro. Non dicevano però : « Crediamo ». Questi uomini perversi pensavano più in che modo nuocere al Signore per perderlo evitare la propria perdizione. E non di meno temevano e si consultavano. E dicevano: « Che cosa facciamo di quest'uomo che continua a far miracoli ? Se lo lasciamo fare, tutti crederanno in lui; e verranno i Romani e ci distruggeranno città e nazione ». Temettero di perdere i beni temporali e non si curarono della vita eterna e così persero gli uni e l'altra.\
 [10]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [11]{.v} R. Grazie a Dio.
 
@@ -1765,7 +1762,7 @@ Lettura del santo Vangelo secondo Matteo
 
 [Libr. 9 su Luca]{.rubric}
 
-[8]{.v} [È]{.rubric} da notare che il Signore, abbandonati i Giudei, sale al tempio, egli che doveva abitare nei cuori dei Gentili. Perché il vero tempio è quello ove il Signore è adorato, non secondo la lettera, ma in ispirito. Il tempio di Dio è quello, che s'è stabilito non su una struttura di pietre, ma sulla connessione delle verità della fede. Egli abbandona dunque quelli che l'odiano: e sceglie quelli che devono amarlo. Perciò andò al monte Oliveto, per piantare colla sua divina virtù queste giovani piante d'olivo che hanno per madre la celeste Gerusalemme. Su questo monte egli stesso è il celeste agricoltore: così che tutti quelli che sono piantati nella casa di Dio, possano dire, ciascuno: «Ma io son come un olivo fruttifero nella casa del Signore» [Ps. 51,8]{.rubric}.\
+[8]{.v} È da notare che il Signore, abbandonati i Giudei, sale al tempio, egli che doveva abitare nei cuori dei Gentili. Perché il vero tempio è quello ove il Signore è adorato, non secondo la lettera, ma in ispirito. Il tempio di Dio è quello, che s'è stabilito non su una struttura di pietre, ma sulla connessione delle verità della fede. Egli abbandona dunque quelli che l'odiano: e sceglie quelli che devono amarlo. Perciò andò al monte Oliveto, per piantare colla sua divina virtù queste giovani piante d'olivo che hanno per madre la celeste Gerusalemme. Su questo monte egli stesso è il celeste agricoltore: così che tutti quelli che sono piantati nella casa di Dio, possano dire, ciascuno: «Ma io son come un olivo fruttifero nella casa del Signore» [Ps. 51,8]{.rubric}.\
 [9]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [10]{.v} R. Grazie a Dio.
 
@@ -2293,7 +2290,7 @@ Non c'è alcuno, o dilettissimi, cui si neghi d'essere associato a questa gloria
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 6]{.rubric}\
-[E]{.rubric} come è dovere di tutto il corpo il vivere piamente, così l'obbligo di portare la croce è di tutti i tempi: e non senza motivo si consiglia a ciascuno di portare la sua croce, essendo che ognuno n'è caricato in maniera e misura a lui propria. La persecuzione è designata con una sola parola, ma esiste più d'una causa di combattimento: e ordinariamente c'è a temere più da uno che tende insidie di nascosto, che da un avversario dichiarato. Il beato Giobbe, che aveva appreso che i beni e i mali si succedono in questo mondo, diceva con pietà e verità: «Non è forse una tentazione la vita dell'uomo sulla terra?» [Job. 7,1]{.rubric} Non sono soltanto i dolori e i supplizi del corpo che assalgono l'anima fedele, perché essa è minacciata da grave malattia, ancorché tutte le membra rimangano perfettamente sane, se si lascia rammollire dai piaceri del senso. Ma siccome «la carne ha desideri contrari allo spirito, e lo spirito contrari alla carne» [Gal. 5,17]{.rubric}, l'anima ragionevole è munita del soccorso della croce di Cristo, onde non acconsenta ai desideri colpevoli allorché è tentata, perché è trafitta e trattenuta dai chiodi della continenza e dal timor di Dio.\
+E come è dovere di tutto il corpo il vivere piamente, così l'obbligo di portare la croce è di tutti i tempi: e non senza motivo si consiglia a ciascuno di portare la sua croce, essendo che ognuno n'è caricato in maniera e misura a lui propria. La persecuzione è designata con una sola parola, ma esiste più d'una causa di combattimento: e ordinariamente c'è a temere più da uno che tende insidie di nascosto, che da un avversario dichiarato. Il beato Giobbe, che aveva appreso che i beni e i mali si succedono in questo mondo, diceva con pietà e verità: «Non è forse una tentazione la vita dell'uomo sulla terra?» [Job. 7,1]{.rubric} Non sono soltanto i dolori e i supplizi del corpo che assalgono l'anima fedele, perché essa è minacciata da grave malattia, ancorché tutte le membra rimangano perfettamente sane, se si lascia rammollire dai piaceri del senso. Ma siccome «la carne ha desideri contrari allo spirito, e lo spirito contrari alla carne» [Gal. 5,17]{.rubric}, l'anima ragionevole è munita del soccorso della croce di Cristo, onde non acconsenta ai desideri colpevoli allorché è tentata, perché è trafitta e trattenuta dai chiodi della continenza e dal timor di Dio.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -2333,7 +2330,7 @@ ne scaturiscono acqua e sangue,,\
 dai quali sono lavati\
 la terra, il mare, il cielo, il mondo.
 
-[5]{.v} [O]{.rubric} Croce fedele, fra tutti gli alberi il solo glorioso:\
+[5]{.v} O Croce fedele, fra tutti gli alberi il solo glorioso:\
 nessuna selva ne produce uno di simile\
 nelle frondi, nel fiore, nel frutto:\
 dolce ferro, dolce legno,\
@@ -2627,7 +2624,7 @@ Lettura del santo Vangelo secondo Giovanni
 
 [Tratt. 50 su Giovanni, in fine]{.rubric}
 
-[8]{.v} [I]{.rubric} Giudei, visto Lazzaro risuscitato, e che sì gran miracolo del Signore s'era sparso con tale evidenza e manifestato sì notoriamente da non potersi né dissimulare né negare: guardate che cosa trovarono. «I capi sacerdoti deliberarono d'ammazzare anche Lazzaro» [Joann. 12,10]{.rubric}. O stolto disegno e cieca crudeltà! Quasi che Cristo Signore, che poté risuscitare quest'uomo morto, non poteva risuscitarlo ucciso! Facendo morir Lazzaro, toglievate forse al Signore il suo potere? Se altra cosa è per voi risuscitare uno morto, altra uno ucciso, ecco che il Signore ha fatto l'uno e l'altro, risuscitò Lazzaro morto e se stesso ucciso.\
+[8]{.v} I Giudei, visto Lazzaro risuscitato, e che sì gran miracolo del Signore s'era sparso con tale evidenza e manifestato sì notoriamente da non potersi né dissimulare né negare: guardate che cosa trovarono. «I capi sacerdoti deliberarono d'ammazzare anche Lazzaro» [Joann. 12,10]{.rubric}. O stolto disegno e cieca crudeltà! Quasi che Cristo Signore, che poté risuscitare quest'uomo morto, non poteva risuscitarlo ucciso! Facendo morir Lazzaro, toglievate forse al Signore il suo potere? Se altra cosa è per voi risuscitare uno morto, altra uno ucciso, ecco che il Signore ha fatto l'uno e l'altro, risuscitò Lazzaro morto e se stesso ucciso.\
 [9]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [10]{.v} R. Grazie a Dio.
 
@@ -2721,7 +2718,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, nella cui passione, secondo la profezia di Simeone, la spada del dolore trapassò la dolcissima anima della gloriosa Vergine e Madre Maria: concedi benigno, che, come ne celebriamo con venerazione la sua trafittura e passione, così per l'intercessione dei gloriosi meriti e delle preghiere di tutti i Santi che stettero fedelmente accanto alla Croce, conseguiamo abbondante il frutto della tua passione;\
+O Dio, nella cui passione, secondo la profezia di Simeone, la spada del dolore trapassò la dolcissima anima della gloriosa Vergine e Madre Maria: concedi benigno, che, come ne celebriamo con venerazione la sua trafittura e passione, così per l'intercessione dei gloriosi meriti e delle preghiere di tutti i Santi che stettero fedelmente accanto alla Croce, conseguiamo abbondante il frutto della tua passione;\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -2913,6 +2910,58 @@ finché io avrò vita.
 ed associarmi con te\
 nel pianto io desidero.\
 Amen.
+
+## Capitolo Inno Verso {#o887a17ac495 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Filipp. 2:5-7]{.rubric}
+
+[1]{.v} Fratelli: Abbiate dentro di voi gli stessi sentimenti di Gesù Cristo: il quale sebbene fosse della natura di Dio, non credé che fosse una usurpazione quel suo farsi uguale a Dio: ma annientò se stesso, prendendo la natura di servo, facendosi simile agli uomini, dandosi esternamente a riconoscere per uomo.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Ecco, i vessilli del Re avanzano;\
+splende il mistero della croce,\
+dove il Cristo sacrificandosi\
+ci diede la vita.
+
+[4]{.v} Dal suo cuore trafitto\
+dalla lancia crudele,\
+sgorgano acqua e sangue\
+che lavano lo spirito colpevole.
+
+[5]{.v} E in tal modo si avvera\
+quanto David cantò\
+dicendo alle nazioni:\
+Iddio regnò dall'albero (Ps. 95,10).
+
+[6]{.v} Albero leggiadro e fulgido,\
+colorito di porpora regale\
+che, col suo stipite, fu eletto\
+a sostenere le sante membra.
+
+[7]{.v} Albero beato, alle cui braccia\
+stette appeso il riscatto del mondo\
+e fatto stadera del corpo di Cristo\
+tolse all'inferno la preda.
+
+[in ginocchio]{.rubric}
+
+[8]{.v} Ave, Croce, unica speranza!\
+In questo tempo di dolore,\
+ai giusti accresci la grazia\
+ed ai peccatori concedi il perdono.
+
+[9]{.v} Te, Trinità sorgente di salute,\
+tutti i popoli adorino;\
+e a quelli cui hai data la vittoria della croce,\
+dona il premio.\
+Amen.
+
+[10]{.v} V. Liberami, o Signore, dall'uomo cattivo.\
+[11]{.v} R. Liberami dall'uomo iniquo.
 
 ## Orazione {#o899905c6c0f .div}
 
@@ -3632,7 +3681,7 @@ Sermone di san Bernardo Abate
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, nella cui passione, secondo la profezia di Simeone, la spada del dolore trapassò la dolcissima anima della gloriosa Vergine e Madre Maria: concedi benigno, che, come ne celebriamo con venerazione la sua trafittura e passione, così per l'intercessione dei gloriosi meriti e delle preghiere di tutti i Santi che stettero fedelmente accanto alla Croce, conseguiamo abbondante il frutto della tua passione;\
+O Dio, nella cui passione, secondo la profezia di Simeone, la spada del dolore trapassò la dolcissima anima della gloriosa Vergine e Madre Maria: concedi benigno, che, come ne celebriamo con venerazione la sua trafittura e passione, così per l'intercessione dei gloriosi meriti e delle preghiere di tutti i Santi che stettero fedelmente accanto alla Croce, conseguiamo abbondante il frutto della tua passione;\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -3935,58 +3984,6 @@ Sermone di san Leone Papa
 [4]{.v} \* Colui che teneva schiavo il primo uomo è stato fatto schiavo lui stesso: oggi il nostro Salvatore abbatté le porte insieme e le sbarre della morte.\
 [5]{.v} V. Distrusse le prigioni dell'inferno, e rovesciò la potenza del diavolo.\
 [6]{.v} R. Colui che teneva schiavo il primo uomo è stato fatto schiavo lui stesso: oggi il nostro Salvatore abbatté le porte insieme e le sbarre della morte.
-
-## Capitolo Inno Verso {#oafe598a3534 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Filipp. 2:5-7]{.rubric}
-
-[1]{.v} Fratelli: Abbiate dentro di voi gli stessi sentimenti di Gesù Cristo: il quale sebbene fosse della natura di Dio, non credé che fosse una usurpazione quel suo farsi uguale a Dio: ma annientò se stesso, prendendo la natura di servo, facendosi simile agli uomini, dandosi esternamente a riconoscere per uomo.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Ecco, i vessilli del Re avanzano;\
-splende il mistero della croce,\
-dove il Cristo sacrificandosi\
-ci diede la vita.
-
-[4]{.v} Dal suo cuore trafitto\
-dalla lancia crudele,\
-sgorgano acqua e sangue\
-che lavano lo spirito colpevole.
-
-[5]{.v} [E]{.rubric} in tal modo si avvera\
-quanto David cantò\
-dicendo alle nazioni:\
-Iddio regnò dall'albero (Ps. 95,10).
-
-[6]{.v} Albero leggiadro e fulgido,\
-colorito di porpora regale\
-che, col suo stipite, fu eletto\
-a sostenere le sante membra.
-
-[7]{.v} Albero beato, alle cui braccia\
-stette appeso il riscatto del mondo\
-e fatto stadera del corpo di Cristo\
-tolse all'inferno la preda.
-
-[in ginocchio]{.rubric}
-
-[8]{.v} Ave, Croce, unica speranza!\
-In questo tempo di dolore,\
-ai giusti accresci la grazia\
-ed ai peccatori concedi il perdono.
-
-[9]{.v} Te, Trinità sorgente di salute,\
-tutti i popoli adorino;\
-e a quelli cui hai data la vittoria della croce,\
-dona il premio.\
-Amen.
-
-[10]{.v} V. Liberami, o Signore, dall'uomo cattivo.\
-[11]{.v} R. Liberami dall'uomo iniquo.
 
 ## {#ob0ce9273d20 .div}
 
@@ -4527,7 +4524,7 @@ ne scaturiscono acqua e sangue,,\
 dai quali sono lavati\
 la terra, il mare, il cielo, il mondo.
 
-[5]{.v} [O]{.rubric} Croce fedele, fra tutti gli alberi il solo glorioso:\
+[5]{.v} O Croce fedele, fra tutti gli alberi il solo glorioso:\
 nessuna selva ne produce uno di simile\
 nelle frondi, nel fiore, nel frutto:\
 dolce ferro, dolce legno,\
@@ -4600,6 +4597,61 @@ Amen.
 [11]{.v} V. Raggi son nelle sue mani: ivi è nascosta la sua forza: perché sono le sue mani.\
 [12]{.v} R. Contengono il prezzo dell'umana salute, e sono come ripiene di giacinti.
 
+## Capitolo Inno Verso {#ocb9a534aa64 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Isa 53:1-2]{.rubric}
+
+[1]{.v} Chi ha creduto alla nostra parola? e il braccio del Signore a chi s'è fatto vedere? Egli spunterà dinanzi a lui come un virgulto, e come un germoglio da arida terra.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Stava la Madre addolorata\
+e in pianto accanto alla croce,\
+mentre vi pendeva il Figlio.
+
+[4]{.v} L'anima sua gemente,\
+contristata e dolente,\
+era trafitta come da spada.
+
+[5]{.v} Oh quanto triste e afflitta\
+fu quella benedetta\
+Madre dell'Unigenito!
+
+[6]{.v} Ella gemeva e dolorava,\
+la tenera Madre, nel vedere\
+le pene del Figlio augusto.
+
+[7]{.v} Chi è quell'uomo che non piangerebbe\
+al vedere Madre di Cristo\
+in tanto supplizio?
+
+[8]{.v} Chi potrebbe non rattristarsi\
+nel contemplare la Madre di Cristo\
+dolorante col Figlio?
+
+[9]{.v} Per i peccati del suo popolo\
+vide Gesù fra i tormenti,\
+e sottoposto ai flagelli.
+
+[10]{.v} Vide il suo dolce figlio\
+morire desolato\
+quando esalò lo spirito.
+
+[11]{.v} Deh! Madre, fonte dell'amore,\
+fammi sentire la veemenza del tuo dolore,\
+ond'io pianga con te.
+
+[12]{.v} Fa che arda così il mio cuore\
+nell'amare Cristo Dio,\
+ch'io gli piaccia.\
+Amen.
+
+[13]{.v} V. Prega per noi, Vergine addoloratissima.\
+[14]{.v} R. Affinché siam fatti degni delle promesse di Cristo.
+
 ## {#ocbface87286 .div}
 
 [1]{.v} V. Salvami dai miei nemici, o mio Dio.\
@@ -4637,58 +4689,6 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 ## {#od20ef0e15da .div}
 
 [1]{.v} [Ant.]{.rubric} Nella (città della) pace ha fissato la sua sede, e in Sion la sua dimora.
-
-## Capitolo Inno Verso {#od317fb91229 .div}
-
-[{dal Salterio per il giorno della settimana}]{.rubric}
-
-[Ger 11:20]{.rubric}
-
-[1]{.v} Tu, o Signore degli eserciti, che giudichi con giustizia e scruti l'intimo dei cuori, fammi vedere la tua vendetta sopra di loro, poiché a Te, o Signore Dio mio, io ho affidato la mia causa.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Ecco, i vessilli del Re avanzano;\
-splende il mistero della croce,\
-dove il Cristo sacrificandosi\
-ci diede la vita.
-
-[4]{.v} Dal suo cuore trafitto\
-dalla lancia crudele,\
-sgorgano acqua e sangue\
-che lavano lo spirito colpevole.
-
-[5]{.v} [E]{.rubric} in tal modo si avvera\
-quanto David cantò\
-dicendo alle nazioni:\
-Iddio regnò dall'albero (Ps. 95,10).
-
-[6]{.v} Albero leggiadro e fulgido,\
-colorito di porpora regale\
-che, col suo stipite, fu eletto\
-a sostenere le sante membra.
-
-[7]{.v} Albero beato, alle cui braccia\
-stette appeso il riscatto del mondo\
-e fatto stadera del corpo di Cristo\
-tolse all'inferno la preda.
-
-[in ginocchio]{.rubric}
-
-[8]{.v} Ave, Croce, unica speranza!\
-In questo tempo di dolore,\
-ai giusti accresci la grazia\
-ed ai peccatori concedi il perdono.
-
-[9]{.v} Te, Trinità sorgente di salute,\
-tutti i popoli adorino;\
-e a quelli cui hai data la vittoria della croce,\
-dona il premio.\
-Amen.
-
-[10]{.v} V. Liberami, o Signore, dall'uomo cattivo.\
-[11]{.v} R. Liberami dall'uomo iniquo.
 
 ## {#od3225afc488 .div}
 
@@ -4777,7 +4777,7 @@ Amen.
 
 [Ebr 9:15]{.rubric}
 
-[1]{.v} [E]{.rubric} perciò egli è mediatore d'una nuova alleanza: appunto perché, essendo la (sua) morte avvenuta per il riscatto delle trasgressioni commesse sotto la prima alleanza, quelli che sono stati chiamati, ricevano la promessa dell'eterna eredità in Gesù Cristo Signor nostro.\
+[1]{.v} E perciò egli è mediatore d'una nuova alleanza: appunto perché, essendo la (sua) morte avvenuta per il riscatto delle trasgressioni commesse sotto la prima alleanza, quelli che sono stati chiamati, ricevano la promessa dell'eterna eredità in Gesù Cristo Signor nostro.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Che io non perda con gli empi, \* o Dio, l'anima mia.\
@@ -5193,7 +5193,7 @@ ne scaturiscono acqua e sangue,,\
 dai quali sono lavati\
 la terra, il mare, il cielo, il mondo.
 
-[5]{.v} [O]{.rubric} Croce fedele, fra tutti gli alberi il solo glorioso:\
+[5]{.v} O Croce fedele, fra tutti gli alberi il solo glorioso:\
 nessuna selva ne produce uno di simile\
 nelle frondi, nel fiore, nel frutto:\
 dolce ferro, dolce legno,\
@@ -5545,7 +5545,7 @@ Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e re
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, nella cui passione, secondo la profezia di Simeone, la spada del dolore trapassò la dolcissima anima della gloriosa Vergine e Madre Maria: concedi benigno, che, come ne celebriamo con venerazione la sua trafittura e passione, così per l'intercessione dei gloriosi meriti e delle preghiere di tutti i Santi che stettero fedelmente accanto alla Croce, conseguiamo abbondante il frutto della tua passione;\
+O Dio, nella cui passione, secondo la profezia di Simeone, la spada del dolore trapassò la dolcissima anima della gloriosa Vergine e Madre Maria: concedi benigno, che, come ne celebriamo con venerazione la sua trafittura e passione, così per l'intercessione dei gloriosi meriti e delle preghiere di tutti i Santi che stettero fedelmente accanto alla Croce, conseguiamo abbondante il frutto della tua passione;\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -5575,7 +5575,7 @@ Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 8]{.rubric}\
-[E]{.rubric} forse Cristo stesso è ancora questo monte. Chi altri infatti (fuori di lui) produrrebbe tale raccolto d'olive, non di quelle che si piegano sotto l'abbondanza dei loro frutti, ma di quelle (che mostrano la loro fecondità comunicando) ai Gentili la pienezza dello Spirito Santo? Esso è colui per cui ascendiamo, ed a cui ascendiamo. Esso è la porta, esso è la via; (la porta) che si apre, ed è lui che l'apre: a cui picchiano quelli che vogliono entrare, ed è lui che adorano quelli che hanno meritato d'entrare. Egli era dunque in un villaggio, e c'era un asinello legato con un'asina: il quale non poteva essere sciolto che per ordine del Signore. La mano d'un Apostolo lo scioglie. Tali sono le azioni, tale è la vita, tale la grazia. Sii tale anche tu, onde possa sciogliere quelli che sono legati.\
+E forse Cristo stesso è ancora questo monte. Chi altri infatti (fuori di lui) produrrebbe tale raccolto d'olive, non di quelle che si piegano sotto l'abbondanza dei loro frutti, ma di quelle (che mostrano la loro fecondità comunicando) ai Gentili la pienezza dello Spirito Santo? Esso è colui per cui ascendiamo, ed a cui ascendiamo. Esso è la porta, esso è la via; (la porta) che si apre, ed è lui che l'apre: a cui picchiano quelli che vogliono entrare, ed è lui che adorano quelli che hanno meritato d'entrare. Egli era dunque in un villaggio, e c'era un asinello legato con un'asina: il quale non poteva essere sciolto che per ordine del Signore. La mano d'un Apostolo lo scioglie. Tali sono le azioni, tale è la vita, tale la grazia. Sii tale anche tu, onde possa sciogliere quelli che sono legati.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 

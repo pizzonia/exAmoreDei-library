@@ -115,7 +115,7 @@ ecco risponde Pietro,\
 e mostra che i perfidi mentiscono,\
 lo mostra colla testimonianza di Gioele (Joël. 2, 28).
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -221,7 +221,7 @@ di conoscere anche il Figlio e,\
 che tu sei lo Spirito che procede dall'uno e dall'altro,\
 di crederlo in ogni tempo.
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -725,7 +725,7 @@ Lettura del santo Vangelo secondo Luca
 [3]{.v} R. Amen.
 
 [4]{.v} [Lettura 3]{.rubric}\
-[E]{.rubric} bene a proposito cominciò (le sue guarigioni) di sabato, per mostrare ch'egli è il Creatore che ordina e concatena le opere sue, e continua qui l'opera ch'egli stesso aveva già cominciato: come un architetto che disponendosi a rinnovare una casa, comincia a demolire il vecchio non dalle fondamenta ma dall'alto. Così egli mette mano prima là (cioè il giorno) dove aveva lasciato: quindi comincia dalle cose minori per giungere alle maggiori. Liberare dal demonio lo possono anche gli uomini, ma in nome di Dio: comandare ai morti di risorgere appartiene solo alla potenza divina. Forse anche questa donna, suocera di Simone e Andrea, era la figura della nostra carne che languiva per le varie febbri delle sue colpe, consumata da' desideri smodati, dalle sue diverse passioni. Direi che un affetto (disordinato) non è minor febbre di quella che fa sentire il calore (nel corpo). L'una brucia l'anima, l'altra il corpo. Infatti nostra febbre è l'avarizia: nostra febbre è la cupidigia: nostra febbre è la lussuria: nostra febbre è l'ambizione: nostra febbre è l'iracondia.\
+E bene a proposito cominciò (le sue guarigioni) di sabato, per mostrare ch'egli è il Creatore che ordina e concatena le opere sue, e continua qui l'opera ch'egli stesso aveva già cominciato: come un architetto che disponendosi a rinnovare una casa, comincia a demolire il vecchio non dalle fondamenta ma dall'alto. Così egli mette mano prima là (cioè il giorno) dove aveva lasciato: quindi comincia dalle cose minori per giungere alle maggiori. Liberare dal demonio lo possono anche gli uomini, ma in nome di Dio: comandare ai morti di risorgere appartiene solo alla potenza divina. Forse anche questa donna, suocera di Simone e Andrea, era la figura della nostra carne che languiva per le varie febbri delle sue colpe, consumata da' desideri smodati, dalle sue diverse passioni. Direi che un affetto (disordinato) non è minor febbre di quella che fa sentire il calore (nel corpo). L'una brucia l'anima, l'altra il corpo. Infatti nostra febbre è l'avarizia: nostra febbre è la cupidigia: nostra febbre è la lussuria: nostra febbre è l'ambizione: nostra febbre è l'iracondia.\
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 
@@ -1041,7 +1041,7 @@ di conoscere anche il Figlio e,\
 che tu sei lo Spirito che procede dall'uno e dall'altro,\
 di crederlo in ogni tempo.
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -1093,7 +1093,7 @@ e conosciamo anche il Figlio,\
 e crediamo in ogni tempo\
 che sei Io Spirito di entrambi.
 
-[7]{.v} [A]{.rubric} Dio Padre sia gloria\
+[7]{.v} A Dio Padre sia gloria\
 e al Figlio che risuscitò da morte,\
 e allo Spirito Santo,\
 per tutti i secoli.\
@@ -1216,6 +1216,36 @@ Che dirò dei Giudei? Ecco gli stessi farisei leggevano, e in ciò che leggevano
 [12]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
 [13]{.v} R. Il suo splendore è sulle nubi del cielo, ed il suo nome rimane in eterno, alleluia.
 
+## Capitolo Inno Verso {#o6947d25bf9b .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Già si nasconde l'infuocato sole:\
+tu, luce perenne,\
+Unità e Trinità beata,\
+infondi luce nei nostri cuori.
+
+[4]{.v} Te al mattino con il cantico della lode,\
+te alla sera supplichiamo,\
+affinché ti degni concederci\
+di lodarti tra i celesti.
+
+[5]{.v} Al Padre, al Figlio\
+e a te , o Spirito Santo,\
+come fu in passato,\
+così sia gloria continua per tutti i secoli.\
+Amen.
+
+[6]{.v} V. Benediciamo il Padre e il Figlio e lo Spirito Santo.\
+[7]{.v} R. Lodiamolo e sopraesaltiamolo per i secoli.
+
 ## {#o6a801534b4c .div}
 
 [1]{.v} V. Dègnati, Signore, di benedirmi.\
@@ -1314,7 +1344,7 @@ di conoscere anche il Figlio e,\
 che tu sei lo Spirito che procede dall'uno e dall'altro,\
 di crederlo in ogni tempo.
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -1330,7 +1360,7 @@ Amen.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che desti ai tuoi Apostoli lo Spirito Santo: concedi al tuo popolo l'effetto della sua pia domanda; così che a quelli cui hai data la fede, tu largisca anche la pace.\
+O Dio, che desti ai tuoi Apostoli lo Spirito Santo: concedi al tuo popolo l'effetto della sua pia domanda; così che a quelli cui hai data la fede, tu largisca anche la pace.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con il medesimo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1722,7 +1752,7 @@ aveva la figura d'una lingua,\
 perché fosser nelle parole eloquenti\
 e nella carità ferventi.
 
-[5]{.v} [D]{.rubric}'ognun la lingua parlano;\
+[5]{.v} D'ognun la lingua parlano;\
 stupiscono le turbe dei Gentili,\
 e credono ebbri di vino\
 quelli che lo Spirito di sé avea ripieni.
@@ -1737,12 +1767,12 @@ con volto preghiam dimesso:\
 i doni discesi dal cielo\
 comunicaci del tuo Spirito.
 
-[8]{.v} [E]{.rubric} come i sacri petti\
+[8]{.v} E come i sacri petti\
 riempisti colla tua grazia:\
 così rimetti a noi le colpe\
 e dacci tempi tranquilli.
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -2185,36 +2215,6 @@ Lettura del santo Vangelo secondo Luca
 
 [1]{.v} [Ant.]{.rubric} Io sono il pane vivo, dice il Signore, disceso dal Cielo, alleluia,, alleluia.
 
-## Capitolo Inno Verso {#obbe5a9c2a6c .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Già si nasconde l'infuocato sole:\
-tu, luce perenne,\
-Unità e Trinità beata,\
-infondi luce nei nostri cuori.
-
-[4]{.v} Te al mattino con il cantico della lode,\
-te alla sera supplichiamo,\
-affinché ti degni concederci\
-di lodarti tra i celesti.
-
-[5]{.v} Al Padre, al Figlio\
-e a te , o Spirito Santo,\
-come fu in passato,\
-così sia gloria continua per tutti i secoli.\
-Amen.
-
-[6]{.v} V. Benediciamo il Padre e il Figlio e lo Spirito Santo.\
-[7]{.v} R. Lodiamolo e sopraesaltiamolo per i secoli.
-
 ## {#obd9ace3fbc8 .div}
 
 [1]{.v} V. Dègnati, Signore, di benedirmi.\
@@ -2327,7 +2327,7 @@ aveva la figura d'una lingua,\
 perché fosser nelle parole eloquenti\
 e nella carità ferventi.
 
-[5]{.v} [D]{.rubric}'ognun la lingua parlano;\
+[5]{.v} D'ognun la lingua parlano;\
 stupiscono le turbe dei Gentili,\
 e credono ebbri di vino\
 quelli che lo Spirito di sé avea ripieni.
@@ -2342,12 +2342,12 @@ con volto preghiam dimesso:\
 i doni discesi dal cielo\
 comunicaci del tuo Spirito.
 
-[8]{.v} [E]{.rubric} come i sacri petti\
+[8]{.v} E come i sacri petti\
 riempisti colla tua grazia:\
 così rimetti a noi le colpe\
 e dacci tempi tranquilli.
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -2386,7 +2386,7 @@ Amen.
 [3]{.v} R. Amen.
 
 [4]{.v} [Lettura 2]{.rubric}\
-[L]{.rubric}'aver il Signore cominciato a operare le due guarigioni di sabato significa ch'egli voleva cominciare la creazione del nuovo uomo lo stesso giorno che terminò l'antica creazione: e mostra fin da principio che il Figlio di Dio non è soggetto alla legge, ma è al disopra della legge: e ch'egli non aboliva la legge, ma la compiva. Infatti il mondo non è stato fatto per mezzo della legge, ma del verbo, siccome leggiamo: «Dal Verbo del Signore sono stati fatti i cieli» [Ps. 32, 6]{.rubric}. La legge dunque non viene abolita, ma si completa: così che si rinnovi l'umanità decaduta. Onde anche l'Apostolo dice: «Spogliandovi dell'uomo vecchio, rivestitevi del nuovo che è stato creato secondo Dio» [Coloss. 3, 9]{.rubric}.\
+L'aver il Signore cominciato a operare le due guarigioni di sabato significa ch'egli voleva cominciare la creazione del nuovo uomo lo stesso giorno che terminò l'antica creazione: e mostra fin da principio che il Figlio di Dio non è soggetto alla legge, ma è al disopra della legge: e ch'egli non aboliva la legge, ma la compiva. Infatti il mondo non è stato fatto per mezzo della legge, ma del verbo, siccome leggiamo: «Dal Verbo del Signore sono stati fatti i cieli» [Ps. 32, 6]{.rubric}. La legge dunque non viene abolita, ma si completa: così che si rinnovi l'umanità decaduta. Onde anche l'Apostolo dice: «Spogliandovi dell'uomo vecchio, rivestitevi del nuovo che è stato creato secondo Dio» [Coloss. 3, 9]{.rubric}.\
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 
@@ -2454,7 +2454,7 @@ Amen.
 
 [Atti 2:6]{.rubric}
 
-[1]{.v} [E]{.rubric} udito quel rumore, accorsero in folla, e rimasero attoniti perché ciascuno li udiva parlare nella propria lingua.\
+[1]{.v} E udito quel rumore, accorsero in folla, e rimasero attoniti perché ciascuno li udiva parlare nella propria lingua.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Lo Spirito Paraclito, \* Alleluia, alleluia.\
@@ -2488,7 +2488,7 @@ Lettura del santo Vangelo secondo Luca
 
 [Libro 6 al capo 9 di Luca]{.rubric}
 
-[7]{.v} [I]{.rubric} precetti evangelici ci insegnano come deve essere colui che annunzia il regno di Dio: senza bastone, senza bisaccia, senza calzatura, senza pane, senza denaro, cioè ch'egli non cerchi né gli aiuti né gli appoggi del mondo, ma che, forte della sua fede, pensi che tanto più troverà queste cose quanto meno le cercherà. Queste stesse parole si possono, se vuolsi, intendere anche come un insegnamento a spiritualizzare gli affetti del nostro cuore: il cuore, infatti, sembra spogliarsi come d'una veste materiale, allorquando, non contento di respingere l'ambizione e disprezzare le ricchezze, rinunzia ancora alle seduzioni della carne. Ai predicatori del Vangelo è dato prima di tutto il precetto generale di portare la pace, di conservare la costanza, di osservare le leggi che impone l'ospitalità: poi si afferma essere disdicevole per un predicatore del regno celeste di correre di casa in casa, e misconoscere le leggi dell'inviolabile ospitalità.\
+[7]{.v} I precetti evangelici ci insegnano come deve essere colui che annunzia il regno di Dio: senza bastone, senza bisaccia, senza calzatura, senza pane, senza denaro, cioè ch'egli non cerchi né gli aiuti né gli appoggi del mondo, ma che, forte della sua fede, pensi che tanto più troverà queste cose quanto meno le cercherà. Queste stesse parole si possono, se vuolsi, intendere anche come un insegnamento a spiritualizzare gli affetti del nostro cuore: il cuore, infatti, sembra spogliarsi come d'una veste materiale, allorquando, non contento di respingere l'ambizione e disprezzare le ricchezze, rinunzia ancora alle seduzioni della carne. Ai predicatori del Vangelo è dato prima di tutto il precetto generale di portare la pace, di conservare la costanza, di osservare le leggi che impone l'ospitalità: poi si afferma essere disdicevole per un predicatore del regno celeste di correre di casa in casa, e misconoscere le leggi dell'inviolabile ospitalità.\
 [8]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [9]{.v} R. Grazie a Dio.
 
@@ -2508,7 +2508,7 @@ Lettura del santo Vangelo secondo Luca
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che quest'oggi hai ammaestrato i cuori dei fedeli colla luce dello Spirito Santo: dà a noi di gustare ciò che secondo il medesimo Spirito è bene, e di godere sempre della sua consolazione.\
+O Dio, che quest'oggi hai ammaestrato i cuori dei fedeli colla luce dello Spirito Santo: dà a noi di gustare ciò che secondo il medesimo Spirito è bene, e di godere sempre della sua consolazione.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con il medesimo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2560,7 +2560,7 @@ ecco risponde Pietro,\
 e mostra che i perfidi mentiscono,\
 lo mostra colla testimonianza di Gioele (Joël. 2, 28).
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -2712,7 +2712,7 @@ Ma come si prescrive la gratitudine per il benefizio dell'ospitalità; così anc
 
 [Atti 2:6]{.rubric}
 
-[1]{.v} [E]{.rubric} udito quel rumore, accorsero in folla, e rimasero attoniti perché ciascuno li udiva parlare nella propria lingua.\
+[1]{.v} E udito quel rumore, accorsero in folla, e rimasero attoniti perché ciascuno li udiva parlare nella propria lingua.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Lo Spirito Paraclito, \* Alleluia, alleluia.\

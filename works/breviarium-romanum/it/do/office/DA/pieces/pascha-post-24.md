@@ -210,7 +210,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 8]{.rubric}\
-[E]{.rubric} perché egli non si serve dell'obbedienza del mare, e ricorre al servizio d'un battello per traversare sì piccolo lago? «Entrò, dice, in una barchetta, e andò all'altra riva» [Matth. 9,1]{.rubric}. E che meraviglia, o fratelli? Cristo venne per caricarsi delle nostre debolezze, e per darci la sua forza; per prendere ciò che è umano, accordarci ciò che è divino; accettare le ignominie, conferirci gli onori; sopportare i nostri mali, portarci la salute: perché il medico che non conosce l'infermità, non sa guarirla; e chi non si fa infermo coll'inferno, non può rendergli la sanità.\
+E perché egli non si serve dell'obbedienza del mare, e ricorre al servizio d'un battello per traversare sì piccolo lago? «Entrò, dice, in una barchetta, e andò all'altra riva» [Matth. 9,1]{.rubric}. E che meraviglia, o fratelli? Cristo venne per caricarsi delle nostre debolezze, e per darci la sua forza; per prendere ciò che è umano, accordarci ciò che è divino; accettare le ignominie, conferirci gli onori; sopportare i nostri mali, portarci la salute: perché il medico che non conosce l'infermità, non sa guarirla; e chi non si fa infermo coll'inferno, non può rendergli la sanità.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 

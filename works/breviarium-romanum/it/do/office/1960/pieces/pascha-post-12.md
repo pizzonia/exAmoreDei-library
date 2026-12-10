@@ -110,7 +110,7 @@ Dal secondo libro dei Re
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio delle virtù, autore di tutto ciò che è ottimo: infondi nei nostri cuori l'amore del tuo nome e metti in noi un aumento di religione; così che nutrisca ciò che è buono, e ciò che è nutrito lo conserva collo zelo della pietà.\
+O Dio delle virtù, autore di tutto ciò che è ottimo: infondi nei nostri cuori l'amore del tuo nome e metti in noi un aumento di religione; così che nutrisca ciò che è buono, e ciò che è nutrito lo conserva collo zelo della pietà.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -120,7 +120,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
+O Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -567,7 +567,7 @@ Dal secondo libro dei Re
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio delle virtù, autore di tutto ciò che è ottimo: infondi nei nostri cuori l'amore del tuo nome e metti in noi un aumento di religione; così che nutrisca ciò che è buono, e ciò che è nutrito lo conserva collo zelo della pietà.\
+O Dio delle virtù, autore di tutto ciò che è ottimo: infondi nei nostri cuori l'amore del tuo nome e metti in noi un aumento di religione; così che nutrisca ciò che è buono, e ciò che è nutrito lo conserva collo zelo della pietà.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1116,7 +1116,7 @@ Dal secondo libro dei Re
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
+O Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 

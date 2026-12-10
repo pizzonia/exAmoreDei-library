@@ -268,7 +268,7 @@ Lettura del santo Vangelo secondo Luca
 
 [Luc 16:1-9]{.rubric}
 
-[5]{.v} [n]{.rubric} quell'occasione: Gesù disse ai suoi discepoli questa parabola: C'era un uomo ricco, che aveva un fattore, il quale fu accusato davanti a lui, di dissipargli i beni. Eccetera.
+[5]{.v} n quell'occasione: Gesù disse ai suoi discepoli questa parabola: C'era un uomo ricco, che aveva un fattore, il quale fu accusato davanti a lui, di dissipargli i beni. Eccetera.
 
 [6]{.v} Omelia di san Girolamo Prete
 
@@ -767,7 +767,7 @@ Dal terzo libro dei Re
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[S]{.rubric}'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
+S'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1012,7 +1012,7 @@ Dal terzo libro dei Re
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[S]{.rubric}'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
+S'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 

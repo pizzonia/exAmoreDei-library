@@ -36,7 +36,7 @@ Sermone di sant'Agostino Vescovo
 
 [Sermone 197 sul Tempo, verso la metà]{.rubric}
 
-[6]{.v} [I]{.rubric} figli d'Israele stavano di fronte all'avversali rio da quaranta giorni. I quaranta giorni, a causa delle quattro stagioni e delle quattro parti del mondo, significano la vita presente, nella quale il popolo Cristiano non cessa di combattere contro un Golia e il suo esercito, cioè contro il diavolo e i suoi angeli. E tuttavia esso non potrebbe vincere, se il. vero David Cristo, non fosse disceso col bastone, cioè col mistero della croce. Poiché prima della venuta di Cristo, fratelli carissimi, il demonio se n'andava sciolto, ma venuto Cristo, fece di lui ciò ch'è detto nel Vangelo: «Nessuno può entrare nella casa di un forte e rubargli le sue robe, se prima non lega il forte» [Marc. 3,27]{.rubric}. Venne dunque Cristo e legò il demonio.\
+[6]{.v} I figli d'Israele stavano di fronte all'avversali rio da quaranta giorni. I quaranta giorni, a causa delle quattro stagioni e delle quattro parti del mondo, significano la vita presente, nella quale il popolo Cristiano non cessa di combattere contro un Golia e il suo esercito, cioè contro il diavolo e i suoi angeli. E tuttavia esso non potrebbe vincere, se il. vero David Cristo, non fosse disceso col bastone, cioè col mistero della croce. Poiché prima della venuta di Cristo, fratelli carissimi, il demonio se n'andava sciolto, ma venuto Cristo, fece di lui ciò ch'è detto nel Vangelo: «Nessuno può entrare nella casa di un forte e rubargli le sue robe, se prima non lega il forte» [Marc. 3,27]{.rubric}. Venne dunque Cristo e legò il demonio.\
 [7]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [8]{.v} R. Grazie a Dio.
 
@@ -564,7 +564,7 @@ Dal primo libro dei Re
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 6]{.rubric}\
-[E]{.rubric} in vero, nel manifestarsi a santa Margherita Maria, Gesù mentre insisteva sulla immensità del suo amore, al tempo stesso, in atteggiamento di addolorato, si lamentò dei tanti e tanto gravi oltraggi a sé fatti dall'ingratitudine degli uomini, con queste parole, che dovrebbero sempre essere scolpite nel cuore delle anime buone né mai cancellarsi dalla memoria: «Ecco, disse, quel Cuore che ha tanto amato gli uomini e li ha ricolmati di tutti i benefizi, ma in cambio del suo amore infinito non che trovare gratitudine alcuna, incontrò invece dimenticanza, indifferenza, oltraggi, e questi arrecatigli talora anche da anime a lui obbligate con più stretto debito di speciale amore».\
+E in vero, nel manifestarsi a santa Margherita Maria, Gesù mentre insisteva sulla immensità del suo amore, al tempo stesso, in atteggiamento di addolorato, si lamentò dei tanti e tanto gravi oltraggi a sé fatti dall'ingratitudine degli uomini, con queste parole, che dovrebbero sempre essere scolpite nel cuore delle anime buone né mai cancellarsi dalla memoria: «Ecco, disse, quel Cuore che ha tanto amato gli uomini e li ha ricolmati di tutti i benefizi, ma in cambio del suo amore infinito non che trovare gratitudine alcuna, incontrò invece dimenticanza, indifferenza, oltraggi, e questi arrecatigli talora anche da anime a lui obbligate con più stretto debito di speciale amore».\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -718,7 +718,7 @@ Lettura del santo Vangelo secondo Giovanni
 
 [Medit. 6]{.rubric}
 
-[6]{.v} [E]{.rubric} tu in ogni tentazione rifugiati con diligenza nell'amabile Cuore di Cristo, e mettiti innanzi la sua bontà e carità, e con essa paragona la tua vilezza, malizia, infedeltà, arroganza. Quanta invero è la carità di Cristo che tutti a sé chiama: «Venite a me voi tutti che siete affaticati e oppressi, ed io vi ristorerò» [Matth. 11,28]{.rubric} e così si mostra pronto e brama, per amor nostro, di portare i pesi di tutti e dei singoli! Onde con gran fiducia getta i tuoi peccati nell'abisso della sua carità e ti troverai subito esonerato.\
+[6]{.v} E tu in ogni tentazione rifugiati con diligenza nell'amabile Cuore di Cristo, e mettiti innanzi la sua bontà e carità, e con essa paragona la tua vilezza, malizia, infedeltà, arroganza. Quanta invero è la carità di Cristo che tutti a sé chiama: «Venite a me voi tutti che siete affaticati e oppressi, ed io vi ristorerò» [Matth. 11,28]{.rubric} e così si mostra pronto e brama, per amor nostro, di portare i pesi di tutti e dei singoli! Onde con gran fiducia getta i tuoi peccati nell'abisso della sua carità e ti troverai subito esonerato.\
 [7]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [8]{.v} R. Grazie a Dio.
 
@@ -976,7 +976,7 @@ qual dei redenti non lo prediligerà,\
 e in questo Cuore sceglierà\
 l'eterna dimora?
 
-[8]{.v} [O]{.rubric} Gesù, sia gloria a te,\
+[8]{.v} O Gesù, sia gloria a te,\
 che dal Cuore effondi la grazia,\
 insieme col Padre e lo Spirito Santo\
 per i secoli eterni.\
@@ -1177,7 +1177,7 @@ Lettura del santo Vangelo secondo Giovanni
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 8]{.rubric}\
-[L]{.rubric}'acqua letteralmente non uscì confusa col sangue. Infatti non si sarebbe potuto comprendere dagl'ignoranti, se fosse uscita mescolata col sangue. E forse tutto il sangue uscì da quel corpo divino in segno di tutto l'amore donato, dopo di che uscì l'umore acqueo. Ciò avvenne certamente per un gran mistero, affinché (cioè) prima uscisse dal medesimo corpo il prezzo del riscatto, e poi l'acqua nella quale è significata la moltitudine dei popoli redenta. Poiché ci sono molte acque, molti popoli; tuttavia quelli che appartengono alla fede cristiana formano un solo popolo fedele, cosicché non siano acque, ma acqua che uscì dal costato di Cristo, come nel capo decimo della prima (lettera) ai Corinti dice l'Apostolo: Unico pane, unico corpo formiamo noi tutti quanti partecipiamo di quell'unico pane e di quell'unico calice. E di nuovo agli Efesini, al capo quarto dice: Un solo Dio, una sola fede, un solo battesimo.\
+L'acqua letteralmente non uscì confusa col sangue. Infatti non si sarebbe potuto comprendere dagl'ignoranti, se fosse uscita mescolata col sangue. E forse tutto il sangue uscì da quel corpo divino in segno di tutto l'amore donato, dopo di che uscì l'umore acqueo. Ciò avvenne certamente per un gran mistero, affinché (cioè) prima uscisse dal medesimo corpo il prezzo del riscatto, e poi l'acqua nella quale è significata la moltitudine dei popoli redenta. Poiché ci sono molte acque, molti popoli; tuttavia quelli che appartengono alla fede cristiana formano un solo popolo fedele, cosicché non siano acque, ma acqua che uscì dal costato di Cristo, come nel capo decimo della prima (lettera) ai Corinti dice l'Apostolo: Unico pane, unico corpo formiamo noi tutti quanti partecipiamo di quell'unico pane e di quell'unico calice. E di nuovo agli Efesini, al capo quarto dice: Un solo Dio, una sola fede, un solo battesimo.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -1300,7 +1300,7 @@ Lettura del santo Vangelo secondo Giovanni
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che tieni preparati beni invisibili per quelli che ti amano: infondi nei nostri cuori il sentimento del tuo amore; affinché amando te in tutte e sopra tutte le cose, conseguiamo le tue promesse, che superano ogni desiderio.\
+O Dio, che tieni preparati beni invisibili per quelli che ti amano: infondi nei nostri cuori il sentimento del tuo amore; affinché amando te in tutte e sopra tutte le cose, conseguiamo le tue promesse, che superano ogni desiderio.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1335,12 +1335,12 @@ come fiume a sette correnti,\
 affinché le anime sordide\
 vi laviamo nel sangue dell'Agnello.
 
-[7]{.v} [È]{.rubric} turpe ritornare alle colpe,\
+[7]{.v} È turpe ritornare alle colpe,\
 che lacerano questo Cuore beato:\
 emuliamo invece co' nostri cuori\
 le fiamme rivelatrici d'amore.
 
-[8]{.v} [O]{.rubric} Gesù, gloria sia a te,\
+[8]{.v} O Gesù, gloria sia a te,\
 che dal Cuore effondi la grazia,\
 insieme col Padre e lo Spirito Santo\
 per i secoli eterni.\
@@ -1492,12 +1492,12 @@ come fiume a sette correnti,\
 affinché le anime sordide\
 vi laviamo nel sangue dell'Agnello.
 
-[7]{.v} [È]{.rubric} turpe ritornare alle colpe,\
+[7]{.v} È turpe ritornare alle colpe,\
 che lacerano questo Cuore beato:\
 emuliamo invece co' nostri cuori\
 le fiamme rivelatrici d'amore.
 
-[8]{.v} [O]{.rubric} Gesù, gloria sia a te,\
+[8]{.v} O Gesù, gloria sia a te,\
 che dal Cuore effondi la grazia,\
 insieme col Padre e lo Spirito Santo\
 per i secoli eterni.\
@@ -1537,7 +1537,7 @@ Amen.
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 8]{.rubric}\
-[E]{.rubric} affettano di onorare grandemente il giorno di quel sabato essi che hanno ucciso il Signore del gran giorno, e chiedono istantemente la grazia degna di essi soli, che cioè siano rotte loro le gambe, procurando con intollerabile dolore una morte più crudele ancora della stessa morte a quelli che eran già quasi morti. Ossequenti alla richiesta dei Giudei, i soldati, che erano invasi da simile furore di crudeltà, spezzano le gambe dei due ladroni, avendoli trovati ancor vivi. Ma, avendo visto che Gesù aveva già chinato il capo, e credendolo già spirato, stimano inutile spezzargli le gambe, ma, diffidando alquanto ch'egli fosse ancora morto, con una lancia gli aprono il costato, donde scaturì sangue mescolato con acqua, che voleva essere una certa immagine e primizia della mistica eulogia e del santo battesimo.\
+E affettano di onorare grandemente il giorno di quel sabato essi che hanno ucciso il Signore del gran giorno, e chiedono istantemente la grazia degna di essi soli, che cioè siano rotte loro le gambe, procurando con intollerabile dolore una morte più crudele ancora della stessa morte a quelli che eran già quasi morti. Ossequenti alla richiesta dei Giudei, i soldati, che erano invasi da simile furore di crudeltà, spezzano le gambe dei due ladroni, avendoli trovati ancor vivi. Ma, avendo visto che Gesù aveva già chinato il capo, e credendolo già spirato, stimano inutile spezzargli le gambe, ma, diffidando alquanto ch'egli fosse ancora morto, con una lancia gli aprono il costato, donde scaturì sangue mescolato con acqua, che voleva essere una certa immagine e primizia della mistica eulogia e del santo battesimo.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -2197,7 +2197,7 @@ Lettura del santo Vangelo secondo Luca
 
 [Dalla Lettera Enciclica di Papa Pio XI]{.rubric}
 
-[6]{.v} [È]{.rubric} certo però che fra tutte le pratiche, che spettano propriamente al culto del Sacratissimo Cuore, primeggia, degna di ricordarsi, la pia consacrazione colla quale offriamo al Cuore di Gesù noi e tutte le cose nostre, riconoscendole ricevute dalla eterna carità di Dio. Se non che, conviene che si aggiunga un'altra cosa, l'atto cioè di conveniente espiazione o riparazione, come suol dirsi, da prestarsi al Cuore Sacratissimo di Gesù. E infatti, se nella consacrazione primeggia l'intento di ricambiare l'amore del Creatore coll'amore della creatura, ne segue naturalmente un altro, che dello stesso Amore increato, quando sia o per dimenticanza trascurato o per offesa amareggiato, si debbano risarcire gli oltraggi in qualsiasi modo recatigli: il qual dovere comunemente chiamiamo col nome di riparazione.\
+[6]{.v} È certo però che fra tutte le pratiche, che spettano propriamente al culto del Sacratissimo Cuore, primeggia, degna di ricordarsi, la pia consacrazione colla quale offriamo al Cuore di Gesù noi e tutte le cose nostre, riconoscendole ricevute dalla eterna carità di Dio. Se non che, conviene che si aggiunga un'altra cosa, l'atto cioè di conveniente espiazione o riparazione, come suol dirsi, da prestarsi al Cuore Sacratissimo di Gesù. E infatti, se nella consacrazione primeggia l'intento di ricambiare l'amore del Creatore coll'amore della creatura, ne segue naturalmente un altro, che dello stesso Amore increato, quando sia o per dimenticanza trascurato o per offesa amareggiato, si debbano risarcire gli oltraggi in qualsiasi modo recatigli: il qual dovere comunemente chiamiamo col nome di riparazione.\
 [7]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [8]{.v} R. Grazie a Dio.
 
@@ -2616,7 +2616,7 @@ Egli ha riferito due testimonianze dalle Scritture riguardo alle singole cose ch
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 6]{.rubric}\
-[E]{.rubric} per certo possiamo adottare, in qualche maniera, anche a descrivere questa età nostra, il detto dell'Apostolo: «Dove abbondò il delitto, sovrabbondò la grazia» [Rom. 2,50]{.rubric}: infatti cresciuta di molto la perversità degli uomini, meravigliosamente va pure aumentando, per favore dello Spirito Santo, il numero dei fedeli dell'uno e dell'altro sesso, che con animo più volenteroso si sforzano di dar soddisfazione al divin Cuore per tante ingiurie recategli, che anzi non temono di offrire se stessi a Cristo come vittime. Poiché se taluno vada fra sé ripensando a quanto sin qui abbiamo ricordato e, per così dire, se lo abbia impresso nell'intimo del cuore, dovrà senza dubbio non solo abborrire ogni peccato come sommo male e fuggirlo, ma tutto offrirsi alla volontà di Dio e adoprarsi a risarcire l'onore leso della divina Maestà coll'assidua preghiera, coll'uso di volontarie penitenze e colla paziente sofferenza di quelle prove che ne incolgono, in fine colla vita tutta menata secondo questo spirito di riparazione.\
+E per certo possiamo adottare, in qualche maniera, anche a descrivere questa età nostra, il detto dell'Apostolo: «Dove abbondò il delitto, sovrabbondò la grazia» [Rom. 2,50]{.rubric}: infatti cresciuta di molto la perversità degli uomini, meravigliosamente va pure aumentando, per favore dello Spirito Santo, il numero dei fedeli dell'uno e dell'altro sesso, che con animo più volenteroso si sforzano di dar soddisfazione al divin Cuore per tante ingiurie recategli, che anzi non temono di offrire se stessi a Cristo come vittime. Poiché se taluno vada fra sé ripensando a quanto sin qui abbiamo ricordato e, per così dire, se lo abbia impresso nell'intimo del cuore, dovrà senza dubbio non solo abborrire ogni peccato come sommo male e fuggirlo, ma tutto offrirsi alla volontà di Dio e adoprarsi a risarcire l'onore leso della divina Maestà coll'assidua preghiera, coll'uso di volontarie penitenze e colla paziente sofferenza di quelle prove che ne incolgono, in fine colla vita tutta menata secondo questo spirito di riparazione.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -2727,7 +2727,7 @@ Venne dunque Davide e trovò il popolo dei Giudei in faccia al nemico; e non ess
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 5]{.rubric}\
-[A]{.rubric} quella maniera adunque che la consacrazione professa e conferma l'unione con Cristo, così l'espiazione, e purificando dalle colpe, incomincia la unione stessa, e colla partecipazione dei patimenti di Cristo la perfeziona, e coll'oblazione dei sacrifizi a pro dei fratelli, la porta all'ultimo compimento. E tale appunto fu il disegno della misericordia di Gesù, quando volle svelare a noi il suo Cuore cogli emblemi della sua passione e acceso della fiamma dell'amore, così noi argomentando da una parte la malizia infinita del peccato, ammirando dall'altra la infinita carità del Redentore, detestassimo più vivamente il peccato e più ardentemente ricambiassimo l'amore. E in verità lo spirito di espiazione o di riparazione ebbe sempre le prime e principali parti nel culto con cui si onora il Cuore Sacratissimo di Gesù, ed è certo il più consono all'origine, alla natura, alla efficacia, alle pratiche proprie di questa particolare devozione, come è confermato dalla storia e dalla pratica, dalla sacra liturgia e dagli atti dei Sommi Pontefici.\
+A quella maniera adunque che la consacrazione professa e conferma l'unione con Cristo, così l'espiazione, e purificando dalle colpe, incomincia la unione stessa, e colla partecipazione dei patimenti di Cristo la perfeziona, e coll'oblazione dei sacrifizi a pro dei fratelli, la porta all'ultimo compimento. E tale appunto fu il disegno della misericordia di Gesù, quando volle svelare a noi il suo Cuore cogli emblemi della sua passione e acceso della fiamma dell'amore, così noi argomentando da una parte la malizia infinita del peccato, ammirando dall'altra la infinita carità del Redentore, detestassimo più vivamente il peccato e più ardentemente ricambiassimo l'amore. E in verità lo spirito di espiazione o di riparazione ebbe sempre le prime e principali parti nel culto con cui si onora il Cuore Sacratissimo di Gesù, ed è certo il più consono all'origine, alla natura, alla efficacia, alle pratiche proprie di questa particolare devozione, come è confermato dalla storia e dalla pratica, dalla sacra liturgia e dagli atti dei Sommi Pontefici.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -2953,7 +2953,7 @@ Sermone di san Bernardo Abate
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che nel Cuore del Figlio tuo, ferito pe' nostri peccati, ti degni di effondere pietosamente gli infiniti tesori del tuo amore; concedi, che noi, prestandogli il divoto ossequio della nostra pietà, gli rendiamo anche il dovere di una condegna soddisfazione.\
+O Dio, che nel Cuore del Figlio tuo, ferito pe' nostri peccati, ti degni di effondere pietosamente gli infiniti tesori del tuo amore; concedi, che noi, prestandogli il divoto ossequio della nostra pietà, gli rendiamo anche il dovere di una condegna soddisfazione.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -3225,7 +3225,7 @@ Dal primo libro dei Re
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che tieni preparati beni invisibili per quelli che ti amano: infondi nei nostri cuori il sentimento del tuo amore; affinché amando te in tutte e sopra tutte le cose, conseguiamo le tue promesse, che superano ogni desiderio.\
+O Dio, che tieni preparati beni invisibili per quelli che ti amano: infondi nei nostri cuori il sentimento del tuo amore; affinché amando te in tutte e sopra tutte le cose, conseguiamo le tue promesse, che superano ogni desiderio.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 

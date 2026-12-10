@@ -112,7 +112,7 @@ Lesson from the book of Genesis
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee favourably to hear the prayers of thy people; that we, who are justly punished for our offences, may be mercifully delivered by thy goodness, for the glory of thy Name.\
+O Lord, we beseech thee favourably to hear the prayers of thy people; that we, who are justly punished for our offences, may be mercifully delivered by thy goodness, for the glory of thy Name.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -544,7 +544,7 @@ The foaming billows rage no more:\
 Lo! e’en the very Church’s rock\
 Melts at the crowing of the cock.
 
-[7]{.v} [O]{.rubric} let us then like men arise;\
+[7]{.v} O let us then like men arise;\
 The cock rebukes our slumbering eyes,\
 Bestirs who still in sleep would lie,\
 And shames who would their Lord deny.
@@ -763,7 +763,7 @@ Amen.
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} blest Creator of the light,\
+[3]{.v} O blest Creator of the light,\
 Who mak’st the day with radiance bright,\
 And o’er the forming world didst call\
 The light from chaos first of all;
@@ -783,7 +783,7 @@ The heavenly gate and prize to gain:\
 Each harmful lure aside to cast,\
 And purge away each error past.
 
-[7]{.v} [O]{.rubric} Father, that we ask be done,\
+[7]{.v} O Father, that we ask be done,\
 Through Jesus Christ, thine only Son;\
 Who, with the Holy Ghost and thee,\
 Doth live and reign eternally.\
@@ -1167,7 +1167,7 @@ Lesson from the book of Genesis
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who seest that we put not our trust in anything that we do, mercifully grant that through the protection of the Teacher of the Gentiles we may be defended against all adversity.\
+O God, Who seest that we put not our trust in anything that we do, mercifully grant that through the protection of the Teacher of the Gentiles we may be defended against all adversity.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 

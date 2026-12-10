@@ -94,7 +94,7 @@ De suivre ses traces,\
 Remettez, par son intercession,\
 A vos pauvres serviteurs la dette de leurs péchés.
 
-[7]{.v} [Ô]{.rubric} Christ, Roi très miséricordieux,\
+[7]{.v} Ô Christ, Roi très miséricordieux,\
 Gloire à Vous, ainsi qu’au Père,\
 Avec l’Esprit Paraclet,\
 Maintenant et dans tous les siècles.\
@@ -102,6 +102,41 @@ Ainsi soit-il.
 
 [8]{.v} V. Le Seigneur l’a conduit par des voies de droiture, alléluia.\
 [9]{.v} R. Et il lui a montré le royaume de Dieu, alléluia.
+
+## Capitule Hymne Verset {#o015866848bc .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Si 24:14]{.rubric}
+
+[1]{.v} Dès le commencement et avant tous les siècles, j’ai été créée, et dans la suite des âges je ne cesserai point d’être ; et, dans la demeure sainte, j’ai exercé devant lui mon ministère.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Ô la plus glorieuse des vierges,\
+Élevée au-dessus des astres,\
+Vous nourrissez du lait de votre sein\
+Celui qui vous a créée, devenu petit enfant.
+
+[4]{.v} Vous nous rendez par votre auguste Fils,\
+Ce dont Ève nous avait malheureusement privés :\
+Vous ouvrez les portes du ciel\
+Pour y faire entrer ceux qui pleurent.
+
+[5]{.v} Vous êtes la porte du grand Roi,\
+Et son palais, éclatant de lumière :\
+Nations rachetées, célébrez toutes la vie\
+Qui nous est donnée par cette Vierge.
+
+[6]{.v} Ô Jésus, gloire à vous\
+Qui êtes né de la Vierge,\
+Ainsi qu’au Père et à l’Esprit nourricier,\
+Dans les siècles éternels.\
+Ainsi soit-il.
+
+[7]{.v} V. Vous êtes bénie entre les femmes.\
+[8]{.v} R. Et le fruit de Votre sein est béni.
 
 ## {#o016b19ba5b1 .div}
 
@@ -332,7 +367,7 @@ Que la nuit disparaisse à la vue du soleil.\
 Fuyez, vous aussi, séductions de la nuit,\
 Disparaissez, la lumière revient
 
-[4]{.v} [Ô]{.rubric} Dieu nous vous prions encore,\
+[4]{.v} Ô Dieu nous vous prions encore,\
 Arrachez de nos cœurs ce qui nous est funeste,\
 Et nos voix chanteront\
 Vos louanges en tout temps.
@@ -625,7 +660,7 @@ Vous êtes clément pour les confesseurs :\
 Triomphez de nos crimes\
 En accordant le pardon.
 
-[6]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[6]{.v} À Dieu le Père soit la gloire\
 Et à son Fils unique,\
 Avec l’Esprit Paraclet\
 Maintenant et pour toujours.\
@@ -637,6 +672,25 @@ Amen.
 ## {#o0b125bff52e .div}
 
 [1]{.v} [Ant.]{.rubric} Levez-Vous, \* Seigneur Dieu, que Votre main s’élève. [‡]{.rubric}
+
+## Capitule Répons Verset {#o0b602d5374b .div}
+
+[{du Commun ou de la Fête}]{.rubric}
+
+[Sg 4:1]{.rubric}
+
+[1]{.v} Qu’elle est belle avec éclat la race chaste ! Sa mémoire est immortelle, car elle est connue de Dieu et des hommes.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[3]{.v} [℟.br.]{.rubric} Dieu l’a choisie, et l’a prédestinée, \* Alléluia, alléluia.\
+[4]{.v} R. Dieu l’a choisie, et l’a prédestinée, \* Alléluia, alléluia.\
+[5]{.v} V. Il la fait habiter dans Son tabernacle.\
+[6]{.v} R. Alléluia, alléluia.\
+[7]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
+[8]{.v} R. Dieu l’a choisie, et l’a prédestinée, \* Alléluia, alléluia.
+
+[9]{.v} V. La grâce est répandue sur vos lèvres, alléluia.\
+[10]{.v} R. C’est pourquoi Dieu vous a bénie pour toujours, alléluia.
 
 ## {#o0bce4375803 .div}
 
@@ -885,7 +939,7 @@ Gardez à l’âme sa ferveur,\
 Oh ! que jamais l’atteinte du péché\
 N’apporte à nos cœurs la tiédeur.
 
-[5]{.v} [Ô]{.rubric} Jésus Rédempteur, nous vous, prions\
+[5]{.v} Ô Jésus Rédempteur, nous vous, prions\
 Remplissez-nous de vos lumières.\
 Donnez-nous d’éviter toute chute mortelle,\
 En parcourant en paix le cycle de nos jours.
@@ -1106,7 +1160,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [{du Commun ou de la Fête}]{.rubric}
 
-[1]{.v} [Ô]{.rubric} Jésus, Rédempteur de tous les hommes,\
+[1]{.v} Ô Jésus, Rédempteur de tous les hommes,\
 Vous qu’avant la première aurore,\
 En sa Paternité suprême,\
 Le Père engendra semblable à sa gloire.
@@ -1333,6 +1387,46 @@ Ainsi soit-il.
 [9]{.v} V. La grâce est répandue sur vos lèvres.\
 [10]{.v} R. C’est pourquoi Dieu vous a bénie pour toujours.
 
+## Capitule Hymne Verset {#o18af894ac03 .div}
+
+[{du Psautier du jour}]{.rubric}
+
+[Is 58:1]{.rubric}
+
+[1]{.v} Crie, ne t’arrête pas, fais retentir ta voix comme une trompette, et annonce à Mon peuple ses crimes, et à la maison de Jacob ses péchés.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Ô Jésus, soleil de salut,\
+Resplendissez au plus intime de notre âme,\
+À cette heure où la nuit ayant disparu,\
+Le jour renaît pour réjouir l’univers.
+
+[4]{.v} Dans ce temps riche de bienfaits\
+Donnez-nous des ruisseaux de larmes ;\
+Pour purifier la victime spirituelle,\
+Qu’embrasera une joyeuse charité.
+
+[5]{.v} La source d’où jaillirent nos fautes\
+Répandra des larmes sans fin,\
+Si la verge de la pénitence,\
+Brise la dureté de nos cœurs.
+
+[6]{.v} Le jour se lève, votre jour,\
+Dans lequel tout va refleurir ;\
+Réjouissons-nous, nous aussi,\
+Ramenés par votre main sur la bonne voie.
+
+[7]{.v} Que prosterné devant Vous, l’édifice\
+Du monde vous adore, clémente Trinité,\
+Et renouvelés par la grâce,\
+Nous vous chanterons un cantique nouveau.\
+Ainsi soit-il.
+
+[8]{.v} V. Dieu a ordonné pour toi à Ses Anges.\
+[9]{.v} R. De te garder dans toutes tes voies.
+
 ## {#o18e05c620ac .div}
 
 [1]{.v} [Psaume 137 \[5\]]{.rubric}\
@@ -1465,7 +1559,7 @@ Ainsi soit-il.
 
 [2 Co 11:2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai conçu pour vous une jalousie de Dieu, car je vous ai fiancés à un époux unique, pour vous présenter au Christ comme une vierge pure.\
+[1]{.v} J’ai conçu pour vous une jalousie de Dieu, car je vous ai fiancés à un époux unique, pour vous présenter au Christ comme une vierge pure.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [℟.br.]{.rubric} Dieu la protégera \* De Son regard.\
@@ -1649,6 +1743,41 @@ Vous qui étant Dieu, vivez et régnez dans l’unité du Saint-Esprit, Dieu, po
 
 [1]{.v} [Ant.]{.rubric} Du fond des abîmes, je crie vers Vous, Seigneur.
 
+## Capitule Hymne Verset {#o1e7fc47c72e .div}
+
+[{du Commun ou de la Fête}]{.rubric}
+
+[Si 24:14]{.rubric}
+
+[1]{.v} Dès le commencement et avant tous les siècles, j’ai été créée, et dans la suite des âges je ne cesserai point d’être ; et, dans la demeure sainte, j’ai exercé devant lui mon ministère.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Ô la plus glorieuse des vierges,\
+Élevée au-dessus des astres,\
+Vous nourrissez du lait de votre sein\
+Celui qui vous a créée, devenu petit enfant.
+
+[4]{.v} Vous nous rendez par votre auguste Fils,\
+Ce dont Ève nous avait malheureusement privés :\
+Vous ouvrez les portes du ciel\
+Pour y faire entrer ceux qui pleurent.
+
+[5]{.v} Vous êtes la porte du grand Roi,\
+Et son palais, éclatant de lumière :\
+Nations rachetées, célébrez toutes la vie\
+Qui nous est donnée par cette Vierge.
+
+[6]{.v} Ô Jésus, gloire à vous\
+Qui êtes né de la Vierge,\
+Ainsi qu’au Père et à l’Esprit nourricier,\
+Dans les siècles éternels.\
+Ainsi soit-il.
+
+[7]{.v} V. La grâce est répandue sur vos lèvres.\
+[8]{.v} R. C’est pourquoi Dieu vous a bénie pour toujours.
+
 ## {#o1e891a11be1 .div}
 
 [1]{.v} [Ant.]{.rubric} Toute belle \* vous avez été faite, Sainte Mère de Dieu, et vous êtes pleine de douceur au milieu de vos délices.
@@ -1694,7 +1823,7 @@ Vous qui étant Dieu, vivez et régnez dans l’unité du Saint-Esprit, Dieu, po
 
 [{du Psautier du temps}]{.rubric}
 
-[1]{.v} [C]{.rubric}’est le premier des jours, jour où la Trinité\
+[1]{.v} C’est le premier des jours, jour où la Trinité\
 Dans sa béatitude a créé l’univers,\
 Où le Créateur, en ressuscitant,\
 A terrassé la mort et délivré le monde.
@@ -1714,7 +1843,7 @@ En cette très sainte partie du jour,\
 Chanter nos cantiques, durant les heures du repos,\
 Nous aurons part aux récompenses éternelles.
 
-[5]{.v} [Ô]{.rubric} Jésus, splendeur du Père,\
+[5]{.v} Ô Jésus, splendeur du Père,\
 Nous vous en supplions instamment,\
 Éteignez en nous la flamme des passions,\
 Et gardez-nous de toute action coupable.
@@ -1724,7 +1853,7 @@ Du souffle impur de la concupiscence,\
 C’est à cause de ses feux,\
 Que les feux de l’enfer brûlent avec plus d’ardeur.
 
-[7]{.v} [Ô]{.rubric} Rédempteur du monde, nous vous en supplions\
+[7]{.v} Ô Rédempteur du monde, nous vous en supplions\
 Purifiez-nous, lavez-nous de nos crimes,\
 Et dans votre miséricorde,\
 Accordez-nous les biens de l’éternelle vie.
@@ -2128,7 +2257,7 @@ Et récompense de Vos soldats,\
 Délivrez des liens du crime ceux qui\
 Chantent les louanges de Votre Martyr.
 
-[4]{.v} [À]{.rubric} lui, les joies du monde\
+[4]{.v} À lui, les joies du monde\
 Et les attraits trompeurs dont il repaît,\
 Parurent tout remplis de fiel.\
 C’est pourquoi il est parvenu aux félicités du ciel.
@@ -2138,7 +2267,7 @@ Et les supporta virilement ; ayant répandu\
 Son sang pour Vous,\
 Il jouit de Vos dons éternels.
 
-[6]{.v} [C]{.rubric}’est pour cela que notre prière\
+[6]{.v} C’est pour cela que notre prière\
 Suppliante Vous implore, Dieu de bonté.\
 En ce triomphe de Votre Martyr,\
 Remettez leur offense aux moindres de Vos serviteurs.
@@ -2219,7 +2348,7 @@ Ainsi soit-il.
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez voulu que votre Verbe prît un corps humain à la parole de l’Ange dans le sein de la bienheureuse Vierge Marie ; accordez à ceux qui vous en supplient que, nous qui la croyons véritablement Mère de Dieu, nous soyons secourus auprès de vous grâce à son intercession.\
+Ô Dieu, qui avez voulu que votre Verbe prît un corps humain à la parole de l’Ange dans le sein de la bienheureuse Vierge Marie ; accordez à ceux qui vous en supplient que, nous qui la croyons véritablement Mère de Dieu, nous soyons secourus auprès de vous grâce à son intercession.\
 Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -2393,41 +2522,6 @@ Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne av
 
 [1]{.v} [Ant.]{.rubric} Soyez attentif \* à la voix de ma prière, mon Roi et mon Dieu.
 
-## Capitule Hymne Verset {#o284d07d7237 .div}
-
-[{du Commun ou de la Fête}]{.rubric}
-
-[Si 24:14]{.rubric}
-
-[1]{.v} Dès le commencement et avant tous les siècles, j’ai été créée, et dans la suite des âges je ne cesserai point d’être ; et, dans la demeure sainte, j’ai exercé devant lui mon ministère.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [Ô]{.rubric} la plus glorieuse des vierges,\
-Élevée au-dessus des astres,\
-Vous nourrissez du lait de votre sein\
-Celui qui vous a créée, devenu petit enfant.
-
-[4]{.v} Vous nous rendez par votre auguste Fils,\
-Ce dont Ève nous avait malheureusement privés :\
-Vous ouvrez les portes du ciel\
-Pour y faire entrer ceux qui pleurent.
-
-[5]{.v} Vous êtes la porte du grand Roi,\
-Et son palais, éclatant de lumière :\
-Nations rachetées, célébrez toutes la vie\
-Qui nous est donnée par cette Vierge.
-
-[6]{.v} [Ô]{.rubric} Jésus, gloire à vous\
-Qui êtes né de la Vierge,\
-Ainsi qu’au Père et à l’Esprit nourricier,\
-Dans les siècles éternels.\
-Ainsi soit-il.
-
-[7]{.v} V. La grâce est répandue sur vos lèvres.\
-[8]{.v} R. C’est pourquoi Dieu vous a bénie pour toujours.
-
 ## {#o2859ba88e32 .div}
 
 [1]{.v} [Ant.]{.rubric} Louez \* le Seigneur, Il guérit ceux dont le cœur est brisé, et Il bande leurs plaies.
@@ -2488,7 +2582,7 @@ Vous soutenez les seconds dans les cieux :\
 Ainsi les créatures, issues d’une même origine,\
 Peuplent les lieux les plus divers.
 
-[5]{.v} [Ô]{.rubric} Dieu, donnez à vos enfants\
+[5]{.v} Ô Dieu, donnez à vos enfants\
 Purifiés aux flots de votre sang\
 La grâce d’ignorer les chutes criminelles,\
 Et d’éviter les angoisses de la mort.
@@ -3542,7 +3636,7 @@ Quand la nuit reprendra son tour,\
 Gardés purs par notre réserve,\
 Nous Lui chantions un hymne de gloire.
 
-[5]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[5]{.v} À Dieu le Père soit la gloire\
 Et à Son Fils unique,\
 Avec l’Esprit Consolateur,\
 Maintenant et dans tous les siècles.\
@@ -4020,7 +4114,7 @@ Lecture du Livre de Judith
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui savez que ne pouvons subsister à cause de notre fragilité, au milieu de tant de périls dont nous sommes environnés, accordez-nous la santé de l’âme et du corps, afin qu’avec votre secours nous triomphions des misères que nous souffrons à cause de nos péchés.\
+Ô Dieu, qui savez que ne pouvons subsister à cause de notre fragilité, au milieu de tant de périls dont nous sommes environnés, accordez-nous la santé de l’âme et du corps, afin qu’avec votre secours nous triomphions des misères que nous souffrons à cause de nos péchés.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -4534,7 +4628,7 @@ Dieu qui gardez nos pas, jetez les yeux sur nous !\
 Délivrez-nous du repos si funeste à notre âme,\
 Délivrez-nous du sommeil qui l’accable.
 
-[2]{.v} [Ô]{.rubric} Christ, Dieu de sainteté, nous vous prions,\
+[2]{.v} Ô Christ, Dieu de sainteté, nous vous prions,\
 Grâce et pardon pour nos péchés sans nombre !\
 C’est pour chanter vos louanges que nous nous levons\
 Et que nous brisons le repos de la nuit.
@@ -4599,7 +4693,7 @@ Artisan de l’homme, vous donnâtes à Adam\
 Vos propres traits ; et votre puissance réunit en lui\
 Un noble esprit à un corps sorti de la poussière.
 
-[3]{.v} [L]{.rubric}’envie et l’artifice du démon\
+[3]{.v} L’envie et l’artifice du démon\
 Entraînèrent bientôt la race humaine dans une dégradation honteuse ;\
 Revêtu de la chair, vous êtes venu\
 Rétablir l’œuvre perdue dont vous aviez été l’ouvrier.
@@ -4624,7 +4718,7 @@ La joie pascale de nos âmes,\
 Daignez sauver de la cruelle mort du péché\
 Ceux que vous avez fait renaître à la vie.
 
-[8]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[8]{.v} À Dieu le Père soit la gloire,\
 Ainsi qu’au Fils ressuscité des morts,\
 Et au Consolateur,\
 Durant les siècles éternels.\
@@ -4771,7 +4865,7 @@ Dissipe les brouillards de la terre,\
 L’aspect de cet astre éclatant\
 Vient rendre au monde ses couleurs.
 
-[5]{.v} [Ô]{.rubric} Christ, c’est vous que nous aimons.\
+[5]{.v} Ô Christ, c’est vous que nous aimons.\
 C’est vous seul ! La foi, un cœur pur,\
 Les larmes, les chants, tout en nous vous supplie,\
 Daignez répondre à nos soupirs.
@@ -4901,7 +4995,7 @@ Féconde par le Saint-Esprit,\
 Et son sein donne au monde\
 Le désiré des nations.
 
-[5]{.v} [Ô]{.rubric} Jésus, gloire à vous\
+[5]{.v} Ô Jésus, gloire à vous\
 Qui êtes né de la Vierge,\
 Ainsi qu’au Père et à l’Esprit nourricier,\
 Dans les siècles éternels.\
@@ -5693,7 +5787,7 @@ Qui avez produit le flambeau des jours\
 Vous avez préludé à l’origine de ce monde,\
 En allumant les premiers éclats de ces astres nouveaux.
 
-[4]{.v} [Ô]{.rubric} vous, qui nous apprenez à donner le nom de jour\
+[4]{.v} Ô vous, qui nous apprenez à donner le nom de jour\
 À l’espace qui s’étend du matin jusqu’au soir,\
 Un noir chaos menace encore de nous envelopper :\
 Écoutez nos prières, et voyez nos larmes.
@@ -6199,7 +6293,7 @@ Et ses plus riches possessions,\
 Lui ont paru souillées d’ordure,\
 Il possède les biens célestes dans la gloire.
 
-[7]{.v} [Ô]{.rubric} Christ, Roi de miséricorde,\
+[7]{.v} Ô Christ, Roi de miséricorde,\
 C’est en confessant sans cesse Votre nom,\
 Qu’il a foulé aux pieds les pièges du démon\
 Et le cruel prince de l’enfer.
@@ -6209,7 +6303,7 @@ Empressé à Vous glorifier,\
 En présentant un corps ami du jeûne,\
 Il obtient les festins du ciel.
 
-[9]{.v} [C]{.rubric}’est pourquoi, ô très miséricordieux,\
+[9]{.v} C’est pourquoi, ô très miséricordieux,\
 Nous Vous prions tous humblement,\
 De nous remettre, par égard pour lui\
 Les peines que nous avons méritées.
@@ -6345,41 +6439,6 @@ Ainsi soit-il.
 
 [1]{.v} [Ant.]{.rubric} Vous êtes plus brillant de beauté \* que les enfants des hommes, la grâce est répandue sur vos lèvres.
 
-## Capitule Hymne Verset {#o62b65948a15 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Si 24:14]{.rubric}
-
-[1]{.v} Dès le commencement et avant tous les siècles, j’ai été créée, et dans la suite des âges je ne cesserai point d’être ; et, dans la demeure sainte, j’ai exercé devant lui mon ministère.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [Ô]{.rubric} la plus glorieuse des vierges,\
-Élevée au-dessus des astres,\
-Vous nourrissez du lait de votre sein\
-Celui qui vous a créée, devenu petit enfant.
-
-[4]{.v} Vous nous rendez par votre auguste Fils,\
-Ce dont Ève nous avait malheureusement privés :\
-Vous ouvrez les portes du ciel\
-Pour y faire entrer ceux qui pleurent.
-
-[5]{.v} Vous êtes la porte du grand Roi,\
-Et son palais, éclatant de lumière :\
-Nations rachetées, célébrez toutes la vie\
-Qui nous est donnée par cette Vierge.
-
-[6]{.v} [Ô]{.rubric} Jésus, gloire à vous\
-Qui êtes né de la Vierge,\
-Ainsi qu’au Père et à l’Esprit nourricier,\
-Dans les siècles éternels.\
-Ainsi soit-il.
-
-[7]{.v} V. Vous êtes bénie entre les femmes.\
-[8]{.v} R. Et le fruit de Votre sein est béni.
-
 ## {#o62cb3a5d4d4 .div}
 
 [1]{.v} [Ant.]{.rubric} Je veux Vous bénir \* en ma vie, Seigneur, élever mes mains à Votre Nom, alléluia.
@@ -6494,7 +6553,7 @@ L’abondance de votre vie.
 Debout alors, armés de votre grâce,\
 Nous fuirons les attraits des voluptés.
 
-[4]{.v} [Ô]{.rubric} Dieu, pour chanter vos louanges,\
+[4]{.v} Ô Dieu, pour chanter vos louanges,\
 Nous nous levons aux heures de la nuit,\
 Donnez-nous en retour, donnez à nous tous,\
 Les trésors de la patrie bienheureuse.
@@ -7646,56 +7705,6 @@ Ainsi soit-il.
 
 [1]{.v} [Ant.]{.rubric} Le Seigneur est vivant \* et béni est le Dieu de mon salut.
 
-## Capitule Hymne Verset {#o79d28a4eb6a .div}
-
-[{du Propre des Saints}]{.rubric}
-
-[He 9:11-12]{.rubric}
-
-[1]{.v} Mes Frères : le Christ ayant paru comme grand prêtre des biens à venir, c’est en passant par un tabernacle plus excellent et plus parfait, qui n’est pas construit de main d’homme, c’est-à-dire, qui n’appartient pas à cette création-ci et ce n’est pas avec le sang des boucs et des taureaux mais avec son propre sang qu’Il est entré une fois pour toutes dans le saint des Saints, après avoir acquis une rédemption éternelle.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Que les places résonnent de chants de fête,\
-Que la joie brille au front des habitants,\
-Que les enfants comme les vieillards, à la lueur\
-Des torches, s’avancent en procession.
-
-[4]{.v} Le Christ, mourant sur un arbre cruel\
-Répand ce Sang par tant de plaies,\
-Nous en célébrons la mémoire,\
-Versons au moins des larmes.
-
-[5]{.v} [L]{.rubric}’Adam ancien par son crime avait\
-Gravement perdu le genre humain :\
-L’Adam nouveau, saint et pieux,\
-Redonne la vie à tous les hommes.
-
-[6]{.v} Si le Père souverain a entendu des cieux\
-Le cri puissant du Fils expirant,\
-C’est par Son Sang qu’Il fut apaisé,\
-Et qu’Il nous accorda le pardon.
-
-[7]{.v} Quiconque lave sa robe dans ce Sang\
-Efface les taches et prend l’éclat\
-Empourpré qui le rend soudain semblable\
-Aux Anges et agréable au Roi.
-
-[8]{.v} Que personne ensuite n’ait l’audace de quitter\
-La voie droite : qu’il gagne le but suprême ;\
-Dieu qui nous aide dans la course\
-Lui donnera la noble récompense.
-
-[9]{.v} Soyez-nous propice, Père puissant,\
-Élevez aux sommets des cieux\
-Les rachetés par le Sang du Fils unique\
-Créés à nouveau par l’Esprit de paix.\
-Amen.
-
-[10]{.v} V. Vous nous avez rachetés, Seigneur, par Votre sang.\
-[11]{.v} R. Et Vous avez fait de nous un royaume pour notre Dieu.
-
 ## {#o79f1567b462 .div}
 
 [1]{.v} [Ant.]{.rubric} Au Seigneur, Roi des Apôtres \* Venez, offrons l’adoration, alléluia.
@@ -7728,7 +7737,7 @@ De la mort amère du Christ,\
 Que d’impies serviteurs\
 Avaient tué par un supplice très cruel.
 
-[2]{.v} [L]{.rubric}’ange de vérité l’avait prédit\
+[2]{.v} L’ange de vérité l’avait prédit\
 Dans son discours aux femmes :\
 Bientôt, de sa bouche, le Christ apporterait\
 La joie au troupeau de ses fidèles.
@@ -7748,7 +7757,7 @@ L’éternelle joie pascale des âmes,\
 Libérez de la dure mort du péché\
 Ceux qui sont renés à la vie.
 
-[6]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[6]{.v} À Dieu le Père soit la gloire\
 Et au Fils qui est ressuscité des morts\
 Et au Paraclet,\
 Pour les siècles éternels.\
@@ -7869,7 +7878,7 @@ Mais Joseph, qui était un homme juste et ne voulait point la dénoncer, songea 
 
 [Hymne]{.rubric}
 
-[3]{.v} [L]{.rubric}’oiseau, messager du jour\
+[3]{.v} L’oiseau, messager du jour\
 Appelle de ses chants le retour du soleil,\
 Déjà Jésus, le divin excitateur des âmes,\
 Nous convoque à la vie.
@@ -7884,7 +7893,7 @@ Nos larmes, nos vœux, nos pénitences ;\
 Prions tous, prions avec insistance\
 Un cœur pur ne sommeille jamais.
 
-[6]{.v} [Ô]{.rubric} Christ, venez briser notre sommeil ;\
+[6]{.v} Ô Christ, venez briser notre sommeil ;\
 Venez dissiper les ténèbres des nuits,\
 Venez rompre les chaînes du péché,\
 Venez répandre en nous la lumière nouvelle.
@@ -8052,7 +8061,7 @@ Le crime commun des hommes,\
 Ô victime innocente,\
 Vous sortez de l’auguste sein de la Vierge.
 
-[6]{.v} [À]{.rubric} la vue de votre gloire et de votre puissance,\
+[6]{.v} À la vue de votre gloire et de votre puissance,\
 Et dès que votre nom se fait entendre,\
 Au Ciel et dans les enfers\
 Tout fléchit le genou avec crainte.
@@ -8088,36 +8097,6 @@ Ainsi soit-il.
 ## {#o7ec67b465d2 .div}
 
 [1]{.v} [Ant.]{.rubric} Les bras des pécheurs \* seront brisés, tandis que le Seigneur soutient les justes.
-
-## Capitule Hymne Verset {#o7ed51b6726d .div}
-
-[{du Psautier du jour}]{.rubric}
-
-[Rm 11:33]{.rubric}
-
-[1]{.v} [Ô]{.rubric} profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Déjà le soleil de feu s’en va :\
-Ô vous, lumière éternelle, Unité,\
-Trinité bienheureuse, versez\
-Votre amour dans nos cœurs.
-
-[4]{.v} Le matin, nous chantons vos louanges,\
-Le soir, nous vous prions encore ;\
-Daignez, nous vous en supplions,\
-Que nous vous louions parmi les habitants des cieux.
-
-[5]{.v} Au Père, en même temps au Fils,\
-Et à vous, Esprit Saint,\
-Comme autrefois, ainsi toujours\
-Gloire dans tous les siècles.\
-Ainsi soit-il.
-
-[6]{.v} V. Que la prière du soir s’élève vers Vous, Seigneur.\
-[7]{.v} R. Et que Votre miséricorde descende sur nous.
 
 ## {#o7ee93138142 .div}
 
@@ -8158,7 +8137,7 @@ Chassez loin de nous les légions infernales ;\
 Délivrez-nous de la somnolence,\
 De peur qu’elle n’accable notre nature paresseuse.
 
-[3]{.v} [Ô]{.rubric} Christ, pardonnez, pardonnez à nous tous\
+[3]{.v} Ô Christ, pardonnez, pardonnez à nous tous\
 Qui vivons dans la foi.\
 Donnez-nous les biens que nous vous demandons\
 En chantant nos cantiques.
@@ -8242,7 +8221,7 @@ Vous qui seul faites de grandes choses,\
 À sa prière, s’il vous plaît,\
 Écoutez avec bonté nos supplications.
 
-[7]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[7]{.v} À Dieu le Père soit la gloire\
 Et à son Fils unique,\
 Avec l’Esprit Paraclet,\
 Maintenant et dans tous les siècles.\
@@ -8525,7 +8504,7 @@ Ses plaies étincelant comme des astres\
 Et tout ce qu’ils voient,\
 Ces témoins fidèles le prêchent.
 
-[5]{.v} [Ô]{.rubric} Christ, Roi très clément,\
+[5]{.v} Ô Christ, Roi très clément,\
 Ô Vous, possédez nos cœurs,\
 Pour que notre langue rende à Votre nom\
 Les actions de grâces qui lui sont dues.
@@ -8535,7 +8514,7 @@ L’éternelle joie pascale des âmes,\
 Libérez de la dure mort du péché\
 Ceux qui sont renés à la vie.
 
-[7]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[7]{.v} À Dieu le Père soit la gloire\
 Et au Fils qui est ressuscité des morts\
 Et au Paraclet,\
 Pour les siècles éternels.\
@@ -8708,6 +8687,56 @@ Lecture du saint Évangile selon saint Matthieu
 
 [1]{.v} [Ant.]{.rubric} Heureux ce Saint \* qui a eu confiance dans le Seigneur, a prêché le commandement du Seigneur et a été établi sur sa montagne sainte.
 
+## Capitule Hymne Verset {#o8814715731d .div}
+
+[{du Propre des Saints}]{.rubric}
+
+[He 9:11-12]{.rubric}
+
+[1]{.v} Mes Frères : le Christ ayant paru comme grand prêtre des biens à venir, c’est en passant par un tabernacle plus excellent et plus parfait, qui n’est pas construit de main d’homme, c’est-à-dire, qui n’appartient pas à cette création-ci et ce n’est pas avec le sang des boucs et des taureaux mais avec son propre sang qu’Il est entré une fois pour toutes dans le saint des Saints, après avoir acquis une rédemption éternelle.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Que les places résonnent de chants de fête,\
+Que la joie brille au front des habitants,\
+Que les enfants comme les vieillards, à la lueur\
+Des torches, s’avancent en procession.
+
+[4]{.v} Le Christ, mourant sur un arbre cruel\
+Répand ce Sang par tant de plaies,\
+Nous en célébrons la mémoire,\
+Versons au moins des larmes.
+
+[5]{.v} L’Adam ancien par son crime avait\
+Gravement perdu le genre humain :\
+L’Adam nouveau, saint et pieux,\
+Redonne la vie à tous les hommes.
+
+[6]{.v} Si le Père souverain a entendu des cieux\
+Le cri puissant du Fils expirant,\
+C’est par Son Sang qu’Il fut apaisé,\
+Et qu’Il nous accorda le pardon.
+
+[7]{.v} Quiconque lave sa robe dans ce Sang\
+Efface les taches et prend l’éclat\
+Empourpré qui le rend soudain semblable\
+Aux Anges et agréable au Roi.
+
+[8]{.v} Que personne ensuite n’ait l’audace de quitter\
+La voie droite : qu’il gagne le but suprême ;\
+Dieu qui nous aide dans la course\
+Lui donnera la noble récompense.
+
+[9]{.v} Soyez-nous propice, Père puissant,\
+Élevez aux sommets des cieux\
+Les rachetés par le Sang du Fils unique\
+Créés à nouveau par l’Esprit de paix.\
+Amen.
+
+[10]{.v} V. Vous nous avez rachetés, Seigneur, par Votre sang.\
+[11]{.v} R. Et Vous avez fait de nous un royaume pour notre Dieu.
+
 ## {#o88857b7e867 .div}
 
 [1]{.v} V. Veuillez, Seigneur, bénir.\
@@ -8805,7 +8834,7 @@ Et daignez prendre pitié des pécheurs.
 [3]{.v} R. Mère de Dieu, intercédez pour nous.
 
 [4]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui par la virginité féconde de la bienheureuse Marie, avez procuré au genre humain les avantages du salut éternel ; accordez-nous, s’il vous plaît, de ressentir les effets de l’intercession de celle par qui nous avons eu la grâce de recevoir l’auteur de la vie, notre Seigneur Jésus-Christ, votre Fils. Amen.\
+Ô Dieu, qui par la virginité féconde de la bienheureuse Marie, avez procuré au genre humain les avantages du salut éternel ; accordez-nous, s’il vous plaît, de ressentir les effets de l’intercession de celle par qui nous avons eu la grâce de recevoir l’auteur de la vie, notre Seigneur Jésus-Christ, votre Fils. Amen.\
 [5]{.v} V. Que le secours divin ✠ demeure toujours avec nous.\
 [6]{.v} R. Ainsi soit-il.
 
@@ -8820,7 +8849,7 @@ Priez Dieu pour nous, alléluia.
 [3]{.v} R. Parce que le Seigneur est vraiment ressuscité, alléluia.
 
 [4]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez daigné réjouir le monde par la résurrection de Jésus-Christ, votre Fils ; faites, nous vous en supplions, qu’aidés par sa Mère, la Vierge Marie, nous arrivions à la possession des joies de la vie éternelle. Par le même Christ, notre Seigneur. Amen.\
+Ô Dieu, qui avez daigné réjouir le monde par la résurrection de Jésus-Christ, votre Fils ; faites, nous vous en supplions, qu’aidés par sa Mère, la Vierge Marie, nous arrivions à la possession des joies de la vie éternelle. Par le même Christ, notre Seigneur. Amen.\
 [5]{.v} V. Que le secours divin ✠ demeure toujours avec nous.\
 [6]{.v} R. Ainsi soit-il.
 
@@ -8865,7 +8894,7 @@ Priez Dieu pour nous, alléluia.
 
 ## Hymne {#o8adbee60172 .div}
 
-[1]{.v} [Ô]{.rubric} Dieu dont la puissance soutient tous les êtres,\
+[1]{.v} Ô Dieu dont la puissance soutient tous les êtres,\
 Toujours immuable en votre essence,\
 Vous partagez le temps\
 Par les révolutions de la lumière du jour.
@@ -8918,7 +8947,7 @@ Ainsi soit-il.
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui, en rendant féconde la virginité de la bienheureuse Marie, avez procuré à l’humanité le salut éternel, accordez-nous, nous vous en supplions, de ressentir la puissante intercession de celle par laquelle nous avons reçu l’auteur de la vie Notre-Seigneur Jésus-Christ, votre Fils :\
+Ô Dieu, qui, en rendant féconde la virginité de la bienheureuse Marie, avez procuré à l’humanité le salut éternel, accordez-nous, nous vous en supplions, de ressentir la puissante intercession de celle par laquelle nous avons reçu l’auteur de la vie Notre-Seigneur Jésus-Christ, votre Fils :\
 Lui qui avec Vous vit et règne dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -8958,7 +8987,7 @@ Dissipez-vous, désirs coupables du cœur ;\
 Disparaissez, criminelles souillures\
 Contractées dans les ténèbres de la nuit.
 
-[5]{.v} [Ô]{.rubric} Dieu, nous vous en supplions humblement,\
+[5]{.v} Ô Dieu, nous vous en supplions humblement,\
 Que le matin qui sera pour nous le dernier\
 Nous mette en possession de la lumière éternelle,\
 Nos chants vous le demandent au matin de ce jour.
@@ -9199,25 +9228,6 @@ Vous qui étant Dieu, vivez et régnez dans l’unité du Saint-Esprit, Dieu, po
 [6]{.v} [124:5]{.rubric} Quant à ceux qui se détournent en des voies tortueuses, le Seigneur les emmènera avec ceux qui commettent l’iniquité. \* Que la paix soit sur Israël !\
 [7]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
 [8]{.v} R. Comme il était au commencement, maintenant, et toujours, \* et dans les siècles des siècles. Ainsi soit-il.
-
-## Capitule Répons Verset {#o8f42d09b87b .div}
-
-[{du Commun ou de la Fête}]{.rubric}
-
-[Sg 4:1]{.rubric}
-
-[1]{.v} Qu’elle est belle avec éclat la race chaste ! Sa mémoire est immortelle, car elle est connue de Dieu et des hommes.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[3]{.v} [℟.br.]{.rubric} Dieu l’a choisie, et l’a prédestinée, \* Alléluia, alléluia.\
-[4]{.v} R. Dieu l’a choisie, et l’a prédestinée, \* Alléluia, alléluia.\
-[5]{.v} V. Il la fait habiter dans Son tabernacle.\
-[6]{.v} R. Alléluia, alléluia.\
-[7]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
-[8]{.v} R. Dieu l’a choisie, et l’a prédestinée, \* Alléluia, alléluia.
-
-[9]{.v} V. La grâce est répandue sur vos lèvres, alléluia.\
-[10]{.v} R. C’est pourquoi Dieu vous a bénie pour toujours, alléluia.
 
 ## {#o8ffd7288d8f .div}
 
@@ -9942,7 +9952,7 @@ La pureté sera son aurore,\
 La foi son midi ;\
 Que pour notre âme, il n’ait point de couchant.
 
-[10]{.v} [L]{.rubric}’aurore s’avance dans le ciel :\
+[10]{.v} L’aurore s’avance dans le ciel :\
 Daigne briller à nos yeux comme elle le Père,\
 Le Fils tout entier dans le Père,\
 Et le Père tout entier dans son Verbe.
@@ -10153,6 +10163,25 @@ Notre Père, qui êtes aux cieux, que votre nom soit sanctifié, que votre règn
 [4]{.v} [Absolution.]{.rubric} Exaucez, Seigneur Jésus-Christ, les prières de vos serviteurs, et ayez pitié de nous, vous qui vivez et régnez avec le Père et le Saint-Esprit, dans les siècles des siècles.\
 [5]{.v} R. Ainsi soit-il.
 
+## Capitule Répons Verset {#o9ee88ad2b5c .div}
+
+[{du Commun ou de la Fête}]{.rubric}
+
+[Sg 4:1]{.rubric}
+
+[1]{.v} Qu’elle est belle avec éclat la race chaste ! Sa mémoire est immortelle, car elle est connue de Dieu et des hommes.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[3]{.v} [℟.br.]{.rubric} Dieu l’a choisie, \* Et l’a prédestinée.\
+[4]{.v} R. Dieu l’a choisie, \* Et l’a prédestinée.\
+[5]{.v} V. Il la fait habiter dans Son tabernacle.\
+[6]{.v} R. Et l’a prédestinée.\
+[7]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
+[8]{.v} R. Dieu l’a choisie, \* Et l’a prédestinée.
+
+[9]{.v} V. La grâce est répandue sur vos lèvres.\
+[10]{.v} R. C’est pourquoi Dieu vous a bénie pour toujours.
+
 ## {#o9f3f58697c1 .div}
 
 [1]{.v} [Psaume 51 \[2\]]{.rubric}\
@@ -10167,6 +10196,36 @@ Notre Père, qui êtes aux cieux, que votre nom soit sanctifié, que votre règn
 [10]{.v} [51:11]{.rubric} Je Vous louerai sans fin, parce que Vous avez fait cela ; \* et j’attendrai Votre Nom, parce qu’il est bon, en présence de Vos saints.\
 [11]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
 [12]{.v} R. Comme il était au commencement, maintenant, et toujours, \* et dans les siècles des siècles. Ainsi soit-il.
+
+## Capitule Hymne Verset {#o9f4694d8cea .div}
+
+[{du Psautier du jour}]{.rubric}
+
+[Rm 11:33]{.rubric}
+
+[1]{.v} Ô profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Déjà le soleil de feu s’en va :\
+Ô vous, lumière éternelle, Unité,\
+Trinité bienheureuse, versez\
+Votre amour dans nos cœurs.
+
+[4]{.v} Le matin, nous chantons vos louanges,\
+Le soir, nous vous prions encore ;\
+Daignez, nous vous en supplions,\
+Que nous vous louions parmi les habitants des cieux.
+
+[5]{.v} Au Père, en même temps au Fils,\
+Et à vous, Esprit Saint,\
+Comme autrefois, ainsi toujours\
+Gloire dans tous les siècles.\
+Ainsi soit-il.
+
+[6]{.v} V. Que la prière du soir s’élève vers Vous, Seigneur.\
+[7]{.v} R. Et que Votre miséricorde descende sur nous.
 
 ## {#o9f58d66bd0c .div}
 
@@ -10639,7 +10698,7 @@ Pleurons aux pieds de notre Juge ;\
 Poussons des cris suppliants, et,\
 Prosternés devant notre juge, disons-lui :
 
-[6]{.v} [Ô]{.rubric} Dieu, par nos péchés,\
+[6]{.v} Ô Dieu, par nos péchés,\
 Nous avons offensé votre clémence ;\
 Daignez étendre sur nous\
 Votre pardon
@@ -10778,7 +10837,7 @@ Féconde par le Saint-Esprit,\
 Et son sein donne au monde\
 Le désiré des nations.
 
-[5]{.v} [Ô]{.rubric} Jésus, gloire à vous\
+[5]{.v} Ô Jésus, gloire à vous\
 Qui êtes né de la Vierge,\
 Ainsi qu’au Père et à l’Esprit nourricier,\
 Dans les siècles éternels.\
@@ -10968,6 +11027,61 @@ Ainsi soit-il.
 ## {#oadd6b52a775 .div}
 
 [1]{.v} [Ant.]{.rubric} Le Seigneur vous a bénie \* de sa force et il a anéanti par vous nos ennemis.
+
+## Capitule Hymne Verset {#oae2ca626cb8 .div}
+
+[{du Psautier du jour}]{.rubric}
+
+[Rm 6:9-10]{.rubric}
+
+[1]{.v} Le Christ ressuscité des morts ne meurt plus. La mort sur lui n’aura plus d’empire ; car, mort au péché, il est mort une fois pour toutes et, vivant, Il vit pour Dieu.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Au festin royal de l’Agneau,\
+Convives revêtus de robes blanches,\
+Après le passage de la Mer Rouge,\
+Chantons au Christ notre Chef,
+
+[4]{.v} Dont la divine charité\
+Nous verse à boire Son sang sacré.\
+Son amour est le prêtre\
+Qui immole les membres de Son corps divin.
+
+[5]{.v} L’Ange dévastateur recule\
+Devant le sang qui couvre les portes ;\
+La mer divisée s’enfuit ;\
+Les ennemis sombrent dans les flots.
+
+[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
+C’est Lui la victime pascale,\
+Et, pour les âmes pures,\
+Le pur azyme de sincérité.
+
+[7]{.v} Ô vraie victime envoyée du ciel,\
+Qui commande aux enfers,\
+Rompt les chaînes de la mort,\
+Nous rend les récompenses de la vie.
+
+[8]{.v} Vainqueur, les enfers terrassés,\
+Le Christ déploie ses trophées ;\
+Il ouvre le ciel\
+Et traîne en captif le roi des ténèbres.
+
+[9]{.v} Pour être toujours, ô Jésus,\
+La joie pascale de nos âmes,\
+Délivrez de la mort cruelle du péché\
+Ceux que Vous avez fait renaître à la vie.
+
+[10]{.v} Gloire soit à Dieu le Père,\
+Et au Fils qui ressuscita des morts\
+Et au Paraclet,\
+Pour les siècles éternels.\
+Amen.
+
+[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
+[12]{.v} R. Car le soir tombe, alléluia.
 
 ## Psaumes {#oae41937a80a .div}
 
@@ -11198,7 +11312,7 @@ Et ses plus riches possessions,\
 Lui ont paru souillées d’ordure,\
 Il possède les biens célestes dans la gloire.
 
-[7]{.v} [Ô]{.rubric} Christ, Roi de miséricorde,\
+[7]{.v} Ô Christ, Roi de miséricorde,\
 C’est en confessant sans cesse Votre nom,\
 Qu’il a foulé aux pieds les pièges du démon\
 Et le cruel prince de l’enfer.
@@ -11208,7 +11322,7 @@ Empressé à Vous glorifier,\
 En présentant un corps ami du jeûne,\
 Il obtient les festins du ciel.
 
-[9]{.v} [C]{.rubric}’est pourquoi, ô très miséricordieux,\
+[9]{.v} C’est pourquoi, ô très miséricordieux,\
 Nous Vous prions tous humblement,\
 De nous remettre, par égard pour lui\
 Les peines que nous avons méritées.
@@ -11319,7 +11433,7 @@ Et récompense de Vos soldats,\
 Délivrez des liens du crime ceux qui\
 Chantent les louanges de Votre Martyr.
 
-[2]{.v} [À]{.rubric} lui, les joies du monde\
+[2]{.v} À lui, les joies du monde\
 Et les attraits trompeurs dont il repaît,\
 Parurent tout remplis de fiel.\
 C’est pourquoi il est parvenu aux félicités du ciel.
@@ -11329,7 +11443,7 @@ Et les supporta virilement ; ayant répandu\
 Son sang pour Vous,\
 Il jouit de Vos dons éternels.
 
-[4]{.v} [C]{.rubric}’est pour cela que notre prière\
+[4]{.v} C’est pour cela que notre prière\
 Suppliante Vous implore, Dieu de bonté.\
 En ce triomphe de Votre Martyr,\
 Remettez leur offense aux moindres de Vos serviteurs.
@@ -11414,6 +11528,41 @@ De l’Épître aux Éphésiens
 ## {#ob470edab978 .div}
 
 [1]{.v} [Ant.]{.rubric} Soyez courageux \* dans la guerre ; combattez contre l’ancien serpent, et vous recevrez le royaume éternel. Alléluia.
+
+## Capitule Hymne Verset {#ob4930c3e963 .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Si 24:14]{.rubric}
+
+[1]{.v} Dès le commencement et avant tous les siècles, j’ai été créée, et dans la suite des âges je ne cesserai point d’être ; et, dans la demeure sainte, j’ai exercé devant lui mon ministère.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Ô la plus glorieuse des vierges,\
+Élevée au-dessus des astres,\
+Vous nourrissez du lait de votre sein\
+Celui qui vous a créée, devenu petit enfant.
+
+[4]{.v} Vous nous rendez par votre auguste Fils,\
+Ce dont Ève nous avait malheureusement privés :\
+Vous ouvrez les portes du ciel\
+Pour y faire entrer ceux qui pleurent.
+
+[5]{.v} Vous êtes la porte du grand Roi,\
+Et son palais, éclatant de lumière :\
+Nations rachetées, célébrez toutes la vie\
+Qui nous est donnée par cette Vierge.
+
+[6]{.v} Ô Jésus, gloire à vous\
+Qui êtes né de la Vierge,\
+Ainsi qu’au Père et à l’Esprit nourricier,\
+Dans les siècles éternels.\
+Ainsi soit-il.
+
+[7]{.v} V. Vous êtes bénie entre les femmes, alléluia.\
+[8]{.v} R. Et le fruit de Votre sein est béni, alléluia.
 
 ## {#ob4f16ef9fc1 .div}
 
@@ -11662,7 +11811,7 @@ De suivre ses traces,\
 Remettez, par son intercession,\
 A vos pauvres serviteurs la dette de leurs péchés.
 
-[7]{.v} [Ô]{.rubric} Christ, Roi très miséricordieux,\
+[7]{.v} Ô Christ, Roi très miséricordieux,\
 Gloire à Vous, ainsi qu’au Père,\
 Avec l’Esprit Paraclet,\
 Maintenant et dans tous les siècles.\
@@ -11677,7 +11826,7 @@ Ainsi soit-il.
 
 [2 Co 11:2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai conçu pour vous une jalousie de Dieu, car je vous ai fiancés à un époux unique, pour vous présenter au Christ comme une vierge pure.\
+[1]{.v} J’ai conçu pour vous une jalousie de Dieu, car je vous ai fiancés à un époux unique, pour vous présenter au Christ comme une vierge pure.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [℟.br.]{.rubric} Dieu la protégera de Son regard, \* Alléluia, alléluia.\
@@ -11861,12 +12010,12 @@ Ainsi soit-il.
 
 [Hymne]{.rubric}
 
-[3]{.v} [L]{.rubric}’aurore empourpre le ciel,\
+[3]{.v} L’aurore empourpre le ciel,\
 L’air retentit de louanges,\
 Le monde triomphe dans l’allégresse,\
 L’enfer s’épouvante et frémit.
 
-[4]{.v} [C]{.rubric}’est l’heure où le Roi tout puissant,\
+[4]{.v} C’est l’heure où le Roi tout puissant,\
 Entraîne sur ses pas vers la lumière de vie,\
 L’armée des anciens pères affranchie des ténèbres,\
 Où la mort les retenait captifs.
@@ -11995,7 +12144,7 @@ De l’Épître aux Philippiens
 
 [Hymne]{.rubric}
 
-[3]{.v} [Ô]{.rubric} Dieu dont les mains ont façonné nos corps,\
+[3]{.v} Ô Dieu dont les mains ont façonné nos corps,\
 Dieu, qui seul réglez les lois de l’univers\
 Vous qui avez commandé à la terre\
 De produire en un jour, les reptiles et les fauves :
@@ -12122,7 +12271,7 @@ Vous qui seul faites de grandes choses,\
 À sa prière, s’il vous plaît,\
 Écoutez avec bonté nos supplications.
 
-[7]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[7]{.v} À Dieu le Père soit la gloire\
 Et à son Fils unique,\
 Avec l’Esprit Paraclet,\
 Maintenant et dans tous les siècles.\
@@ -12422,7 +12571,7 @@ Vous-même offrez nos vœux\
 Au Dieu qui, né pour nous,\
 Voulut naître de vous.
 
-[7]{.v} [Ô]{.rubric} Vierge incomparable,\
+[7]{.v} Ô Vierge incomparable,\
 Vierge douce entre toutes,\
 Affranchis du péché,\
 Rendez-nous doux et chastes.
@@ -12470,12 +12619,12 @@ Annonce à tous, les veilles de la nuit\
 Déjà sa voix, guide des voyageurs,\
 Appelle la lumière du soleil.
 
-[5]{.v} [À]{.rubric} cette voix, l’étoile du matin stimulée,\
+[5]{.v} À cette voix, l’étoile du matin stimulée,\
 Vient dissiper les ténèbres de la nuit,\
 À cette voix, les esprits de mensonges,\
 Se retirent et cessent de nous tenter.
 
-[6]{.v} [À]{.rubric} cette voix, le nautonier reprend vigueur,\
+[6]{.v} À cette voix, le nautonier reprend vigueur,\
 Les flots se calment sur la mer,\
 À cette voix, le fondement de l’Église,\
 Pierre, en ses larmes a noyé son forfait.
@@ -12485,12 +12634,12 @@ Le coq réveille ceux qui sont couchés,\
 Il stimule les somnolents,\
 Il fait honte à ceux qui refusent de se lever.
 
-[8]{.v} [À]{.rubric} la voix du coq, l’espoir se ranime\
+[8]{.v} À la voix du coq, l’espoir se ranime\
 Et la santé revient aux malades ;\
 Le fer du larron se remet au fourreau,\
 La confiance renaît dans le cœur du pécheur.
 
-[9]{.v} [Ô]{.rubric} Jésus, nous succombons, jetez sur nous les yeux,\
+[9]{.v} Ô Jésus, nous succombons, jetez sur nous les yeux,\
 Et en nous regardant, corrigez-nous.\
 Votre regard rendra pur notre cœur\
 Et nos larmes laveront nos souillures.
@@ -12508,25 +12657,6 @@ Ainsi soit-il.
 
 [12]{.v} V. Le Seigneur est Roi : Il est revêtu de majesté.\
 [13]{.v} R. La puissance est Son vêtement, et la force Sa ceinture.
-
-## Capitule Répons Verset {#oc5e7184177a .div}
-
-[{du Commun ou de la Fête}]{.rubric}
-
-[Sg 4:1]{.rubric}
-
-[1]{.v} Qu’elle est belle avec éclat la race chaste ! Sa mémoire est immortelle, car elle est connue de Dieu et des hommes.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[3]{.v} [℟.br.]{.rubric} Dieu l’a choisie, \* Et l’a prédestinée.\
-[4]{.v} R. Dieu l’a choisie, \* Et l’a prédestinée.\
-[5]{.v} V. Il la fait habiter dans Son tabernacle.\
-[6]{.v} R. Et l’a prédestinée.\
-[7]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
-[8]{.v} R. Dieu l’a choisie, \* Et l’a prédestinée.
-
-[9]{.v} V. La grâce est répandue sur vos lèvres.\
-[10]{.v} R. C’est pourquoi Dieu vous a bénie pour toujours.
 
 ## {#oc6225ad5a03 .div}
 
@@ -12725,41 +12855,6 @@ Lecture du second Livre des Maccabées
 
 [1]{.v} [Ant.]{.rubric} Levez-Vous, Seigneur, et veillez à mon jugement.
 
-## Capitule Hymne Verset {#oc8783b2feff .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Si 24:14]{.rubric}
-
-[1]{.v} Dès le commencement et avant tous les siècles, j’ai été créée, et dans la suite des âges je ne cesserai point d’être ; et, dans la demeure sainte, j’ai exercé devant lui mon ministère.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [Ô]{.rubric} la plus glorieuse des vierges,\
-Élevée au-dessus des astres,\
-Vous nourrissez du lait de votre sein\
-Celui qui vous a créée, devenu petit enfant.
-
-[4]{.v} Vous nous rendez par votre auguste Fils,\
-Ce dont Ève nous avait malheureusement privés :\
-Vous ouvrez les portes du ciel\
-Pour y faire entrer ceux qui pleurent.
-
-[5]{.v} Vous êtes la porte du grand Roi,\
-Et son palais, éclatant de lumière :\
-Nations rachetées, célébrez toutes la vie\
-Qui nous est donnée par cette Vierge.
-
-[6]{.v} [Ô]{.rubric} Jésus, gloire à vous\
-Qui êtes né de la Vierge,\
-Ainsi qu’au Père et à l’Esprit nourricier,\
-Dans les siècles éternels.\
-Ainsi soit-il.
-
-[7]{.v} V. Vous êtes bénie entre les femmes, alléluia.\
-[8]{.v} R. Et le fruit de Votre sein est béni, alléluia.
-
 ## {#oc8c04c43fbf .div}
 
 [1]{.v} V. Qu’ils sachent que Votre Nom est : le Seigneur.\
@@ -12924,7 +13019,7 @@ De la mort amère du Christ,\
 Que d’impies serviteurs\
 Avaient tué par un supplice très cruel.
 
-[4]{.v} [L]{.rubric}’ange de vérité l’avait prédit\
+[4]{.v} L’ange de vérité l’avait prédit\
 Dans son discours aux femmes :\
 Bientôt, de sa bouche, le Christ apporterait\
 La joie au troupeau de ses fidèles.
@@ -12944,7 +13039,7 @@ L’éternelle joie pascale des âmes,\
 Libérez de la dure mort du péché\
 Ceux qui sont renés à la vie.
 
-[8]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[8]{.v} À Dieu le Père soit la gloire\
 Et au Fils qui est ressuscité des morts\
 Et au Paraclet,\
 Pour les siècles éternels.\
@@ -13490,61 +13585,6 @@ Ainsi soit-il.
 [4]{.v} Seigneur, ayez pitié de nous, car nous Vous avons attendu ; soyez notre bras dès le matin, et notre salut au temps de la tribulation.\
 [5]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [6]{.v} R. Rendons grâces à Dieu.
-
-## Capitule Hymne Verset {#od2ba589141b .div}
-
-[{du Psautier du jour}]{.rubric}
-
-[Rm 6:9-10]{.rubric}
-
-[1]{.v} Le Christ ressuscité des morts ne meurt plus. La mort sur lui n’aura plus d’empire ; car, mort au péché, il est mort une fois pour toutes et, vivant, Il vit pour Dieu.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Au festin royal de l’Agneau,\
-Convives revêtus de robes blanches,\
-Après le passage de la Mer Rouge,\
-Chantons au Christ notre Chef,
-
-[4]{.v} Dont la divine charité\
-Nous verse à boire Son sang sacré.\
-Son amour est le prêtre\
-Qui immole les membres de Son corps divin.
-
-[5]{.v} [L]{.rubric}’Ange dévastateur recule\
-Devant le sang qui couvre les portes ;\
-La mer divisée s’enfuit ;\
-Les ennemis sombrent dans les flots.
-
-[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
-C’est Lui la victime pascale,\
-Et, pour les âmes pures,\
-Le pur azyme de sincérité.
-
-[7]{.v} [Ô]{.rubric} vraie victime envoyée du ciel,\
-Qui commande aux enfers,\
-Rompt les chaînes de la mort,\
-Nous rend les récompenses de la vie.
-
-[8]{.v} Vainqueur, les enfers terrassés,\
-Le Christ déploie ses trophées ;\
-Il ouvre le ciel\
-Et traîne en captif le roi des ténèbres.
-
-[9]{.v} Pour être toujours, ô Jésus,\
-La joie pascale de nos âmes,\
-Délivrez de la mort cruelle du péché\
-Ceux que Vous avez fait renaître à la vie.
-
-[10]{.v} Gloire soit à Dieu le Père,\
-Et au Fils qui ressuscita des morts\
-Et au Paraclet,\
-Pour les siècles éternels.\
-Amen.
-
-[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
-[12]{.v} R. Car le soir tombe, alléluia.
 
 ## {#od300ace71ac .div}
 
@@ -14154,7 +14194,7 @@ Et récompense de Vos soldats,\
 Délivrez des liens du crime ceux qui\
 Chantent les louanges de Votre Martyr.
 
-[4]{.v} [À]{.rubric} lui, les joies du monde\
+[4]{.v} À lui, les joies du monde\
 Et les attraits trompeurs dont il repaît,\
 Parurent tout remplis de fiel.\
 C’est pourquoi il est parvenu aux félicités du ciel.
@@ -14164,7 +14204,7 @@ Et les supporta virilement ; ayant répandu\
 Son sang pour Vous,\
 Il jouit de Vos dons éternels.
 
-[6]{.v} [C]{.rubric}’est pour cela que notre prière\
+[6]{.v} C’est pour cela que notre prière\
 Suppliante Vous implore, Dieu de bonté.\
 En ce triomphe de Votre Martyr,\
 Remettez leur offense aux moindres de Vos serviteurs.
@@ -14203,7 +14243,7 @@ Et en même temps aux petits ruisseaux qui naissent sur la terre,\
 De sorte que l’onde tempère la chaleur,\
 Et l’empêche de réduire en poussière le sol terrestre.
 
-[5]{.v} [Ô]{.rubric} Dieu très bon, versez aussi en ce jour,\
+[5]{.v} Ô Dieu très bon, versez aussi en ce jour,\
 Dans nos cœurs, les dons de l’éternelle grâce ;\
 Gardez-les de l’erreur toujours ancienne,\
 Gardez-les de ses ruses toujours nouvelles.
@@ -14812,7 +14852,7 @@ Le crime commun des hommes,\
 Ô victime innocente,\
 Vous sortez de l’auguste sein de la Vierge.
 
-[6]{.v} [À]{.rubric} la vue de votre gloire et de votre puissance,\
+[6]{.v} À la vue de votre gloire et de votre puissance,\
 Et dès que votre nom se fait entendre,\
 Au Ciel et dans les enfers\
 Tout fléchit le genou avec crainte.
@@ -14969,7 +15009,7 @@ Vous êtes clément pour les confesseurs :\
 Triomphez de nos crimes\
 En accordant le pardon.
 
-[6]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[6]{.v} À Dieu le Père soit la gloire\
 Et à son Fils unique,\
 Avec l’Esprit Paraclet\
 Maintenant et pour toujours.\
@@ -15117,46 +15157,6 @@ Lecture du second Livre des Maccabées
 [11]{.v} [74:11]{.rubric} Et Je briserai toutes les cornes des pécheurs, \* et les cornes du juste se redresseront.\
 [12]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
 [13]{.v} R. Comme il était au commencement, maintenant, et toujours, \* et dans les siècles des siècles. Ainsi soit-il.
-
-## Capitule Hymne Verset {#oe9f2737e1fe .div}
-
-[{du Psautier du jour}]{.rubric}
-
-[Is 58:1]{.rubric}
-
-[1]{.v} Crie, ne t’arrête pas, fais retentir ta voix comme une trompette, et annonce à Mon peuple ses crimes, et à la maison de Jacob ses péchés.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [Ô]{.rubric} Jésus, soleil de salut,\
-Resplendissez au plus intime de notre âme,\
-À cette heure où la nuit ayant disparu,\
-Le jour renaît pour réjouir l’univers.
-
-[4]{.v} Dans ce temps riche de bienfaits\
-Donnez-nous des ruisseaux de larmes ;\
-Pour purifier la victime spirituelle,\
-Qu’embrasera une joyeuse charité.
-
-[5]{.v} La source d’où jaillirent nos fautes\
-Répandra des larmes sans fin,\
-Si la verge de la pénitence,\
-Brise la dureté de nos cœurs.
-
-[6]{.v} Le jour se lève, votre jour,\
-Dans lequel tout va refleurir ;\
-Réjouissons-nous, nous aussi,\
-Ramenés par votre main sur la bonne voie.
-
-[7]{.v} Que prosterné devant Vous, l’édifice\
-Du monde vous adore, clémente Trinité,\
-Et renouvelés par la grâce,\
-Nous vous chanterons un cantique nouveau.\
-Ainsi soit-il.
-
-[8]{.v} V. Dieu a ordonné pour toi à Ses Anges.\
-[9]{.v} R. De te garder dans toutes tes voies.
 
 ## {#oe9f614a3596 .div}
 
@@ -15757,7 +15757,7 @@ Lecture du Livre du Prophète Isaïe
 
 [Hymne]{.rubric}
 
-[3]{.v} [L]{.rubric}’aurore aux flammes d’or déjà se lève.\
+[3]{.v} L’aurore aux flammes d’or déjà se lève.\
 Sortons de cet aveuglement fatal\
 Qui, trop longtemps nous a entraînés\
 Dans les sentiers égarés de l’erreur.
@@ -15874,7 +15874,7 @@ Ainsi soit-il.
 
 [Hymne]{.rubric}
 
-[3]{.v} [Ô]{.rubric} Dieu, puissant créateur de tous les éléments,\
+[3]{.v} Ô Dieu, puissant créateur de tous les éléments,\
 Ô vous qui divisant la masse pesante des eaux,\
 Dégagez de leur sein la terre, et la fixez\
 À jamais dans un stable repos.

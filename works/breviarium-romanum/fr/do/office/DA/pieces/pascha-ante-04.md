@@ -262,6 +262,46 @@ Et c’est à propos qu’il commença ainsi le jour du Sabbat, afin de montrer 
 
 [1]{.v} [Ant.]{.rubric} Femme, personne ne t’a condamnée ?
 
+## Capitule Hymne Verset {#o207a12e32cd .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Ga 4:22-24]{.rubric}
+
+[1]{.v} Mes frères, il est écrit qu’Abraham eut deux fils, l’un de l’esclave, et l’autre de la femme libre. Mais celui de l’esclave naquit selon la chair, et celui de la femme libre, naquit en vertu de la promesse. Cela a été dit par allégorie.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Ô Jésus, soleil de salut,\
+Resplendissez au plus intime de notre âme,\
+À cette heure où la nuit ayant disparu,\
+Le jour renaît pour réjouir l’univers.
+
+[4]{.v} Dans ce temps riche de bienfaits\
+Donnez-nous des ruisseaux de larmes ;\
+Pour purifier la victime spirituelle,\
+Qu’embrasera une joyeuse charité.
+
+[5]{.v} La source d’où jaillirent nos fautes\
+Répandra des larmes sans fin,\
+Si la verge de la pénitence,\
+Brise la dureté de nos cœurs.
+
+[6]{.v} Le jour se lève, votre jour,\
+Dans lequel tout va refleurir ;\
+Réjouissons-nous, nous aussi,\
+Ramenés par votre main sur la bonne voie.
+
+[7]{.v} Que prosterné devant Vous, l’édifice\
+Du monde vous adore, clémente Trinité,\
+Et renouvelés par la grâce,\
+Nous vous chanterons un cantique nouveau.\
+Ainsi soit-il.
+
+[8]{.v} V. Dieu a ordonné pour toi à Ses Anges.\
+[9]{.v} R. De te garder dans toutes tes voies.
+
 ## {#o250177f814f .div}
 
 [2]{.v} V. Veuillez, père, bénir.\
@@ -411,6 +451,58 @@ Lecture du saint Évangile selon saint Jean
 [12]{.v} \* Les anciens d’Israël voyant la face de Moïse rayonnante, l’admirèrent et furent saisis de crainte.\
 [13]{.v} V. Et lorsque Moïse descendit de la montagne de Sinaï, il tenait les deux tables du témoignage, et il ignorait que sa face était rayonnante de lumière depuis l’entretien du Seigneur avec lui.\
 [14]{.v} R. Les anciens d’Israël voyant la face de Moïse rayonnante, l’admirèrent et furent saisis de crainte.
+
+## Capitule Hymne Verset {#o36a0c9381ec .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[He 9:11-12]{.rubric}
+
+[1]{.v} Mes frères : Le Christ ayant paru comme grand prêtre des biens à venir, c’est en passant par un tabernacle plus excellent et plus parfait, qui n’est pas construit de main d’homme, c’est-à-dire, qui n’appartient pas à cette création-ci et ce n’est pas avec le sang des boucs et des taureaux, mais avec son propre sang, qu’il est entré une fois pour toutes dans le saint des Saints, après avoir acquis une rédemption éternelle.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} L’étendard du Roi s’avance,\
+Il resplendit, le mystère de la Croix,\
+Où la vie supporta la mort\
+Et par la mort donna la vie.
+
+[4]{.v} C’est elle qui, blessée\
+Par le fer cruel de la lance,\
+Pour nous laver de nos souillures,\
+Laissa couler l’eau et le sang.
+
+[5]{.v} Ainsi donc se trouve accompli\
+Ce que chanta David en un Psaume fidèle,\
+Quand il annonçait aux nations\
+Que Dieu régnerait par le bois.
+
+[6]{.v} Arbre éclatant, resplendissant,\
+Orné de la pourpre du Roi,\
+Issu d’un lignage assez noble\
+Pour toucher des membres si saints !
+
+[7]{.v} Heureux es-tu, car à ton bois\
+La rançon du monde a pendu,\
+Balance où fut pesé le corps\
+Qui ravit la proie des enfers !
+
+[La strophe suivante se dit à genoux]{.rubric}
+
+[8]{.v} Ô Croix, salut, unique espoir,\
+En ce jour triomphant,\
+Des fidèles augmente la grâce,\
+Des pécheurs efface les crimes.
+
+[9]{.v} Source du salut, Trinité,\
+Que tout esprit Vous glorifie :\
+La Croix nous donne la victoire :\
+Ajoutez-y la récompense.\
+Ainsi soit-il.
+
+[10]{.v} V. Délivrez-moi, Seigneur, du malfaiteur.\
+[11]{.v} R. Sauvez-moi de l’impie.
 
 ## {#o385e4178b10 .div}
 
@@ -705,46 +797,6 @@ Faites, nous vous en supplions, ô Dieu tout-puissant, que, nous mortifiant par 
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [2]{.v} R. Ainsi soit-il.
 
-## Capitule Hymne Verset {#o4946e6d962f .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Ga 4:22-24]{.rubric}
-
-[1]{.v} Mes frères, il est écrit qu’Abraham eut deux fils, l’un de l’esclave, et l’autre de la femme libre. Mais celui de l’esclave naquit selon la chair, et celui de la femme libre, naquit en vertu de la promesse. Cela a été dit par allégorie.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [Ô]{.rubric} Jésus, soleil de salut,\
-Resplendissez au plus intime de notre âme,\
-À cette heure où la nuit ayant disparu,\
-Le jour renaît pour réjouir l’univers.
-
-[4]{.v} Dans ce temps riche de bienfaits\
-Donnez-nous des ruisseaux de larmes ;\
-Pour purifier la victime spirituelle,\
-Qu’embrasera une joyeuse charité.
-
-[5]{.v} La source d’où jaillirent nos fautes\
-Répandra des larmes sans fin,\
-Si la verge de la pénitence,\
-Brise la dureté de nos cœurs.
-
-[6]{.v} Le jour se lève, votre jour,\
-Dans lequel tout va refleurir ;\
-Réjouissons-nous, nous aussi,\
-Ramenés par votre main sur la bonne voie.
-
-[7]{.v} Que prosterné devant Vous, l’édifice\
-Du monde vous adore, clémente Trinité,\
-Et renouvelés par la grâce,\
-Nous vous chanterons un cantique nouveau.\
-Ainsi soit-il.
-
-[8]{.v} V. Dieu a ordonné pour toi à Ses Anges.\
-[9]{.v} R. De te garder dans toutes tes voies.
-
 ## Oraison {#o4967ea09b57 .div}
 
 [{du Propre du Temps}]{.rubric}
@@ -765,7 +817,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [1]{.v} [on omet le deuxième Seigneur, exaucez ma prière]{.rubric}\
 Prions.\
-[Ô]{.rubric} Dieu, fondateur et guide de votre peuple, écartez de lui les fautes qui l’accablent, afin que vous étant toujours agréable, il soit aussi en sécurité sous votre protection.\
+Ô Dieu, fondateur et guide de votre peuple, écartez de lui les fautes qui l’accablent, afin que vous étant toujours agréable, il soit aussi en sécurité sous votre protection.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [2]{.v} R. Ainsi soit-il.
 
@@ -1085,7 +1137,7 @@ Ce n’est donc pas sans motifs que le Sauveur s’excuse de n’avoir accompli 
 
 [1]{.v} [on omet le deuxième Seigneur, exaucez ma prière]{.rubric}\
 Prions.\
-[Ô]{.rubric} Dieu, qui renouvelez le monde par d’ineffables mystères, faites, nous vous en supplions, que votre Église profite de ce que vous avez institué pour la conduire à la bienheureuse éternité, et qu’elle ne soit point privée de votre secours dans ses besoins temporels.\
+Ô Dieu, qui renouvelez le monde par d’ineffables mystères, faites, nous vous en supplions, que votre Église profite de ce que vous avez institué pour la conduire à la bienheureuse éternité, et qu’elle ne soit point privée de votre secours dans ses besoins temporels.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [2]{.v} R. Ainsi soit-il.
 
@@ -1414,7 +1466,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [2]{.v} R. De te garder dans toutes tes voies.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, fondateur et guide de votre peuple, écartez de lui les fautes qui l’accablent, afin que vous étant toujours agréable, il soit aussi en sécurité sous votre protection.\
+Ô Dieu, fondateur et guide de votre peuple, écartez de lui les fautes qui l’accablent, afin que vous étant toujours agréable, il soit aussi en sécurité sous votre protection.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1707,7 +1759,7 @@ Mais la foi droite de l’Église catholique condamne une telle fiction, et la r
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui renouvelez le monde par d’ineffables mystères, faites, nous vous en supplions, que votre Église profite de ce que vous avez institué pour la conduire à la bienheureuse éternité, et qu’elle ne soit point privée de votre secours dans ses besoins temporels.\
+Ô Dieu, qui renouvelez le monde par d’ineffables mystères, faites, nous vous en supplions, que votre Église profite de ce que vous avez institué pour la conduire à la bienheureuse éternité, et qu’elle ne soit point privée de votre secours dans ses besoins temporels.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1859,7 +1911,7 @@ Le jeûne rend les législateurs sages. Il est pour l’âme la meilleure sauveg
 
 [1]{.v} [on omet le deuxième Seigneur, exaucez ma prière]{.rubric}\
 Prions.\
-[Ô]{.rubric} Dieu, qui, par le moyen du jeûne, accordez aux justes la récompense de leurs mérites et aux pécheurs le pardon de leurs fautes, ayez pitié de ceux qui vous supplient, afin que l’aveu de notre culpabilité nous obtienne de recevoir la rémission de nos offenses.\
+Ô Dieu, qui, par le moyen du jeûne, accordez aux justes la récompense de leurs mérites et aux pécheurs le pardon de leurs fautes, ayez pitié de ceux qui vous supplient, afin que l’aveu de notre culpabilité nous obtienne de recevoir la rémission de nos offenses.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [2]{.v} R. Ainsi soit-il.
 
@@ -1940,7 +1992,7 @@ Du Livre de la Genèse
 [2]{.v} R. De te garder dans toutes tes voies.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui, par le moyen du jeûne, accordez aux justes la récompense de leurs mérites et aux pécheurs le pardon de leurs fautes, ayez pitié de ceux qui vous supplient, afin que l’aveu de notre culpabilité nous obtienne de recevoir la rémission de nos offenses.\
+Ô Dieu, qui, par le moyen du jeûne, accordez aux justes la récompense de leurs mérites et aux pécheurs le pardon de leurs fautes, ayez pitié de ceux qui vous supplient, afin que l’aveu de notre culpabilité nous obtienne de recevoir la rémission de nos offenses.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1955,7 +2007,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui, par le moyen du jeûne, accordez aux justes la récompense de leurs mérites et aux pécheurs le pardon de leurs fautes, ayez pitié de ceux qui vous supplient, afin que l’aveu de notre culpabilité nous obtienne de recevoir la rémission de nos offenses.\
+Ô Dieu, qui, par le moyen du jeûne, accordez aux justes la récompense de leurs mérites et aux pécheurs le pardon de leurs fautes, ayez pitié de ceux qui vous supplient, afin que l’aveu de notre culpabilité nous obtienne de recevoir la rémission de nos offenses.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -2181,58 +2233,6 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [9]{.v} V. De ses épaules il te couvrira.\
 [10]{.v} R. Et sous ses ailes, tu espéreras.
 
-## Capitule Hymne Verset {#obdfcf2ece1a .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[He 9:11-12]{.rubric}
-
-[1]{.v} Mes frères : Le Christ ayant paru comme grand prêtre des biens à venir, c’est en passant par un tabernacle plus excellent et plus parfait, qui n’est pas construit de main d’homme, c’est-à-dire, qui n’appartient pas à cette création-ci et ce n’est pas avec le sang des boucs et des taureaux, mais avec son propre sang, qu’il est entré une fois pour toutes dans le saint des Saints, après avoir acquis une rédemption éternelle.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [L]{.rubric}’étendard du Roi s’avance,\
-Il resplendit, le mystère de la Croix,\
-Où la vie supporta la mort\
-Et par la mort donna la vie.
-
-[4]{.v} [C]{.rubric}’est elle qui, blessée\
-Par le fer cruel de la lance,\
-Pour nous laver de nos souillures,\
-Laissa couler l’eau et le sang.
-
-[5]{.v} Ainsi donc se trouve accompli\
-Ce que chanta David en un Psaume fidèle,\
-Quand il annonçait aux nations\
-Que Dieu régnerait par le bois.
-
-[6]{.v} Arbre éclatant, resplendissant,\
-Orné de la pourpre du Roi,\
-Issu d’un lignage assez noble\
-Pour toucher des membres si saints !
-
-[7]{.v} Heureux es-tu, car à ton bois\
-La rançon du monde a pendu,\
-Balance où fut pesé le corps\
-Qui ravit la proie des enfers !
-
-[La strophe suivante se dit à genoux]{.rubric}
-
-[8]{.v} [Ô]{.rubric} Croix, salut, unique espoir,\
-En ce jour triomphant,\
-Des fidèles augmente la grâce,\
-Des pécheurs efface les crimes.
-
-[9]{.v} Source du salut, Trinité,\
-Que tout esprit Vous glorifie :\
-La Croix nous donne la victoire :\
-Ajoutez-y la récompense.\
-Ainsi soit-il.
-
-[10]{.v} V. Délivrez-moi, Seigneur, du malfaiteur.\
-[11]{.v} R. Sauvez-moi de l’impie.
-
 ## Oraison {#oc09acdaaa03 .div}
 
 [{du Propre du Temps}]{.rubric}
@@ -2335,7 +2335,7 @@ Comprenons, mes frères, combien admirable fut la mansuétude du Seigneur. Ceux-
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 2]{.rubric}\
-[C]{.rubric}’est pour toi que Jésus est fatigué du chemin. Nous trouvons Jésus puissant et nous trouvons Jésus faible : fort et faible à la fois. Fort, car au commencement était le Verbe, et le Verbe était en Dieu et le Verbe était Dieu ; et le Verbe était au commencement en Dieu. Veux-tu voir combien ce Fils de Dieu est fort ? Toutes choses ont été faites par lui, et sans lui rien n’a été fait et tout a été fait sans peine. Qu’y a-t-il donc de plus fort que celui par qui toutes choses ont été faites sans peine ? Veux-tu le connaître faible ? Le Verbe s’est fait chair et il a habité parmi nous. La puissance du Christ t’a créé ; la faiblesse du Christ t’a recréé. La puissance du Christ a fait que ce qui n’était pas, fût ; la faiblesse du Christ a fait que ce qui était, ne pérît point. Il nous a créés par sa puissance ; il nous a cherchés par sa faiblesse.\
+C’est pour toi que Jésus est fatigué du chemin. Nous trouvons Jésus puissant et nous trouvons Jésus faible : fort et faible à la fois. Fort, car au commencement était le Verbe, et le Verbe était en Dieu et le Verbe était Dieu ; et le Verbe était au commencement en Dieu. Veux-tu voir combien ce Fils de Dieu est fort ? Toutes choses ont été faites par lui, et sans lui rien n’a été fait et tout a été fait sans peine. Qu’y a-t-il donc de plus fort que celui par qui toutes choses ont été faites sans peine ? Veux-tu le connaître faible ? Le Verbe s’est fait chair et il a habité parmi nous. La puissance du Christ t’a créé ; la faiblesse du Christ t’a recréé. La puissance du Christ a fait que ce qui n’était pas, fût ; la faiblesse du Christ a fait que ce qui était, ne pérît point. Il nous a créés par sa puissance ; il nous a cherchés par sa faiblesse.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -2540,46 +2540,6 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [1]{.v} [Ant.]{.rubric} Vous tous, rois et peuples de la terre, louez Dieu.
 
-## Capitule Hymne Verset {#oe30772c53f9 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Ep 5:1-2]{.rubric}
-
-[1]{.v} Frères, soyez des imitateurs de Dieu, comme des fils bien-aimés, et marchez dans la charité, à l’exemple du Christ qui nous a aimés et s’est livré lui-même pour nous, en offrande à Dieu et en sacrifice d’agréable odeur.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [Ô]{.rubric} Jésus, soleil de salut,\
-Resplendissez au plus intime de notre âme,\
-À cette heure où la nuit ayant disparu,\
-Le jour renaît pour réjouir l’univers.
-
-[4]{.v} Dans ce temps riche de bienfaits\
-Donnez-nous des ruisseaux de larmes ;\
-Pour purifier la victime spirituelle,\
-Qu’embrasera une joyeuse charité.
-
-[5]{.v} La source d’où jaillirent nos fautes\
-Répandra des larmes sans fin,\
-Si la verge de la pénitence,\
-Brise la dureté de nos cœurs.
-
-[6]{.v} Le jour se lève, votre jour,\
-Dans lequel tout va refleurir ;\
-Réjouissons-nous, nous aussi,\
-Ramenés par votre main sur la bonne voie.
-
-[7]{.v} Que prosterné devant Vous, l’édifice\
-Du monde vous adore, clémente Trinité,\
-Et renouvelés par la grâce,\
-Nous vous chanterons un cantique nouveau.\
-Ainsi soit-il.
-
-[8]{.v} V. Dieu a ordonné pour toi à Ses Anges.\
-[9]{.v} R. De te garder dans toutes tes voies.
-
 ## {#oe402e7d5ee4 .div}
 
 [1]{.v} [Ant.]{.rubric} Détruisez ce temple, dit le Seigneur, et après trois jours, je le rebâtirai. Mais il parlait du temple de son corps.
@@ -2621,7 +2581,7 @@ Lecture du saint Évangile selon saint Jean
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 2]{.rubric}\
-[L]{.rubric}’œuvre de guérison commencée par le Seigneur le jour du Sabbat signifie que la création nouvelle devait commencer le jour où l’ancienne s’était terminée. Elle marquait aussi que le Fils de Dieu n’était point, dès le début, assujetti à la loi, mais au-dessus de la loi et qu’il n’était point venu pour abolir la loi, mais pour l’accomplir. En effet, le monde n’a pas été fait par la loi, mais par le Verbe, comme nous le lisons : « C’est par le Verbe du Seigneur que les cieux ont été affermis. » La loi n’est donc point abolie mais accomplie, afin que se fasse le renouvellement de l’homme déjà près de sa ruine. Et c’est pourquoi l’Apôtre dit : « Vous dépouillant du vieil homme, revêtez l’homme nouveau qui a été créé selon Dieu. »\
+L’œuvre de guérison commencée par le Seigneur le jour du Sabbat signifie que la création nouvelle devait commencer le jour où l’ancienne s’était terminée. Elle marquait aussi que le Fils de Dieu n’était point, dès le début, assujetti à la loi, mais au-dessus de la loi et qu’il n’était point venu pour abolir la loi, mais pour l’accomplir. En effet, le monde n’a pas été fait par la loi, mais par le Verbe, comme nous le lisons : « C’est par le Verbe du Seigneur que les cieux ont été affermis. » La loi n’est donc point abolie mais accomplie, afin que se fasse le renouvellement de l’homme déjà près de sa ruine. Et c’est pourquoi l’Apôtre dit : « Vous dépouillant du vieil homme, revêtez l’homme nouveau qui a été créé selon Dieu. »\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -2700,13 +2660,53 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [1]{.v} [Ant.]{.rubric} Si deux d’entre vous s’accordent sur la terre, quelque chose qu’ils demandent, elle leur sera accordée par mon Père, dit le Seigneur.
 
+## Capitule Hymne Verset {#oee014ba64fb .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Ep 5:1-2]{.rubric}
+
+[1]{.v} Frères, soyez des imitateurs de Dieu, comme des fils bien-aimés, et marchez dans la charité, à l’exemple du Christ qui nous a aimés et s’est livré lui-même pour nous, en offrande à Dieu et en sacrifice d’agréable odeur.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Ô Jésus, soleil de salut,\
+Resplendissez au plus intime de notre âme,\
+À cette heure où la nuit ayant disparu,\
+Le jour renaît pour réjouir l’univers.
+
+[4]{.v} Dans ce temps riche de bienfaits\
+Donnez-nous des ruisseaux de larmes ;\
+Pour purifier la victime spirituelle,\
+Qu’embrasera une joyeuse charité.
+
+[5]{.v} La source d’où jaillirent nos fautes\
+Répandra des larmes sans fin,\
+Si la verge de la pénitence,\
+Brise la dureté de nos cœurs.
+
+[6]{.v} Le jour se lève, votre jour,\
+Dans lequel tout va refleurir ;\
+Réjouissons-nous, nous aussi,\
+Ramenés par votre main sur la bonne voie.
+
+[7]{.v} Que prosterné devant Vous, l’édifice\
+Du monde vous adore, clémente Trinité,\
+Et renouvelés par la grâce,\
+Nous vous chanterons un cantique nouveau.\
+Ainsi soit-il.
+
+[8]{.v} V. Dieu a ordonné pour toi à Ses Anges.\
+[9]{.v} R. De te garder dans toutes tes voies.
+
 ## {#oee491589734 .div}
 
 [1]{.v} V. Dieu a ordonné pour toi à Ses Anges.\
 [2]{.v} R. De te garder dans toutes tes voies.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui renouvelez le monde par d’ineffables mystères, faites, nous vous en supplions, que votre Église profite de ce que vous avez institué pour la conduire à la bienheureuse éternité, et qu’elle ne soit point privée de votre secours dans ses besoins temporels.\
+Ô Dieu, qui renouvelez le monde par d’ineffables mystères, faites, nous vous en supplions, que votre Église profite de ce que vous avez institué pour la conduire à la bienheureuse éternité, et qu’elle ne soit point privée de votre secours dans ses besoins temporels.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 

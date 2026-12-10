@@ -35,7 +35,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [3]{.v} R. Amen.
 
 [4]{.v} [Lettura 2]{.rubric}\
-[O]{.rubric} forse che andranno al fuoco eterno quelli che non fecero opere di misericordia: e non vi andranno quelli che rapirono i beni altrui? ovvero trattarono se stessi senza misericordia, distruggendo nei loro cuori il tempio di Dio: quasi che le opere di misericordia giovino a qualche cosa senza l'amore, dicendo l'Apostolo: «Se io distribuissi tutto il mio ai poveri, ma non avessi la carità, non mi giova nulla?» [Cor. 13,3]{.rubric}. E può uno amare il prossimo come se stesso, se non ama se stesso? «Ma chi ama l'iniquità, odia l'anima sua» [Sal 10,5]{.rubric}.\
+O forse che andranno al fuoco eterno quelli che non fecero opere di misericordia: e non vi andranno quelli che rapirono i beni altrui? ovvero trattarono se stessi senza misericordia, distruggendo nei loro cuori il tempio di Dio: quasi che le opere di misericordia giovino a qualche cosa senza l'amore, dicendo l'Apostolo: «Se io distribuissi tutto il mio ai poveri, ma non avessi la carità, non mi giova nulla?» [Cor. 13,3]{.rubric}. E può uno amare il prossimo come se stesso, se non ama se stesso? «Ma chi ama l'iniquità, odia l'anima sua» [Sal 10,5]{.rubric}.\
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 
@@ -129,7 +129,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [3]{.v} R. Amen.
 
 [4]{.v} [Lettura 3]{.rubric}\
-[E]{.rubric} i suoi discepoli, accostatisi, lo pregavano dicendo: Sbrigala, perché ci viene dietro gridando ». I discepoli, ignorando ancora in quel tempo i misteri del Signore, intercedevano a favore della donna Cananea, che un altro Evangelista chiama Siro-fenicia, sia che fossero tocchi di compassione, sia che desiderassero di liberarsi dalla sua importunità, perché ella lo perseguitava colle sue grida come un medico non clemente ma duro. Ed egli in risposta disse: «Non sono stato mandato che alle pecore perdute della casa d'Israele». Non già che egli non fosse mandato anche ai Gentili, ma perché era stato mandato prima ad Israele: ma rifiutandosi questi di ricevere il Vangelo, era giusto che li lasciasse per annunziarlo ai Gentili.\
+E i suoi discepoli, accostatisi, lo pregavano dicendo: Sbrigala, perché ci viene dietro gridando ». I discepoli, ignorando ancora in quel tempo i misteri del Signore, intercedevano a favore della donna Cananea, che un altro Evangelista chiama Siro-fenicia, sia che fossero tocchi di compassione, sia che desiderassero di liberarsi dalla sua importunità, perché ella lo perseguitava colle sue grida come un medico non clemente ma duro. Ed egli in risposta disse: «Non sono stato mandato che alle pecore perdute della casa d'Israele». Non già che egli non fosse mandato anche ai Gentili, ma perché era stato mandato prima ad Israele: ma rifiutandosi questi di ricevere il Vangelo, era giusto che li lasciasse per annunziarlo ai Gentili.\
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 
@@ -226,7 +226,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [2]{.v} R. Che ti custodiscano in tutte le tue vie.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, amatore e retributore dell'innocenza, dirigi a te i cuori dei tuoi servi: affinché, possedendo il fervore del tuo spirito, e si trovino saldi nella fede e attivi nelle opere.\
+O Dio, amatore e retributore dell'innocenza, dirigi a te i cuori dei tuoi servi: affinché, possedendo il fervore del tuo spirito, e si trovino saldi nella fede e attivi nelle opere.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -325,49 +325,9 @@ Ne si può dire, cadendo nell'illusione di molti, che qui si parla solo d'un fuo
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che ci vedi privi d'ogni forza, custodiscici internamente ed esternamente; così che nel corpo siamo preservati da ogni avversità, e nell'anima mondati dai cattivi pensieri.\
+O Dio, che ci vedi privi d'ogni forza, custodiscici internamente ed esternamente; così che nel corpo siamo preservati da ogni avversità, e nell'anima mondati dai cattivi pensieri.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
-
-## Capitolo Inno Verso {#o313f2c449cf .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[2 Cor 6:1-2]{.rubric}
-
-[1]{.v} Vi esortiamo a non ricevere invano la grazia di Dio. Perché egli dice: Ti ho esaudito nel tempo favorevole, e ti ho soccorso nel giorno della salvezza.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} [O]{.rubric} Gesù sole di salvezza,\
-risplendi nell'intimo delle anime\
-ora che, trascorsa la notte,\
-più gradito sulla terra rinasce il giorno.
-
-[4]{.v} In questo tempo così accettevole\
-concedici di lavare con abbondanti lacrime\
-le passioni del cuore,\
-così che la carità le bruci con gioia.
-
-[5]{.v} Dal fonte da cui derivò la colpa\
-fluiranno perenni lacrime,\
-se la virtù della penitenza\
-spezzerà la durezza del cuore.
-
-[6]{.v} Ecco, viene il giorno,\
-il tuo giorno, in cui tutto rifiorisce;\
-fa' che anche noi ci rallegriamo\
-d'essere ricondotti sulla via dalla tua destra.
-
-[7]{.v} [L]{.rubric}'universo intero ti adori,\
-o Trinità clemente;\
-e noi pure, rinnovati dalla grazia,\
-ti canteremo un nuovo cantico.\
-Amen
-
-[8]{.v} V. Iddio ha comandato agli Angeli suoi per te.\
-[9]{.v} R. Che ti custodiscano in tutte le tue vie.
 
 ## {#o329a3f61bb9 .div}
 
@@ -809,6 +769,46 @@ Convertici, o Dio, nostra salvezza e, affinché il digiuno Quaresimale ci riesca
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
+## Capitolo Inno Verso {#o71237690cdc .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[1 Tess 4:1]{.rubric}
+
+[1]{.v} Fratelli: Vi preghiamo e scongiuriamo nel Signore Gesù, che, come avete imparato da noi, in qual modo dobbiate camminare e piacere a Dio, così pure camminiate, affinché diventiate sempre più ricchi.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} O Gesù sole di salvezza,\
+risplendi nell'intimo delle anime\
+ora che, trascorsa la notte,\
+più gradito sulla terra rinasce il giorno.
+
+[4]{.v} In questo tempo così accettevole\
+concedici di lavare con abbondanti lacrime\
+le passioni del cuore,\
+così che la carità le bruci con gioia.
+
+[5]{.v} Dal fonte da cui derivò la colpa\
+fluiranno perenni lacrime,\
+se la virtù della penitenza\
+spezzerà la durezza del cuore.
+
+[6]{.v} Ecco, viene il giorno,\
+il tuo giorno, in cui tutto rifiorisce;\
+fa' che anche noi ci rallegriamo\
+d'essere ricondotti sulla via dalla tua destra.
+
+[7]{.v} L'universo intero ti adori,\
+o Trinità clemente;\
+e noi pure, rinnovati dalla grazia,\
+ti canteremo un nuovo cantico.\
+Amen
+
+[8]{.v} V. Iddio ha comandato agli Angeli suoi per te.\
+[9]{.v} R. Che ti custodiscano in tutte le tue vie.
+
 ## Capitolo Inno Verso {#o7156ca9e884 .div}
 
 [{dal Proprio del tempo}]{.rubric}
@@ -884,46 +884,6 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [1]{.v} [Ant.]{.rubric} Lodate Dio o cieli dei cieli, e tutte le acque.
 
-## Capitolo Inno Verso {#o75f9c5fdd10 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[1 Tess 4:1]{.rubric}
-
-[1]{.v} Fratelli: Vi preghiamo e scongiuriamo nel Signore Gesù, che, come avete imparato da noi, in qual modo dobbiate camminare e piacere a Dio, così pure camminiate, affinché diventiate sempre più ricchi.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} [O]{.rubric} Gesù sole di salvezza,\
-risplendi nell'intimo delle anime\
-ora che, trascorsa la notte,\
-più gradito sulla terra rinasce il giorno.
-
-[4]{.v} In questo tempo così accettevole\
-concedici di lavare con abbondanti lacrime\
-le passioni del cuore,\
-così che la carità le bruci con gioia.
-
-[5]{.v} Dal fonte da cui derivò la colpa\
-fluiranno perenni lacrime,\
-se la virtù della penitenza\
-spezzerà la durezza del cuore.
-
-[6]{.v} Ecco, viene il giorno,\
-il tuo giorno, in cui tutto rifiorisce;\
-fa' che anche noi ci rallegriamo\
-d'essere ricondotti sulla via dalla tua destra.
-
-[7]{.v} [L]{.rubric}'universo intero ti adori,\
-o Trinità clemente;\
-e noi pure, rinnovati dalla grazia,\
-ti canteremo un nuovo cantico.\
-Amen
-
-[8]{.v} V. Iddio ha comandato agli Angeli suoi per te.\
-[9]{.v} R. Che ti custodiscano in tutte le tue vie.
-
 ## {#o76dc9ff1033 .div}
 
 [1]{.v} V. Dègnati, Signore, di benedirmi.\
@@ -956,7 +916,7 @@ Lettura del santo Vangelo secondo Giovanni
 
 [1]{.v} [Si omette il secondo O Signore, esaudisci la mia preghiera]{.rubric}\
 Preghiamo.\
-[O]{.rubric} Dio, amatore e retributore dell'innocenza, dirigi a te i cuori dei tuoi servi: affinché, possedendo il fervore del tuo spirito, e si trovino saldi nella fede e attivi nelle opere.\
+O Dio, amatore e retributore dell'innocenza, dirigi a te i cuori dei tuoi servi: affinché, possedendo il fervore del tuo spirito, e si trovino saldi nella fede e attivi nelle opere.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [2]{.v} R. Amen.
 
@@ -1361,6 +1321,46 @@ Lettura del santo Vangelo secondo Matteo
 
 [1]{.v} [Ant.]{.rubric} Lodate Dio \* o cieli dei cieli, e tutte le acque.
 
+## Capitolo Inno Verso {#ob1691999b7c .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[2 Cor 6:1-2]{.rubric}
+
+[1]{.v} Vi esortiamo a non ricevere invano la grazia di Dio. Perché egli dice: Ti ho esaudito nel tempo favorevole, e ti ho soccorso nel giorno della salvezza.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} O Gesù sole di salvezza,\
+risplendi nell'intimo delle anime\
+ora che, trascorsa la notte,\
+più gradito sulla terra rinasce il giorno.
+
+[4]{.v} In questo tempo così accettevole\
+concedici di lavare con abbondanti lacrime\
+le passioni del cuore,\
+così che la carità le bruci con gioia.
+
+[5]{.v} Dal fonte da cui derivò la colpa\
+fluiranno perenni lacrime,\
+se la virtù della penitenza\
+spezzerà la durezza del cuore.
+
+[6]{.v} Ecco, viene il giorno,\
+il tuo giorno, in cui tutto rifiorisce;\
+fa' che anche noi ci rallegriamo\
+d'essere ricondotti sulla via dalla tua destra.
+
+[7]{.v} L'universo intero ti adori,\
+o Trinità clemente;\
+e noi pure, rinnovati dalla grazia,\
+ti canteremo un nuovo cantico.\
+Amen
+
+[8]{.v} V. Iddio ha comandato agli Angeli suoi per te.\
+[9]{.v} R. Che ti custodiscano in tutte le tue vie.
+
 ## {#ob273ca9ab06 .div}
 
 [1]{.v} V. Iddio ha comandato agli Angeli suoi per te.\
@@ -1618,7 +1618,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [3]{.v} R. Amen.
 
 [4]{.v} [Lettura 2]{.rubric}\
-[A]{.rubric} confermare pertanto la saluberrima conoscenza di questa fede, il Signore aveva interrogato i suoi discepoli che cosa essi credessero e pensassero di lui fra tante opinioni diverse. Fu allora che l'Apostolo Pietro, elevandosi per rivelazione del Padre celeste al disopra delle cose corporali, ed innalzandosi sopra ogni cosa umana, vide cogli occhi dello spirito il Figlio di Dio vivo, e confessò la gloria della sua Divinità; perché non si fermò solo a considerare la sostanza della carne e del sangue: e per questa sublime testimonianza di fede egli piacque tanto, che, dichiarato beato, ricevé come privilegio la fermezza sacra di questa pietra inviolabile su cui è fondata la Chiesa: onde né le porte dell'inferno, né le leggi della morte prevarranno contro di lei: e nello sciogliere e nel legare qualsiasi causa nient'altro è ratificato nei cieli se non ciò che stabilisce la sentenza di Pietro.\
+A confermare pertanto la saluberrima conoscenza di questa fede, il Signore aveva interrogato i suoi discepoli che cosa essi credessero e pensassero di lui fra tante opinioni diverse. Fu allora che l'Apostolo Pietro, elevandosi per rivelazione del Padre celeste al disopra delle cose corporali, ed innalzandosi sopra ogni cosa umana, vide cogli occhi dello spirito il Figlio di Dio vivo, e confessò la gloria della sua Divinità; perché non si fermò solo a considerare la sostanza della carne e del sangue: e per questa sublime testimonianza di fede egli piacque tanto, che, dichiarato beato, ricevé come privilegio la fermezza sacra di questa pietra inviolabile su cui è fondata la Chiesa: onde né le porte dell'inferno, né le leggi della morte prevarranno contro di lei: e nello sciogliere e nel legare qualsiasi causa nient'altro è ratificato nei cieli se non ciò che stabilisce la sentenza di Pietro.\
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 
@@ -1829,7 +1829,7 @@ Lettura del santo Vangelo secondo Luca
 [3]{.v} R. Amen.
 
 [4]{.v} [Lettura 2]{.rubric}\
-[E]{.rubric} cos'è la confessione dei peccati, se non in certo modo un'apertura di piaghe? Perché il veleno del peccato, ch'era pestilenziale all'anima e che vi rimaneva nascosto, trova un'uscita salutare nella confessione. Le rotture infatti della pelle attraggono alla superficie l'umore. E confessando i peccati, che facciam noi, se non aprire uno sfogo al male che si trova nascosto in noi? «Ma Lazzaro piagato era bramoso di sfamarsi delle briciole che cadevano dalla tavola del ricco, ma nessuno gliene dava» [Luc. 16,20]{.rubric}: alla stessa guisa l'orgoglioso popolo Giudaico disdegnava di ammettere qualsiasi Gentile alla conoscenza della legge.\
+E cos'è la confessione dei peccati, se non in certo modo un'apertura di piaghe? Perché il veleno del peccato, ch'era pestilenziale all'anima e che vi rimaneva nascosto, trova un'uscita salutare nella confessione. Le rotture infatti della pelle attraggono alla superficie l'umore. E confessando i peccati, che facciam noi, se non aprire uno sfogo al male che si trova nascosto in noi? «Ma Lazzaro piagato era bramoso di sfamarsi delle briciole che cadevano dalla tavola del ricco, ma nessuno gliene dava» [Luc. 16,20]{.rubric}: alla stessa guisa l'orgoglioso popolo Giudaico disdegnava di ammettere qualsiasi Gentile alla conoscenza della legge.\
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 

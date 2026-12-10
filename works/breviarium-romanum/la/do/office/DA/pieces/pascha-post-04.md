@@ -1097,6 +1097,60 @@ Magnus Athanásius perspícue dixit: Maríam non modo Deíparam, sed étiam Reg�
 [10]{.v} V. Ave, Christi Mater, passiónis sócia, totíus mundi Regína.\
 [11]{.v} R. Et tuam ipsíus ánimam pertransíbit gládius. Allelúja.
 
+## Capitulum Hymnus Versus {#o3de5c7c4bab .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[Jac 1:22-24]{.rubric}
+
+[1]{.v} Caríssimi: Estóte factóres verbi, et non auditóres tantum: falléntes vosmetípsos. Quia si quis audítor est verbi, et non factor, hic comparábitur viro consideránti vultum nativitátis suæ in spéculo: considerávit enim se, et ábiit, et statim oblítus est qualis fúerit.\
+[2]{.v} R. Deo grátias.
+
+[3]{.v} [Hymnus]{.rubric}[{Doxology: Pasch}]{.rubric}\
+Ad régias Agni dapes,\
+Stolis amícti cándidis,\
+Post tránsitum Maris Rubri,\
+Christo canámus Príncipi:
+
+[4]{.v} Divína cujus cáritas\
+Sacrum propínat sánguinem,\
+Almíque membra córporis\
+Amor sacérdos ímmolat.
+
+[5]{.v} Sparsum cruórem póstibus\
+Vastátor horret Ángelus:\
+Fugítque divísum mare;\
+Mergúntur hostes flúctibus.
+
+[6]{.v} Jam Pascha nostrum Christus est\
+Paschális idem víctima,\
+Et pura puris méntibus\
+Sinceritátis ázyma.
+
+[7]{.v} O vera cæli víctima,\
+Subjécta cui sunt tártara,\
+Solúta mortis víncula,\
+Recépta vitæ prǽmia.
+
+[8]{.v} Victor, subáctis ínferis,\
+Trophǽa Christus éxplicat;\
+Cælóque apérto, súbditum\
+Regem tenebrárum trahit.
+
+[9]{.v} Ut sis perénne méntibus\
+Paschále, Jesu, gáudium,\
+A morte dira críminum\
+Vitæ renátos líbera.
+
+[10]{.v} Deo Patri sit glória,\
+Et Fílio, qui a mórtuis\
+Surréxit, ac Paráclito,\
+In sempitérna sǽcula.\
+Amen.
+
+[11]{.v} V. Mane nobíscum, Dómine, allelúja.\
+[12]{.v} R. Quóniam advesperáscit, allelúja.
+
 ## {#o3f4858734f7 .div}
 
 [1]{.v} [Ant.]{.rubric} Dóminus in Sion, allelúja: magnus et excélsus, allelúja.
@@ -1296,60 +1350,6 @@ Qui victor in cælum redis,\
 Cum Patre, et almo Spíritu,\
 In sempitérna sǽcula.\
 Amen.
-
-## Capitulum Hymnus Versus {#o517ac184ee7 .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[Jac 1:22-24]{.rubric}
-
-[1]{.v} Caríssimi: Estóte factóres verbi, et non auditóres tantum: falléntes vosmetípsos. Quia si quis audítor est verbi, et non factor, hic comparábitur viro consideránti vultum nativitátis suæ in spéculo: considerávit enim se, et ábiit, et statim oblítus est qualis fúerit.\
-[2]{.v} R. Deo grátias.
-
-[3]{.v} [Hymnus]{.rubric}[{Doxology: Pasch}]{.rubric}\
-Ad régias Agni dapes,\
-Stolis amícti cándidis,\
-Post tránsitum Maris Rubri,\
-Christo canámus Príncipi:
-
-[4]{.v} Divína cujus cáritas\
-Sacrum propínat sánguinem,\
-Almíque membra córporis\
-Amor sacérdos ímmolat.
-
-[5]{.v} Sparsum cruórem póstibus\
-Vastátor horret Ángelus:\
-Fugítque divísum mare;\
-Mergúntur hostes flúctibus.
-
-[6]{.v} Jam Pascha nostrum Christus est\
-Paschális idem víctima,\
-Et pura puris méntibus\
-Sinceritátis ázyma.
-
-[7]{.v} [O]{.rubric} vera cæli víctima,\
-Subjécta cui sunt tártara,\
-Solúta mortis víncula,\
-Recépta vitæ prǽmia.
-
-[8]{.v} Victor, subáctis ínferis,\
-Trophǽa Christus éxplicat;\
-Cælóque apérto, súbditum\
-Regem tenebrárum trahit.
-
-[9]{.v} Ut sis perénne méntibus\
-Paschále, Jesu, gáudium,\
-A morte dira críminum\
-Vitæ renátos líbera.
-
-[10]{.v} Deo Patri sit glória,\
-Et Fílio, qui a mórtuis\
-Surréxit, ac Paráclito,\
-In sempitérna sǽcula.\
-Amen.
-
-[11]{.v} V. Mane nobíscum, Dómine, allelúja.\
-[12]{.v} R. Quóniam advesperáscit, allelúja.
 
 ## {#o51e000affe8 .div}
 
@@ -1707,6 +1707,40 @@ Tunc ad æquálem Patri Fílium erudítior fides gressu mentis cœpit accédere,
 
 [9]{.v} V. Ascéndo ad Patrem meum, et Patrem vestrum, allelúja.\
 [10]{.v} R. Deum meum, et Deum vestrum, allelúja.
+
+## Capitulum Hymnus Versus {#o6822d2e1d65 .div}
+
+[{ex Proprio Sanctorum}]{.rubric}
+
+[Sir 24:5; 24:7]{.rubric}
+
+[1]{.v} Ego ex ore Altíssimi prodívi, primogénita ante omnem creatúram; ego in altíssimis habitávi, et thronus meus in colúmna nubis.\
+[2]{.v} R. Deo grátias.
+
+[3]{.v} [Hymnus]{.rubric}[{Doxology: Nat}]{.rubric}\
+O gloriósa vírginum,\
+Sublímis inter sídera,\
+Qui te creávit, párvulum\
+Lacténte nutris úbere.
+
+[4]{.v} Quod Heva tristis ábstulit,\
+Tu reddis almo gérmine:\
+Intrent ut astra flébiles,\
+Cæli reclúdis cárdines.
+
+[5]{.v} Tu Regis alti jánua\
+Et aula lucis fúlgida:\
+Vitam datam per Vírginem,\
+Gentes redémptæ, pláudite.
+
+[6]{.v} Jesu, tibi sit glória,\
+Qui natus es de Vírgine,\
+Cum Patre et almo Spíritu,\
+In sempitérna sǽcula.\
+Amen.
+
+[7]{.v} V. María Virgo cælos ascéndit. Allelúja.\
+[8]{.v} R. Cum Christo regnat in ætérnum. Allelúja.
 
 ## {#o68f0ae1fbf7 .div}
 
@@ -3163,40 +3197,6 @@ Nos autem, fratres dilectíssimi, qui philósophi non verbis, sed factis sumus; 
 [11]{.v} V. Illuxérunt coruscatiónes tuæ orbi terræ: vidit et commóta est terra.\
 [12]{.v} R. Multitúdo sónitus aquárum vocem dedérunt nubes, allelúja, allelúja, allelúja.
 
-## Capitulum Hymnus Versus {#obfb0a214178 .div}
-
-[{ex Proprio Sanctorum}]{.rubric}
-
-[Sir 24:5; 24:7]{.rubric}
-
-[1]{.v} Ego ex ore Altíssimi prodívi, primogénita ante omnem creatúram; ego in altíssimis habitávi, et thronus meus in colúmna nubis.\
-[2]{.v} R. Deo grátias.
-
-[3]{.v} [Hymnus]{.rubric}[{Doxology: Nat}]{.rubric}\
-[O]{.rubric} gloriósa vírginum,\
-Sublímis inter sídera,\
-Qui te creávit, párvulum\
-Lacténte nutris úbere.
-
-[4]{.v} Quod Heva tristis ábstulit,\
-Tu reddis almo gérmine:\
-Intrent ut astra flébiles,\
-Cæli reclúdis cárdines.
-
-[5]{.v} Tu Regis alti jánua\
-Et aula lucis fúlgida:\
-Vitam datam per Vírginem,\
-Gentes redémptæ, pláudite.
-
-[6]{.v} Jesu, tibi sit glória,\
-Qui natus es de Vírgine,\
-Cum Patre et almo Spíritu,\
-In sempitérna sǽcula.\
-Amen.
-
-[7]{.v} V. María Virgo cælos ascéndit. Allelúja.\
-[8]{.v} R. Cum Christo regnat in ætérnum. Allelúja.
-
 ## {#oc13173aea09 .div}
 
 [1]{.v} [Ant.]{.rubric} Nimis exaltátus est, allelúja: super omnes deos, allelúja.
@@ -3977,29 +3977,6 @@ Cum Patre, et almo Spíritu,\
 In sempitérna sǽcula.\
 Amen.
 
-## {#oe5cc06be306 .div}
-
-[1]{.v} [Extra Chorum, quando ab uno tantum recitatur Officium dicitur: Jube, Dómine, benedícere; et subjungitur congruens Benedictio.]{.rubric}\
-[2]{.v} V. Jube, domne, benedícere.\
-[3]{.v} [Benedictio.]{.rubric} Ignem sui amóris accéndat Deus in córdibus nostris.\
-[4]{.v} R. Amen.
-
-[5]{.v} [Lectio 6]{.rubric}\
-Ex Lítteris Encýclicis Pii Papæ duodécimi
-
-[Encyclica « Ad cæli Regínam », diei 11 Octobris 1954]{.rubric}
-
-[6]{.v} [E]{.rubric} Christiánæ vetustátis monuméntis, e litúrgicis précibus, ex índito christiáno pópulo religiónis sensu, ex opéribus arte conféctis, úndique collégimus voces quæ ásserunt Deíparam Vírginem regáli dignitáte præstáre; ratiónes étiam, quas sancta theología ex divínæ fídei thesáuro deducéndo ástruit, eándem veritátem prorsus confirmáre argúimus. Tot ex allátis testimóniis quasi latíssime résonans concéntus effícitur, qui extóllit régii honóris præcélsum fastígium Dei hominúmque Matris, cui cuncta creáta subsunt, quæ est: « exaltáta super choros Angelórum ad cæléstia regna ». Cum vero, matúro ponderatóque consílio, persuásum Nobis habeámus magna oritúra esse Ecclésiæ emoluménta, si quasi in suo candelábro rutilántior lucérna pósita, illa sólide probáta véritas maniféstior ómnibus refúlgeat, Apostólica Nostra Potestáte decérnimus et institúimus festum Maríæ Regínæ, quod toto terrárum orbe quotánnis die trigésimo primo mensis maji est celebrándum.\
-[7]{.v} V. Tu autem, Dómine, miserére nobis.\
-[8]{.v} R. Deo grátias.
-
-[9]{.v} R. Signum magnum appáruit in cælo:\
-[10]{.v} \* Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódecim. Allelúja.\
-[11]{.v} V. Cujus Fílius regnat in ætérnum.\
-[12]{.v} R. Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódecim. Allelúja.\
-[13]{.v} V. Glória Patri, et Fílio, \* et Spirítui Sancto.\
-[14]{.v} R. Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódecim. Allelúja.
-
 ## {#oe5d63b67143 .div}
 
 [1]{.v} [Extra Chorum, quando ab uno tantum recitatur Officium dicitur: Jube, Dómine, benedícere; et subjungitur congruens Benedictio.]{.rubric}\
@@ -4352,6 +4329,29 @@ Léctio sancti Evangélii secúndum Marcum
 [12]{.v} \* Ut máneat vobíscum in ætérnum, Spíritum veritátis, allelúja.\
 [13]{.v} V. Si enim non abíero, Paráclitus non véniet ad vos: si autem abíero, mittam eum ad vos.\
 [14]{.v} R. Ut máneat vobíscum in ætérnum, Spíritum veritátis, allelúja.
+
+## {#of5772aa165e .div}
+
+[1]{.v} [Extra Chorum, quando ab uno tantum recitatur Officium dicitur: Jube, Dómine, benedícere; et subjungitur congruens Benedictio.]{.rubric}\
+[2]{.v} V. Jube, domne, benedícere.\
+[3]{.v} [Benedictio.]{.rubric} Ignem sui amóris accéndat Deus in córdibus nostris.\
+[4]{.v} R. Amen.
+
+[5]{.v} [Lectio 6]{.rubric}\
+Ex Lítteris Encýclicis Pii Papæ duodécimi
+
+[Encyclica « Ad cæli Regínam », diei 11 Octobris 1954]{.rubric}
+
+[6]{.v} E Christiánæ vetustátis monuméntis, e litúrgicis précibus, ex índito christiáno pópulo religiónis sensu, ex opéribus arte conféctis, úndique collégimus voces quæ ásserunt Deíparam Vírginem regáli dignitáte præstáre; ratiónes étiam, quas sancta theología ex divínæ fídei thesáuro deducéndo ástruit, eándem veritátem prorsus confirmáre argúimus. Tot ex allátis testimóniis quasi latíssime résonans concéntus effícitur, qui extóllit régii honóris præcélsum fastígium Dei hominúmque Matris, cui cuncta creáta subsunt, quæ est: « exaltáta super choros Angelórum ad cæléstia regna ». Cum vero, matúro ponderatóque consílio, persuásum Nobis habeámus magna oritúra esse Ecclésiæ emoluménta, si quasi in suo candelábro rutilántior lucérna pósita, illa sólide probáta véritas maniféstior ómnibus refúlgeat, Apostólica Nostra Potestáte decérnimus et institúimus festum Maríæ Regínæ, quod toto terrárum orbe quotánnis die trigésimo primo mensis maji est celebrándum.\
+[7]{.v} V. Tu autem, Dómine, miserére nobis.\
+[8]{.v} R. Deo grátias.
+
+[9]{.v} R. Signum magnum appáruit in cælo:\
+[10]{.v} \* Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódecim. Allelúja.\
+[11]{.v} V. Cujus Fílius regnat in ætérnum.\
+[12]{.v} R. Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódecim. Allelúja.\
+[13]{.v} V. Glória Patri, et Fílio, \* et Spirítui Sancto.\
+[14]{.v} R. Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódecim. Allelúja.
 
 ## Capitulum Hymnus Versus {#of5f8bb3b1ae .div}
 

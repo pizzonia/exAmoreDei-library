@@ -263,6 +263,60 @@ From the Holy Gospel according to John
 [13]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
 [14]{.v} R. Now is come salvation, and strength, and the power of his Christ, alleluia, alleluia.
 
+## Chapter Hymn Verse {#o0e455fd0a03 .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[1 Pet 2:11]{.rubric}
+
+[1]{.v} Dearly beloved, I beseech you as strangers and pilgrims, to refrain yourselves from carnal desires which war against the soul.\
+[2]{.v} R. Thanks be to God.
+
+[3]{.v} [Hymn]{.rubric}[{Doxology: Pasch}]{.rubric}\
+At the Lamb’s high feast we sing\
+Praise to our victorious King,\
+Who hath washed us in the tide\
+Flowing from his piercèd side.
+
+[4]{.v} Praise we him whose love divine\
+Gives the guests his blood for wine,\
+Gives his body for the feast,\
+Love the victim, love the priest.
+
+[5]{.v} Where the paschal blood is poured,\
+Death’s dark angel sheathes his sword;\
+Israel’s hosts triumphant go\
+Through the wave that drowns the foe.
+
+[6]{.v} Christ, the Lamb whose blood was shed,\
+Paschal victim, paschal bread;\
+With sincerity and love\
+Eat we manna from above.
+
+[7]{.v} Mighty victim from the sky,\
+Powers of hell beneath thee lie;\
+Death is conquered in the fight;\
+Thou hast brought us life and light.
+
+[8]{.v} Now thy banner thou dost wave;\
+Vanquished Satan and the grave;\
+Angels join his praise to tell —\
+See o’erthrown the prince of hell.
+
+[9]{.v} Paschal triumph, paschal joy,\
+Only sin can this destroy;\
+From the death of sin set free,\
+Souls re-born, dear Lord, in Thee.
+
+[10]{.v} Hymns of glory, songs of praise,\
+Father, unto Thee we raise;\
+Risen Lord, all praise to Thee,\
+Ever with the Spirit be\
+Amen.
+
+[11]{.v} V. Stay with us, O Lord, alleluia.\
+[12]{.v} R. Because it is towards evening, alleluia.
+
 ## {#o0f1a7e30d52 .div}
 
 [2]{.v} V. Grant, Lord, a blessing.\
@@ -657,6 +711,60 @@ Lesson from the book of Revelation
 
 [9]{.v} V. I will give praise unto thy Name, Alleluia.\
 [10]{.v} R. For Thou hast been mine Helper and Defender, Alleluia.
+
+## Chapter Hymn Verse {#o28a3ddcdbab .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Jas 1:17]{.rubric}
+
+[1]{.v} Beloved: Every best gift, and every perfect gift, is from above, coming down from the Father of lights, with whom there is no change, nor shadow of alteration.\
+[2]{.v} R. Thanks be to God.
+
+[3]{.v} [Hymn]{.rubric}[{Doxology: Pasch}]{.rubric}\
+At the Lamb’s high feast we sing\
+Praise to our victorious King,\
+Who hath washed us in the tide\
+Flowing from his piercèd side.
+
+[4]{.v} Praise we him whose love divine\
+Gives the guests his blood for wine,\
+Gives his body for the feast,\
+Love the victim, love the priest.
+
+[5]{.v} Where the paschal blood is poured,\
+Death’s dark angel sheathes his sword;\
+Israel’s hosts triumphant go\
+Through the wave that drowns the foe.
+
+[6]{.v} Christ, the Lamb whose blood was shed,\
+Paschal victim, paschal bread;\
+With sincerity and love\
+Eat we manna from above.
+
+[7]{.v} Mighty victim from the sky,\
+Powers of hell beneath thee lie;\
+Death is conquered in the fight;\
+Thou hast brought us life and light.
+
+[8]{.v} Now thy banner thou dost wave;\
+Vanquished Satan and the grave;\
+Angels join his praise to tell —\
+See o’erthrown the prince of hell.
+
+[9]{.v} Paschal triumph, paschal joy,\
+Only sin can this destroy;\
+From the death of sin set free,\
+Souls re-born, dear Lord, in Thee.
+
+[10]{.v} Hymns of glory, songs of praise,\
+Father, unto Thee we raise;\
+Risen Lord, all praise to Thee,\
+Ever with the Spirit be\
+Amen.
+
+[11]{.v} V. Stay with us, O Lord, alleluia.\
+[12]{.v} R. Because it is towards evening, alleluia.
 
 ## {#o28c021b9f07 .div}
 
@@ -1702,7 +1810,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who dost every year gladden us by the solemn memorial of thine Apostles Philip and James, grant us grace, we beseech thee, not only to rejoice because of their worthy deeds, but also to tread in their footsteps.\
+O God, Who dost every year gladden us by the solemn memorial of thine Apostles Philip and James, grant us grace, we beseech thee, not only to rejoice because of their worthy deeds, but also to tread in their footsteps.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1782,7 +1890,7 @@ Therefore the Evangelist relateth that the Angel brought his Name from heaven, s
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, of Whom it cometh that the minds of thy faithful people be all of one will, grant unto the same thy people that they may love the thing which Thou commandest, and desire that which Thou dost promise, that so, amid the sundry and manifold changes of the world, our hearts may surely there be fixed, where true joys are to be found.\
+O God, of Whom it cometh that the minds of thy faithful people be all of one will, grant unto the same thy people that they may love the thing which Thou commandest, and desire that which Thou dost promise, that so, amid the sundry and manifold changes of the world, our hearts may surely there be fixed, where true joys are to be found.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2511,7 +2619,7 @@ Lesson from the book of Revelation
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who dost every year gladden us by the solemn memorial of thine Apostles Philip and James, grant us grace, we beseech thee, not only to rejoice because of their worthy deeds, but also to tread in their footsteps.\
+O God, Who dost every year gladden us by the solemn memorial of thine Apostles Philip and James, grant us grace, we beseech thee, not only to rejoice because of their worthy deeds, but also to tread in their footsteps.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2524,7 +2632,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who dost every year gladden us by the solemn memorial of thine Apostles Philip and James, grant us grace, we beseech thee, not only to rejoice because of their worthy deeds, but also to tread in their footsteps.\
+O God, Who dost every year gladden us by the solemn memorial of thine Apostles Philip and James, grant us grace, we beseech thee, not only to rejoice because of their worthy deeds, but also to tread in their footsteps.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2650,60 +2758,6 @@ From the Sermons of Pope St. Leo (the Great)
 [10]{.v} \* He that abideth in Me, and I in him, the same bringeth forth much fruit, alleluia, alleluia.\
 [11]{.v} V. As the Father hath loved Me, so have I loved you.\
 [12]{.v} R. He that abideth in Me, and I in him, the same bringeth forth much fruit, alleluia, alleluia.
-
-## Chapter Hymn Verse {#obaaeb1bba11 .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[1 Pet 2:11]{.rubric}
-
-[1]{.v} Dearly beloved, I beseech you as strangers and pilgrims, to refrain yourselves from carnal desires which war against the soul.\
-[2]{.v} R. Thanks be to God.
-
-[3]{.v} [Hymn]{.rubric}[{Doxology: Pasch}]{.rubric}\
-At the Lamb’s high feast we sing\
-Praise to our victorious King,\
-Who hath washed us in the tide\
-Flowing from his piercèd side.
-
-[4]{.v} Praise we him whose love divine\
-Gives the guests his blood for wine,\
-Gives his body for the feast,\
-Love the victim, love the priest.
-
-[5]{.v} Where the paschal blood is poured,\
-Death’s dark angel sheathes his sword;\
-Israel’s hosts triumphant go\
-Through the wave that drowns the foe.
-
-[6]{.v} Christ, the Lamb whose blood was shed,\
-Paschal victim, paschal bread;\
-With sincerity and love\
-Eat we manna from above.
-
-[7]{.v} Mighty victim from the sky,\
-Powers of hell beneath thee lie;\
-Death is conquered in the fight;\
-Thou hast brought us life and light.
-
-[8]{.v} Now thy banner thou dost wave;\
-Vanquished Satan and the grave;\
-Angels join his praise to tell —\
-See o’erthrown the prince of hell.
-
-[9]{.v} Paschal triumph, paschal joy,\
-Only sin can this destroy;\
-From the death of sin set free,\
-Souls re-born, dear Lord, in Thee.
-
-[10]{.v} Hymns of glory, songs of praise,\
-Father, unto Thee we raise;\
-Risen Lord, all praise to Thee,\
-Ever with the Spirit be\
-Amen.
-
-[11]{.v} V. Stay with us, O Lord, alleluia.\
-[12]{.v} R. Because it is towards evening, alleluia.
 
 ## {#obad99ef1774 .div}
 
@@ -2984,7 +3038,7 @@ Sermon from St. Augustine, Bishop (of Hippo)
 [2]{.v} R. Because it is towards evening, alleluia.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, of Whom it cometh that the minds of thy faithful people be all of one will, grant unto the same thy people that they may love the thing which Thou commandest, and desire that which Thou dost promise, that so, amid the sundry and manifold changes of the world, our hearts may surely there be fixed, where true joys are to be found.\
+O God, of Whom it cometh that the minds of thy faithful people be all of one will, grant unto the same thy people that they may love the thing which Thou commandest, and desire that which Thou dost promise, that so, amid the sundry and manifold changes of the world, our hearts may surely there be fixed, where true joys are to be found.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3131,7 +3185,7 @@ Amen.
 [4]{.v} R. Amen.
 
 [5]{.v} [Reading 8]{.rubric}\
-[I]{.rubric} say that the second birth was more glorious than the first. For now, the God of majesty proclaimeth himself as his father. Then, the carpenter Joseph was so accounted. And although it was the Holy Ghost through whom the Lord was born and baptized, yet the Father, whose voice was heard from heaven, is greater than the father who laboured on earth. Therefore Joseph the workman on earth was supposed to be the father of the Lord and Saviour. But God, the true Father of our Lord Jesus Christ, is also a workman, and cannot be excluded from those who work at the carpenter's trade.\
+I say that the second birth was more glorious than the first. For now, the God of majesty proclaimeth himself as his father. Then, the carpenter Joseph was so accounted. And although it was the Holy Ghost through whom the Lord was born and baptized, yet the Father, whose voice was heard from heaven, is greater than the father who laboured on earth. Therefore Joseph the workman on earth was supposed to be the father of the Lord and Saviour. But God, the true Father of our Lord Jesus Christ, is also a workman, and cannot be excluded from those who work at the carpenter's trade.\
 [6]{.v} V. But thou, O Lord, have mercy upon us.\
 [7]{.v} R. Thanks be to God.
 
@@ -3572,7 +3626,7 @@ Amid these and other miracles, while the disciples were still troubled with fear
 [2]{.v} R. Let heaven and earth rejoice, alleluia.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Whose Son hath humbled Himself, and Who hast through Him raised up the whole world, grant to thy faithful people everlasting joy; and as Thou hast delivered them from the bitter pains of eternal death, make them to be glad for ever in thy presence.\
+O God, Whose Son hath humbled Himself, and Who hast through Him raised up the whole world, grant to thy faithful people everlasting joy; and as Thou hast delivered them from the bitter pains of eternal death, make them to be glad for ever in thy presence.\
 Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3793,60 +3847,6 @@ Lesson from the Acts of the Apostles
 [10]{.v} \* In that he liveth, he liveth unto God, alleluia, alleluia.\
 [11]{.v} V. He died once for the sins, and he rose for our justification.\
 [12]{.v} R. In that he liveth, he liveth unto God, alleluia, alleluia.
-
-## Chapter Hymn Verse {#of12e0bc4a8b .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Jas 1:17]{.rubric}
-
-[1]{.v} Beloved: Every best gift, and every perfect gift, is from above, coming down from the Father of lights, with whom there is no change, nor shadow of alteration.\
-[2]{.v} R. Thanks be to God.
-
-[3]{.v} [Hymn]{.rubric}[{Doxology: Pasch}]{.rubric}\
-At the Lamb’s high feast we sing\
-Praise to our victorious King,\
-Who hath washed us in the tide\
-Flowing from his piercèd side.
-
-[4]{.v} Praise we him whose love divine\
-Gives the guests his blood for wine,\
-Gives his body for the feast,\
-Love the victim, love the priest.
-
-[5]{.v} Where the paschal blood is poured,\
-Death’s dark angel sheathes his sword;\
-Israel’s hosts triumphant go\
-Through the wave that drowns the foe.
-
-[6]{.v} Christ, the Lamb whose blood was shed,\
-Paschal victim, paschal bread;\
-With sincerity and love\
-Eat we manna from above.
-
-[7]{.v} Mighty victim from the sky,\
-Powers of hell beneath thee lie;\
-Death is conquered in the fight;\
-Thou hast brought us life and light.
-
-[8]{.v} Now thy banner thou dost wave;\
-Vanquished Satan and the grave;\
-Angels join his praise to tell —\
-See o’erthrown the prince of hell.
-
-[9]{.v} Paschal triumph, paschal joy,\
-Only sin can this destroy;\
-From the death of sin set free,\
-Souls re-born, dear Lord, in Thee.
-
-[10]{.v} Hymns of glory, songs of praise,\
-Father, unto Thee we raise;\
-Risen Lord, all praise to Thee,\
-Ever with the Spirit be\
-Amen.
-
-[11]{.v} V. Stay with us, O Lord, alleluia.\
-[12]{.v} R. Because it is towards evening, alleluia.
 
 ## Chapter Hymn Verse {#of19881da32e .div}
 

@@ -12,7 +12,7 @@ title: "1960 pascha-post-30"
 [2]{.v} R. Et que Votre miséricorde descende sur nous.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui savez que ne pouvons subsister à cause de notre fragilité, au milieu de tant de périls dont nous sommes environnés, accordez-nous la santé de l’âme et du corps, afin qu’avec votre secours nous triomphions des misères que nous souffrons à cause de nos péchés.\
+Ô Dieu, qui savez que ne pouvons subsister à cause de notre fragilité, au milieu de tant de périls dont nous sommes environnés, accordez-nous la santé de l’âme et du corps, afin qu’avec votre secours nous triomphions des misères que nous souffrons à cause de nos péchés.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 

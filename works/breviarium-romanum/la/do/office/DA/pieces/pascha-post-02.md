@@ -272,6 +272,60 @@ Léctio sancti Evangélii secúndum Joánnem
 [13]{.v} V. Glória Patri, et Fílio, \* et Spirítui Sancto.\
 [14]{.v} R. Quia facta est salus, et virtus, et potéstas Christi ejus, allelúja, allelúja.
 
+## Capitulum Hymnus Versus {#o0e455fd0a03 .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[1 Pet 2:11]{.rubric}
+
+[1]{.v} Caríssimi: Obsecro vos tamquam ádvenas et peregrínos abstinére vos a carnálibus desidériis, quæ mílitant advérsus ánimam.\
+[2]{.v} R. Deo grátias.
+
+[3]{.v} [Hymnus]{.rubric}[{Doxology: Pasch}]{.rubric}\
+Ad régias Agni dapes,\
+Stolis amícti cándidis,\
+Post tránsitum Maris Rubri,\
+Christo canámus Príncipi:
+
+[4]{.v} Divína cujus cáritas\
+Sacrum propínat sánguinem,\
+Almíque membra córporis\
+Amor sacérdos ímmolat.
+
+[5]{.v} Sparsum cruórem póstibus\
+Vastátor horret Ángelus:\
+Fugítque divísum mare;\
+Mergúntur hostes flúctibus.
+
+[6]{.v} Jam Pascha nostrum Christus est\
+Paschális idem víctima,\
+Et pura puris méntibus\
+Sinceritátis ázyma.
+
+[7]{.v} O vera cæli víctima,\
+Subjécta cui sunt tártara,\
+Solúta mortis víncula,\
+Recépta vitæ prǽmia.
+
+[8]{.v} Victor, subáctis ínferis,\
+Trophǽa Christus éxplicat;\
+Cælóque apérto, súbditum\
+Regem tenebrárum trahit.
+
+[9]{.v} Ut sis perénne méntibus\
+Paschále, Jesu, gáudium,\
+A morte dira críminum\
+Vitæ renátos líbera.
+
+[10]{.v} Deo Patri sit glória,\
+Et Fílio, qui a mórtuis\
+Surréxit, ac Paráclito,\
+In sempitérna sǽcula.\
+Amen.
+
+[11]{.v} V. Mane nobíscum, Dómine, allelúja.\
+[12]{.v} R. Quóniam advesperáscit, allelúja.
+
 ## {#o0f1a7e30d52 .div}
 
 [1]{.v} [Extra Chorum, quando ab uno tantum recitatur Officium dicitur: Jube, Dómine, benedícere; et subjungitur congruens Benedictio.]{.rubric}\
@@ -681,6 +735,60 @@ De libro Apocalýpsis beáti Joánnis Apóstoli
 
 [9]{.v} V. Confitébor nómini tuo, allelúja.\
 [10]{.v} R. Quóniam adjútor et protéctor factus es mihi, allelúja.
+
+## Capitulum Hymnus Versus {#o28a3ddcdbab .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[Jas 1:17]{.rubric}
+
+[1]{.v} Caríssimi: Omne datum óptimum, et omne donum perféctum desúrsum est, descéndens a Patre lúminum, apud quem non est transmutátio, nec vicissitúdinis obumbrátio.\
+[2]{.v} R. Deo grátias.
+
+[3]{.v} [Hymnus]{.rubric}[{Doxology: Pasch}]{.rubric}\
+Ad régias Agni dapes,\
+Stolis amícti cándidis,\
+Post tránsitum Maris Rubri,\
+Christo canámus Príncipi:
+
+[4]{.v} Divína cujus cáritas\
+Sacrum propínat sánguinem,\
+Almíque membra córporis\
+Amor sacérdos ímmolat.
+
+[5]{.v} Sparsum cruórem póstibus\
+Vastátor horret Ángelus:\
+Fugítque divísum mare;\
+Mergúntur hostes flúctibus.
+
+[6]{.v} Jam Pascha nostrum Christus est\
+Paschális idem víctima,\
+Et pura puris méntibus\
+Sinceritátis ázyma.
+
+[7]{.v} O vera cæli víctima,\
+Subjécta cui sunt tártara,\
+Solúta mortis víncula,\
+Recépta vitæ prǽmia.
+
+[8]{.v} Victor, subáctis ínferis,\
+Trophǽa Christus éxplicat;\
+Cælóque apérto, súbditum\
+Regem tenebrárum trahit.
+
+[9]{.v} Ut sis perénne méntibus\
+Paschále, Jesu, gáudium,\
+A morte dira críminum\
+Vitæ renátos líbera.
+
+[10]{.v} Deo Patri sit glória,\
+Et Fílio, qui a mórtuis\
+Surréxit, ac Paráclito,\
+In sempitérna sǽcula.\
+Amen.
+
+[11]{.v} V. Mane nobíscum, Dómine, allelúja.\
+[12]{.v} R. Quóniam advesperáscit, allelúja.
 
 ## {#o28c021b9f07 .div}
 
@@ -2736,60 +2844,6 @@ Sermo sancti Leónis Papæ
 [11]{.v} V. Sicut diléxit me Pater, et ego diléxi vos.\
 [12]{.v} R. Qui manet in me, et ego in eo, hic fert fructum multum, allelúja, allelúja.
 
-## Capitulum Hymnus Versus {#obaaeb1bba11 .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[1 Pet 2:11]{.rubric}
-
-[1]{.v} Caríssimi: Obsecro vos tamquam ádvenas et peregrínos abstinére vos a carnálibus desidériis, quæ mílitant advérsus ánimam.\
-[2]{.v} R. Deo grátias.
-
-[3]{.v} [Hymnus]{.rubric}[{Doxology: Pasch}]{.rubric}\
-Ad régias Agni dapes,\
-Stolis amícti cándidis,\
-Post tránsitum Maris Rubri,\
-Christo canámus Príncipi:
-
-[4]{.v} Divína cujus cáritas\
-Sacrum propínat sánguinem,\
-Almíque membra córporis\
-Amor sacérdos ímmolat.
-
-[5]{.v} Sparsum cruórem póstibus\
-Vastátor horret Ángelus:\
-Fugítque divísum mare;\
-Mergúntur hostes flúctibus.
-
-[6]{.v} Jam Pascha nostrum Christus est\
-Paschális idem víctima,\
-Et pura puris méntibus\
-Sinceritátis ázyma.
-
-[7]{.v} [O]{.rubric} vera cæli víctima,\
-Subjécta cui sunt tártara,\
-Solúta mortis víncula,\
-Recépta vitæ prǽmia.
-
-[8]{.v} Victor, subáctis ínferis,\
-Trophǽa Christus éxplicat;\
-Cælóque apérto, súbditum\
-Regem tenebrárum trahit.
-
-[9]{.v} Ut sis perénne méntibus\
-Paschále, Jesu, gáudium,\
-A morte dira críminum\
-Vitæ renátos líbera.
-
-[10]{.v} Deo Patri sit glória,\
-Et Fílio, qui a mórtuis\
-Surréxit, ac Paráclito,\
-In sempitérna sǽcula.\
-Amen.
-
-[11]{.v} V. Mane nobíscum, Dómine, allelúja.\
-[12]{.v} R. Quóniam advesperáscit, allelúja.
-
 ## {#obad99ef1774 .div}
 
 [1]{.v} [Ant.]{.rubric} Et ipse Jesus.
@@ -3909,60 +3963,6 @@ De Actibus Apostolórum
 [10]{.v} \* Quod autem vivit, vivit Deo, allelúja, allelúja.\
 [11]{.v} V. Mórtuus est semel propter delícta nostra, et resurréxit propter justificatiónem nostram.\
 [12]{.v} R. Quod autem vivit, vivit Deo, allelúja, allelúja.
-
-## Capitulum Hymnus Versus {#of12e0bc4a8b .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[Jas 1:17]{.rubric}
-
-[1]{.v} Caríssimi: Omne datum óptimum, et omne donum perféctum desúrsum est, descéndens a Patre lúminum, apud quem non est transmutátio, nec vicissitúdinis obumbrátio.\
-[2]{.v} R. Deo grátias.
-
-[3]{.v} [Hymnus]{.rubric}[{Doxology: Pasch}]{.rubric}\
-Ad régias Agni dapes,\
-Stolis amícti cándidis,\
-Post tránsitum Maris Rubri,\
-Christo canámus Príncipi:
-
-[4]{.v} Divína cujus cáritas\
-Sacrum propínat sánguinem,\
-Almíque membra córporis\
-Amor sacérdos ímmolat.
-
-[5]{.v} Sparsum cruórem póstibus\
-Vastátor horret Ángelus:\
-Fugítque divísum mare;\
-Mergúntur hostes flúctibus.
-
-[6]{.v} Jam Pascha nostrum Christus est\
-Paschális idem víctima,\
-Et pura puris méntibus\
-Sinceritátis ázyma.
-
-[7]{.v} [O]{.rubric} vera cæli víctima,\
-Subjécta cui sunt tártara,\
-Solúta mortis víncula,\
-Recépta vitæ prǽmia.
-
-[8]{.v} Victor, subáctis ínferis,\
-Trophǽa Christus éxplicat;\
-Cælóque apérto, súbditum\
-Regem tenebrárum trahit.
-
-[9]{.v} Ut sis perénne méntibus\
-Paschále, Jesu, gáudium,\
-A morte dira críminum\
-Vitæ renátos líbera.
-
-[10]{.v} Deo Patri sit glória,\
-Et Fílio, qui a mórtuis\
-Surréxit, ac Paráclito,\
-In sempitérna sǽcula.\
-Amen.
-
-[11]{.v} V. Mane nobíscum, Dómine, allelúja.\
-[12]{.v} R. Quóniam advesperáscit, allelúja.
 
 ## Capitulum Hymnus Versus {#of19881da32e .div}
 

@@ -2,46 +2,6 @@
 title: "DA pascha-ante-06"
 ---
 
-## Capitule Hymne Verset {#o04d3965515d .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[2 Co 6:1-2]{.rubric}
-
-[1]{.v} Frères, nous vous exhortons à ne pas recevoir en vain la grâce de Dieu. Car il dit : « Au temps favorable, je t’ai exaucé et au jour du salut, je t’ai aidé. »\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [Ô]{.rubric} Jésus, soleil de salut,\
-Resplendissez au plus intime de notre âme,\
-À cette heure où la nuit ayant disparu,\
-Le jour renaît pour réjouir l’univers.
-
-[4]{.v} Dans ce temps riche de bienfaits\
-Donnez-nous des ruisseaux de larmes ;\
-Pour purifier la victime spirituelle,\
-Qu’embrasera une joyeuse charité.
-
-[5]{.v} La source d’où jaillirent nos fautes\
-Répandra des larmes sans fin,\
-Si la verge de la pénitence,\
-Brise la dureté de nos cœurs.
-
-[6]{.v} Le jour se lève, votre jour,\
-Dans lequel tout va refleurir ;\
-Réjouissons-nous, nous aussi,\
-Ramenés par votre main sur la bonne voie.
-
-[7]{.v} Que prosterné devant Vous, l’édifice\
-Du monde vous adore, clémente Trinité,\
-Et renouvelés par la grâce,\
-Nous vous chanterons un cantique nouveau.\
-Ainsi soit-il.
-
-[8]{.v} V. Dieu a ordonné pour toi à Ses Anges.\
-[9]{.v} R. De te garder dans toutes tes voies.
-
 ## {#o0656276d90f .div}
 
 [1]{.v} [Ant.]{.rubric} En esprit d’humilité.
@@ -990,7 +950,7 @@ Sermon de saint Léon, Pape
 [2]{.v} R. De te garder dans toutes tes voies.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, réparateur et ami de l’innocence, dirigez vers vous les cœurs de vos serviteurs, afin qu’ayant reçu la ferveur de votre esprit, ils soient trouvés fermes dans leur foi et efficaces dans leurs œuvres.\
+Ô Dieu, réparateur et ami de l’innocence, dirigez vers vous les cœurs de vos serviteurs, afin qu’ayant reçu la ferveur de votre esprit, ils soient trouvés fermes dans leur foi et efficaces dans leurs œuvres.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1293,6 +1253,46 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [1]{.v} [Ant.]{.rubric} Louez Dieu, cieux des cieux, et vous, toutes les eaux.
 
+## Capitule Hymne Verset {#o76715b7cb55 .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[2 Co 6:1-2]{.rubric}
+
+[1]{.v} Frères, nous vous exhortons à ne pas recevoir en vain la grâce de Dieu. Car il dit : « Au temps favorable, je t’ai exaucé et au jour du salut, je t’ai aidé. »\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Ô Jésus, soleil de salut,\
+Resplendissez au plus intime de notre âme,\
+À cette heure où la nuit ayant disparu,\
+Le jour renaît pour réjouir l’univers.
+
+[4]{.v} Dans ce temps riche de bienfaits\
+Donnez-nous des ruisseaux de larmes ;\
+Pour purifier la victime spirituelle,\
+Qu’embrasera une joyeuse charité.
+
+[5]{.v} La source d’où jaillirent nos fautes\
+Répandra des larmes sans fin,\
+Si la verge de la pénitence,\
+Brise la dureté de nos cœurs.
+
+[6]{.v} Le jour se lève, votre jour,\
+Dans lequel tout va refleurir ;\
+Réjouissons-nous, nous aussi,\
+Ramenés par votre main sur la bonne voie.
+
+[7]{.v} Que prosterné devant Vous, l’édifice\
+Du monde vous adore, clémente Trinité,\
+Et renouvelés par la grâce,\
+Nous vous chanterons un cantique nouveau.\
+Ainsi soit-il.
+
+[8]{.v} V. Dieu a ordonné pour toi à Ses Anges.\
+[9]{.v} R. De te garder dans toutes tes voies.
+
 ## Oraison {#o7696fbf8b67 .div}
 
 [{du Propre du Temps}]{.rubric}
@@ -1477,7 +1477,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 2]{.rubric}\
-[C]{.rubric}’est pourquoi ce mystère est grand, à l’égard du Christ et de l’Église. Cependant plus grande encore est l’actuelle réalité, car ce qui a précédé n’était que la figure du mystère qui est maintenant en vérité pleinement réalisé. Alors, en effet, Salomon était la figure ; aujourd’hui, le Christ est là dans son corps. L’Église est donc composée de deux éléments, l’un qui doit ignorer le péché et l’autre qui doit cesser de pécher, car la pénitence abolit le péché, la sagesse en préserve.\
+C’est pourquoi ce mystère est grand, à l’égard du Christ et de l’Église. Cependant plus grande encore est l’actuelle réalité, car ce qui a précédé n’était que la figure du mystère qui est maintenant en vérité pleinement réalisé. Alors, en effet, Salomon était la figure ; aujourd’hui, le Christ est là dans son corps. L’Église est donc composée de deux éléments, l’un qui doit ignorer le péché et l’autre qui doit cesser de pécher, car la pénitence abolit le péché, la sagesse en préserve.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -1539,7 +1539,7 @@ Lecture du saint Évangile selon saint Luc
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui nous voyez démunis de toute force, gardez-nous au-dedans et au-dehors, afin que notre corps soit défendu contre toute adversité, et notre âme purifiée des mauvaises pensées.\
+Ô Dieu, qui nous voyez démunis de toute force, gardez-nous au-dedans et au-dehors, afin que notre corps soit défendu contre toute adversité, et notre âme purifiée des mauvaises pensées.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1592,7 +1592,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 2]{.rubric}\
-[C]{.rubric}’est donc à bon droit qu’il est dit en saint Matthieu que le père de famille entoura sa vigne d’une haie, c’est-à-dire qu’il la fortifia du soutien de la protection divine, afin qu’elle ne fût pas facilement accessible aux incursions des bêtes spirituelles. Et il y creusa un pressoir. Comment entendre ce pressoir, sinon peut-être qu’il y a des Psaumes intitulés pour les pressoirs, pour la raison que dans ceux-ci, les mystères de la passion du Seigneur y bouillonnent à déborder, à la manière du moût en fermentation sous l’action de l’Esprit Saint ? C’est pourquoi on croyait pris de boisson ceux que l’Esprit Saint remplissait. Le Seigneur a donc aussi creusé un pressoir dans sa vigne, afin que le fruit intérieur de la grappe mystérieuse y découlât, sous l’action de l’esprit qui s’y infuse.\
+C’est donc à bon droit qu’il est dit en saint Matthieu que le père de famille entoura sa vigne d’une haie, c’est-à-dire qu’il la fortifia du soutien de la protection divine, afin qu’elle ne fût pas facilement accessible aux incursions des bêtes spirituelles. Et il y creusa un pressoir. Comment entendre ce pressoir, sinon peut-être qu’il y a des Psaumes intitulés pour les pressoirs, pour la raison que dans ceux-ci, les mystères de la passion du Seigneur y bouillonnent à déborder, à la manière du moût en fermentation sous l’action de l’Esprit Saint ? C’est pourquoi on croyait pris de boisson ceux que l’Esprit Saint remplissait. Le Seigneur a donc aussi creusé un pressoir dans sa vigne, afin que le fruit intérieur de la grappe mystérieuse y découlât, sous l’action de l’esprit qui s’y infuse.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -1612,46 +1612,6 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 ## {#o9154be67d8c .div}
 
 [1]{.v} [Ant.]{.rubric} Il fera mourir ces méchants.
-
-## Capitule Hymne Verset {#o9249f362514 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[1 Th 4:1]{.rubric}
-
-[1]{.v} Frères, nous vous en prions et vous en conjurons par le Seigneur Jésus : ce que vous avez appris de nous, sur la manière dont il faut se conduire pour plaire à Dieu, pratiquez-le, afin d’avoir une grâce de plus en plus abondante.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [Ô]{.rubric} Jésus, soleil de salut,\
-Resplendissez au plus intime de notre âme,\
-À cette heure où la nuit ayant disparu,\
-Le jour renaît pour réjouir l’univers.
-
-[4]{.v} Dans ce temps riche de bienfaits\
-Donnez-nous des ruisseaux de larmes ;\
-Pour purifier la victime spirituelle,\
-Qu’embrasera une joyeuse charité.
-
-[5]{.v} La source d’où jaillirent nos fautes\
-Répandra des larmes sans fin,\
-Si la verge de la pénitence,\
-Brise la dureté de nos cœurs.
-
-[6]{.v} Le jour se lève, votre jour,\
-Dans lequel tout va refleurir ;\
-Réjouissons-nous, nous aussi,\
-Ramenés par votre main sur la bonne voie.
-
-[7]{.v} Que prosterné devant Vous, l’édifice\
-Du monde vous adore, clémente Trinité,\
-Et renouvelés par la grâce,\
-Nous vous chanterons un cantique nouveau.\
-Ainsi soit-il.
-
-[8]{.v} V. Dieu a ordonné pour toi à Ses Anges.\
-[9]{.v} R. De te garder dans toutes tes voies.
 
 ## {#o929ed8e3070 .div}
 
@@ -1842,7 +1802,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [1]{.v} [on omet le deuxième Seigneur, exaucez ma prière]{.rubric}\
 Prions.\
-[Ô]{.rubric} Dieu, réparateur et ami de l’innocence, dirigez vers vous les cœurs de vos serviteurs, afin qu’ayant reçu la ferveur de votre esprit, ils soient trouvés fermes dans leur foi et efficaces dans leurs œuvres.\
+Ô Dieu, réparateur et ami de l’innocence, dirigez vers vous les cœurs de vos serviteurs, afin qu’ayant reçu la ferveur de votre esprit, ils soient trouvés fermes dans leur foi et efficaces dans leurs œuvres.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [2]{.v} R. Ainsi soit-il.
 
@@ -2050,7 +2010,7 @@ Lecture du saint Évangile selon saint Matthieu
 [2]{.v} R. De te garder dans toutes tes voies.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui nous voyez démunis de toute force, gardez-nous au-dedans et au-dehors, afin que notre corps soit défendu contre toute adversité, et notre âme purifiée des mauvaises pensées.\
+Ô Dieu, qui nous voyez démunis de toute force, gardez-nous au-dedans et au-dehors, afin que notre corps soit défendu contre toute adversité, et notre âme purifiée des mauvaises pensées.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -2962,6 +2922,46 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 ## {#ofef133c77a4 .div}
 
 [1]{.v} [Ant.]{.rubric} L’homme ne vit pas seulement de pain, mais de toute parole qui sort de la bouche de Dieu.
+
+## Capitule Hymne Verset {#off2be7fdac0 .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[1 Th 4:1]{.rubric}
+
+[1]{.v} Frères, nous vous en prions et vous en conjurons par le Seigneur Jésus : ce que vous avez appris de nous, sur la manière dont il faut se conduire pour plaire à Dieu, pratiquez-le, afin d’avoir une grâce de plus en plus abondante.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Ô Jésus, soleil de salut,\
+Resplendissez au plus intime de notre âme,\
+À cette heure où la nuit ayant disparu,\
+Le jour renaît pour réjouir l’univers.
+
+[4]{.v} Dans ce temps riche de bienfaits\
+Donnez-nous des ruisseaux de larmes ;\
+Pour purifier la victime spirituelle,\
+Qu’embrasera une joyeuse charité.
+
+[5]{.v} La source d’où jaillirent nos fautes\
+Répandra des larmes sans fin,\
+Si la verge de la pénitence,\
+Brise la dureté de nos cœurs.
+
+[6]{.v} Le jour se lève, votre jour,\
+Dans lequel tout va refleurir ;\
+Réjouissons-nous, nous aussi,\
+Ramenés par votre main sur la bonne voie.
+
+[7]{.v} Que prosterné devant Vous, l’édifice\
+Du monde vous adore, clémente Trinité,\
+Et renouvelés par la grâce,\
+Nous vous chanterons un cantique nouveau.\
+Ainsi soit-il.
+
+[8]{.v} V. Dieu a ordonné pour toi à Ses Anges.\
+[9]{.v} R. De te garder dans toutes tes voies.
 
 ## Oraison {#off56d56a779 .div}
 

@@ -600,7 +600,7 @@ Lecture du saint Évangile selon saint Marc
 
 [Livre 2, chapitre 28 sur le chapitre 6 de S. Marc, tome 4]{.rubric}
 
-[7]{.v} [L]{.rubric}’effort des disciples en train de ramer et le vent qui leur était contraire symbolisent les labeurs variés de la sainte Église qui, au milieu des flots d’un monde hostile et des souffles des esprits mauvais, s’efforce d’arriver au repos de la patrie céleste, comme à la sûre solidité de la côte. Le texte dit avec raison que la barque était au milieu de la mer et Jésus seul sur le rivage, car parfois l’Église est non seulement éprouvée, mais encore souillée par les persécutions des Gentils, si bien qu’il semblerait que son Rédempteur l’ait totalement abandonnée pour le moment.\
+[7]{.v} L’effort des disciples en train de ramer et le vent qui leur était contraire symbolisent les labeurs variés de la sainte Église qui, au milieu des flots d’un monde hostile et des souffles des esprits mauvais, s’efforce d’arriver au repos de la patrie céleste, comme à la sûre solidité de la côte. Le texte dit avec raison que la barque était au milieu de la mer et Jésus seul sur le rivage, car parfois l’Église est non seulement éprouvée, mais encore souillée par les persécutions des Gentils, si bien qu’il semblerait que son Rédempteur l’ait totalement abandonnée pour le moment.\
 [8]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [9]{.v} R. Rendons grâces à Dieu.
 
@@ -760,7 +760,7 @@ Qui avez produit le flambeau des jours\
 Vous avez préludé à l’origine de ce monde,\
 En allumant les premiers éclats de ces astres nouveaux.
 
-[4]{.v} [Ô]{.rubric} vous, qui nous apprenez à donner le nom de jour\
+[4]{.v} Ô vous, qui nous apprenez à donner le nom de jour\
 À l’espace qui s’étend du matin jusqu’au soir,\
 Un noir chaos menace encore de nous envelopper :\
 Écoutez nos prières, et voyez nos larmes.
@@ -1349,7 +1349,7 @@ Ainsi soit-il.
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu qui, offensé par la faute, êtes apaisé par la pénitence ; regardez favorablement les prières de votre peuple suppliant et détournez les coups de votre colère, que nous méritons par nos péchés.\
+Ô Dieu qui, offensé par la faute, êtes apaisé par la pénitence ; regardez favorablement les prières de votre peuple suppliant et détournez les coups de votre colère, que nous méritons par nos péchés.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1373,7 +1373,7 @@ Qui avez produit le flambeau des jours\
 Vous avez préludé à l’origine de ce monde,\
 En allumant les premiers éclats de ces astres nouveaux.
 
-[4]{.v} [Ô]{.rubric} vous, qui nous apprenez à donner le nom de jour\
+[4]{.v} Ô vous, qui nous apprenez à donner le nom de jour\
 À l’espace qui s’étend du matin jusqu’au soir,\
 Un noir chaos menace encore de nous envelopper :\
 Écoutez nos prières, et voyez nos larmes.
@@ -1531,12 +1531,12 @@ Annonce à tous, les veilles de la nuit\
 Déjà sa voix, guide des voyageurs,\
 Appelle la lumière du soleil.
 
-[5]{.v} [À]{.rubric} cette voix, l’étoile du matin stimulée,\
+[5]{.v} À cette voix, l’étoile du matin stimulée,\
 Vient dissiper les ténèbres de la nuit,\
 À cette voix, les esprits de mensonges,\
 Se retirent et cessent de nous tenter.
 
-[6]{.v} [À]{.rubric} cette voix, le nautonier reprend vigueur,\
+[6]{.v} À cette voix, le nautonier reprend vigueur,\
 Les flots se calment sur la mer,\
 À cette voix, le fondement de l’Église,\
 Pierre, en ses larmes a noyé son forfait.
@@ -1546,12 +1546,12 @@ Le coq réveille ceux qui sont couchés,\
 Il stimule les somnolents,\
 Il fait honte à ceux qui refusent de se lever.
 
-[8]{.v} [À]{.rubric} la voix du coq, l’espoir se ranime\
+[8]{.v} À la voix du coq, l’espoir se ranime\
 Et la santé revient aux malades ;\
 Le fer du larron se remet au fourreau,\
 La confiance renaît dans le cœur du pécheur.
 
-[9]{.v} [Ô]{.rubric} Jésus, nous succombons, jetez sur nous les yeux,\
+[9]{.v} Ô Jésus, nous succombons, jetez sur nous les yeux,\
 Et en nous regardant, corrigez-nous.\
 Votre regard rendra pur notre cœur\
 Et nos larmes laveront nos souillures.
@@ -2158,12 +2158,12 @@ Annonce à tous, les veilles de la nuit\
 Déjà sa voix, guide des voyageurs,\
 Appelle la lumière du soleil.
 
-[5]{.v} [À]{.rubric} cette voix, l’étoile du matin stimulée,\
+[5]{.v} À cette voix, l’étoile du matin stimulée,\
 Vient dissiper les ténèbres de la nuit,\
 À cette voix, les esprits de mensonges,\
 Se retirent et cessent de nous tenter.
 
-[6]{.v} [À]{.rubric} cette voix, le nautonier reprend vigueur,\
+[6]{.v} À cette voix, le nautonier reprend vigueur,\
 Les flots se calment sur la mer,\
 À cette voix, le fondement de l’Église,\
 Pierre, en ses larmes a noyé son forfait.
@@ -2173,12 +2173,12 @@ Le coq réveille ceux qui sont couchés,\
 Il stimule les somnolents,\
 Il fait honte à ceux qui refusent de se lever.
 
-[8]{.v} [À]{.rubric} la voix du coq, l’espoir se ranime\
+[8]{.v} À la voix du coq, l’espoir se ranime\
 Et la santé revient aux malades ;\
 Le fer du larron se remet au fourreau,\
 La confiance renaît dans le cœur du pécheur.
 
-[9]{.v} [Ô]{.rubric} Jésus, nous succombons, jetez sur nous les yeux,\
+[9]{.v} Ô Jésus, nous succombons, jetez sur nous les yeux,\
 Et en nous regardant, corrigez-nous.\
 Votre regard rendra pur notre cœur\
 Et nos larmes laveront nos souillures.

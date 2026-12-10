@@ -41,7 +41,7 @@ title: "DA pascha-post-04"
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [Inno]{.rubric}[{Doxology: Pasch}]{.rubric}\
-[L]{.rubric}'aurora imporpora il cielo,\
+L'aurora imporpora il cielo,\
 l'aria echeggia di lodi,\
 il mondo trionfante giubila,\
 l'inferno atterrito freme.
@@ -156,7 +156,7 @@ Uomini di Galilea, che state a guardare il cielo? Questo Gesù che di mezzo a vo
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[A]{.rubric} noi che celebriamo la festa della beata Vergine Maria, nostra Regina, concedi, o Dio onnipotente, che sostenuti dal suo aiuto, godiamo la pace in questa vita e la gloria nella vita eterna.\
+A noi che celebriamo la festa della beata Vergine Maria, nostra Regina, concedi, o Dio onnipotente, che sostenuti dal suo aiuto, godiamo la pace in questa vita e la gloria nella vita eterna.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -435,7 +435,7 @@ Alcuni intendono che il Figlio fu glorificato dal Padre, nel senso che non lo ri
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che ci rallegri coll'annuale solennità dei tuoi Apostoli Filippo e Giacomo: concedi, che, come godiamo dei loro meriti, così ne seguiamo gli esempi.\
+O Dio, che ci rallegri coll'annuale solennità dei tuoi Apostoli Filippo e Giacomo: concedi, che, come godiamo dei loro meriti, così ne seguiamo gli esempi.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -522,7 +522,7 @@ Sia lungi ogni demenza:\
 Temprino i cibi sobrii\
 Dei sensi l'insolenza.
 
-[4]{.v} [E]{.rubric} allor che il giorno spengasi\
+[4]{.v} E allor che il giorno spengasi\
 E l'aere si oscuri,\
 A Dio cantiamo gloria,\
 Per l'astinenza puri.
@@ -854,7 +854,7 @@ Lettura del santo Vangelo secondo Marco
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
+O Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -886,7 +886,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [Sap 5:1]{.rubric}
 
-[1]{.v} [I]{.rubric} giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
+[1]{.v} I giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [Inno]{.rubric}[{Doxology: Asc}]{.rubric}\
@@ -1062,6 +1062,61 @@ Il grande sant'Atanasio disse con acutezza: «Maria deve esser ritenuta realment
 [10]{.v} V. Ave, Madre di Cristo, compartecipe della passione. Regina di tutto il mondo.\
 [11]{.v} R. E una spada trapasserà la tua anima. Alleluia.
 
+## Capitolo Inno Verso {#o3de5c7c4bab .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Giac 1:22-24]{.rubric}
+
+[1]{.v} Carissimi: Mettete in pratica la parola, e non limitatevi ad ascoltarla, ingannando voi stessi. Perché, se uno ascolta la parola, e non la mette in pratica, costui si può paragonare ad un uomo che mira in uno specchio il viso avuto dalla natura, e che appena s'è mirato, se ne va, dimenticando subito com'era.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Ammessi alla mensa regale dell'Agnello,\
+ornati di candide vesti,\
+dopo il passaggio del Mar Rosso,\
+inneggiamo a Cristo Principe.
+
+[4]{.v} Nella sua divina carità\
+egli ci offre da bere il sacro suo sangue\
+e, da sacerdote, immola\
+le membra del suo augusto corpo.
+
+[5]{.v} Dal sangue sparso sugli stipiti\
+rifugge l'angelo sterminatore,\
+si ritrae il mare diviso;\
+e i nemici sono sommersi nelle onde.
+
+[6]{.v} Ora la nostra Pasqua è Cristo:\
+Egli è la vittima pasquale\
+e il pane puro e salutare\
+per le anime pure.
+
+[7]{.v} O vera vittima del cielo,\
+per cui è domato l'inferno,\
+sono sciolti i vincoli della morte,\
+sono ricuperati i doni della vita.
+
+[8]{.v} Cristo vincitore, debellato l'inferno,\
+spiega il suo trofeo\
+e, riaperto il cielo,\
+riduce schiavo il re delle tenebre.
+
+[9]{.v} Affinché sempre tu sia\
+il gaudio pasquale delle anime, o Gesù,\
+libera noi rinati alla vita\
+dall'orribile morte della colpa.
+
+[10]{.v} A Dio Padre sia gloria\
+e al Figlio che risuscitò da morte,\
+e allo Spirito Santo\
+per tutti i secoli.\
+Amen.
+
+[11]{.v} V. Resta con noi, o Signore, alleluia.\
+[12]{.v} R. Perché si fa sera, alleluia.
+
 ## {#o3f4858734f7 .div}
 
 [1]{.v} [Ant.]{.rubric} Signore è in Sion, alleluia: egli è grande ed eccelso, alleluia.
@@ -1099,7 +1154,7 @@ Il grande sant'Atanasio disse con acutezza: «Maria deve esser ritenuta realment
 
 [Sap 5:1]{.rubric}
 
-[1]{.v} [I]{.rubric} giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
+[1]{.v} I giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [Inno]{.rubric}[{Doxology: Asc}]{.rubric}\
@@ -1259,61 +1314,6 @@ che vittorioso ritorni al cielo\
 insieme con il Padre e con lo Spirito Santo\
 per tutti i secoli.\
 Amen.
-
-## Capitolo Inno Verso {#o517ac184ee7 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Giac 1:22-24]{.rubric}
-
-[1]{.v} Carissimi: Mettete in pratica la parola, e non limitatevi ad ascoltarla, ingannando voi stessi. Perché, se uno ascolta la parola, e non la mette in pratica, costui si può paragonare ad un uomo che mira in uno specchio il viso avuto dalla natura, e che appena s'è mirato, se ne va, dimenticando subito com'era.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Ammessi alla mensa regale dell'Agnello,\
-ornati di candide vesti,\
-dopo il passaggio del Mar Rosso,\
-inneggiamo a Cristo Principe.
-
-[4]{.v} Nella sua divina carità\
-egli ci offre da bere il sacro suo sangue\
-e, da sacerdote, immola\
-le membra del suo augusto corpo.
-
-[5]{.v} Dal sangue sparso sugli stipiti\
-rifugge l'angelo sterminatore,\
-si ritrae il mare diviso;\
-e i nemici sono sommersi nelle onde.
-
-[6]{.v} Ora la nostra Pasqua è Cristo:\
-Egli è la vittima pasquale\
-e il pane puro e salutare\
-per le anime pure.
-
-[7]{.v} [O]{.rubric} vera vittima del cielo,\
-per cui è domato l'inferno,\
-sono sciolti i vincoli della morte,\
-sono ricuperati i doni della vita.
-
-[8]{.v} Cristo vincitore, debellato l'inferno,\
-spiega il suo trofeo\
-e, riaperto il cielo,\
-riduce schiavo il re delle tenebre.
-
-[9]{.v} Affinché sempre tu sia\
-il gaudio pasquale delle anime, o Gesù,\
-libera noi rinati alla vita\
-dall'orribile morte della colpa.
-
-[10]{.v} [A]{.rubric} Dio Padre sia gloria\
-e al Figlio che risuscitò da morte,\
-e allo Spirito Santo\
-per tutti i secoli.\
-Amen.
-
-[11]{.v} V. Resta con noi, o Signore, alleluia.\
-[12]{.v} R. Perché si fa sera, alleluia.
 
 ## {#o51e000affe8 .div}
 
@@ -1647,7 +1647,7 @@ Allora la fede meglio istruita apprese ad elevarsi con un'ascensione spirituale 
 [{dal Comune o Festa}]{.rubric}
 
 [1]{.v} Atti 1:4-5\
-[E]{.rubric} trovandosi con essi a mensa, comandò loro di non allontanarsi da Gerusalemme, ma di aspettare ciò che il Padre aveva promesso, e che avete udito, disse, dalla mia bocca: poiché se Giovanni ha battezzato con acqua, voi invece, di qui a non molti giorni, sarete battezzati collo Spirito Santo.\
+E trovandosi con essi a mensa, comandò loro di non allontanarsi da Gerusalemme, ma di aspettare ciò che il Padre aveva promesso, e che avete udito, disse, dalla mia bocca: poiché se Giovanni ha battezzato con acqua, voi invece, di qui a non molti giorni, sarete battezzati collo Spirito Santo.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Ascendendo Cristo in alto, \* Alleluia, alleluia.\
@@ -1659,6 +1659,40 @@ Allora la fede meglio istruita apprese ad elevarsi con un'ascensione spirituale 
 
 [9]{.v} V. Ascendo al Padre mio e Padre vostro, alleluia.\
 [10]{.v} R. Al Dio mio e Dio vostro, alleluia.
+
+## Capitolo Inno Verso {#o6822d2e1d65 .div}
+
+[{dal Proprio dei Santi}]{.rubric}
+
+[Sir 24:5; 24:7]{.rubric}
+
+[1]{.v} Io sono uscita dalla bocca dell'Altissimo, primogenita di tutta la creazione. Nel più alto dei cieli ho la mia dimora e il mio trono sulla colonna di nube.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} O gloriosa tra le Vergini,\
+assisa al di sopra degli astri,\
+Colui che t'ha creata\
+tu nutrì col latte del tuo seno.
+
+[4]{.v} Ciò che a noi tolse la triste Eva,\
+tu rendi colla tua augusta prole;\
+affinché i miseri trovino adito nell'empireo,\
+tu del cielo schiudi le porte.
+
+[5]{.v} Tu del gran Re sei la porta,\
+Tu sei la corte fulgente di luce.\
+O genti redente, applaudite\
+alla vita dataci dalla Vergine.
+
+[6]{.v} Sia gloria a te, o Gesù,\
+che sei nato dalla Vergine,\
+insieme col Padre e con lo Spirito Santo,\
+per tutti i secoli. Amen.
+
+[7]{.v} V. La Vergine Maria ascese al cielo, alleluia.\
+[8]{.v} R. Con Cristo regna in eterno, alleluia.
 
 ## {#o68f0ae1fbf7 .div}
 
@@ -2247,7 +2281,7 @@ e nutrendo lo spirito\
 col dolce pascolo dell'orazione,\
 ora possiede le gioie del cielo.
 
-[6]{.v} [O]{.rubric} Cristo Re, forza dei forti,\
+[6]{.v} O Cristo Re, forza dei forti,\
 unico autore di cose grandi,\
 deh, per le preghiere di costei,\
 ascolta benigno noi supplicanti.
@@ -2267,7 +2301,7 @@ Amen.
 
 [1]{.v} [Si omette il secondo O Signore, esaudisci la mia preghiera]{.rubric}\
 Preghiamo.\
-[O]{.rubric} Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
+O Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [2]{.v} R. Amen.
 
@@ -2570,7 +2604,7 @@ Dal libro dell' Ecclesiastico
 
 [Sap 5:1]{.rubric}
 
-[1]{.v} [I]{.rubric} giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
+[1]{.v} I giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [Inno]{.rubric}[{Doxology: Asc}]{.rubric}\
@@ -2632,7 +2666,7 @@ Per far penetrare in noi la verità della risurrezione del Signore, dobbiamo not
 
 [Sap 5:1]{.rubric}
 
-[1]{.v} [I]{.rubric} giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
+[1]{.v} I giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [Inno]{.rubric}[{Doxology: Asc}]{.rubric}\
@@ -2646,7 +2680,7 @@ le piaghe risplendenti come stelle,\
 e da testimoni fedeli,\
 predicano tutto ciò che vedono.
 
-[5]{.v} [O]{.rubric} Cristo Re clementissimo,\
+[5]{.v} O Cristo Re clementissimo,\
 tu possiedi i nostri cuori\
 così che la lingua renda al tuo nome\
 le dovute grazie.
@@ -2753,7 +2787,7 @@ Amen.
 [{dal Proprio del tempo}]{.rubric}
 
 [1]{.v} Atti 1:4-5\
-[E]{.rubric} trovandosi con essi a mensa, comandò loro di non allontanarsi da Gerusalemme, ma di aspettare ciò che il Padre aveva promesso, e che avete udito, disse, dalla mia bocca: poiché se Giovanni ha battezzato con acqua, voi invece, di qui a non molti giorni, sarete battezzati collo Spirito Santo.\
+E trovandosi con essi a mensa, comandò loro di non allontanarsi da Gerusalemme, ma di aspettare ciò che il Padre aveva promesso, e che avete udito, disse, dalla mia bocca: poiché se Giovanni ha battezzato con acqua, voi invece, di qui a non molti giorni, sarete battezzati collo Spirito Santo.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Ascendendo Cristo in alto, \* Alleluia, alleluia.\
@@ -3030,7 +3064,7 @@ Uomini di Galilea, che state a guardare il cielo? Questo Gesù che di mezzo a vo
 [2]{.v} R. Si rallegrino i cieli e la terra, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
+O Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -3078,40 +3112,6 @@ Noi poi, fratelli dilettissimi, che siamo filosofi non a parole ma a fatti: che 
 [10]{.v} \* Grande fragor di acque: la lor voce fecero udir le nubi, alleluia, alleluia, alleluia.\
 [11]{.v} V. I tuoi lampi illuminarono il mondo: la terra lo vide, e tremò.\
 [12]{.v} R. Grande fragor di acque: la lor voce fecero udir le nubi, alleluia, alleluia, alleluia.
-
-## Capitolo Inno Verso {#obfb0a214178 .div}
-
-[{dal Proprio dei Santi}]{.rubric}
-
-[Sir 24:5; 24:7]{.rubric}
-
-[1]{.v} Io sono uscita dalla bocca dell'Altissimo, primogenita di tutta la creazione. Nel più alto dei cieli ho la mia dimora e il mio trono sulla colonna di nube.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} [O]{.rubric} gloriosa tra le Vergini,\
-assisa al di sopra degli astri,\
-Colui che t'ha creata\
-tu nutrì col latte del tuo seno.
-
-[4]{.v} Ciò che a noi tolse la triste Eva,\
-tu rendi colla tua augusta prole;\
-affinché i miseri trovino adito nell'empireo,\
-tu del cielo schiudi le porte.
-
-[5]{.v} Tu del gran Re sei la porta,\
-Tu sei la corte fulgente di luce.\
-O genti redente, applaudite\
-alla vita dataci dalla Vergine.
-
-[6]{.v} Sia gloria a te, o Gesù,\
-che sei nato dalla Vergine,\
-insieme col Padre e con lo Spirito Santo,\
-per tutti i secoli. Amen.
-
-[7]{.v} V. La Vergine Maria ascese al cielo, alleluia.\
-[8]{.v} R. Con Cristo regna in eterno, alleluia.
 
 ## {#oc13173aea09 .div}
 
@@ -3392,7 +3392,7 @@ Amen.
 [2]{.v} R. Si rallegrino i cieli e la terra, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che le menti dei fedeli fai d'una sola volontà: dà ai tuoi popoli e di amare ciò che comandi e di desiderare ciò che prometti; affinché tra le mondane vicende i nostri cuori stiano fissi là dove sono le vere gioie.\
+O Dio, che le menti dei fedeli fai d'una sola volontà: dà ai tuoi popoli e di amare ciò che comandi e di desiderare ciò che prometti; affinché tra le mondane vicende i nostri cuori stiano fissi là dove sono le vere gioie.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -3452,7 +3452,7 @@ Lettura del santo Vangelo secondo Marco
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [Inno]{.rubric}[{Doxology: Asc}]{.rubric}\
-[O]{.rubric} Gesù, Redentore di tutti,\
+O Gesù, Redentore di tutti,\
 immortale corona dei presuli,\
 in questo giorno sii più clemente\
 e indulgente con coloro che ti pregano,
@@ -3499,7 +3499,7 @@ Amen.
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [Inno]{.rubric}[{Doxology: Pasch}]{.rubric}\
-[L]{.rubric}'aurora imporpora il cielo,\
+L'aurora imporpora il cielo,\
 l'aria echeggia di lodi,\
 il mondo trionfante giubila,\
 l'inferno atterrito freme.
@@ -3693,7 +3693,7 @@ Uomini di Galilea, che state a guardare il cielo? Questo Gesù che di mezzo a vo
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 9]{.rubric}\
-[E]{.rubric} quando ascoltano consigli malvagi, ma tuttavia non si lasciano trascinare ad azioni cattive, è ben velenoso ciò che bevono, ma non nuocerà loro. E ogni volta che, vedendo il prossimo affievolirsi nel bene operare, lo soccorrono con tutte le loro forze e, coll'esempio delle loro buone azioni, sostengono quelli che vacillano, abbandonati alla loro azione personale, che altro fanno, se non imporre le mani agli infermi per guarirli? Questi miracoli sono tanto più grandi, in quanto che sono di ordine spirituale; sono tanto più grandi, in quanto che con essi si risuscitano non già i corpi, ma le anime.\
+E quando ascoltano consigli malvagi, ma tuttavia non si lasciano trascinare ad azioni cattive, è ben velenoso ciò che bevono, ma non nuocerà loro. E ogni volta che, vedendo il prossimo affievolirsi nel bene operare, lo soccorrono con tutte le loro forze e, coll'esempio delle loro buone azioni, sostengono quelli che vacillano, abbandonati alla loro azione personale, che altro fanno, se non imporre le mani agli infermi per guarirli? Questi miracoli sono tanto più grandi, in quanto che sono di ordine spirituale; sono tanto più grandi, in quanto che con essi si risuscitano non già i corpi, ma le anime.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -3756,7 +3756,7 @@ Uomini di Galilea, che state a guardare il cielo? Questo Gesù che di mezzo a vo
 
 [{dal Comune o Festa}]{.rubric}
 
-[1]{.v} [O]{.rubric} Dio, sorte, corona\
+[1]{.v} O Dio, sorte, corona\
 e premio dei tuoi soldati,\
 sciogli dai lacci della colpa\
 coloro che cantano le lodi del Martire.
@@ -3859,7 +3859,7 @@ Prima, o Teofilo, io ho fatto menzione di tutto quello che Gesù incominciò a f
 
 [{Doxology: Asc}]{.rubric}
 
-[1]{.v} [O]{.rubric} Dio, forza conservatrice del mondo,\
+[1]{.v} O Dio, forza conservatrice del mondo,\
 che, pur rimanendo immobile in Te stesso,\
 regoli il tempo col vario succedersi\
 della luce del giorno;
@@ -3874,28 +3874,6 @@ che vittorioso ritorni al cielo\
 insieme con il Padre e con lo Spirito Santo\
 per tutti i secoli.\
 Amen.
-
-## {#oe5cc06be306 .div}
-
-[2]{.v} V. Dègnati, padre, di benedirmi.\
-[3]{.v} [Benedizione.]{.rubric} Dio accenda nei nostri cuori il fuoco del suo amore.\
-[4]{.v} R. Amen.
-
-[5]{.v} [Lettura 6]{.rubric}\
-Dalla Lettera enciclica del papa Pio XII
-
-[Enciclica Ad caeli Reginam, 11 Ottobre1954]{.rubric}
-
-[6]{.v} Dai monumenti dell'antichità cristiana, dalle preghiere liturgiche, dall'innata devozione del popolo cristiano, dalle opere d'arte, da ogni parte abbiamo potuto raccogliere espressioni ed accenti, secondo i quali la vergine Madre di Dio consta primeggiare per la sua dignità regale; ed abbiamo anche provato come le ragioni che la sacra teologia ha dedotto dal tesoro della fede, confermino pienamente questa verità. Di tali testimonianze riportate si forma un concerto, la cui eco risuona larghissimamente per celebrare il sommo fastigio della regale dignità della Madre di Dio e degli uomini, che è al di sopra di ogni cosa creata, e che è stata «innalzata sopra i cori degli angeli, ai regni celesti». Essendoci poi fatta la convinzione, dopo mature e ponderate riflessioni, che verranno grandi vantaggi alla Chiesa, se questa verità, solidamente dimostrata, risplenderà più evidente davanti a tutti - quasi lucerna più luminosa posta sul suo candelabro - con la nostra autorità apostolica, decretiamo e istituiamo la festa di Maria Regina, da celebrarsi in tutto il mondo il giorno 31 maggio di ogni anno.\
-[7]{.v} V. E tu, o Signore, abbi pietà di noi.\
-[8]{.v} R. Grazie a Dio.
-
-[9]{.v} R. Un grande prodigio apparve in cielo:\
-[10]{.v} \* Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle. Alleluia.\
-[11]{.v} V. Il Figlio di lei regna in eterno.\
-[12]{.v} R. Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle. Alleluia.\
-[13]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
-[14]{.v} R. Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle. Alleluia.
 
 ## {#oe5d63b67143 .div}
 
@@ -4003,7 +3981,7 @@ e piene di miserie le ricchezze e i beni,\
 ora possiede trionfante\
 i beni celesti.
 
-[7]{.v} [O]{.rubric} Cristo, Re pietosissimo,\
+[7]{.v} O Cristo, Re pietosissimo,\
 costui confessandoti continuamente,\
 calpestò le arti dei demoni\
 e il crudele principe dell'inferno.
@@ -4177,7 +4155,7 @@ Osserviamo quanto è grave il sacrilegio di non credere alla risurrezione. Perch
 [2]{.v} R. Perché si fa sera, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
+O Dio, da cui procede ogni bene, largisci ai tuoi servi la tua ispirazione per pensare cose giuste, e la tua assistenza per eseguirle.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -4239,6 +4217,28 @@ Lettura del santo Vangelo secondo Marco
 [12]{.v} \* Affinché rimanga con voi in eterno, lo Spirito di verità, alleluia.\
 [13]{.v} V. Poiché se io non vado, non verrà a voi il Consolatore: ma quando sarò andato, ve lo manderò.\
 [14]{.v} R. Affinché rimanga con voi in eterno, lo Spirito di verità, alleluia.
+
+## {#of5772aa165e .div}
+
+[2]{.v} V. Dègnati, padre, di benedirmi.\
+[3]{.v} [Benedizione.]{.rubric} Dio accenda nei nostri cuori il fuoco del suo amore.\
+[4]{.v} R. Amen.
+
+[5]{.v} [Lettura 6]{.rubric}\
+Dalla Lettera enciclica del papa Pio XII
+
+[Enciclica Ad caeli Reginam, 11 Ottobre1954]{.rubric}
+
+[6]{.v} Dai monumenti dell'antichità cristiana, dalle preghiere liturgiche, dall'innata devozione del popolo cristiano, dalle opere d'arte, da ogni parte abbiamo potuto raccogliere espressioni ed accenti, secondo i quali la vergine Madre di Dio consta primeggiare per la sua dignità regale; ed abbiamo anche provato come le ragioni che la sacra teologia ha dedotto dal tesoro della fede, confermino pienamente questa verità. Di tali testimonianze riportate si forma un concerto, la cui eco risuona larghissimamente per celebrare il sommo fastigio della regale dignità della Madre di Dio e degli uomini, che è al di sopra di ogni cosa creata, e che è stata «innalzata sopra i cori degli angeli, ai regni celesti». Essendoci poi fatta la convinzione, dopo mature e ponderate riflessioni, che verranno grandi vantaggi alla Chiesa, se questa verità, solidamente dimostrata, risplenderà più evidente davanti a tutti - quasi lucerna più luminosa posta sul suo candelabro - con la nostra autorità apostolica, decretiamo e istituiamo la festa di Maria Regina, da celebrarsi in tutto il mondo il giorno 31 maggio di ogni anno.\
+[7]{.v} V. E tu, o Signore, abbi pietà di noi.\
+[8]{.v} R. Grazie a Dio.
+
+[9]{.v} R. Un grande prodigio apparve in cielo:\
+[10]{.v} \* Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle. Alleluia.\
+[11]{.v} V. Il Figlio di lei regna in eterno.\
+[12]{.v} R. Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle. Alleluia.\
+[13]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
+[14]{.v} R. Una donna vestita di sole e la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle. Alleluia.
 
 ## Capitolo Inno Verso {#of5f8bb3b1ae .div}
 

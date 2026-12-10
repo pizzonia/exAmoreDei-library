@@ -103,6 +103,41 @@ Amen.
 [8]{.v} V. Iustum dedúxit Dóminus per vias rectas, allelúia.\
 [9]{.v} R. Et osténdit illi regnum Dei, allelúia.
 
+## Capitulum Hymnus Versus {#o015866848bc .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[Sir 24:14]{.rubric}
+
+[1]{.v} Ab inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} O gloriósa vírginum,\
+Sublímis inter sídera,\
+Qui te creávit, párvulum\
+Lacténte nutris úbere.
+
+[4]{.v} Quod Heva tristis ábstulit,\
+Tu reddis almo gérmine:\
+Intrent ut astra flébiles,\
+Cæli reclúdis cárdines.
+
+[5]{.v} Tu Regis alti iánua\
+Et aula lucis fúlgida:\
+Vitam datam per Vírginem,\
+Gentes redémptæ, pláudite.
+
+[6]{.v} Iesu tibi sit glória,\
+Qui natus es de Vírgine,\
+Cum Patre, et almo Spíritu,\
+In sempitérna sǽcula.\
+Amen.
+
+[7]{.v} V. Benedícta tu in muliéribus.\
+[8]{.v} R. Et benedíctus fructus ventris tui.
+
 ## {#o016b19ba5b1 .div}
 
 [1]{.v} [Psalmus 67(2-11) \[4\]]{.rubric}\
@@ -637,6 +672,25 @@ Amen.
 ## {#o0b125bff52e .div}
 
 [1]{.v} [Ant.]{.rubric} Exsúrge, \* Dómine Deus, exaltétur manus tua. [‡]{.rubric}
+
+## Capitulum Responsorium Versus {#o0b602d5374b .div}
+
+[{ex Commune aut Festo}]{.rubric}
+
+[Sap 4:1]{.rubric}
+
+[1]{.v} O quam pulchra est casta generátio cum claritáte! Immortális est enim memória illíus, quóniam apud Deum nota est, et apud hómines.\
+[2]{.v} R. Deo grátias.
+
+[3]{.v} [℟.br.]{.rubric} Elégit eam Deus, et præelégit eam, \* Allelúia, allelúia.\
+[4]{.v} R. Elégit eam Deus, et præelégit eam, \* Allelúia, allelúia.\
+[5]{.v} V. In tabernáculo suo habitáre facit eam.\
+[6]{.v} R. Allelúia, allelúia.\
+[7]{.v} V. Glória Patri, et Fílio, \* et Spirítui Sancto.\
+[8]{.v} R. Elégit eam Deus, et præelégit eam, \* Allelúia, allelúia.
+
+[9]{.v} V. Diffúsa est grátia in lábiis tuis, allelúia.\
+[10]{.v} R. Proptérea benedíxit te Deus in ætérnum, allelúia.
 
 ## {#o0bce4375803 .div}
 
@@ -1333,6 +1387,46 @@ Amen.
 [9]{.v} V. Diffúsa est grátia in lábiis tuis.\
 [10]{.v} R. Proptérea benedíxit te Deus in ætérnum.
 
+## Capitulum Hymnus Versus {#o18af894ac03 .div}
+
+[{ex Psalterio secundum diem}]{.rubric}
+
+[Isa 58:1]{.rubric}
+
+[1]{.v} Clama, ne cesses, quasi tuba exálta vocem tuam, et annúntia pópulo meo scélera eórum, et dómui Iacob peccáta eórum.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} O sol salútis, íntimis,\
+Iesu, refúlge méntibus,\
+Dum, nocte pulsa, grátior\
+Orbi dies renáscitur.
+
+[4]{.v} Dans tempus acceptábile,\
+Da lacrimárum rívulis\
+Laváre cordis víctimam,\
+Quam læta adúrat cáritas.
+
+[5]{.v} Quo fonte manávit nefas,\
+Fluent perénnes lácrimæ,\
+Si virga pœniténtiæ\
+Cordis rigórem cónterat.
+
+[6]{.v} Dies venit, dies tua,\
+In qua reflórent ómnia:\
+Lætémur et nos in viam\
+Tua redúcti déxtera.
+
+[7]{.v} Te prona mundi máchina,\
+Clemens, adóret, Trínitas,\
+Et nos novi per grátiam\
+Novum canámus cánticum.\
+Amen.
+
+[8]{.v} V. Ángelis suis Deus mandávit de te.\
+[9]{.v} R. Ut custódiant te in ómnibus viis tuis.
+
 ## {#o18e05c620ac .div}
 
 [1]{.v} [Psalmus 137 \[5\]]{.rubric}\
@@ -1648,6 +1742,41 @@ Qui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómni
 ## {#o1e1daf95545 .div}
 
 [1]{.v} [Ant.]{.rubric} De profúndis clamávi ad te, Dómine.
+
+## Capitulum Hymnus Versus {#o1e7fc47c72e .div}
+
+[{ex Commune aut Festo}]{.rubric}
+
+[Sir 24:14]{.rubric}
+
+[1]{.v} Ab inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} O gloriósa vírginum,\
+Sublímis inter sídera,\
+Qui te creávit, párvulum\
+Lacténte nutris úbere.
+
+[4]{.v} Quod Heva tristis ábstulit,\
+Tu reddis almo gérmine:\
+Intrent ut astra flébiles,\
+Cæli reclúdis cárdines.
+
+[5]{.v} Tu Regis alti iánua\
+Et aula lucis fúlgida:\
+Vitam datam per Vírginem,\
+Gentes redémptæ, pláudite.
+
+[6]{.v} Iesu tibi sit glória,\
+Qui natus es de Vírgine,\
+Cum Patre, et almo Spíritu,\
+In sempitérna sǽcula.\
+Amen.
+
+[7]{.v} V. Diffúsa est grátia in lábiis tuis.\
+[8]{.v} R. Proptérea benedíxit te Deus in ætérnum.
 
 ## {#o1e891a11be1 .div}
 
@@ -2393,41 +2522,6 @@ Per eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et reg
 ## {#o280201c4c12 .div}
 
 [1]{.v} [Ant.]{.rubric} Inténde \* voci oratiónis meæ, Rex meus et Deus meus.
-
-## Capitulum Hymnus Versus {#o284d07d7237 .div}
-
-[{ex Commune aut Festo}]{.rubric}
-
-[Sir 24:14]{.rubric}
-
-[1]{.v} Ab inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} [O]{.rubric} gloriósa vírginum,\
-Sublímis inter sídera,\
-Qui te creávit, párvulum\
-Lacténte nutris úbere.
-
-[4]{.v} Quod Heva tristis ábstulit,\
-Tu reddis almo gérmine:\
-Intrent ut astra flébiles,\
-Cæli reclúdis cárdines.
-
-[5]{.v} Tu Regis alti iánua\
-Et aula lucis fúlgida:\
-Vitam datam per Vírginem,\
-Gentes redémptæ, pláudite.
-
-[6]{.v} Iesu tibi sit glória,\
-Qui natus es de Vírgine,\
-Cum Patre, et almo Spíritu,\
-In sempitérna sǽcula.\
-Amen.
-
-[7]{.v} V. Diffúsa est grátia in lábiis tuis.\
-[8]{.v} R. Proptérea benedíxit te Deus in ætérnum.
 
 ## {#o2859ba88e32 .div}
 
@@ -6347,41 +6441,6 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} Speciósus forma \* præ fíliis hóminum, diffúsa est grátia in lábiis tuis.
 
-## Capitulum Hymnus Versus {#o62b65948a15 .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[Sir 24:14]{.rubric}
-
-[1]{.v} Ab inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} [O]{.rubric} gloriósa vírginum,\
-Sublímis inter sídera,\
-Qui te creávit, párvulum\
-Lacténte nutris úbere.
-
-[4]{.v} Quod Heva tristis ábstulit,\
-Tu reddis almo gérmine:\
-Intrent ut astra flébiles,\
-Cæli reclúdis cárdines.
-
-[5]{.v} Tu Regis alti iánua\
-Et aula lucis fúlgida:\
-Vitam datam per Vírginem,\
-Gentes redémptæ, pláudite.
-
-[6]{.v} Iesu tibi sit glória,\
-Qui natus es de Vírgine,\
-Cum Patre, et almo Spíritu,\
-In sempitérna sǽcula.\
-Amen.
-
-[7]{.v} V. Benedícta tu in muliéribus.\
-[8]{.v} R. Et benedíctus fructus ventris tui.
-
 ## {#o62cb3a5d4d4 .div}
 
 [1]{.v} [Ant.]{.rubric} Benedícam te \* in vita mea, Dómine: et in nómine tuo levábo manus meas, allelúia.
@@ -7648,56 +7707,6 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} Vivit Dóminus \* et benedíctus Deus salútis meæ.
 
-## Capitulum Hymnus Versus {#o79d28a4eb6a .div}
-
-[{ex Proprio Sanctorum}]{.rubric}
-
-[Heb 9:11-12]{.rubric}
-
-[1]{.v} Fratres: Christus assístens Póntifex futurórum bonórum, per ámplius et perféctius tabernáculum non manufáctum, id est, non huius creatiónis: neque per sánguinem hircórum aut vitulórum, sed per próprium sánguinem introívit semel in Sancta, ætérna redemptióne invénta.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} Festívis résonent cómpita vócibus,\
-Cives lætítiam fróntibus éxplicent,\
-Tædis flammíferis órdine pródeant\
-Instrúcti púeri et senes.
-
-[4]{.v} Quem dura móriens Christus in árbore\
-Fudit multíplici vúlnere sánguinem,\
-Nos facti mémores dum cólimus, decet\
-Saltem fúndere lácrimas.
-
-[5]{.v} Humáno géneri pernícies gravis\
-Adámi véteris crímine cóntigit:\
-Adámi intégritas et píetas novi\
-Vitam réddidit ómnibus.
-
-[6]{.v} Clamórem válidum summus ab ǽthere\
-Languéntibus Géniti si Pater áudiit,\
-Placári pótius sánguine débuit,\
-Et nobis véniam dare.
-
-[7]{.v} Hoc quicúmque stolam sánguine próluit,\
-Abstérgit máculas; et róseum decus,\
-Quo fiat símilis prótinus Angelis\
-Et Regi pláceat, capit.
-
-[8]{.v} [A]{.rubric} recto instábilis trámite póstmodum\
-Se nullus rétrahat, meta sed última\
-Tangátur; tríbuet nóbile prǽmium,\
-Qui cursum Deus ádiuvat.
-
-[9]{.v} Nobis propítius sis, Génitor potens,\
-Ut, quos unígenæ sánguine Fílii\
-Emísti, et plácido Flámine récreas,\
-Cæli ad cúlmina tránsferas.\
-Amen.
-
-[10]{.v} V. Redemísti nos, Dómine, in sánguine tuo.\
-[11]{.v} R. Et fecísti nos Deo nostro regnum.
-
 ## {#o79f1567b462 .div}
 
 [1]{.v} [Ant.]{.rubric} Regem Apostolórum Dóminum, \* Veníte, adorémus, allelúia.
@@ -8090,36 +8099,6 @@ Amen.
 ## {#o7ec67b465d2 .div}
 
 [1]{.v} [Ant.]{.rubric} Brácchia peccatórum \* conteréntur, confírmat autem iustos Dóminus.
-
-## Capitulum Hymnus Versus {#o7ed51b6726d .div}
-
-[{ex Psalterio secundum diem}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} Altitúdo divitiárum sapiéntiæ, et sciéntiæ Dei, quam incomprehensibília sunt iudícia eius, et investigábiles viæ eius!\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} Iam sol recédit ígneus:\
-Tu, lux perénnis, Únitas,\
-Nostris, beáta Trínitas,\
-Infúnde lumen córdibus.
-
-[4]{.v} Te mane laudum cármine,\
-Te deprecámur véspere;\
-Dignéris ut te súpplices\
-Laudémus inter cǽlites.
-
-[5]{.v} Patri, simúlque Fílio,\
-Tibíque, Sancte Spíritus,\
-Sicut fuit, sit iúgiter\
-Sæclum per omne glória.\
-Amen.
-
-[6]{.v} V. Vespertína orátio ascéndat ad te, Dómine.\
-[7]{.v} R. Et descéndat super nos misericórdia tua.
 
 ## {#o7ee93138142 .div}
 
@@ -8711,6 +8690,56 @@ Léctio sancti Evangélii secúndum Matthǽum
 
 [1]{.v} [Ant.]{.rubric} Beátus iste Sanctus, \* qui confísus est in Dómino, prædicávit præcéptum Dómini, constitútus est in monte sancto eius.
 
+## Capitulum Hymnus Versus {#o8814715731d .div}
+
+[{ex Proprio Sanctorum}]{.rubric}
+
+[Heb 9:11-12]{.rubric}
+
+[1]{.v} Fratres: Christus assístens Póntifex futurórum bonórum, per ámplius et perféctius tabernáculum non manufáctum, id est, non huius creatiónis: neque per sánguinem hircórum aut vitulórum, sed per próprium sánguinem introívit semel in Sancta, ætérna redemptióne invénta.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} Festívis résonent cómpita vócibus,\
+Cives lætítiam fróntibus éxplicent,\
+Tædis flammíferis órdine pródeant\
+Instrúcti púeri et senes.
+
+[4]{.v} Quem dura móriens Christus in árbore\
+Fudit multíplici vúlnere sánguinem,\
+Nos facti mémores dum cólimus, decet\
+Saltem fúndere lácrimas.
+
+[5]{.v} Humáno géneri pernícies gravis\
+Adámi véteris crímine cóntigit:\
+Adámi intégritas et píetas novi\
+Vitam réddidit ómnibus.
+
+[6]{.v} Clamórem válidum summus ab ǽthere\
+Languéntibus Géniti si Pater áudiit,\
+Placári pótius sánguine débuit,\
+Et nobis véniam dare.
+
+[7]{.v} Hoc quicúmque stolam sánguine próluit,\
+Abstérgit máculas; et róseum decus,\
+Quo fiat símilis prótinus Angelis\
+Et Regi pláceat, capit.
+
+[8]{.v} A recto instábilis trámite póstmodum\
+Se nullus rétrahat, meta sed última\
+Tangátur; tríbuet nóbile prǽmium,\
+Qui cursum Deus ádiuvat.
+
+[9]{.v} Nobis propítius sis, Génitor potens,\
+Ut, quos unígenæ sánguine Fílii\
+Emísti, et plácido Flámine récreas,\
+Cæli ad cúlmina tránsferas.\
+Amen.
+
+[10]{.v} V. Redemísti nos, Dómine, in sánguine tuo.\
+[11]{.v} R. Et fecísti nos Deo nostro regnum.
+
 ## {#o88857b7e867 .div}
 
 [1]{.v} V. Iube, Dómine, benedícere.\
@@ -9202,25 +9231,6 @@ Qui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómni
 [6]{.v} [124:5]{.rubric} Declinántes autem in obligatiónes addúcet Dóminus cum operántibus iniquitátem: \* pax super Israël.\
 [7]{.v} V. Glória Patri, et Fílio, \* et Spirítui Sancto.\
 [8]{.v} R. Sicut erat in princípio, et nunc, et semper, \* et in sǽcula sæculórum. Amen.
-
-## Capitulum Responsorium Versus {#o8f42d09b87b .div}
-
-[{ex Commune aut Festo}]{.rubric}
-
-[Sap 4:1]{.rubric}
-
-[1]{.v} [O]{.rubric} quam pulchra est casta generátio cum claritáte! Immortális est enim memória illíus, quóniam apud Deum nota est, et apud hómines.\
-[2]{.v} R. Deo grátias.
-
-[3]{.v} [℟.br.]{.rubric} Elégit eam Deus, et præelégit eam, \* Allelúia, allelúia.\
-[4]{.v} R. Elégit eam Deus, et præelégit eam, \* Allelúia, allelúia.\
-[5]{.v} V. In tabernáculo suo habitáre facit eam.\
-[6]{.v} R. Allelúia, allelúia.\
-[7]{.v} V. Glória Patri, et Fílio, \* et Spirítui Sancto.\
-[8]{.v} R. Elégit eam Deus, et præelégit eam, \* Allelúia, allelúia.
-
-[9]{.v} V. Diffúsa est grátia in lábiis tuis, allelúia.\
-[10]{.v} R. Proptérea benedíxit te Deus in ætérnum, allelúia.
 
 ## {#o8ffd7288d8f .div}
 
@@ -10156,6 +10166,25 @@ Pater noster, qui es in cælis, sanctificétur nomen tuum: advéniat regnum tuum
 [4]{.v} [Absolutio.]{.rubric} Exáudi, Dómine Iesu Christe, preces servórum tuórum, et miserére nobis: Qui cum Patre et Spíritu Sancto vivis et regnas in sǽcula sæculórum.\
 [5]{.v} R. Amen.
 
+## Capitulum Responsorium Versus {#o9ee88ad2b5c .div}
+
+[{ex Commune aut Festo}]{.rubric}
+
+[Sap 4:1]{.rubric}
+
+[1]{.v} O quam pulchra est casta generátio cum claritáte! Immortális est enim memória illíus, quóniam apud Deum nota est, et apud hómines.\
+[2]{.v} R. Deo grátias.
+
+[3]{.v} [℟.br.]{.rubric} Elégit eam Deus, \* Et præelégit eam.\
+[4]{.v} R. Elégit eam Deus, \* Et præelégit eam.\
+[5]{.v} V. In tabernáculo suo habitáre facit eam.\
+[6]{.v} R. Et præelégit eam.\
+[7]{.v} V. Glória Patri, et Fílio, \* et Spirítui Sancto.\
+[8]{.v} R. Elégit eam Deus, \* Et præelégit eam.
+
+[9]{.v} V. Diffúsa est grátia in lábiis tuis.\
+[10]{.v} R. Proptérea benedíxit te Deus in ætérnum.
+
 ## {#o9f3f58697c1 .div}
 
 [1]{.v} [Psalmus 51 \[2\]]{.rubric}\
@@ -10170,6 +10199,36 @@ Pater noster, qui es in cælis, sanctificétur nomen tuum: advéniat regnum tuum
 [10]{.v} [51:11]{.rubric} Confitébor tibi in sǽculum, quia fecísti: \* et exspectábo nomen tuum, quóniam bonum est in conspéctu sanctórum tuórum.\
 [11]{.v} V. Glória Patri, et Fílio, \* et Spirítui Sancto.\
 [12]{.v} R. Sicut erat in princípio, et nunc, et semper, \* et in sǽcula sæculórum. Amen.
+
+## Capitulum Hymnus Versus {#o9f4694d8cea .div}
+
+[{ex Psalterio secundum diem}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O Altitúdo divitiárum sapiéntiæ, et sciéntiæ Dei, quam incomprehensibília sunt iudícia eius, et investigábiles viæ eius!\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} Iam sol recédit ígneus:\
+Tu, lux perénnis, Únitas,\
+Nostris, beáta Trínitas,\
+Infúnde lumen córdibus.
+
+[4]{.v} Te mane laudum cármine,\
+Te deprecámur véspere;\
+Dignéris ut te súpplices\
+Laudémus inter cǽlites.
+
+[5]{.v} Patri, simúlque Fílio,\
+Tibíque, Sancte Spíritus,\
+Sicut fuit, sit iúgiter\
+Sæclum per omne glória.\
+Amen.
+
+[6]{.v} V. Vespertína orátio ascéndat ad te, Dómine.\
+[7]{.v} R. Et descéndat super nos misericórdia tua.
 
 ## {#o9f58d66bd0c .div}
 
@@ -10972,6 +11031,61 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} Benedíxit te Dóminus \* in virtúte sua, quia per te ad níhilum redégit inimícos nostros.
 
+## Capitulum Hymnus Versus {#oae2ca626cb8 .div}
+
+[{ex Psalterio secundum diem}]{.rubric}
+
+[Rom 6:9-10]{.rubric}
+
+[1]{.v} Christus resúrgens ex mórtuis iam non móritur, mors illi ultra non dominábitur. Quod enim mórtuus est peccáto, mórtuus est semel: quod autem vivit, vivit Deo.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} Ad régias Agni dapes,\
+Stolis amícti cándidis,\
+Post tránsitum Maris Rubri,\
+Christo canámus Príncipi:
+
+[4]{.v} Divína cuius cáritas\
+Sacrum propínat sánguinem,\
+Almíque membra córporis\
+Amor sacérdos ímmolat.
+
+[5]{.v} Sparsum cruórem póstibus\
+Vastátor horret Ángelus:\
+Fugítque divísum mare;\
+Mergúntur hostes flúctibus.
+
+[6]{.v} Iam Pascha nostrum Christus est\
+Paschális idem víctima,\
+Et pura puris méntibus\
+Sinceritátis ázyma.
+
+[7]{.v} O vera cæli víctima,\
+Subiécta cui sunt tártara,\
+Solúta mortis víncula,\
+Recépta vitæ prǽmia.
+
+[8]{.v} Victor, subáctis ínferis,\
+Trophǽa Christus éxplicat;\
+Cælóque apérto, súbditum\
+Regem tenebrárum trahit.
+
+[9]{.v} Ut sis perénne méntibus\
+Paschále, Iesu, gáudium,\
+A morte dira críminum\
+Vitæ renátos líbera.
+
+[10]{.v} Deo Patri sit glória,\
+Et Fílio, qui a mórtuis\
+Surréxit, ac Paráclito,\
+In sempitérna sǽcula.\
+Amen.
+
+[11]{.v} V. Mane nobíscum, Dómine, allelúia.\
+[12]{.v} R. Quóniam advesperáscit, allelúia.
+
 ## Psalmi {#oae41937a80a .div}
 
 [{Psalmi et Antiphona de Dominica}]{.rubric}
@@ -11417,6 +11531,41 @@ De Epístola ad Ephésios
 ## {#ob470edab978 .div}
 
 [1]{.v} [Ant.]{.rubric} Estóte fortes \* in bello, et pugnáte cum antíquo serpénte: et accipiétis regnum ætérnum, allelúia.
+
+## Capitulum Hymnus Versus {#ob4930c3e963 .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[Sir 24:14]{.rubric}
+
+[1]{.v} Ab inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} O gloriósa vírginum,\
+Sublímis inter sídera,\
+Qui te creávit, párvulum\
+Lacténte nutris úbere.
+
+[4]{.v} Quod Heva tristis ábstulit,\
+Tu reddis almo gérmine:\
+Intrent ut astra flébiles,\
+Cæli reclúdis cárdines.
+
+[5]{.v} Tu Regis alti iánua\
+Et aula lucis fúlgida:\
+Vitam datam per Vírginem,\
+Gentes redémptæ, pláudite.
+
+[6]{.v} Iesu tibi sit glória,\
+Qui natus es de Vírgine,\
+Cum Patre, et almo Spíritu,\
+In sempitérna sǽcula.\
+Amen.
+
+[7]{.v} V. Benedícta tu in muliéribus, allelúia.\
+[8]{.v} R. Et benedíctus fructus ventris tui, allelúia.
 
 ## {#ob4f16ef9fc1 .div}
 
@@ -12512,25 +12661,6 @@ Amen.
 [12]{.v} V. Dóminus regnávit, decórem índuit.\
 [13]{.v} R. Índuit Dóminus fortitúdinem, et præcínxit se virtúte.
 
-## Capitulum Responsorium Versus {#oc5e7184177a .div}
-
-[{ex Commune aut Festo}]{.rubric}
-
-[Sap 4:1]{.rubric}
-
-[1]{.v} [O]{.rubric} quam pulchra est casta generátio cum claritáte! Immortális est enim memória illíus, quóniam apud Deum nota est, et apud hómines.\
-[2]{.v} R. Deo grátias.
-
-[3]{.v} [℟.br.]{.rubric} Elégit eam Deus, \* Et præelégit eam.\
-[4]{.v} R. Elégit eam Deus, \* Et præelégit eam.\
-[5]{.v} V. In tabernáculo suo habitáre facit eam.\
-[6]{.v} R. Et præelégit eam.\
-[7]{.v} V. Glória Patri, et Fílio, \* et Spirítui Sancto.\
-[8]{.v} R. Elégit eam Deus, \* Et præelégit eam.
-
-[9]{.v} V. Diffúsa est grátia in lábiis tuis.\
-[10]{.v} R. Proptérea benedíxit te Deus in ætérnum.
-
 ## {#oc6225ad5a03 .div}
 
 [1]{.v} [Ant.]{.rubric} Dóminus ædíficet nobis domum, et custódiat civitátem.
@@ -12727,41 +12857,6 @@ De libro secúndo Machabæórum
 ## {#oc8424a9d8c4 .div}
 
 [1]{.v} [Ant.]{.rubric} Exsúrge, Dómine, et inténde iudício meo.
-
-## Capitulum Hymnus Versus {#oc8783b2feff .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[Sir 24:14]{.rubric}
-
-[1]{.v} Ab inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} [O]{.rubric} gloriósa vírginum,\
-Sublímis inter sídera,\
-Qui te creávit, párvulum\
-Lacténte nutris úbere.
-
-[4]{.v} Quod Heva tristis ábstulit,\
-Tu reddis almo gérmine:\
-Intrent ut astra flébiles,\
-Cæli reclúdis cárdines.
-
-[5]{.v} Tu Regis alti iánua\
-Et aula lucis fúlgida:\
-Vitam datam per Vírginem,\
-Gentes redémptæ, pláudite.
-
-[6]{.v} Iesu tibi sit glória,\
-Qui natus es de Vírgine,\
-Cum Patre, et almo Spíritu,\
-In sempitérna sǽcula.\
-Amen.
-
-[7]{.v} V. Benedícta tu in muliéribus, allelúia.\
-[8]{.v} R. Et benedíctus fructus ventris tui, allelúia.
 
 ## {#oc8c04c43fbf .div}
 
@@ -13493,61 +13588,6 @@ Amen.
 [4]{.v} Dómine, miserére nostri: te enim exspectávimus: esto brácchium nostrum in mane, et salus nostra in témpore tribulatiónis.\
 [5]{.v} V. Tu autem, Dómine, miserére nobis.\
 [6]{.v} R. Deo grátias.
-
-## Capitulum Hymnus Versus {#od2ba589141b .div}
-
-[{ex Psalterio secundum diem}]{.rubric}
-
-[Rom 6:9-10]{.rubric}
-
-[1]{.v} Christus resúrgens ex mórtuis iam non móritur, mors illi ultra non dominábitur. Quod enim mórtuus est peccáto, mórtuus est semel: quod autem vivit, vivit Deo.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} Ad régias Agni dapes,\
-Stolis amícti cándidis,\
-Post tránsitum Maris Rubri,\
-Christo canámus Príncipi:
-
-[4]{.v} Divína cuius cáritas\
-Sacrum propínat sánguinem,\
-Almíque membra córporis\
-Amor sacérdos ímmolat.
-
-[5]{.v} Sparsum cruórem póstibus\
-Vastátor horret Ángelus:\
-Fugítque divísum mare;\
-Mergúntur hostes flúctibus.
-
-[6]{.v} Iam Pascha nostrum Christus est\
-Paschális idem víctima,\
-Et pura puris méntibus\
-Sinceritátis ázyma.
-
-[7]{.v} [O]{.rubric} vera cæli víctima,\
-Subiécta cui sunt tártara,\
-Solúta mortis víncula,\
-Recépta vitæ prǽmia.
-
-[8]{.v} Victor, subáctis ínferis,\
-Trophǽa Christus éxplicat;\
-Cælóque apérto, súbditum\
-Regem tenebrárum trahit.
-
-[9]{.v} Ut sis perénne méntibus\
-Paschále, Iesu, gáudium,\
-A morte dira críminum\
-Vitæ renátos líbera.
-
-[10]{.v} Deo Patri sit glória,\
-Et Fílio, qui a mórtuis\
-Surréxit, ac Paráclito,\
-In sempitérna sǽcula.\
-Amen.
-
-[11]{.v} V. Mane nobíscum, Dómine, allelúia.\
-[12]{.v} R. Quóniam advesperáscit, allelúia.
 
 ## {#od300ace71ac .div}
 
@@ -15122,46 +15162,6 @@ De libro secúndo Machabæórum
 [11]{.v} [74:11]{.rubric} Et ómnia córnua peccatórum confríngam: \* et exaltabúntur córnua iusti.\
 [12]{.v} V. Glória Patri, et Fílio, \* et Spirítui Sancto.\
 [13]{.v} R. Sicut erat in princípio, et nunc, et semper, \* et in sǽcula sæculórum. Amen.
-
-## Capitulum Hymnus Versus {#oe9f2737e1fe .div}
-
-[{ex Psalterio secundum diem}]{.rubric}
-
-[Isa 58:1]{.rubric}
-
-[1]{.v} Clama, ne cesses, quasi tuba exálta vocem tuam, et annúntia pópulo meo scélera eórum, et dómui Iacob peccáta eórum.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} [O]{.rubric} sol salútis, íntimis,\
-Iesu, refúlge méntibus,\
-Dum, nocte pulsa, grátior\
-Orbi dies renáscitur.
-
-[4]{.v} Dans tempus acceptábile,\
-Da lacrimárum rívulis\
-Laváre cordis víctimam,\
-Quam læta adúrat cáritas.
-
-[5]{.v} Quo fonte manávit nefas,\
-Fluent perénnes lácrimæ,\
-Si virga pœniténtiæ\
-Cordis rigórem cónterat.
-
-[6]{.v} Dies venit, dies tua,\
-In qua reflórent ómnia:\
-Lætémur et nos in viam\
-Tua redúcti déxtera.
-
-[7]{.v} Te prona mundi máchina,\
-Clemens, adóret, Trínitas,\
-Et nos novi per grátiam\
-Novum canámus cánticum.\
-Amen.
-
-[8]{.v} V. Ángelis suis Deus mandávit de te.\
-[9]{.v} R. Ut custódiant te in ómnibus viis tuis.
 
 ## {#oe9f614a3596 .div}
 

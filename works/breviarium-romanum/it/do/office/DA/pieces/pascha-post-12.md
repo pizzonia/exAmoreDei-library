@@ -35,7 +35,7 @@ title: "DA pascha-post-12"
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 9]{.rubric}\
-[C]{.rubric}'è dunque un ordine misterioso sempre osservato: prima la remissione dei peccati guarisce le ferite spirituali, poi si accorda l'alimento della mensa celeste con larghezza; e tuttavia questa moltitudine non è ancora chiamata a nutrirsi di alimenti più sostanziosi, e quei cuori, mancanti di fede solida, non sono punto ristorati dal corpo e sangue di Cristo. «Vi ho nutriti, dice l'Apostolo, di latte, non di cibo solido; perché ancora non potevate digerirlo, ma e neppure adesso lo potete» [1Cor. 3,2]{.rubric}. Qui i cinque pani ricordano il latte: il cibo più sostanzioso, e il corpo di Cristo; la bevanda più corroborante e il sangue del Signore.\
+C'è dunque un ordine misterioso sempre osservato: prima la remissione dei peccati guarisce le ferite spirituali, poi si accorda l'alimento della mensa celeste con larghezza; e tuttavia questa moltitudine non è ancora chiamata a nutrirsi di alimenti più sostanziosi, e quei cuori, mancanti di fede solida, non sono punto ristorati dal corpo e sangue di Cristo. «Vi ho nutriti, dice l'Apostolo, di latte, non di cibo solido; perché ancora non potevate digerirlo, ma e neppure adesso lo potete» [1Cor. 3,2]{.rubric}. Qui i cinque pani ricordano il latte: il cibo più sostanzioso, e il corpo di Cristo; la bevanda più corroborante e il sangue del Signore.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -78,7 +78,7 @@ title: "DA pascha-post-12"
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio delle virtù, autore di tutto ciò che è ottimo: infondi nei nostri cuori l'amore del tuo nome e metti in noi un aumento di religione; così che nutrisca ciò che è buono, e ciò che è nutrito lo conserva collo zelo della pietà.\
+O Dio delle virtù, autore di tutto ciò che è ottimo: infondi nei nostri cuori l'amore del tuo nome e metti in noi un aumento di religione; così che nutrisca ciò che è buono, e ciò che è nutrito lo conserva collo zelo della pietà.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -261,7 +261,7 @@ sono morti?\
 [2]{.v} R. Come incenso al tuo cospetto.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio delle virtù, autore di tutto ciò che è ottimo: infondi nei nostri cuori l'amore del tuo nome e metti in noi un aumento di religione; così che nutrisca ciò che è buono, e ciò che è nutrito lo conserva collo zelo della pietà.\
+O Dio delle virtù, autore di tutto ciò che è ottimo: infondi nei nostri cuori l'amore del tuo nome e metti in noi un aumento di religione; così che nutrisca ciò che è buono, e ciò che è nutrito lo conserva collo zelo della pietà.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -606,7 +606,7 @@ Dal secondo libro dei Re
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
+O Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1190,7 +1190,7 @@ Dal libro dei Morali di san Gregorio Papa.
 [2]{.v} R. Come incenso al tuo cospetto.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che tieni preparati beni invisibili per quelli che ti amano: infondi nei nostri cuori il sentimento del tuo amore; affinché amando te in tutte e sopra tutte le cose, conseguiamo le tue promesse, che superano ogni desiderio.\
+O Dio, che tieni preparati beni invisibili per quelli che ti amano: infondi nei nostri cuori il sentimento del tuo amore; affinché amando te in tutte e sopra tutte le cose, conseguiamo le tue promesse, che superano ogni desiderio.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1879,7 +1879,7 @@ Dal secondo libro dei Re
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio delle virtù, autore di tutto ciò che è ottimo: infondi nei nostri cuori l'amore del tuo nome e metti in noi un aumento di religione; così che nutrisca ciò che è buono, e ciò che è nutrito lo conserva collo zelo della pietà.\
+O Dio delle virtù, autore di tutto ciò che è ottimo: infondi nei nostri cuori l'amore del tuo nome e metti in noi un aumento di religione; così che nutrisca ciò che è buono, e ciò che è nutrito lo conserva collo zelo della pietà.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 

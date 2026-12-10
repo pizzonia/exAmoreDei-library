@@ -2,46 +2,6 @@
 title: "DA pascha-ante-06"
 ---
 
-## Capitulum Hymnus Versus {#o04d3965515d .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[2 Cor 6:1-2]{.rubric}
-
-[1]{.v} Fratres: Hortámur vos, ne in vácuum grátiam Dei recipiátis. Ait enim: Témpore accépto exaudívi te, et in die salútis adjúvi te.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} [O]{.rubric} sol salútis, íntimis,\
-Jesu, refúlge méntibus,\
-Dum, nocte pulsa, grátior\
-Orbi dies renáscitur.
-
-[4]{.v} Dans tempus acceptábile,\
-Da lacrimárum rívulis\
-Laváre cordis víctimam,\
-Quam læta adúrat cáritas.
-
-[5]{.v} Quo fonte manávit nefas,\
-Fluent perénnes lácrimæ,\
-Si virga pœniténtiæ\
-Cordis rigórem cónterat.
-
-[6]{.v} Dies venit, dies tua,\
-In qua reflórent ómnia:\
-Lætémur et nos in viam\
-Tua redúcti déxtera.
-
-[7]{.v} Te prona mundi máchina,\
-Clemens, adóret, Trínitas,\
-Et nos novi per grátiam\
-Novum canámus cánticum.\
-Amen.
-
-[8]{.v} V. Ángelis suis Deus mandávit de te.\
-[9]{.v} R. Ut custódiant te in ómnibus viis tuis.
-
 ## {#o0656276d90f .div}
 
 [1]{.v} [Ant.]{.rubric} In spíritu humilitátis.
@@ -1320,6 +1280,46 @@ Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in 
 
 [1]{.v} [Ant.]{.rubric} Laudáte Deum cæli cælórum, et aquæ omnes.
 
+## Capitulum Hymnus Versus {#o76715b7cb55 .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[2 Cor 6:1-2]{.rubric}
+
+[1]{.v} Fratres: Hortámur vos, ne in vácuum grátiam Dei recipiátis. Ait enim: Témpore accépto exaudívi te, et in die salútis adjúvi te.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} O sol salútis, íntimis,\
+Jesu, refúlge méntibus,\
+Dum, nocte pulsa, grátior\
+Orbi dies renáscitur.
+
+[4]{.v} Dans tempus acceptábile,\
+Da lacrimárum rívulis\
+Laváre cordis víctimam,\
+Quam læta adúrat cáritas.
+
+[5]{.v} Quo fonte manávit nefas,\
+Fluent perénnes lácrimæ,\
+Si virga pœniténtiæ\
+Cordis rigórem cónterat.
+
+[6]{.v} Dies venit, dies tua,\
+In qua reflórent ómnia:\
+Lætémur et nos in viam\
+Tua redúcti déxtera.
+
+[7]{.v} Te prona mundi máchina,\
+Clemens, adóret, Trínitas,\
+Et nos novi per grátiam\
+Novum canámus cánticum.\
+Amen.
+
+[8]{.v} V. Ángelis suis Deus mandávit de te.\
+[9]{.v} R. Ut custódiant te in ómnibus viis tuis.
+
 ## Oratio {#o7696fbf8b67 .div}
 
 [{ex Proprio de Tempore}]{.rubric}
@@ -1648,46 +1648,6 @@ Unde bene secúndum Matthǽum habes, quia et sepem circúmdedit: hoc est, divín
 ## {#o9154be67d8c .div}
 
 [1]{.v} [Ant.]{.rubric} Malos male perdet.
-
-## Capitulum Hymnus Versus {#o9249f362514 .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[1 Thess 4:1]{.rubric}
-
-[1]{.v} Fratres: Rogámus vos, et obsecrámus in Dómino Jesu: ut, quemádmodum accepístis a nobis, quómodo vos opórteat ambuláre, et placére Deo, sic et ambulétis, ut abundétis magis.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} [O]{.rubric} sol salútis, íntimis,\
-Jesu, refúlge méntibus,\
-Dum, nocte pulsa, grátior\
-Orbi dies renáscitur.
-
-[4]{.v} Dans tempus acceptábile,\
-Da lacrimárum rívulis\
-Laváre cordis víctimam,\
-Quam læta adúrat cáritas.
-
-[5]{.v} Quo fonte manávit nefas,\
-Fluent perénnes lácrimæ,\
-Si virga pœniténtiæ\
-Cordis rigórem cónterat.
-
-[6]{.v} Dies venit, dies tua,\
-In qua reflórent ómnia:\
-Lætémur et nos in viam\
-Tua redúcti déxtera.
-
-[7]{.v} Te prona mundi máchina,\
-Clemens, adóret, Trínitas,\
-Et nos novi per grátiam\
-Novum canámus cánticum.\
-Amen.
-
-[8]{.v} V. Ángelis suis Deus mandávit de te.\
-[9]{.v} R. Ut custódiant te in ómnibus viis tuis.
 
 ## {#o929ed8e3070 .div}
 
@@ -3028,6 +2988,46 @@ Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in 
 ## {#ofef133c77a4 .div}
 
 [1]{.v} [Ant.]{.rubric} Non in solo pane vivit homo, sed in omni verbo, quod procédit de ore Dei.
+
+## Capitulum Hymnus Versus {#off2be7fdac0 .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[1 Thess 4:1]{.rubric}
+
+[1]{.v} Fratres: Rogámus vos, et obsecrámus in Dómino Jesu: ut, quemádmodum accepístis a nobis, quómodo vos opórteat ambuláre, et placére Deo, sic et ambulétis, ut abundétis magis.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} O sol salútis, íntimis,\
+Jesu, refúlge méntibus,\
+Dum, nocte pulsa, grátior\
+Orbi dies renáscitur.
+
+[4]{.v} Dans tempus acceptábile,\
+Da lacrimárum rívulis\
+Laváre cordis víctimam,\
+Quam læta adúrat cáritas.
+
+[5]{.v} Quo fonte manávit nefas,\
+Fluent perénnes lácrimæ,\
+Si virga pœniténtiæ\
+Cordis rigórem cónterat.
+
+[6]{.v} Dies venit, dies tua,\
+In qua reflórent ómnia:\
+Lætémur et nos in viam\
+Tua redúcti déxtera.
+
+[7]{.v} Te prona mundi máchina,\
+Clemens, adóret, Trínitas,\
+Et nos novi per grátiam\
+Novum canámus cánticum.\
+Amen.
+
+[8]{.v} V. Ángelis suis Deus mandávit de te.\
+[9]{.v} R. Ut custódiant te in ómnibus viis tuis.
 
 ## Oratio {#off56d56a779 .div}
 

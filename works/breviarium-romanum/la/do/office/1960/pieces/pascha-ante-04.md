@@ -193,6 +193,46 @@ Léctio sancti Evangélii secúndum Ioánnem
 
 [1]{.v} [Ant.]{.rubric} Et cum eiecísset Iesus dæmónium, locútus est mutus, et admirátæ sunt turbæ.
 
+## Capitulum Hymnus Versus {#o1be1790d119 .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[Gal 4:22-24]{.rubric}
+
+[1]{.v} Fratres: Scriptum est, quóniam Abraham duos fílios hábuit: unum de ancílla, et unum de líbera: sed qui de ancílla, secúndum carnem natus est: qui autem de líbera, per repromissiónem: quæ sunt per allegoríam dicta.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} O sol salútis, íntimis,\
+Iesu, refúlge méntibus,\
+Dum, nocte pulsa, grátior\
+Orbi dies renáscitur.
+
+[4]{.v} Dans tempus acceptábile,\
+Da lacrimárum rívulis\
+Laváre cordis víctimam,\
+Quam læta adúrat cáritas.
+
+[5]{.v} Quo fonte manávit nefas,\
+Fluent perénnes lácrimæ,\
+Si virga pœniténtiæ\
+Cordis rigórem cónterat.
+
+[6]{.v} Dies venit, dies tua,\
+In qua reflórent ómnia:\
+Lætémur et nos in viam\
+Tua redúcti déxtera.
+
+[7]{.v} Te prona mundi máchina,\
+Clemens, adóret, Trínitas,\
+Et nos novi per grátiam\
+Novum canámus cánticum.\
+Amen.
+
+[8]{.v} V. Ángelis suis Deus mandávit de te.\
+[9]{.v} R. Ut custódiant te in ómnibus viis tuis.
+
 ## {#o233f2f7326a .div}
 
 [1]{.v} V. Iube, Dómine, benedícere.\
@@ -778,46 +818,6 @@ Non ergo magnum peccátum, si hoc vendébant in templo, quod emebátur ut offer�
 [9]{.v} V. Custódi nos, Dómine, ut pupíllam óculi.\
 [10]{.v} R. Sub umbra alárum tuárum prótege nos.
 
-## Capitulum Hymnus Versus {#o63ceb0e373d .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[Gal 4:22-24]{.rubric}
-
-[1]{.v} Fratres: Scriptum est, quóniam Abraham duos fílios hábuit: unum de ancílla, et unum de líbera: sed qui de ancílla, secúndum carnem natus est: qui autem de líbera, per repromissiónem: quæ sunt per allegoríam dicta.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} [O]{.rubric} sol salútis, íntimis,\
-Iesu, refúlge méntibus,\
-Dum, nocte pulsa, grátior\
-Orbi dies renáscitur.
-
-[4]{.v} Dans tempus acceptábile,\
-Da lacrimárum rívulis\
-Laváre cordis víctimam,\
-Quam læta adúrat cáritas.
-
-[5]{.v} Quo fonte manávit nefas,\
-Fluent perénnes lácrimæ,\
-Si virga pœniténtiæ\
-Cordis rigórem cónterat.
-
-[6]{.v} Dies venit, dies tua,\
-In qua reflórent ómnia:\
-Lætémur et nos in viam\
-Tua redúcti déxtera.
-
-[7]{.v} Te prona mundi máchina,\
-Clemens, adóret, Trínitas,\
-Et nos novi per grátiam\
-Novum canámus cánticum.\
-Amen.
-
-[8]{.v} V. Ángelis suis Deus mandávit de te.\
-[9]{.v} R. Ut custódiant te in ómnibus viis tuis.
-
 ## {#o64732a48654 .div}
 
 [1]{.v} [Ant.]{.rubric} Tunc acceptábis \* sacrifícium iustítiæ, si avérteris fáciem tuam a peccátis meis.
@@ -1079,6 +1079,46 @@ Léctio sancti Evangélii secúndum Matthǽum
 
 [1]{.v} [Ant.]{.rubric} Nemo te condemnávit, múlier? Nemo, Dómine. Nec ego te condemnábo: iam ámplius noli peccáre.
 
+## Capitulum Hymnus Versus {#o8ae2ffc7a99 .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[Eph 5:1-2]{.rubric}
+
+[1]{.v} Fratres: Estóte imitatóres Dei, sicut fílii caríssimi: et ambuláte in dilectióne, sicut et Christus diléxit nos, et trádidit semetípsum pro nobis oblatiónem et hóstiam Deo in odórem suavitátis.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} O sol salútis, íntimis,\
+Iesu, refúlge méntibus,\
+Dum, nocte pulsa, grátior\
+Orbi dies renáscitur.
+
+[4]{.v} Dans tempus acceptábile,\
+Da lacrimárum rívulis\
+Laváre cordis víctimam,\
+Quam læta adúrat cáritas.
+
+[5]{.v} Quo fonte manávit nefas,\
+Fluent perénnes lácrimæ,\
+Si virga pœniténtiæ\
+Cordis rigórem cónterat.
+
+[6]{.v} Dies venit, dies tua,\
+In qua reflórent ómnia:\
+Lætémur et nos in viam\
+Tua redúcti déxtera.
+
+[7]{.v} Te prona mundi máchina,\
+Clemens, adóret, Trínitas,\
+Et nos novi per grátiam\
+Novum canámus cánticum.\
+Amen.
+
+[8]{.v} V. Ángelis suis Deus mandávit de te.\
+[9]{.v} R. Ut custódiant te in ómnibus viis tuis.
+
 ## {#o8afe69eb0c9 .div}
 
 [1]{.v} [Ant.]{.rubric} Omnes qui habébant infírmos, ducébant illos ad Iesum, et sanabántur.
@@ -1277,46 +1317,6 @@ Per Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in 
 ## {#oa8b0df73321 .div}
 
 [1]{.v} [Ant.]{.rubric} Iesus autem, tránsiens \* per médium illórum, ibat.
-
-## Capitulum Hymnus Versus {#oa9a235bb9ac .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[Eph 5:1-2]{.rubric}
-
-[1]{.v} Fratres: Estóte imitatóres Dei, sicut fílii caríssimi: et ambuláte in dilectióne, sicut et Christus diléxit nos, et trádidit semetípsum pro nobis oblatiónem et hóstiam Deo in odórem suavitátis.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} [O]{.rubric} sol salútis, íntimis,\
-Iesu, refúlge méntibus,\
-Dum, nocte pulsa, grátior\
-Orbi dies renáscitur.
-
-[4]{.v} Dans tempus acceptábile,\
-Da lacrimárum rívulis\
-Laváre cordis víctimam,\
-Quam læta adúrat cáritas.
-
-[5]{.v} Quo fonte manávit nefas,\
-Fluent perénnes lácrimæ,\
-Si virga pœniténtiæ\
-Cordis rigórem cónterat.
-
-[6]{.v} Dies venit, dies tua,\
-In qua reflórent ómnia:\
-Lætémur et nos in viam\
-Tua redúcti déxtera.
-
-[7]{.v} Te prona mundi máchina,\
-Clemens, adóret, Trínitas,\
-Et nos novi per grátiam\
-Novum canámus cánticum.\
-Amen.
-
-[8]{.v} V. Ángelis suis Deus mandávit de te.\
-[9]{.v} R. Ut custódiant te in ómnibus viis tuis.
 
 ## {#oaaeb5f6b60b .div}
 
@@ -1699,45 +1699,7 @@ Per Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in 
 
 [1]{.v} [Ant.]{.rubric} Amen dico vobis, quia nemo prophéta accéptus est in pátria sua.
 
-## {#oec9304f0618 .div}
-
-[1]{.v} [Ant.]{.rubric} Si duo ex vobis consénserint super terram: de omni re quamcúmque petíerint, fiet illis a Patre meo, dicit Dóminus.
-
-## {#of01cd19ceb6 .div}
-
-[1]{.v} [Ant.]{.rubric} Dómine, \* ut vídeo, prophéta es tu: patres nostri in monte hoc adoravérunt.
-
-## {#of056a9176be .div}
-
-[1]{.v} [Ant.]{.rubric} Et cum eiecísset Iesus \* dæmónium, locútus est mutus, et admirátæ sunt turbæ.
-
-## Oratio {#of09ad74c517 .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[1]{.v} [secunda Domine, exaudi omittitur]{.rubric}\
-Orémus.\
-Deus, qui ineffabílibus mundum rénovas sacraméntis: præsta, quǽsumus; ut Ecclésia tua et ætérnis profíciat institútis, et temporálibus non destituátur auxíliis.\
-Per Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.\
-[2]{.v} R. Amen.
-
-## {#of1bef11dac6 .div}
-
-[1]{.v} [Ant.]{.rubric} Cum sublevásset óculos \* Iesus, et vidísset máximam multitúdinem veniéntem ad se, dixit ad Philíppum: Unde emémus panes, ut mandúcent hi? Hoc autem dicébat tentans eum: ipse enim sciébat quid esset factúrus.
-
-## {#of202e8aea2b .div}
-
-[1]{.v} [Ant.]{.rubric} Sólvite templum hoc, \* dicit Dóminus; et post tríduum reædificábo illud: hoc autem dicébat de templo córporis sui.
-
-## {#of35bb92800f .div}
-
-[1]{.v} [Ant.]{.rubric} Inclinávit se Iesus, et scribébat in terra: Si quis sine peccáto est, mittat in eam lápidem.
-
-## {#of56192dc948 .div}
-
-[1]{.v} [Ant.]{.rubric} Exíbant autem dæmónia \* a multis clamántia, et dicéntia, Quia tu es Christus Fílius Dei: et íncrepans non sinébat ea loqui, quia sciébant ipsum esse Christum.
-
-## Capitulum Hymnus Versus {#of5bcd7c7314 .div}
+## Capitulum Hymnus Versus {#oe80efd7c5e1 .div}
 
 [{ex Proprio de Tempore}]{.rubric}
 
@@ -1775,7 +1737,7 @@ Tulítque prædam tártari.
 
 [Sequens stropha dicitur flexis genibus.]{.rubric}
 
-[8]{.v} [O]{.rubric} Crux, ave, spes única,\
+[8]{.v} O Crux, ave, spes única,\
 Hoc Passiónis témpore\
 Piis adáuge grátiam,\
 Reísque dele crímina.
@@ -1788,6 +1750,44 @@ Amen.
 
 [10]{.v} V. Éripe me, Dómine, ab hómine malo.\
 [11]{.v} R. A viro iníquo éripe me.
+
+## {#oec9304f0618 .div}
+
+[1]{.v} [Ant.]{.rubric} Si duo ex vobis consénserint super terram: de omni re quamcúmque petíerint, fiet illis a Patre meo, dicit Dóminus.
+
+## {#of01cd19ceb6 .div}
+
+[1]{.v} [Ant.]{.rubric} Dómine, \* ut vídeo, prophéta es tu: patres nostri in monte hoc adoravérunt.
+
+## {#of056a9176be .div}
+
+[1]{.v} [Ant.]{.rubric} Et cum eiecísset Iesus \* dæmónium, locútus est mutus, et admirátæ sunt turbæ.
+
+## Oratio {#of09ad74c517 .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[1]{.v} [secunda Domine, exaudi omittitur]{.rubric}\
+Orémus.\
+Deus, qui ineffabílibus mundum rénovas sacraméntis: præsta, quǽsumus; ut Ecclésia tua et ætérnis profíciat institútis, et temporálibus non destituátur auxíliis.\
+Per Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.\
+[2]{.v} R. Amen.
+
+## {#of1bef11dac6 .div}
+
+[1]{.v} [Ant.]{.rubric} Cum sublevásset óculos \* Iesus, et vidísset máximam multitúdinem veniéntem ad se, dixit ad Philíppum: Unde emémus panes, ut mandúcent hi? Hoc autem dicébat tentans eum: ipse enim sciébat quid esset factúrus.
+
+## {#of202e8aea2b .div}
+
+[1]{.v} [Ant.]{.rubric} Sólvite templum hoc, \* dicit Dóminus; et post tríduum reædificábo illud: hoc autem dicébat de templo córporis sui.
+
+## {#of35bb92800f .div}
+
+[1]{.v} [Ant.]{.rubric} Inclinávit se Iesus, et scribébat in terra: Si quis sine peccáto est, mittat in eam lápidem.
+
+## {#of56192dc948 .div}
+
+[1]{.v} [Ant.]{.rubric} Exíbant autem dæmónia \* a multis clamántia, et dicéntia, Quia tu es Christus Fílius Dei: et íncrepans non sinébat ea loqui, quia sciébant ipsum esse Christum.
 
 ## {#of6e2b7e3039 .div}
 

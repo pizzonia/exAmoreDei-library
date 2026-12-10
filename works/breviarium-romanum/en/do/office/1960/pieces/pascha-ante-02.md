@@ -188,7 +188,7 @@ They were frozen with want of love, and at the same time on fire with thirst to 
 
 [Special Completorium]{.rubric}
 
-[1]{.v} [I]{.rubric} confess to almighty God, to blessed Mary ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, and to all the Saints, that I have sinned exceedingly in thought, word and deed: [strikes his breast]{.rubric} through my fault, through my fault, through my most grievous fault. Therefore I beseech blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, and all the Saints, to pray for me to the Lord our God.\
+[1]{.v} I confess to almighty God, to blessed Mary ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, and to all the Saints, that I have sinned exceedingly in thought, word and deed: [strikes his breast]{.rubric} through my fault, through my fault, through my most grievous fault. Therefore I beseech blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, and all the Saints, to pray for me to the Lord our God.\
 May almighty God have mercy on us, forgive us our sins, and bring us to everlasting life. Amen.\
 May the almighty ✠ and merciful Lord grant us pardon, absolution and remission of our sins. Amen.
 
@@ -473,7 +473,7 @@ Whatsoever thou art that wilt be a faithful soul, seek with Mary to anoint the F
 [2]{.v} R. That we may be made worthy of the promises of Christ.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, at Whose Passion, according to the prophecy of Simeon, a sword of sorrow pierced through the gentle soul of the glorious Maiden and Mother Mary, mercifully grant to as many as do ever remember with awe how that her soul was pierced and Thou didst suffer, even for all such be Thou entreated, for the sake and by the prayers of all thy glorious and holy servants who stood so loyally by thy Cross, and grant unto the same, that for them thy life-giving Death may not have been in vain.\
+O God, at Whose Passion, according to the prophecy of Simeon, a sword of sorrow pierced through the gentle soul of the glorious Maiden and Mother Mary, mercifully grant to as many as do ever remember with awe how that her soul was pierced and Thou didst suffer, even for all such be Thou entreated, for the sake and by the prayers of all thy glorious and holy servants who stood so loyally by thy Cross, and grant unto the same, that for them thy life-giving Death may not have been in vain.\
 Who livest and reignest with God the Father in the unity of the Holy Spirit, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -604,7 +604,7 @@ Lesson from the book of Jeremias
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty and everlasting God, give us grace so to use the solemn and mysterious memorial of the Lord's Suffering, that the same may be unto us a mean whereby worthily to win thy forgiveness.\
+O Almighty and everlasting God, give us grace so to use the solemn and mysterious memorial of the Lord's Suffering, that the same may be unto us a mean whereby worthily to win thy forgiveness.\
 Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -843,58 +843,6 @@ These were the shouts of applause with which the crowd greeted Him, “Hosanna! 
 
 [9]{.v} V. Arise, O Christ, and help us.\
 [10]{.v} R. And deliver us for thy name's sake.
-
-## Chapter Hymn Verse {#o2e0d0e087be .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Phil 2:5-7]{.rubric}
-
-[1]{.v} Brothers: For let this mind be in you, which was also in Christ Jesus: Who being in the form of God, thought it not robbery to be equal with God: But emptied himself, taking the form of a servant, being made in the likeness of men, and in habit found as a man.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} Abroad the regal banners fly,\
-Now shines the cross’s mystery;\
-Upon it Life did death endure,\
-And yet by death did life procure.
-
-[4]{.v} Who, wounded with a direful spear,\
-Did, purposely to wash us clear\
-From stain of sin, pour out a flood\
-Of precious water mixed with blood.
-
-[5]{.v} That which the prophet-king of old\
-Hath in mysterious verse foretold,\
-Is now accomplished, whilst we see\
-God ruling nations from a tree.
-
-[6]{.v} [O]{.rubric} lovely and refulgent tree,\
-Adorned with purpled majesty;\
-Culled from a worthy stock, to bear\
-Those limbs which sanctifièd were.
-
-[7]{.v} Blest tree, whose happy branches bore\
-The wealth that did the world restore;\
-The beam that did that body weigh\
-Which raised up hell’s expected prey.
-
-[The following verse is said on bended knee.]{.rubric}
-
-[8]{.v} [O]{.rubric} Cross, our one reliance, hail!\
-This holy Passiontide avail\
-To give fresh merit to the saint,\
-And pardon to the penitent.
-
-[9]{.v} Blest Trinity, salvation’s spring,\
-May every soul thy praises sing;\
-To those thou grantest conquest by\
-The holy cross, rewards apply.\
-Amen.
-
-[10]{.v} V. Deliver me, O Lord, from the evil man.\
-[11]{.v} R. Rescue me from the unjust man.
 
 ## {#o2ef364501fa .div}
 
@@ -1632,6 +1580,58 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} O my people, what have I done to thee, or in what have I grieved thee? Testify against me.
 
+## Chapter Hymn Verse {#o606e1583cc4 .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Phil 2:5-7]{.rubric}
+
+[1]{.v} Brothers: For let this mind be in you, which was also in Christ Jesus: Who being in the form of God, thought it not robbery to be equal with God: But emptied himself, taking the form of a servant, being made in the likeness of men, and in habit found as a man.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} Abroad the regal banners fly,\
+Now shines the cross’s mystery;\
+Upon it Life did death endure,\
+And yet by death did life procure.
+
+[4]{.v} Who, wounded with a direful spear,\
+Did, purposely to wash us clear\
+From stain of sin, pour out a flood\
+Of precious water mixed with blood.
+
+[5]{.v} That which the prophet-king of old\
+Hath in mysterious verse foretold,\
+Is now accomplished, whilst we see\
+God ruling nations from a tree.
+
+[6]{.v} O lovely and refulgent tree,\
+Adorned with purpled majesty;\
+Culled from a worthy stock, to bear\
+Those limbs which sanctifièd were.
+
+[7]{.v} Blest tree, whose happy branches bore\
+The wealth that did the world restore;\
+The beam that did that body weigh\
+Which raised up hell’s expected prey.
+
+[The following verse is said on bended knee.]{.rubric}
+
+[8]{.v} O Cross, our one reliance, hail!\
+This holy Passiontide avail\
+To give fresh merit to the saint,\
+And pardon to the penitent.
+
+[9]{.v} Blest Trinity, salvation’s spring,\
+May every soul thy praises sing;\
+To those thou grantest conquest by\
+The holy cross, rewards apply.\
+Amen.
+
+[10]{.v} V. Deliver me, O Lord, from the evil man.\
+[11]{.v} R. Rescue me from the unjust man.
+
 ## {#o60c9ce2b6e9 .div}
 
 [1]{.v} [Ant.]{.rubric} When He had received the vinegar, he said: It is finished! and he bowed his Head, and gave up the Ghost.
@@ -2115,7 +2115,7 @@ For of whom save of His members, will He say at the latter day: Inasmuch as ye h
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Lord, we beseech Thee, behold this Thy family, for which our Lord Jesus Christ was contented to be betrayed, and given up into the hands of wicked men, and to suffer death upon the Cross.\
+O Lord, we beseech Thee, behold this Thy family, for which our Lord Jesus Christ was contented to be betrayed, and given up into the hands of wicked men, and to suffer death upon the Cross.\
 Who with thee liveth and reigneth, in the unity of the Holy Spirit, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -2395,7 +2395,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty God, Which knowest that we be set in such straits that we have no power of ourselves to help ourselves, we pray thee mercifully to relieve us, for whom continually pleadeth the suffering of thine Only Begotten Son.\
+O Almighty God, Which knowest that we be set in such straits that we have no power of ourselves to help ourselves, we pray thee mercifully to relieve us, for whom continually pleadeth the suffering of thine Only Begotten Son.\
 Who with thee liveth and reigneth, in the unity of the Holy Spirit, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2533,6 +2533,58 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [Ant.]{.rubric} Arise, O Lord, \* and judge my cause.
 
+## Chapter Hymn Verse {#o96eb3b266b1 .div}
+
+[{from the Psalter for the day of the week}]{.rubric}
+
+[Jer 11:20]{.rubric}
+
+[1]{.v} But thou, O Lord of Sabaoth, who judgest justly, and triest the reins and hearts, let me see thy revenge on them: for to thee I have revealed my cause, O Lord my God.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} Abroad the regal banners fly,\
+Now shines the cross’s mystery;\
+Upon it Life did death endure,\
+And yet by death did life procure.
+
+[4]{.v} Who, wounded with a direful spear,\
+Did, purposely to wash us clear\
+From stain of sin, pour out a flood\
+Of precious water mixed with blood.
+
+[5]{.v} That which the prophet-king of old\
+Hath in mysterious verse foretold,\
+Is now accomplished, whilst we see\
+God ruling nations from a tree.
+
+[6]{.v} O lovely and refulgent tree,\
+Adorned with purpled majesty;\
+Culled from a worthy stock, to bear\
+Those limbs which sanctifièd were.
+
+[7]{.v} Blest tree, whose happy branches bore\
+The wealth that did the world restore;\
+The beam that did that body weigh\
+Which raised up hell’s expected prey.
+
+[The following verse is said on bended knee.]{.rubric}
+
+[8]{.v} O Cross, our one reliance, hail!\
+This holy Passiontide avail\
+To give fresh merit to the saint,\
+And pardon to the penitent.
+
+[9]{.v} Blest Trinity, salvation’s spring,\
+May every soul thy praises sing;\
+To those thou grantest conquest by\
+The holy cross, rewards apply.\
+Amen.
+
+[10]{.v} V. Deliver me, O Lord, from the evil man.\
+[11]{.v} R. Rescue me from the unjust man.
+
 ## {#o97353d4bcc5 .div}
 
 [1]{.v} [Ant.]{.rubric} I hid not my face from shame and spitting.
@@ -2543,7 +2595,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Almighty God, we beseech Thee that we whose transgressions do unceasingly harm us, may find freedom in the Suffering of Thine Only-begotten Son.\
+O Almighty God, we beseech Thee that we whose transgressions do unceasingly harm us, may find freedom in the Suffering of Thine Only-begotten Son.\
 Who with thee liveth and reigneth, in the unity of the Holy Spirit, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -2629,7 +2681,7 @@ We believe that this woman, of whom Luke saith that she was a woman in the city,
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, be mercifully pleased, through the hallowing of this Fast, to shed light upon the hearts of thy faithful people, and since Thou hast given them the mind to pray, let thy pitiful ears be opened graciously to hear their supplications.\
+O God, be mercifully pleased, through the hallowing of this Fast, to shed light upon the hearts of thy faithful people, and since Thou hast given them the mind to pray, let thy pitiful ears be opened graciously to hear their supplications.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2724,7 +2776,7 @@ Jerusalem! Jerusalem! Return unto the Lord thy God.
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee to give us grace to endure to the end in doing of thy will, that in our days thy people which serve thee may have increase, both as touching bettering of their works, and multiplying of their numbers.\
+O Lord, we beseech thee to give us grace to endure to the end in doing of thy will, that in our days thy people which serve thee may have increase, both as touching bettering of their works, and multiplying of their numbers.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2764,7 +2816,7 @@ Continuation of the Holy Gospel according to John
 
 [Jer 17:13]{.rubric}
 
-[1]{.v} [O]{.rubric} Lord: all that forsake thee shall be confounded: they that depart from thee, shall be written in the earth: because they have forsaken the Lord, the vein of living waters.\
+[1]{.v} O Lord: all that forsake thee shall be confounded: they that depart from thee, shall be written in the earth: because they have forsaken the Lord, the vein of living waters.\
 [2]{.v} R. Thanks be to God.
 
 [3]{.v} [℟.br.]{.rubric} Deliver, \* O God, my soul from the sword.\
@@ -2801,7 +2853,7 @@ Jerusalem! Jerusalem! Return unto the Lord thy God.
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty God, we beseech Thee that we whose transgressions do unceasingly harm us, may find freedom in the Suffering of Thine Only-begotten Son.\
+O Almighty God, we beseech Thee that we whose transgressions do unceasingly harm us, may find freedom in the Suffering of Thine Only-begotten Son.\
 Who with thee liveth and reigneth, in the unity of the Holy Spirit, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3121,7 +3173,7 @@ And one of them, named Ca'iphas, being the High Priest that same year, said unto
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} God, be mercifully pleased, through the hallowing of this Fast, to shed light upon the hearts of thy faithful people, and since Thou hast given them the mind to pray, let thy pitiful ears be opened graciously to hear their supplications.\
+O God, be mercifully pleased, through the hallowing of this Fast, to shed light upon the hearts of thy faithful people, and since Thou hast given them the mind to pray, let thy pitiful ears be opened graciously to hear their supplications.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -3164,58 +3216,6 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 ## {#oc00b9608652 .div}
 
 [1]{.v} [Ant.]{.rubric} He shall abide in thy tabernacle: \* he shall dwell in thy holy hill.
-
-## Chapter Hymn Verse {#oc076c4b005a .div}
-
-[{from the Psalter for the day of the week}]{.rubric}
-
-[Jer 11:20]{.rubric}
-
-[1]{.v} But thou, O Lord of Sabaoth, who judgest justly, and triest the reins and hearts, let me see thy revenge on them: for to thee I have revealed my cause, O Lord my God.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} Abroad the regal banners fly,\
-Now shines the cross’s mystery;\
-Upon it Life did death endure,\
-And yet by death did life procure.
-
-[4]{.v} Who, wounded with a direful spear,\
-Did, purposely to wash us clear\
-From stain of sin, pour out a flood\
-Of precious water mixed with blood.
-
-[5]{.v} That which the prophet-king of old\
-Hath in mysterious verse foretold,\
-Is now accomplished, whilst we see\
-God ruling nations from a tree.
-
-[6]{.v} [O]{.rubric} lovely and refulgent tree,\
-Adorned with purpled majesty;\
-Culled from a worthy stock, to bear\
-Those limbs which sanctifièd were.
-
-[7]{.v} Blest tree, whose happy branches bore\
-The wealth that did the world restore;\
-The beam that did that body weigh\
-Which raised up hell’s expected prey.
-
-[The following verse is said on bended knee.]{.rubric}
-
-[8]{.v} [O]{.rubric} Cross, our one reliance, hail!\
-This holy Passiontide avail\
-To give fresh merit to the saint,\
-And pardon to the penitent.
-
-[9]{.v} Blest Trinity, salvation’s spring,\
-May every soul thy praises sing;\
-To those thou grantest conquest by\
-The holy cross, rewards apply.\
-Amen.
-
-[10]{.v} V. Deliver me, O Lord, from the evil man.\
-[11]{.v} R. Rescue me from the unjust man.
 
 ## Chapter Responsory Verse {#oc0c49121153 .div}
 
@@ -3959,7 +3959,7 @@ Amen.
 
 [Compline is said only by those who do not assist at the solemn Paschal Vigil.]{.rubric}
 
-[1]{.v} [I]{.rubric} confess to almighty God, to blessed Mary ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, and to all the Saints, that I have sinned exceedingly in thought, word and deed: [strikes his breast]{.rubric} through my fault, through my fault, through my most grievous fault. Therefore I beseech blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, and all the Saints, to pray for me to the Lord our God.\
+[1]{.v} I confess to almighty God, to blessed Mary ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, and to all the Saints, that I have sinned exceedingly in thought, word and deed: [strikes his breast]{.rubric} through my fault, through my fault, through my most grievous fault. Therefore I beseech blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, and all the Saints, to pray for me to the Lord our God.\
 May almighty God have mercy on us, forgive us our sins, and bring us to everlasting life. Amen.\
 May the almighty ✠ and merciful Lord grant us pardon, absolution and remission of our sins. Amen.
 
@@ -4286,7 +4286,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee deal mercifully with thy people, and fill plentifully with the rich things of thy commandments all them who at this time do, to fulfill thy will, turn away from that which displeaseth thee.\
+O Lord, we beseech thee deal mercifully with thy people, and fill plentifully with the rich things of thy commandments all them who at this time do, to fulfill thy will, turn away from that which displeaseth thee.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -4374,7 +4374,7 @@ Christ is not the Head of His Church in such sense that He is not in her Body; b
 
 [Isa 50:6-7]{.rubric}
 
-[4]{.v} [I]{.rubric} have not turned away my face from them that rebuked me, and spit upon me. The Lord God is my helper, therefore am I not confounded.\
+[4]{.v} I have not turned away my face from them that rebuked me, and spit upon me. The Lord God is my helper, therefore am I not confounded.\
 [5]{.v} V. But thou, O Lord, have mercy upon us.\
 [6]{.v} R. Thanks be to God.
 

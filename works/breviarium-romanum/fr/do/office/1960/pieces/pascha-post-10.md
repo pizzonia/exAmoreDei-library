@@ -438,7 +438,7 @@ Du premier Livre de Samuel
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez préparé des biens invisibles à ceux qui Vous aiment, versez en nos cœurs le sentiment de Votre amour afin que, Vous aimant en toutes choses, nous obtenions Vos promesses, qui excèdent tout désir.\
+Ô Dieu, qui avez préparé des biens invisibles à ceux qui Vous aiment, versez en nos cœurs le sentiment de Votre amour afin que, Vous aimant en toutes choses, nous obtenions Vos promesses, qui excèdent tout désir.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -513,7 +513,7 @@ Du premier Livre de Samuel
 [2]{.v} R. Et que Votre miséricorde descende sur nous.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez préparé des biens invisibles à ceux qui Vous aiment, versez en nos cœurs le sentiment de Votre amour afin que, Vous aimant en toutes choses, nous obtenions Vos promesses, qui excèdent tout désir.\
+Ô Dieu, qui avez préparé des biens invisibles à ceux qui Vous aiment, versez en nos cœurs le sentiment de Votre amour afin que, Vous aimant en toutes choses, nous obtenions Vos promesses, qui excèdent tout désir.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 

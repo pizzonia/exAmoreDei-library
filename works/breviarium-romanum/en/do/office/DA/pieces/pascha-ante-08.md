@@ -242,7 +242,7 @@ Lesson from the book of Genesis
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} blest Creator of the light,\
+[3]{.v} O blest Creator of the light,\
 Who mak’st the day with radiance bright,\
 And o’er the forming world didst call\
 The light from chaos first of all;
@@ -262,7 +262,7 @@ The heavenly gate and prize to gain:\
 Each harmful lure aside to cast,\
 And purge away each error past.
 
-[7]{.v} [O]{.rubric} Father, that we ask be done,\
+[7]{.v} O Father, that we ask be done,\
 Through Jesus Christ, thine only Son;\
 Who, with the Holy Ghost and thee,\
 Doth live and reign eternally.\
@@ -336,7 +336,7 @@ Lesson from the book of Genesis
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} kind Creator, bow thine ear\
+[3]{.v} O kind Creator, bow thine ear\
 To mark the cry, to know the tear\
 Before thy throne of mercy spent\
 In this thy holy fast of Lent.
@@ -446,7 +446,7 @@ But, forasmuch as Abraham had before had another country, namely, the land of th
 [2]{.v} R. And we have rejoiced, and are delighted.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, whom sin doth justly move to anger, and at repentance doth turn again to forgive the same; mercifully regard the prayers of your people, and turn aside the scourges of thy wrath, which we deserve for our sins.\
+O God, whom sin doth justly move to anger, and at repentance doth turn again to forgive the same; mercifully regard the prayers of your people, and turn aside the scourges of thy wrath, which we deserve for our sins.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -523,7 +523,7 @@ From the Holy Gospel according to Luke
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, whom sin doth justly move to anger, and at repentance doth turn again to forgive the same; mercifully regard the prayers of your people, and turn aside the scourges of thy wrath, which we deserve for our sins.\
+O God, whom sin doth justly move to anger, and at repentance doth turn again to forgive the same; mercifully regard the prayers of your people, and turn aside the scourges of thy wrath, which we deserve for our sins.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -862,7 +862,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} blest Creator of the light,\
+[3]{.v} O blest Creator of the light,\
 Who mak’st the day with radiance bright,\
 And o’er the forming world didst call\
 The light from chaos first of all;
@@ -882,7 +882,7 @@ The heavenly gate and prize to gain:\
 Each harmful lure aside to cast,\
 And purge away each error past.
 
-[7]{.v} [O]{.rubric} Father, that we ask be done,\
+[7]{.v} O Father, that we ask be done,\
 Through Jesus Christ, thine only Son;\
 Who, with the Holy Ghost and thee,\
 Doth live and reign eternally.\
@@ -1099,7 +1099,7 @@ The foaming billows rage no more:\
 Lo! e’en the very Church’s rock\
 Melts at the crowing of the cock.
 
-[7]{.v} [O]{.rubric} let us then like men arise;\
+[7]{.v} O let us then like men arise;\
 The cock rebukes our slumbering eyes,\
 Bestirs who still in sleep would lie,\
 And shames who would their Lord deny.
@@ -1984,7 +1984,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who dost every year purge thy Church by the Fast of Forty Days, grant unto this thy family, that what things soever they strive to obtain at thy hand by abstaining from meats, they may ever turn to profit by good works.\
+O God, Who dost every year purge thy Church by the Fast of Forty Days, grant unto this thy family, that what things soever they strive to obtain at thy hand by abstaining from meats, they may ever turn to profit by good works.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2158,7 +2158,7 @@ Those riches are deceitful riches, which can be ours only for a little while; th
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech You, mercifully hear our prayers; loose us from the chains of our sins and keep us from all adversity.\
+O Lord, we beseech You, mercifully hear our prayers; loose us from the chains of our sins and keep us from all adversity.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2418,7 +2418,7 @@ The foaming billows rage no more:\
 Lo! e’en the very Church’s rock\
 Melts at the crowing of the cock.
 
-[7]{.v} [O]{.rubric} let us then like men arise;\
+[7]{.v} O let us then like men arise;\
 The cock rebukes our slumbering eyes,\
 Bestirs who still in sleep would lie,\
 And shames who would their Lord deny.
@@ -2523,7 +2523,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} God, whom sin doth justly move to anger, and at repentance doth turn again to forgive the same; mercifully regard the prayers of your people, and turn aside the scourges of thy wrath, which we deserve for our sins.\
+O God, whom sin doth justly move to anger, and at repentance doth turn again to forgive the same; mercifully regard the prayers of your people, and turn aside the scourges of thy wrath, which we deserve for our sins.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 

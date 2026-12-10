@@ -89,7 +89,7 @@ Lettura del santo Vangelo secondo Matteo
 
 [Libro 3 Comm. al cap. 18 di Matteo]{.rubric}
 
-[7]{.v} [I]{.rubric} Siri, e più ancora quelli della Palestina, non parlano quasi mai senza mescolare a quel che dicono qualche parabola; affin d'imprimere nei loro uditori con paragoni ed esempi, ciò che il linguaggio ordinario non potrebbe loro far intendere e ritenere. Così, sotto questa parabola del re e del servo, che, debitore di diecimila talenti, aveva ottenuto grazia supplicando il suo padrone, il Signore avvertiva Pietro che anche lui doveva far grazia a' suoi fratelli, debitori di debiti meno considerevoli. Perché se questo re e padrone ha rimesso sì facilmente a un servo i diecimila talenti che gli doveva; con quanto più ragione i servi devono condonare debiti minori agli altri servi della stesso (Dio)?\
+[7]{.v} I Siri, e più ancora quelli della Palestina, non parlano quasi mai senza mescolare a quel che dicono qualche parabola; affin d'imprimere nei loro uditori con paragoni ed esempi, ciò che il linguaggio ordinario non potrebbe loro far intendere e ritenere. Così, sotto questa parabola del re e del servo, che, debitore di diecimila talenti, aveva ottenuto grazia supplicando il suo padrone, il Signore avvertiva Pietro che anche lui doveva far grazia a' suoi fratelli, debitori di debiti meno considerevoli. Perché se questo re e padrone ha rimesso sì facilmente a un servo i diecimila talenti che gli doveva; con quanto più ragione i servi devono condonare debiti minori agli altri servi della stesso (Dio)?\
 [8]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [9]{.v} R. Grazie a Dio.
 
@@ -148,7 +148,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, nostro rifugio e fortezza: tu che sei l'autore stesso della pietà, ascolta le pie preghiere della tua Chiesa; e concedi, che quanto domandiamo con fede, l'otteniamo efficacemente.\
+O Dio, nostro rifugio e fortezza: tu che sei l'autore stesso della pietà, ascolta le pie preghiere della tua Chiesa; e concedi, che quanto domandiamo con fede, l'otteniamo efficacemente.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -204,6 +204,6 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, nostro rifugio e fortezza: tu che sei l'autore stesso della pietà, ascolta le pie preghiere della tua Chiesa; e concedi, che quanto domandiamo con fede, l'otteniamo efficacemente.\
+O Dio, nostro rifugio e fortezza: tu che sei l'autore stesso della pietà, ascolta le pie preghiere della tua Chiesa; e concedi, che quanto domandiamo con fede, l'otteniamo efficacemente.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.

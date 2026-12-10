@@ -74,7 +74,7 @@ Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} Gesù, Redentore di tutti,\
+[3]{.v} O Gesù, Redentore di tutti,\
 immortale corona dei presuli,\
 in questo giorno sii più clemente\
 e indulgente con coloro che ti pregano,
@@ -102,6 +102,40 @@ Amen.
 
 [8]{.v} V. Il Signore condusse il giusto per le vie diritte, alleluia.\
 [9]{.v} R. E gli mostrò il regno di Dio, alleluia.
+
+## Capitolo Inno Verso {#o015866848bc .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Sir 24:14]{.rubric}
+
+[1]{.v} Da principio e prima dei secoli io sono stata creata, e fino all'età futura non cesserò di esistere, ed ho servito nel santuario alla sua presenza.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} O gloriosa tra le Vergini,\
+assisa al di sopra degli astri,\
+Colui che t'ha creata\
+tu nutrì col latte del tuo seno.
+
+[4]{.v} Ciò che a noi tolse la triste Eva,\
+tu rendi colla tua augusta prole;\
+affinché i miseri trovino adito nell'empireo,\
+tu del cielo schiudi le porte.
+
+[5]{.v} Tu del gran Re sei la porta,\
+Tu sei la corte fulgente di luce.\
+O genti redente, applaudite\
+alla vita dataci dalla Vergine.
+
+[6]{.v} Sia gloria a te, o Gesù,\
+che sei nato dalla Vergine,\
+insieme col Padre e con lo Spirito Santo,\
+per tutti i secoli. Amen.
+
+[7]{.v} V. Tu sei benedetta fra le donne.\
+[8]{.v} R. E benedetto è il frutto del seno tuo.
 
 ## {#o016b19ba5b1 .div}
 
@@ -347,7 +381,7 @@ Amen.
 
 [{dal Proprio dei Santi}]{.rubric}
 
-[1]{.v} [O]{.rubric} Giuseppe, onor dei celesti,\
+[1]{.v} O Giuseppe, onor dei celesti,\
 o speranza certa della nostra vita e colonna del mondo,\
 le lodi che giulivi noi ti cantiamo\
 accogli benigno.
@@ -522,7 +556,7 @@ Padre nostro che sei nei cieli, sia santificato il tuo nome; venga il tuo regno,
 
 [Sap 3:7-8]{.rubric}
 
-[1]{.v} [I]{.rubric} giusti risplenderanno, e saranno come le scintille che guizzano in un canneto. Giudicheranno le nazioni, e domineranno i popoli; e il Signore regnerà su loro in perpetuo.\
+[1]{.v} I giusti risplenderanno, e saranno come le scintille che guizzano in un canneto. Giudicheranno le nazioni, e domineranno i popoli; e il Signore regnerà su loro in perpetuo.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} I giusti pertanto, \* vivranno in eterno.\
@@ -610,7 +644,7 @@ Padre nostro che sei nei cieli, sia santificato il tuo nome; venga il tuo regno,
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} Re glorioso dei Martiri,\
+[3]{.v} O Re glorioso dei Martiri,\
 corona dei Confessori,\
 tu che conduci al regno celeste\
 chi disprezza i beni terreni,
@@ -637,6 +671,25 @@ Amen.
 ## {#o0b125bff52e .div}
 
 [1]{.v} [Ant.]{.rubric} Levati, \* o Signore Dio, si alzi la tua mano. [‡]{.rubric}
+
+## Capitolo Responsorio Verso {#o0b602d5374b .div}
+
+[{dal Comune o Festa}]{.rubric}
+
+[Sap 4:1]{.rubric}
+
+[1]{.v} Oh quant'è bella la generazione casta e gloriosa! Immortale è la sua memoria, essendo nota e a Dio e agli uomini.\
+[2]{.v} R. Grazie a Dio.
+
+[3]{.v} [℟.br.]{.rubric} L'ha eletta Iddio e l'ha prescelta, \* Alleluia, alleluia.\
+[4]{.v} R. L'ha eletta Iddio e l'ha prescelta, \* Alleluia, alleluia.\
+[5]{.v} V. La fa abitare nella sua dimora.\
+[6]{.v} R. Alleluia, alleluia.\
+[7]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
+[8]{.v} R. L'ha eletta Iddio e l'ha prescelta, \* Alleluia, alleluia.
+
+[9]{.v} V. La grazia è cosparsa sulle tue labbra, alleluia.\
+[10]{.v} R. perciò Iddio ti ha benedetta in eterno, alleluia.
 
 ## {#o0bce4375803 .div}
 
@@ -845,7 +898,7 @@ Incomincia il libro del Profeta Isaia
 
 [Sir 24:15-16]{.rubric}
 
-[1]{.v} [E]{.rubric} così ebbi stabile dimora in Sion, e nella città santa trovai anche il mio riposo, e in Gerusalemme la mia potenza. E misi radici in mezzo al popolo glorioso, che ha la sua eredità nel dominio del mio Dio, e la mia dimora è nell'assemblea dei santi.\
+[1]{.v} E così ebbi stabile dimora in Sion, e nella città santa trovai anche il mio riposo, e in Gerusalemme la mia potenza. E misi radici in mezzo al popolo glorioso, che ha la sua eredità nel dominio del mio Dio, e la mia dimora è nell'assemblea dei santi.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} L'aiuterà Dio \* con la sua presenza.\
@@ -1136,7 +1189,7 @@ nell'onda beata del sangue divino,\
 nel giorno del tuo Natale\
 sciogliamo il tributo di quest'inno.
 
-[7]{.v} [O]{.rubric} Gesù, sia gloria a te,\
+[7]{.v} O Gesù, sia gloria a te,\
 che sei nato dalla Vergine,\
 insieme col Padre e collo Spirito Santo,\
 per i secoli eterni.\
@@ -1332,6 +1385,46 @@ Amen.
 
 [9]{.v} V. La grazia è cosparsa sulle tue labbra,\
 [10]{.v} R. perciò Iddio ti ha benedetta in eterno.
+
+## Capitolo Inno Verso {#o18af894ac03 .div}
+
+[{dal Salterio per il giorno della settimana}]{.rubric}
+
+[Isa 58:1]{.rubric}
+
+[1]{.v} Grida senza posa, alza la tua voce come tromba, e annunzia al mio popolo le sue scelleratezze, e alla casa di Giacobbe i suoi peccati.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} O Gesù sole di salvezza,\
+risplendi nell'intimo delle anime\
+ora che, trascorsa la notte,\
+più gradito sulla terra rinasce il giorno.
+
+[4]{.v} In questo tempo così accettevole\
+concedici di lavare con abbondanti lacrime\
+le passioni del cuore,\
+così che la carità le bruci con gioia.
+
+[5]{.v} Dal fonte da cui derivò la colpa\
+fluiranno perenni lacrime,\
+se la virtù della penitenza\
+spezzerà la durezza del cuore.
+
+[6]{.v} Ecco, viene il giorno,\
+il tuo giorno, in cui tutto rifiorisce;\
+fa' che anche noi ci rallegriamo\
+d'essere ricondotti sulla via dalla tua destra.
+
+[7]{.v} L'universo intero ti adori,\
+o Trinità clemente;\
+e noi pure, rinnovati dalla grazia,\
+ti canteremo un nuovo cantico.\
+Amen
+
+[8]{.v} V. Iddio ha comandato agli Angeli suoi per te.\
+[9]{.v} R. Che ti custodiscano in tutte le tue vie.
 
 ## {#o18e05c620ac .div}
 
@@ -1649,6 +1742,40 @@ Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per
 
 [1]{.v} [Ant.]{.rubric} Dal profondo gridai a te, o Signore.
 
+## Capitolo Inno Verso {#o1e7fc47c72e .div}
+
+[{dal Comune o Festa}]{.rubric}
+
+[Sir 24:14]{.rubric}
+
+[1]{.v} Da principio e prima dei secoli io sono stata creata, e fino all'età futura non cesserò di esistere, ed ho servito nel santuario alla sua presenza.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} O gloriosa tra le Vergini,\
+assisa al di sopra degli astri,\
+Colui che t'ha creata\
+tu nutrì col latte del tuo seno.
+
+[4]{.v} Ciò che a noi tolse la triste Eva,\
+tu rendi colla tua augusta prole;\
+affinché i miseri trovino adito nell'empireo,\
+tu del cielo schiudi le porte.
+
+[5]{.v} Tu del gran Re sei la porta,\
+Tu sei la corte fulgente di luce.\
+O genti redente, applaudite\
+alla vita dataci dalla Vergine.
+
+[6]{.v} Sia gloria a te, o Gesù,\
+che sei nato dalla Vergine,\
+insieme col Padre e con lo Spirito Santo,\
+per tutti i secoli. Amen.
+
+[7]{.v} V. La grazia è cosparsa sulle tue labbra,\
+[8]{.v} R. perciò Iddio ti ha benedetta in eterno.
+
 ## {#o1e891a11be1 .div}
 
 [1]{.v} [Ant.]{.rubric} Tu sei diventata bella \* e dolce nelle tue delizie, o santa Madre di Dio.
@@ -1709,7 +1836,7 @@ ci porga la sua destra\
 e a chi ha espiato la colpa\
 offra il celeste soggiorno.
 
-[4]{.v} [E]{.rubric} ciascuno che nel sacro\
+[4]{.v} E ciascuno che nel sacro\
 spazio di questo giorno\
 abbia pregato nelle ore quiete,\
 rimuneri Dio con beati doni.
@@ -1891,7 +2018,7 @@ Dal Profeta Isaia
 
 [Sap 5:1]{.rubric}
 
-[1]{.v} [I]{.rubric} giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
+[1]{.v} I giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
 [2]{.v} R. Grazie a Dio.
 
 [Inno]{.rubric}
@@ -2123,7 +2250,7 @@ Padre nostro che sei nei cieli, sia santificato il tuo nome; venga il tuo regno,
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} Dio, sorte, corona\
+[3]{.v} O Dio, sorte, corona\
 e premio dei tuoi soldati,\
 sciogli dai lacci della colpa\
 coloro che cantano le lodi del Martire.
@@ -2219,7 +2346,7 @@ Amen.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, il quale volesti che il tuo Verbo, all'annunzio dell'Angelo, prendesse l'umanità nel seno della beata Vergine Maria: concedi a noi tuoi supplicanti, che, come crediamo che ella è veramente Madre di Dio, così siamo aiutati dalla sua intercessione presso di te.\
+O Dio, il quale volesti che il tuo Verbo, all'annunzio dell'Angelo, prendesse l'umanità nel seno della beata Vergine Maria: concedi a noi tuoi supplicanti, che, come crediamo che ella è veramente Madre di Dio, così siamo aiutati dalla sua intercessione presso di te.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2394,40 +2521,6 @@ Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e re
 
 [1]{.v} [Ant.]{.rubric} Ascolta \* la mia preghiera, mio Re e mio Dio.
 
-## Capitolo Inno Verso {#o284d07d7237 .div}
-
-[{dal Comune o Festa}]{.rubric}
-
-[Sir 24:14]{.rubric}
-
-[1]{.v} Da principio e prima dei secoli io sono stata creata, e fino all'età futura non cesserò di esistere, ed ho servito nel santuario alla sua presenza.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} [O]{.rubric} gloriosa tra le Vergini,\
-assisa al di sopra degli astri,\
-Colui che t'ha creata\
-tu nutrì col latte del tuo seno.
-
-[4]{.v} Ciò che a noi tolse la triste Eva,\
-tu rendi colla tua augusta prole;\
-affinché i miseri trovino adito nell'empireo,\
-tu del cielo schiudi le porte.
-
-[5]{.v} Tu del gran Re sei la porta,\
-Tu sei la corte fulgente di luce.\
-O genti redente, applaudite\
-alla vita dataci dalla Vergine.
-
-[6]{.v} Sia gloria a te, o Gesù,\
-che sei nato dalla Vergine,\
-insieme col Padre e con lo Spirito Santo,\
-per tutti i secoli. Amen.
-
-[7]{.v} V. La grazia è cosparsa sulle tue labbra,\
-[8]{.v} R. perciò Iddio ti ha benedetta in eterno.
-
 ## {#o2859ba88e32 .div}
 
 [1]{.v} [Ant.]{.rubric} Lodate \* il Signore, che sana i contriti di cuore e fascia le loro ferite.
@@ -2478,7 +2571,7 @@ per tutti i secoli. Amen.
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} Dio di somma potenza,\
+[3]{.v} O Dio di somma potenza,\
 che gli esseri nati dalla fertile acqua,\
 parte lasci nell'onde,\
 e parte sollevi nell'aria.
@@ -2650,7 +2743,7 @@ e annunzia prossimo il sole:\
 cadono le tenebre della notte:\
 ci illumini la \[tua\] santa luce.
 
-[6]{.v} [E]{.rubric}, rimanendo \[essa\] nei nostri sensi,\
+[6]{.v} E, rimanendo \[essa\] nei nostri sensi,\
 allontani la notte del secolo,\
 e, sino al termine della \[nostra\] vita,\
 ci conservi purificati i cuori.
@@ -2660,7 +2753,7 @@ metta radici nel cuore:\
 poi ci rallegri la speranza,\
 ma soprattuttto regni sovrana la carità.
 
-[8]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[8]{.v} A Dio Padre sia gloria,\
 e al Figlio suo unigenito,\
 insieme con lo Spirito Paraclito,\
 ora e per tutti i secoli.\
@@ -2822,7 +2915,7 @@ Sermone di s. Gregorio papa
 
 [Omelia 30ma sui Vangeli, dopo la metà.]{.rubric}
 
-[5]{.v} [È]{.rubric} stato scritto: «Lo Spirito del Signore ornò i cieli». Ornamenti dei cieli sono infatti le virtù dei predicatori, e di certo essi vengono elencati da Paolo quando dice: «A chi è dato per mezzo dello Spirito il linguaggio della sapienza, a chi il linguaggio della scienza, secondo il medesimo Spirito; a chi la fede per mezzo del medesimo Spirito; a chi il dono delle guarigioni, per quest'unico e medesimo Spirito, a chi il potere di operare miracoli, a chi la profezia, a chi il discernimento degli spiriti, a chi ogni genere di lingue, a chi il dono di interpretarle. Ma tutte queste cose le opera l'unico e medesimo Spirito, distribuendole a ciascuno come vuole».\
+[5]{.v} È stato scritto: «Lo Spirito del Signore ornò i cieli». Ornamenti dei cieli sono infatti le virtù dei predicatori, e di certo essi vengono elencati da Paolo quando dice: «A chi è dato per mezzo dello Spirito il linguaggio della sapienza, a chi il linguaggio della scienza, secondo il medesimo Spirito; a chi la fede per mezzo del medesimo Spirito; a chi il dono delle guarigioni, per quest'unico e medesimo Spirito, a chi il potere di operare miracoli, a chi la profezia, a chi il discernimento degli spiriti, a chi ogni genere di lingue, a chi il dono di interpretarle. Ma tutte queste cose le opera l'unico e medesimo Spirito, distribuendole a ciascuno come vuole».\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -3537,7 +3630,7 @@ Sia lungi ogni demenza:\
 Temprino i cibi sobrii\
 Dei sensi l'insolenza.
 
-[4]{.v} [E]{.rubric} allor che il giorno spengasi\
+[4]{.v} E allor che il giorno spengasi\
 E l'aere si oscuri,\
 A Dio cantiamo gloria,\
 Per l'astinenza puri.
@@ -3875,7 +3968,7 @@ Dal libro dell'Ecclesiastico
 
 [Sir 24:15-16]{.rubric}
 
-[1]{.v} [E]{.rubric} così ebbi stabile dimora in Sion, e nella città santa trovai anche il mio riposo, e in Gerusalemme la mia potenza. E misi radici in mezzo al popolo glorioso, che ha la sua eredità nel dominio del mio Dio, e la mia dimora è nell'assemblea dei santi.\
+[1]{.v} E così ebbi stabile dimora in Sion, e nella città santa trovai anche il mio riposo, e in Gerusalemme la mia potenza. E misi radici in mezzo al popolo glorioso, che ha la sua eredità nel dominio del mio Dio, e la mia dimora è nell'assemblea dei santi.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} L'aiuterà Dio con la sua presenza, \* Alleluia, alleluia.\
@@ -4018,7 +4111,7 @@ Dal libro di Giuditta
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[A]{.rubric} Dio, che conosci come noi, esposti a tanti pericoli, per l'umana fragilità non possiamo sostenerci: dacci la salute dell'anima e del corpo; affinché col tuo aiuto superiamo quanto soffriamo per i nostri peccati.\
+A Dio, che conosci come noi, esposti a tanti pericoli, per l'umana fragilità non possiamo sostenerci: dacci la salute dell'anima e del corpo; affinché col tuo aiuto superiamo quanto soffriamo per i nostri peccati.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -4232,7 +4325,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [Sap 5:1]{.rubric}
 
-[1]{.v} [I]{.rubric} giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
+[1]{.v} I giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Santi e giusti, gioite nel Signore, alleluia, alleluia.\
@@ -4296,7 +4389,7 @@ Così sia.
 
 [{dal Comune o Festa}]{.rubric}
 
-[1]{.v} [O]{.rubric} Figlio della Vergine e creatore di tua madre,\
+[1]{.v} O Figlio della Vergine e creatore di tua madre,\
 concepito dalla Vergine e nato dalla Vergine,\
 oggi celebriamo la festa di una beata vergine:\
 accogli i nostri voti.
@@ -4779,7 +4872,7 @@ Dal tuo chiaror sono svelate;\
 Tu vera luce dei cieli, noi\
 Con sguardo sereno illumina.
 
-[7]{.v} [A]{.rubric} Dio Padre sia gloria\
+[7]{.v} A Dio Padre sia gloria\
 Ed al suo unico Figlio\
 E così allo Spirito Paràclito\
 Adesso ed in perpetuo.\
@@ -4899,7 +4992,7 @@ feconda di Spirito Santo,\
 il desiderato delle genti\
 venne alla luce nel tuo seno.
 
-[5]{.v} [O]{.rubric} Gesù, sia gloria a te\
+[5]{.v} O Gesù, sia gloria a te\
 che sei nato dalla Vergine,\
 con il Padre e lo Spirito Santo,\
 per tutti i secoli.\
@@ -6197,7 +6290,7 @@ e piene di miserie le ricchezze e i beni,\
 ora possiede trionfante\
 i beni celesti.
 
-[7]{.v} [O]{.rubric} Cristo, Re pietosissimo,\
+[7]{.v} O Cristo, Re pietosissimo,\
 costui confessandoti continuamente,\
 calpestò le arti dei demoni\
 e il crudele principe dell'inferno.
@@ -6235,7 +6328,7 @@ sprezzati i tormenti del corpo,\
 possiedono la vita eterna,\
 premio di una santa morte.
 
-[3]{.v} [I]{.rubric} martiri sono gettati al fuoco\
+[3]{.v} I martiri sono gettati al fuoco\
 e alle zanne delle belve:\
 su di essi armata di uncini,\
 infierisce la mano di un crudele carnefice.
@@ -6342,40 +6435,6 @@ Amen.
 ## {#o62a08ca5fde .div}
 
 [1]{.v} [Ant.]{.rubric} Bello tu sei d'aspetto \* più del figli degli uomini, la grazia è cosparsa sulle tue labbra.
-
-## Capitolo Inno Verso {#o62b65948a15 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Sir 24:14]{.rubric}
-
-[1]{.v} Da principio e prima dei secoli io sono stata creata, e fino all'età futura non cesserò di esistere, ed ho servito nel santuario alla sua presenza.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} [O]{.rubric} gloriosa tra le Vergini,\
-assisa al di sopra degli astri,\
-Colui che t'ha creata\
-tu nutrì col latte del tuo seno.
-
-[4]{.v} Ciò che a noi tolse la triste Eva,\
-tu rendi colla tua augusta prole;\
-affinché i miseri trovino adito nell'empireo,\
-tu del cielo schiudi le porte.
-
-[5]{.v} Tu del gran Re sei la porta,\
-Tu sei la corte fulgente di luce.\
-O genti redente, applaudite\
-alla vita dataci dalla Vergine.
-
-[6]{.v} Sia gloria a te, o Gesù,\
-che sei nato dalla Vergine,\
-insieme col Padre e con lo Spirito Santo,\
-per tutti i secoli. Amen.
-
-[7]{.v} V. Tu sei benedetta fra le donne.\
-[8]{.v} R. E benedetto è il frutto del seno tuo.
 
 ## {#o62cb3a5d4d4 .div}
 
@@ -7642,56 +7701,6 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} Vive il Signore, \* e benedetto è il Dio della mia salvezza.
 
-## Capitolo Inno Verso {#o79d28a4eb6a .div}
-
-[{dal Proprio dei Santi}]{.rubric}
-
-[Ebr 9:11-12]{.rubric}
-
-[1]{.v} Fratelli: Cristo venuto qual Pontefice dei beni futuri, col passar per un tabernacolo più grande e più perfetto, non costruito da mano d'uomo, cioè non appartenente a questa creazione; e non col sangue di capri o di tori, ma col proprio sangue entrò una sola volta per sempre nel Santo dei santi, dopo aver acquistato una redenzione eterna.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Di festivi cantici risuonin le vie,\
-i cittadini mostrino la letizia sulla fronte,\
-ordinati procedano con fiaccole accese\
-i fanciulli e i vecchi.
-
-[4]{.v} Quel sangue che Cristo morendo sul duro legno\
-versò da molteplici ferite,\
-noi, memori del fatto, celebrandolo, è giusto\
-che versiamo almen delle lacrime.
-
-[5]{.v} Sul genere umano pesava grande sciagura\
-per colpa del vecchio Adamo:\
-ma l'innocenza e la bontà del nuovo Adamo\
-ha reso a tutti la vita.
-
-[6]{.v} Se il forte grido del Figlio\
-moribondo ascoltò dal cielo l'eterno Padre,\
-tuttavia dové essere placato col sangue\
-per darci il perdono.
-
-[7]{.v} Chiunque in questo sangue l'anima lava,\
-ne cancella ogni macchia; e acquista quel color roseo,\
-che subito lo rende simile agli Angeli\
-e accetto al Re.
-
-[8]{.v} Dal retto sentiero nessuno, instabile,\
-quindi ritraggasi, ma raggiunga l'ultima mèta:\
-gli darà un nobile premio Iddio\
-che agevola il corso.
-
-[9]{.v} Siici benigno, Genitor potente,\
-cosicché color che hai ricomprati col sangue del Figlio unigenito,\
-e ricrei colla pace dello Spirito Santo,\
-tu li trasferisca nel più alto del cielo.\
-Amen.
-
-[10]{.v} V. Ci hai riscattati, o Signore, col sangue tuo.\
-[11]{.v} R. E ci hai fatti regno per il nostro Dio.
-
 ## {#o79f1567b462 .div}
 
 [1]{.v} [Ant.]{.rubric} Il Signore, re degli apostoli, \* venite, adoriamo, alleluia.
@@ -7744,7 +7753,7 @@ il gaudio pasquale delle anime,\
 libera noi rinati alla vita\
 dall'orribil morte della colpa.
 
-[6]{.v} [A]{.rubric} Dio Padre sia gloria\
+[6]{.v} A Dio Padre sia gloria\
 e al Figlio, che risuscitò da morte,\
 e allo Spirito Santo,\
 per tutti i secoli.\
@@ -7865,7 +7874,7 @@ Or Giuseppe marito di lei, essendo giusto, e non volendo esporla all'infamia, pe
 
 [Inno]{.rubric}
 
-[3]{.v} [L]{.rubric} 'alato messaggero del giorno\
+[3]{.v} L 'alato messaggero del giorno\
 preannunzia l'approssimarsi della luce:\
 e l'eccitatore delle anime, Cristo,\
 già ci richiama alla vita.
@@ -7885,7 +7894,7 @@ tu spezza le catene della notte:\
 tu scioglici dal vecchio peccato,\
 e infondici una luce nuova.
 
-[7]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[7]{.v} A Dio Padre sia gloria,\
 e al Figlio suo unigenito,\
 insieme con lo Spirito Paraclito,\
 ora e per tutti i secoli.\
@@ -8085,36 +8094,6 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} Le braccia dei peccatori \* saranno spezzate: il Signore invece protegge i giusti.
 
-## Capitolo Inno Verso {#o7ed51b6726d .div}
-
-[{dal Salterio per il giorno della settimana}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Già si nasconde l'infuocato sole:\
-tu, luce perenne,\
-Unità e Trinità beata,\
-infondi luce nei nostri cuori.
-
-[4]{.v} Te al mattino con il cantico della lode,\
-te alla sera supplichiamo,\
-affinché ti degni concederci\
-di lodarti tra i celesti.
-
-[5]{.v} Al Padre, al Figlio\
-e a te , o Spirito Santo,\
-come fu in passato,\
-così sia gloria continua per tutti i secoli.\
-Amen.
-
-[6]{.v} V. La preghiera della sera salga a te, o Signore.\
-[7]{.v} R. E discenda su di noi la tua misericordia.
-
 ## {#o7ee93138142 .div}
 
 [1]{.v} [Ant.]{.rubric} Invocheremo il tuo nome, o Signore: racconteremo le tue meraviglie.
@@ -8233,7 +8212,7 @@ e nutrendo lo spirito\
 col dolce pascolo dell'orazione,\
 ora possiede le gioie del cielo.
 
-[6]{.v} [O]{.rubric} Cristo Re, forza dei forti,\
+[6]{.v} O Cristo Re, forza dei forti,\
 unico autore di cose grandi,\
 deh, per le preghiere di costei,\
 ascolta benigno noi supplicanti.
@@ -8444,7 +8423,7 @@ Incomincia il Profeta Malachia
 
 [Isa 55:7]{.rubric}
 
-[1]{.v} [L]{.rubric}'empio abbandoni la sua via e l'uomo iniquo i suoi propositi e ritorni al Signore, ed egli avrà pietà di lui, e al nostro Dio che è sempre pronto al perdono.\
+[1]{.v} L'empio abbandoni la sua via e l'uomo iniquo i suoi propositi e ritorni al Signore, ed egli avrà pietà di lui, e al nostro Dio che è sempre pronto al perdono.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Egli ti coprirà \* con le sue ali.\
@@ -8506,7 +8485,7 @@ Incomincia il Profeta Malachia
 
 [Sap 5:1]{.rubric}
 
-[1]{.v} [I]{.rubric} giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
+[1]{.v} I giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
 [2]{.v} R. Grazie a Dio.
 
 [Inno]{.rubric}
@@ -8521,7 +8500,7 @@ le piaghe risplendenti come stelle,\
 e da testimoni fedeli,\
 predicano tutto ciò che vedono.
 
-[5]{.v} [O]{.rubric} Cristo Re clementissimo,\
+[5]{.v} O Cristo Re clementissimo,\
 tu possiedi i nostri cuori\
 così che la lingua renda al tuo nome\
 le dovute grazie.
@@ -8531,7 +8510,7 @@ il gaudio pasquale delle anime,\
 libera noi rinati alla vita\
 dall'orribil morte della colpa.
 
-[7]{.v} [A]{.rubric} Dio Padre sia gloria\
+[7]{.v} A Dio Padre sia gloria\
 e al Figlio, che risuscitò da morte,\
 e allo Spirito Santo,\
 per tutti i secoli.\
@@ -8705,6 +8684,56 @@ Lettura del santo Vangelo secondo Matteo
 
 [1]{.v} [Ant.]{.rubric} Beato questo santo \* che ha confidato nel Signore, ha predicato i precetti del Signore ed è stato costituito sul suo santo monte.
 
+## Capitolo Inno Verso {#o8814715731d .div}
+
+[{dal Proprio dei Santi}]{.rubric}
+
+[Ebr 9:11-12]{.rubric}
+
+[1]{.v} Fratelli: Cristo venuto qual Pontefice dei beni futuri, col passar per un tabernacolo più grande e più perfetto, non costruito da mano d'uomo, cioè non appartenente a questa creazione; e non col sangue di capri o di tori, ma col proprio sangue entrò una sola volta per sempre nel Santo dei santi, dopo aver acquistato una redenzione eterna.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Di festivi cantici risuonin le vie,\
+i cittadini mostrino la letizia sulla fronte,\
+ordinati procedano con fiaccole accese\
+i fanciulli e i vecchi.
+
+[4]{.v} Quel sangue che Cristo morendo sul duro legno\
+versò da molteplici ferite,\
+noi, memori del fatto, celebrandolo, è giusto\
+che versiamo almen delle lacrime.
+
+[5]{.v} Sul genere umano pesava grande sciagura\
+per colpa del vecchio Adamo:\
+ma l'innocenza e la bontà del nuovo Adamo\
+ha reso a tutti la vita.
+
+[6]{.v} Se il forte grido del Figlio\
+moribondo ascoltò dal cielo l'eterno Padre,\
+tuttavia dové essere placato col sangue\
+per darci il perdono.
+
+[7]{.v} Chiunque in questo sangue l'anima lava,\
+ne cancella ogni macchia; e acquista quel color roseo,\
+che subito lo rende simile agli Angeli\
+e accetto al Re.
+
+[8]{.v} Dal retto sentiero nessuno, instabile,\
+quindi ritraggasi, ma raggiunga l'ultima mèta:\
+gli darà un nobile premio Iddio\
+che agevola il corso.
+
+[9]{.v} Siici benigno, Genitor potente,\
+cosicché color che hai ricomprati col sangue del Figlio unigenito,\
+e ricrei colla pace dello Spirito Santo,\
+tu li trasferisca nel più alto del cielo.\
+Amen.
+
+[10]{.v} V. Ci hai riscattati, o Signore, col sangue tuo.\
+[11]{.v} R. E ci hai fatti regno per il nostro Dio.
+
 ## {#o88857b7e867 .div}
 
 [1]{.v} V. Dègnati, Signore, di benedirmi.\
@@ -8802,7 +8831,7 @@ sei rimasta vergine prima e dopo, abbi pietà dei peccatori.
 [3]{.v} R. Madre di Dio, intercedi per noi.
 
 [4]{.v} Preghiamo.\
-[O]{.rubric} Dio, il quale con la feconda Verginità della beata Maria, hai procurato al genere umano la grazia della salute eterna: fa che sperimentiamo a favor nostro l'intercessione di colei, per cui abbiamo meritato di ricevere l'autore della vita, il Signor nostro Gesù Cristo, tuo Figlio. Amen.\
+O Dio, il quale con la feconda Verginità della beata Maria, hai procurato al genere umano la grazia della salute eterna: fa che sperimentiamo a favor nostro l'intercessione di colei, per cui abbiamo meritato di ricevere l'autore della vita, il Signor nostro Gesù Cristo, tuo Figlio. Amen.\
 [5]{.v} V. Il divin aiuto ✠ sia sempre con noi.\
 [6]{.v} R. Amen.
 
@@ -8817,7 +8846,7 @@ Prega per noi Dio, alleluia.
 [3]{.v} R. Perché il Signore è veramente risuscitato, alleluia.
 
 [4]{.v} Preghiamo.\
-[O]{.rubric} Dio, il quale con la risurrezione di tuo Figlio, Signor nostro Gesù Cristo, ti sei degnato di rallegrare il mondo: fa che, per mezzo della sua Madre la Vergine Maria, raggiungiamo i gaudi dell'eterna vita. Per lo stesso Cristo Signor nostro. Amen.\
+O Dio, il quale con la risurrezione di tuo Figlio, Signor nostro Gesù Cristo, ti sei degnato di rallegrare il mondo: fa che, per mezzo della sua Madre la Vergine Maria, raggiungiamo i gaudi dell'eterna vita. Per lo stesso Cristo Signor nostro. Amen.\
 [5]{.v} V. Il divin aiuto ✠ sia sempre con noi.\
 [6]{.v} R. Amen.
 
@@ -8862,7 +8891,7 @@ Prega per noi Dio, alleluia.
 
 ## Inno {#o8adbee60172 .div}
 
-[1]{.v} [O]{.rubric} Dio, forza conservatrice del mondo,\
+[1]{.v} O Dio, forza conservatrice del mondo,\
 che, pur rimanendo immobile in Te stesso,\
 regoli il tempo col vario succedersi\
 della luce del giorno;
@@ -8915,7 +8944,7 @@ Amen.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che mediante la verginità feconda della beata Maria hai concesso al genere umano la grazia dell'eterna salvezza: concedici di sentire l'intercessione di colei, per cui abbiamo meritato di ricevere l'autore della vita, nostro Signore Gesù Cristo tuo Figlio:\
+O Dio, che mediante la verginità feconda della beata Maria hai concesso al genere umano la grazia dell'eterna salvezza: concedici di sentire l'intercessione di colei, per cui abbiamo meritato di ricevere l'autore della vita, nostro Signore Gesù Cristo tuo Figlio:\
 Lui che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -8945,7 +8974,7 @@ Lui che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti
 
 [Inno]{.rubric}
 
-[3]{.v} [L]{.rubric}'aurora già imporpora il cielo:\
+[3]{.v} L'aurora già imporpora il cielo:\
 il giorno si spande sulla terra:\
 il sole lancia i suoi raggi:\
 sia tolta ogni oscenità.
@@ -8960,7 +8989,7 @@ che noi qui t'invochiamo supplici,\
 trascorra per noi con la tua luce,\
 al suono degli stessi cantici.
 
-[6]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[6]{.v} A Dio Padre sia gloria,\
 e al Figlio suo unigenito,\
 insieme con lo Spirito Paraclito,\
 ora e per tutti i secoli.\
@@ -9196,25 +9225,6 @@ Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per
 [6]{.v} [124:5]{.rubric} Ma quelli che si volgono a storti sentieri, il Signore li farà andare con quelli che operano l'iniquità, \* sia pace sopra Israele.\
 [7]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
 [8]{.v} R. Come era nel principio e ora e sempre \* nei secoli dei secoli. Amen.
-
-## Capitolo Responsorio Verso {#o8f42d09b87b .div}
-
-[{dal Comune o Festa}]{.rubric}
-
-[Sap 4:1]{.rubric}
-
-[1]{.v} Oh quant'è bella la generazione casta e gloriosa! Immortale è la sua memoria, essendo nota e a Dio e agli uomini.\
-[2]{.v} R. Grazie a Dio.
-
-[3]{.v} [℟.br.]{.rubric} L'ha eletta Iddio e l'ha prescelta, \* Alleluia, alleluia.\
-[4]{.v} R. L'ha eletta Iddio e l'ha prescelta, \* Alleluia, alleluia.\
-[5]{.v} V. La fa abitare nella sua dimora.\
-[6]{.v} R. Alleluia, alleluia.\
-[7]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
-[8]{.v} R. L'ha eletta Iddio e l'ha prescelta, \* Alleluia, alleluia.
-
-[9]{.v} V. La grazia è cosparsa sulle tue labbra, alleluia.\
-[10]{.v} R. perciò Iddio ti ha benedetta in eterno, alleluia.
 
 ## {#o8ffd7288d8f .div}
 
@@ -9694,7 +9704,7 @@ Incomincia il Profeta Malachia
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} del cielo Dio santissimo,\
+[3]{.v} O del cielo Dio santissimo,\
 che i luminosi orizzonti del mondo\
 dipingi d'un fuoco biancastro,\
 avvivandoli di splendida luce:
@@ -9940,12 +9950,12 @@ il pudore sia come l'alba:\
 la fede come il meriggio:\
 l'anima nostra non conosca il crepuscolo.
 
-[10]{.v} [L]{.rubric}'aurora ci porta la luce,\
+[10]{.v} L'aurora ci porta la luce,\
 e con la luce si mostri a noi\
 tutto il Figlio nel Padre,\
 e tutto il Padre nel Verbo.
 
-[11]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[11]{.v} A Dio Padre sia gloria,\
 e al Figlio suo unigenito,\
 insieme con lo Spirito Paraclito,\
 ora e per tutti i secoli.\
@@ -10151,6 +10161,25 @@ Padre nostro che sei nei cieli, sia santificato il tuo nome; venga il tuo regno,
 [4]{.v} [Assoluzione.]{.rubric} Esaudisci, Signore Gesù Cristo, le preghiere dei tuoi servi, ed abbi pietà di noi: tu che vivi e regni con il Padre e lo Spirito Santo nei secoli dei secoli.\
 [5]{.v} R. Amen.
 
+## Capitolo Responsorio Verso {#o9ee88ad2b5c .div}
+
+[{dal Comune o Festa}]{.rubric}
+
+[Sap 4:1]{.rubric}
+
+[1]{.v} Oh quant'è bella la generazione casta e gloriosa! Immortale è la sua memoria, essendo nota e a Dio e agli uomini.\
+[2]{.v} R. Grazie a Dio.
+
+[3]{.v} [℟.br.]{.rubric} L'ha eletta Iddio \* e l'ha prescelta.\
+[4]{.v} R. L'ha eletta Iddio \* e l'ha prescelta.\
+[5]{.v} V. La fa abitare nella sua dimora.\
+[6]{.v} R. E l'ha prescelta.\
+[7]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
+[8]{.v} R. L'ha eletta Iddio e l'ha prescelta.
+
+[9]{.v} V. La grazia è cosparsa sulle tue labbra,\
+[10]{.v} R. perciò Iddio ti ha benedetta in eterno.
+
 ## {#o9f3f58697c1 .div}
 
 [1]{.v} [Salmo 51 \[2\]]{.rubric}\
@@ -10165,6 +10194,36 @@ Padre nostro che sei nei cieli, sia santificato il tuo nome; venga il tuo regno,
 [10]{.v} [51:11]{.rubric} Io ti loderò sempre, perché così hai fatto: \* e confiderò nel tuo nome, perché è buono nel cospetto dei tuoi santi.\
 [11]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
 [12]{.v} R. Come era nel principio e ora e sempre \* nei secoli dei secoli. Amen.
+
+## Capitolo Inno Verso {#o9f4694d8cea .div}
+
+[{dal Salterio per il giorno della settimana}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Già si nasconde l'infuocato sole:\
+tu, luce perenne,\
+Unità e Trinità beata,\
+infondi luce nei nostri cuori.
+
+[4]{.v} Te al mattino con il cantico della lode,\
+te alla sera supplichiamo,\
+affinché ti degni concederci\
+di lodarti tra i celesti.
+
+[5]{.v} Al Padre, al Figlio\
+e a te , o Spirito Santo,\
+come fu in passato,\
+così sia gloria continua per tutti i secoli.\
+Amen.
+
+[6]{.v} V. La preghiera della sera salga a te, o Signore.\
+[7]{.v} R. E discenda su di noi la tua misericordia.
 
 ## {#o9f58d66bd0c .div}
 
@@ -10459,7 +10518,7 @@ Padre nostro che sei nei cieli, sia santificato il tuo nome; venga il tuo regno,
 
 [Sir 51:8; 51:12]{.rubric}
 
-[1]{.v} [L]{.rubric}'anima mia loderà il Signore fino alla morte, poiché tu salvi quelli che confidano in e li liberi dalle mani degl'infedeli, Signore, nostro Dio.\
+[1]{.v} L'anima mia loderà il Signore fino alla morte, poiché tu salvi quelli che confidano in e li liberi dalle mani degl'infedeli, Signore, nostro Dio.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} L'ha eletta Iddio \* e l'ha prescelta.\
@@ -10637,7 +10696,7 @@ piangiamo dinanzi al Giudice,\
 gridiamo con voci supplicanti\
 e tutti in ginocchio diciamo:
 
-[7]{.v} [O]{.rubric} Dio, con i nostri peccati\
+[7]{.v} O Dio, con i nostri peccati\
 offendemmo la tua clemenza:\
 perdonaci e spargi su di noi\
 dall'alto il tuo perdono.
@@ -10775,7 +10834,7 @@ feconda di Spirito Santo,\
 il desiderato delle genti\
 venne alla luce nel tuo seno.
 
-[5]{.v} [O]{.rubric} Gesù, sia gloria a te\
+[5]{.v} O Gesù, sia gloria a te\
 che sei nato dalla Vergine,\
 con il Padre e lo Spirito Santo,\
 per tutti i secoli.\
@@ -10965,6 +11024,61 @@ Amen.
 ## {#oadd6b52a775 .div}
 
 [1]{.v} [Ant.]{.rubric} Ti ha benedetta il Signore \* colla sua potenza, perché per te ha annientato i nostri nemici.
+
+## Capitolo Inno Verso {#oae2ca626cb8 .div}
+
+[{dal Salterio per il giorno della settimana}]{.rubric}
+
+[Rom 6:9-10]{.rubric}
+
+[1]{.v} Cristo risuscitato da morte, non muore più; la morte non avrà più dominio su dì Lui. Infatti se Egli è morto per il peccato, è morto una volta soltanto; ma ora Egli vive, e vive per Iddìo.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Ammessi alla mensa regale dell'Agnello,\
+ornati di candide vesti,\
+dopo il passaggio del Mar Rosso,\
+inneggiamo a Cristo Principe.
+
+[4]{.v} Nella sua divina carità\
+egli ci offre da bere il sacro suo sangue\
+e, da sacerdote, immola\
+le membra del suo augusto corpo.
+
+[5]{.v} Dal sangue sparso sugli stipiti\
+rifugge l'angelo sterminatore,\
+si ritrae il mare diviso;\
+e i nemici sono sommersi nelle onde.
+
+[6]{.v} Ora la nostra Pasqua è Cristo:\
+Egli è la vittima pasquale\
+e il pane puro e salutare\
+per le anime pure.
+
+[7]{.v} O vera vittima del cielo,\
+per cui è domato l'inferno,\
+sono sciolti i vincoli della morte,\
+sono ricuperati i doni della vita.
+
+[8]{.v} Cristo vincitore, debellato l'inferno,\
+spiega il suo trofeo\
+e, riaperto il cielo,\
+riduce schiavo il re delle tenebre.
+
+[9]{.v} Affinché sempre tu sia\
+il gaudio pasquale delle anime, o Gesù,\
+libera noi rinati alla vita\
+dall'orribile morte della colpa.
+
+[10]{.v} A Dio Padre sia gloria\
+e al Figlio che risuscitò da morte,\
+e allo Spirito Santo\
+per tutti i secoli.\
+Amen.
+
+[11]{.v} V. Resta con noi, o Signore, alleluia.\
+[12]{.v} R. Perché si fa sera, alleluia.
 
 ## Salmi {#oae41937a80a .div}
 
@@ -11195,7 +11309,7 @@ e piene di miserie le ricchezze e i beni,\
 ora possiede trionfante\
 i beni celesti.
 
-[7]{.v} [O]{.rubric} Cristo, Re pietosissimo,\
+[7]{.v} O Cristo, Re pietosissimo,\
 costui confessandoti continuamente,\
 calpestò le arti dei demoni\
 e il crudele principe dell'inferno.
@@ -11311,7 +11425,7 @@ Amen.
 
 [{dal Comune o Festa}]{.rubric}
 
-[1]{.v} [O]{.rubric} Dio, sorte, corona\
+[1]{.v} O Dio, sorte, corona\
 e premio dei tuoi soldati,\
 sciogli dai lacci della colpa\
 coloro che cantano le lodi del Martire.
@@ -11411,6 +11525,40 @@ Dalla Lettera agli Efesini
 ## {#ob470edab978 .div}
 
 [1]{.v} [Ant.]{.rubric} Siate forti nella battaglia e combattete contro l'antico serpente; e riceverete il regno eterno alleluia.
+
+## Capitolo Inno Verso {#ob4930c3e963 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Sir 24:14]{.rubric}
+
+[1]{.v} Da principio e prima dei secoli io sono stata creata, e fino all'età futura non cesserò di esistere, ed ho servito nel santuario alla sua presenza.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} O gloriosa tra le Vergini,\
+assisa al di sopra degli astri,\
+Colui che t'ha creata\
+tu nutrì col latte del tuo seno.
+
+[4]{.v} Ciò che a noi tolse la triste Eva,\
+tu rendi colla tua augusta prole;\
+affinché i miseri trovino adito nell'empireo,\
+tu del cielo schiudi le porte.
+
+[5]{.v} Tu del gran Re sei la porta,\
+Tu sei la corte fulgente di luce.\
+O genti redente, applaudite\
+alla vita dataci dalla Vergine.
+
+[6]{.v} Sia gloria a te, o Gesù,\
+che sei nato dalla Vergine,\
+insieme col Padre e con lo Spirito Santo,\
+per tutti i secoli. Amen.
+
+[7]{.v} V. Tu sei benedetta fra le donne, alleluia.\
+[8]{.v} R. E benedetto è il frutto del seno tuo, alleluia.
 
 ## {#ob4f16ef9fc1 .div}
 
@@ -11639,7 +11787,7 @@ Dal secondo libro dei Maccabei
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} Gesù, Redentore di tutti,\
+[3]{.v} O Gesù, Redentore di tutti,\
 immortale corona dei presuli,\
 in questo giorno sii più clemente\
 e indulgente con coloro che ti pregano,
@@ -11858,7 +12006,7 @@ Amen.
 
 [Inno]{.rubric}
 
-[3]{.v} [L]{.rubric}'aurora imporpora il cielo,\
+[3]{.v} L'aurora imporpora il cielo,\
 l'aria echeggia di lodi,\
 il mondo trionfante giubila,\
 l'inferno atterrito freme.
@@ -11883,7 +12031,7 @@ il gaudio pasquale delle anime, o Gesù,\
 libera noi rinati alla vita\
 dall'orribile morte della colpa.
 
-[8]{.v} [A]{.rubric} Dio Padre sia gloria\
+[8]{.v} A Dio Padre sia gloria\
 e al Figlio che risuscitò da morte,\
 e allo Spirito Santo\
 per tutti i secoli.\
@@ -11997,7 +12145,7 @@ che solo ordinando il tutto,\
 comandasti alla terra di produrre\
 ogni specie di rettili e di fiere:
 
-[4]{.v} [E]{.rubric} ai più grandi animali,\
+[4]{.v} E ai più grandi animali,\
 chiamati con un cenno alla vita,\
 imponevi di sottostare ai \[tuoi\] servi\
 nelle varie circostanze del tempo:
@@ -12114,7 +12262,7 @@ e nutrendo lo spirito\
 col dolce pascolo dell'orazione,\
 ora possiede le gioie del cielo.
 
-[6]{.v} [O]{.rubric} Cristo Re, forza dei forti,\
+[6]{.v} O Cristo Re, forza dei forti,\
 unico autore di cose grandi,\
 deh, per le preghiere di costei,\
 ascolta benigno noi supplicanti.
@@ -12487,7 +12635,7 @@ agli infermi sembra tornar la salute,\
 il ladro nasconde il ferro,\
 la fede ritorna ai caduti.
 
-[9]{.v} [O]{.rubric} Gesù, volgiti a quelli che cadono\
+[9]{.v} O Gesù, volgiti a quelli che cadono\
 e, rimirandoci, correggici;\
 se tu ci guardi, cadono le macchie\
 e nelle lacrime si lava la colpa.
@@ -12497,7 +12645,7 @@ e scaccia il sonno dall'anima;\
 per Te sia la nostra prima voce,\
 a Te sciogliamo i nostri voti.
 
-[11]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[11]{.v} A Dio Padre sia gloria,\
 e al Figlio suo unigenito,\
 insieme con lo Spirito Paraclito,\
 ora e per tutti i secoli. Amen.\
@@ -12505,25 +12653,6 @@ Amen.
 
 [12]{.v} V. Il Signore regna; si è ammantato di maestà.\
 [13]{.v} R. Si è rivestito di potenza, e si è cinto di valore.
-
-## Capitolo Responsorio Verso {#oc5e7184177a .div}
-
-[{dal Comune o Festa}]{.rubric}
-
-[Sap 4:1]{.rubric}
-
-[1]{.v} Oh quant'è bella la generazione casta e gloriosa! Immortale è la sua memoria, essendo nota e a Dio e agli uomini.\
-[2]{.v} R. Grazie a Dio.
-
-[3]{.v} [℟.br.]{.rubric} L'ha eletta Iddio \* e l'ha prescelta.\
-[4]{.v} R. L'ha eletta Iddio \* e l'ha prescelta.\
-[5]{.v} V. La fa abitare nella sua dimora.\
-[6]{.v} R. E l'ha prescelta.\
-[7]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
-[8]{.v} R. L'ha eletta Iddio e l'ha prescelta.
-
-[9]{.v} V. La grazia è cosparsa sulle tue labbra,\
-[10]{.v} R. perciò Iddio ti ha benedetta in eterno.
 
 ## {#oc6225ad5a03 .div}
 
@@ -12721,40 +12850,6 @@ Dal secondo libro dei Maccabei
 
 [1]{.v} [Ant.]{.rubric} Alzati, Signore, per farmi giustizia.
 
-## Capitolo Inno Verso {#oc8783b2feff .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Sir 24:14]{.rubric}
-
-[1]{.v} Da principio e prima dei secoli io sono stata creata, e fino all'età futura non cesserò di esistere, ed ho servito nel santuario alla sua presenza.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} [O]{.rubric} gloriosa tra le Vergini,\
-assisa al di sopra degli astri,\
-Colui che t'ha creata\
-tu nutrì col latte del tuo seno.
-
-[4]{.v} Ciò che a noi tolse la triste Eva,\
-tu rendi colla tua augusta prole;\
-affinché i miseri trovino adito nell'empireo,\
-tu del cielo schiudi le porte.
-
-[5]{.v} Tu del gran Re sei la porta,\
-Tu sei la corte fulgente di luce.\
-O genti redente, applaudite\
-alla vita dataci dalla Vergine.
-
-[6]{.v} Sia gloria a te, o Gesù,\
-che sei nato dalla Vergine,\
-insieme col Padre e con lo Spirito Santo,\
-per tutti i secoli. Amen.
-
-[7]{.v} V. Tu sei benedetta fra le donne, alleluia.\
-[8]{.v} R. E benedetto è il frutto del seno tuo, alleluia.
-
 ## {#oc8c04c43fbf .div}
 
 [1]{.v} V. Sappiano che il tuo nome è il Signore.\
@@ -12909,7 +13004,7 @@ Amen.
 
 [Sap 5:1]{.rubric}
 
-[1]{.v} [I]{.rubric} giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
+[1]{.v} I giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
 [2]{.v} R. Grazie a Dio.
 
 [Inno]{.rubric}
@@ -12939,7 +13034,7 @@ il gaudio pasquale delle anime,\
 libera noi rinati alla vita\
 dall'orribil morte della colpa.
 
-[8]{.v} [A]{.rubric} Dio Padre sia gloria\
+[8]{.v} A Dio Padre sia gloria\
 e al Figlio, che risuscitò da morte,\
 e allo Spirito Santo,\
 per tutti i secoli.\
@@ -13485,61 +13580,6 @@ Amen.
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 
-## Capitolo Inno Verso {#od2ba589141b .div}
-
-[{dal Salterio per il giorno della settimana}]{.rubric}
-
-[Rom 6:9-10]{.rubric}
-
-[1]{.v} Cristo risuscitato da morte, non muore più; la morte non avrà più dominio su dì Lui. Infatti se Egli è morto per il peccato, è morto una volta soltanto; ma ora Egli vive, e vive per Iddìo.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Ammessi alla mensa regale dell'Agnello,\
-ornati di candide vesti,\
-dopo il passaggio del Mar Rosso,\
-inneggiamo a Cristo Principe.
-
-[4]{.v} Nella sua divina carità\
-egli ci offre da bere il sacro suo sangue\
-e, da sacerdote, immola\
-le membra del suo augusto corpo.
-
-[5]{.v} Dal sangue sparso sugli stipiti\
-rifugge l'angelo sterminatore,\
-si ritrae il mare diviso;\
-e i nemici sono sommersi nelle onde.
-
-[6]{.v} Ora la nostra Pasqua è Cristo:\
-Egli è la vittima pasquale\
-e il pane puro e salutare\
-per le anime pure.
-
-[7]{.v} [O]{.rubric} vera vittima del cielo,\
-per cui è domato l'inferno,\
-sono sciolti i vincoli della morte,\
-sono ricuperati i doni della vita.
-
-[8]{.v} Cristo vincitore, debellato l'inferno,\
-spiega il suo trofeo\
-e, riaperto il cielo,\
-riduce schiavo il re delle tenebre.
-
-[9]{.v} Affinché sempre tu sia\
-il gaudio pasquale delle anime, o Gesù,\
-libera noi rinati alla vita\
-dall'orribile morte della colpa.
-
-[10]{.v} [A]{.rubric} Dio Padre sia gloria\
-e al Figlio che risuscitò da morte,\
-e allo Spirito Santo\
-per tutti i secoli.\
-Amen.
-
-[11]{.v} V. Resta con noi, o Signore, alleluia.\
-[12]{.v} R. Perché si fa sera, alleluia.
-
 ## {#od300ace71ac .div}
 
 [1]{.v} [Ant.]{.rubric} Non tacere, o Dio, \* perché i tuoi nemici hanno alzato la testa.
@@ -13601,7 +13641,7 @@ Amen.
 
 [Heb 1:10]{.rubric}
 
-[1]{.v} [E]{.rubric} (sta scritto): Tu, Signore, in principio hai fondato la terra: ed opera delle tue mani sono i cieli.\
+[1]{.v} E (sta scritto): Tu, Signore, in principio hai fondato la terra: ed opera delle tue mani sono i cieli.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Ha fatto conoscere il Signore, \* Alleluia, alleluia.\
@@ -13971,7 +14011,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
+O Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -13989,7 +14029,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [Sir 24:15-16]{.rubric}
 
-[1]{.v} [E]{.rubric} così ebbi stabile dimora in Sion, e nella città santa trovai anche il mio riposo, e in Gerusalemme la mia potenza. E misi radici in mezzo al popolo glorioso, che ha la sua eredità nel dominio del mio Dio, e la mia dimora è nell'assemblea dei santi.\
+[1]{.v} E così ebbi stabile dimora in Sion, e nella città santa trovai anche il mio riposo, e in Gerusalemme la mia potenza. E misi radici in mezzo al popolo glorioso, che ha la sua eredità nel dominio del mio Dio, e la mia dimora è nell'assemblea dei santi.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} L'aiuterà Dio \* con la sua presenza.\
@@ -14139,12 +14179,12 @@ Amen.
 
 [Sap 5:1]{.rubric}
 
-[1]{.v} [I]{.rubric} giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
+[1]{.v} I giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
 [2]{.v} R. Grazie a Dio.
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} Dio, sorte, corona\
+[3]{.v} O Dio, sorte, corona\
 e premio dei tuoi soldati,\
 sciogli dai lacci della colpa\
 coloro che cantano le lodi del Martire.
@@ -14943,12 +14983,12 @@ Amen.
 
 [Sap 5:1]{.rubric}
 
-[1]{.v} [I]{.rubric} giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
+[1]{.v} I giusti staranno con grande sicurezza davanti a coloro che li perseguitarono e depredarono il frutto delle loro fatiche.\
 [2]{.v} R. Grazie a Dio.
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} Re glorioso dei Martiri,\
+[3]{.v} O Re glorioso dei Martiri,\
 corona dei Confessori,\
 tu che conduci al regno celeste\
 chi disprezza i beni terreni,
@@ -15111,46 +15151,6 @@ Dal secondo libro dei Maccabei
 [11]{.v} [74:11]{.rubric} Ed io spezzerò tutta la potenza dei peccatori: \* ma la potenza dei giusti sarà esaltata.\
 [12]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
 [13]{.v} R. Come era nel principio e ora e sempre \* nei secoli dei secoli. Amen.
-
-## Capitolo Inno Verso {#oe9f2737e1fe .div}
-
-[{dal Salterio per il giorno della settimana}]{.rubric}
-
-[Isa 58:1]{.rubric}
-
-[1]{.v} Grida senza posa, alza la tua voce come tromba, e annunzia al mio popolo le sue scelleratezze, e alla casa di Giacobbe i suoi peccati.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} [O]{.rubric} Gesù sole di salvezza,\
-risplendi nell'intimo delle anime\
-ora che, trascorsa la notte,\
-più gradito sulla terra rinasce il giorno.
-
-[4]{.v} In questo tempo così accettevole\
-concedici di lavare con abbondanti lacrime\
-le passioni del cuore,\
-così che la carità le bruci con gioia.
-
-[5]{.v} Dal fonte da cui derivò la colpa\
-fluiranno perenni lacrime,\
-se la virtù della penitenza\
-spezzerà la durezza del cuore.
-
-[6]{.v} Ecco, viene il giorno,\
-il tuo giorno, in cui tutto rifiorisce;\
-fa' che anche noi ci rallegriamo\
-d'essere ricondotti sulla via dalla tua destra.
-
-[7]{.v} [L]{.rubric}'universo intero ti adori,\
-o Trinità clemente;\
-e noi pure, rinnovati dalla grazia,\
-ti canteremo un nuovo cantico.\
-Amen
-
-[8]{.v} V. Iddio ha comandato agli Angeli suoi per te.\
-[9]{.v} R. Che ti custodiscano in tutte le tue vie.
 
 ## {#oe9f614a3596 .div}
 
@@ -15323,7 +15323,7 @@ le ricompense che tu prepari ai Martiri?\
 Imporporati ancora di caldo sangue\
 cingono la fronte di fulgidi allori.
 
-[8]{.v} [O]{.rubric} sommo ed unico Dio, noi ti preghiamo\
+[8]{.v} O sommo ed unico Dio, noi ti preghiamo\
 di rimetterci le colpe, di preservarci dal male\
 e dare la pace ai servi, affinché così ti cantino\
 gloria per tutti i secoli.\
@@ -15771,7 +15771,7 @@ il quale osserva noi tutti i giorni\
 e le nostre azioni\
 dall'aurora al tramonto del dì.
 
-[7]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[7]{.v} A Dio Padre sia gloria,\
 e al Figlio suo Unigenito,\
 insieme con lo Spirito Paraclito,\
 ora e per tutti i secoli.\

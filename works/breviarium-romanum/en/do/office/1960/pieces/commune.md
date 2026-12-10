@@ -103,6 +103,41 @@ Amen.
 [8]{.v} V. The Lord guided the just in right paths, alleluia.\
 [9]{.v} R. And showed him the kingdom of God, alleluia.
 
+## Chapter Hymn Verse {#o015866848bc .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Sir 24:14]{.rubric}
+
+[1]{.v} From the beginning, and before the world, was I created, and unto the world to come I shall not cease to be, and in the holy dwelling place I have ministered before him.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} O glorious lady! throned on high\
+Above the star-illumined sky;\
+Thereto ordained, thy bosom lent\
+To thy Creator nourishment.
+
+[4]{.v} Through thy sweet offspring we receive\
+The bliss once lost through hapless Eve;\
+And heaven to mortals open lies\
+Now thou art portal of the skies.
+
+[5]{.v} Thou art the door of heaven's high King,\
+Light's gateway fair and glistering;\
+Life through a Virgin is restored;\
+Ye ransomed nations, praise the Lord!
+
+[6]{.v} All honour, laud, and glory be,\
+O Jesu, Virgin-born, to thee;\
+All glory, as is ever meet,\
+To Father and to Paraclete.\
+Amen.
+
+[7]{.v} V. Blessed art thou amongst women,\
+[8]{.v} R. And blessed is the fruit of thy womb.
+
 ## {#o016b19ba5b1 .div}
 
 [1]{.v} [Psalm 67(2-11) \[4\]]{.rubric}\
@@ -610,7 +645,7 @@ Our Father, who art in heaven, Hallowed be thy name. Thy kingdom come. Thy will 
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} glorious King of martyr hosts,\
+[3]{.v} O glorious King of martyr hosts,\
 Thou crown that each confessor boasts,\
 Who leadest to celestial day\
 Those who have cast earth's joys away:
@@ -637,6 +672,25 @@ Amen.
 ## {#o0b125bff52e .div}
 
 [1]{.v} [Ant.]{.rubric} Arise, O Lord God, \* let thy hand be exalted. [‡]{.rubric}
+
+## Chapter Responsory Verse {#o0b602d5374b .div}
+
+[{from the Common or Feast}]{.rubric}
+
+[Wis 4:1]{.rubric}
+
+[1]{.v} O how beautiful is the chaste generation with glory: for the memory thereof is immortal: because it is known both with God and with men.\
+[2]{.v} R. Thanks be to God.
+
+[3]{.v} [℟.br.]{.rubric} God hath chosen her, and fore-chosen her, \* Alleluia, alleluia.\
+[4]{.v} R. God hath chosen her, and fore-chosen her, \* Alleluia, alleluia.\
+[5]{.v} V. He hath made her to dwell in His tabernacle.\
+[6]{.v} R. Alleluia, alleluia.\
+[7]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
+[8]{.v} R. God hath chosen her, and fore-chosen her, \* Alleluia, alleluia.
+
+[9]{.v} V. Grace is poured into thy lips, alleluia.\
+[10]{.v} R. Therefore God hath blessed thee for ever, alleluia.
 
 ## {#o0bce4375803 .div}
 
@@ -865,7 +919,7 @@ Lesson from the book of Isaias
 
 [{from the Psalter for the season of the Church year}]{.rubric}
 
-[1]{.v} [O]{.rubric} Three in One, and One in Three,\
+[1]{.v} O Three in One, and One in Three,\
 Who rulest all things mightily:\
 Bow down to hear the songs of praise\
 Which, freed from bonds of sleep, we raise.
@@ -1136,7 +1190,7 @@ From sin redeemed, are marked for God,\
 On this the day that saw Thy birth,\
 Sing the new song of ransomed earth.
 
-[7]{.v} [O]{.rubric} Lord, the Virgin-born, to Thee\
+[7]{.v} O Lord, the Virgin-born, to Thee\
 Eternal praise and glory be,\
 Whom with the Father we adore\
 And Holy Ghost forevermore.\
@@ -1320,7 +1374,7 @@ Amen.
 
 [Sir 51:13-14]{.rubric}
 
-[1]{.v} [O]{.rubric} Lord, my God thou hast exalted my dwelling place upon the earth and I have prayed for death to pass away. I called upon the Lord, the father of my Lord, that he would not leave me in the day of my trouble, and in the time of the proud without help.\
+[1]{.v} O Lord, my God thou hast exalted my dwelling place upon the earth and I have prayed for death to pass away. I called upon the Lord, the father of my Lord, that he would not leave me in the day of my trouble, and in the time of the proud without help.\
 [2]{.v} R. Thanks be to God.
 
 [3]{.v} [℟.br.]{.rubric} God hath chosen her, \* and fore-chosen her.\
@@ -1332,6 +1386,46 @@ Amen.
 
 [9]{.v} V. Grace is poured into thy lips.\
 [10]{.v} R. Therefore God hath blessed thee for ever.
+
+## Chapter Hymn Verse {#o18af894ac03 .div}
+
+[{from the Psalter for the day of the week}]{.rubric}
+
+[Isa 58:1]{.rubric}
+
+[1]{.v} Cry, cease not, lift up thy voice like a trumpet, and show my people their wicked doings, and the house of Jacob their sins.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} Jesu, salvation’s Sun Divine,\
+Within our inmost bosoms shine,\
+With light all darkness drive away\
+And give the world a better day.
+
+[4]{.v} Now days of grace with mercy flow,\
+O Lord, the gift of tears bestow,\
+To wash our stains in every part,\
+Whilst heavenly fire consumes the heart.
+
+[5]{.v} Rise, crystal tears, from that same source\
+From whence our sins derive their course;\
+Nor cease, till hardened hearts relent,\
+And softened by your streams, repent.
+
+[6]{.v} Behold, the happy days return,\
+The days of joy for them that mourn;\
+May we of their indulgence share,\
+And bless the God that grants our prayer.
+
+[7]{.v} May heaven and earth aloud proclaim\
+The Trinity’s almighty fame;\
+And we, restored to grace, rejoice\
+In newness both of heart and voice.\
+Amen.
+
+[8]{.v} V. God hath given His Angels charge over thee.\
+[9]{.v} R. To keep thee in all thy ways.
 
 ## {#o18e05c620ac .div}
 
@@ -1649,6 +1743,41 @@ Who livest and reignest with God the Father in the unity of the Holy Spirit, God
 
 [1]{.v} [Ant.]{.rubric} Out of the depths I have cried to thee, O Lord.
 
+## Chapter Hymn Verse {#o1e7fc47c72e .div}
+
+[{from the Common or Feast}]{.rubric}
+
+[Sir 24:14]{.rubric}
+
+[1]{.v} From the beginning, and before the world, was I created, and unto the world to come I shall not cease to be, and in the holy dwelling place I have ministered before him.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} O glorious lady! throned on high\
+Above the star-illumined sky;\
+Thereto ordained, thy bosom lent\
+To thy Creator nourishment.
+
+[4]{.v} Through thy sweet offspring we receive\
+The bliss once lost through hapless Eve;\
+And heaven to mortals open lies\
+Now thou art portal of the skies.
+
+[5]{.v} Thou art the door of heaven's high King,\
+Light's gateway fair and glistering;\
+Life through a Virgin is restored;\
+Ye ransomed nations, praise the Lord!
+
+[6]{.v} All honour, laud, and glory be,\
+O Jesu, Virgin-born, to thee;\
+All glory, as is ever meet,\
+To Father and to Paraclete.\
+Amen.
+
+[7]{.v} V. Grace is poured into thy lips.\
+[8]{.v} R. Therefore God hath blessed thee for ever.
+
 ## {#o1e891a11be1 .div}
 
 [1]{.v} [Ant.]{.rubric} O Holy Mother of God, thou art become beautiful \* and gentle in thy gladness.
@@ -1714,7 +1843,7 @@ This holiest hour we raise the lay,\
 And O that He to whom we sing,\
 May now reward our offering!
 
-[5]{.v} [O]{.rubric} Father of unclouded light!\
+[5]{.v} O Father of unclouded light!\
 Keep us this day as in thy sight,\
 In word and deed that we may be\
 From ev'ry touch of evil free.
@@ -2123,7 +2252,7 @@ Our Father, who art in heaven, Hallowed be thy name. Thy kingdom come. Thy will 
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} God, of those that fought thy fight,\
+[3]{.v} O God, of those that fought thy fight,\
 Portion, and prize, and crown of light,\
 Break every bond of sin and shame\
 As now we praise thy martyr's name.
@@ -2219,7 +2348,7 @@ Amen.
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who didst will that thy Word should, by the message of an Angel, take flesh in the womb of the Blessed Virgin Mary, grant unto us, we beseech thee, that all who do believe her to be in very deed the Mother of God, may be helped by her prayers in thy sight.\
+O God, Who didst will that thy Word should, by the message of an Angel, take flesh in the womb of the Blessed Virgin Mary, grant unto us, we beseech thee, that all who do believe her to be in very deed the Mother of God, may be helped by her prayers in thy sight.\
 Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2394,41 +2523,6 @@ Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with t
 
 [1]{.v} [Ant.]{.rubric} Hearken to the voice \* of my prayer, O my King and my God.
 
-## Chapter Hymn Verse {#o284d07d7237 .div}
-
-[{from the Common or Feast}]{.rubric}
-
-[Sir 24:14]{.rubric}
-
-[1]{.v} From the beginning, and before the world, was I created, and unto the world to come I shall not cease to be, and in the holy dwelling place I have ministered before him.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} [O]{.rubric} glorious lady! throned on high\
-Above the star-illumined sky;\
-Thereto ordained, thy bosom lent\
-To thy Creator nourishment.
-
-[4]{.v} Through thy sweet offspring we receive\
-The bliss once lost through hapless Eve;\
-And heaven to mortals open lies\
-Now thou art portal of the skies.
-
-[5]{.v} Thou art the door of heaven's high King,\
-Light's gateway fair and glistering;\
-Life through a Virgin is restored;\
-Ye ransomed nations, praise the Lord!
-
-[6]{.v} All honour, laud, and glory be,\
-O Jesu, Virgin-born, to thee;\
-All glory, as is ever meet,\
-To Father and to Paraclete.\
-Amen.
-
-[7]{.v} V. Grace is poured into thy lips.\
-[8]{.v} R. Therefore God hath blessed thee for ever.
-
 ## {#o2859ba88e32 .div}
 
 [1]{.v} [Ant.]{.rubric} Praise the Lord \* who healeth the broken of heart, and bindeth up their wounds.
@@ -2479,7 +2573,7 @@ Amen.
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} sovereign Lord of nature’s might,\
+[3]{.v} O sovereign Lord of nature’s might,\
 Who bad’st the water’s birth divide;\
 Part in the heavens to take their flight,\
 And part in ocean’s deep to hide;
@@ -2636,7 +2730,7 @@ Amen.
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} Christ, whose glory fills the heaven,\
+[3]{.v} O Christ, whose glory fills the heaven,\
 Our only hope, in mercy given;\
 Child of a Virgin meek and pure;\
 Son of the Highest evermore:
@@ -3191,7 +3285,7 @@ Lesson from the letter of St. Paul the Apostle to the Colossians
 
 [Sir 51:1-3]{.rubric}
 
-[1]{.v} [I]{.rubric} will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour. I will give glory to thy name: for thou hast been a helper and protector to me, and hast preserved my body from destruction.\
+[1]{.v} I will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour. I will give glory to thy name: for thou hast been a helper and protector to me, and hast preserved my body from destruction.\
 [2]{.v} R. Thanks be to God.
 
 [Hymn]{.rubric}
@@ -4021,7 +4115,7 @@ Lesson from the book of Judith
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who knowest us to be set in the midst of so many and great dangers, that, by reason of the frailty of our nature, we cannot always stand upright; grant to us such health of mind and body, that by thy strength and protection we may overcome all evils, whereby for our sins we are justly afflicted.\
+O God, Who knowest us to be set in the midst of so many and great dangers, that, by reason of the frailty of our nature, we cannot always stand upright; grant to us such health of mind and body, that by thy strength and protection we may overcome all evils, whereby for our sins we are justly afflicted.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -4591,7 +4685,7 @@ Amen.
 
 [{from the Psalter for the season of the Church year}]{.rubric}
 
-[1]{.v} [O]{.rubric} thou, the heavens' eternal King,\
+[1]{.v} O thou, the heavens' eternal King,\
 Creator, unto thee we sing,\
 With God the Father ever One,\
 Co-equal, co-eternal Son.
@@ -4825,7 +4919,7 @@ Amen.
 
 ## Hymn {#o49d99de5b91 .div}
 
-[1]{.v} [O]{.rubric} God of truth, O Lord of might,\
+[1]{.v} O God of truth, O Lord of might,\
 Who orderest time and change aright,\
 Who send’st the early morning ray,\
 And light’st the glow of perfect day:
@@ -4933,7 +5027,7 @@ Our Father, who art in heaven, Hallowed be thy name. Thy kingdom come. Thy will 
 [14]{.v} V. Glory be to the Father, and to the Son, and to the Holy Ghost.\
 [15]{.v} R. As it was in the beginning, is now, and ever shall be, world without end. Amen.\
 [16]{.v} Let us pray.\
-[O]{.rubric} Lord, Almighty God, King of heaven and earth, Saviour of the world, bless, lead, rule and govern our hearts and bodies, our senses, words and deeds today, following thy law and commandments, that here and for eternity with thy help we shall be saved in freedom. Who livest and reignest, world without end.\
+O Lord, Almighty God, King of heaven and earth, Saviour of the world, bless, lead, rule and govern our hearts and bodies, our senses, words and deeds today, following thy law and commandments, that here and for eternity with thy help we shall be saved in freedom. Who livest and reignest, world without end.\
 [17]{.v} R. Amen.
 
 ## {#o4b05225d8d1 .div}
@@ -5690,7 +5784,7 @@ Our Father, who art in heaven, Hallowed be thy name. Thy kingdom come. Thy will 
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} blest Creator of the light,\
+[3]{.v} O blest Creator of the light,\
 Who mak’st the day with radiance bright,\
 And o’er the forming world didst call\
 The light from chaos first of all;
@@ -5710,7 +5804,7 @@ The heavenly gate and prize to gain:\
 Each harmful lure aside to cast,\
 And purge away each error past.
 
-[7]{.v} [O]{.rubric} Father, that we ask be done,\
+[7]{.v} O Father, that we ask be done,\
 Through Jesus Christ, thine only Son;\
 Who, with the Holy Ghost and thee,\
 Doth live and reign eternally.\
@@ -6346,41 +6440,6 @@ Amen.
 ## {#o62a08ca5fde .div}
 
 [1]{.v} [Ant.]{.rubric} Thou art fairer than the children of men, \* grace is poured into thy lips.
-
-## Chapter Hymn Verse {#o62b65948a15 .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Sir 24:14]{.rubric}
-
-[1]{.v} From the beginning, and before the world, was I created, and unto the world to come I shall not cease to be, and in the holy dwelling place I have ministered before him.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} [O]{.rubric} glorious lady! throned on high\
-Above the star-illumined sky;\
-Thereto ordained, thy bosom lent\
-To thy Creator nourishment.
-
-[4]{.v} Through thy sweet offspring we receive\
-The bliss once lost through hapless Eve;\
-And heaven to mortals open lies\
-Now thou art portal of the skies.
-
-[5]{.v} Thou art the door of heaven's high King,\
-Light's gateway fair and glistering;\
-Life through a Virgin is restored;\
-Ye ransomed nations, praise the Lord!
-
-[6]{.v} All honour, laud, and glory be,\
-O Jesu, Virgin-born, to thee;\
-All glory, as is ever meet,\
-To Father and to Paraclete.\
-Amen.
-
-[7]{.v} V. Blessed art thou amongst women,\
-[8]{.v} R. And blessed is the fruit of thy womb.
 
 ## {#o62cb3a5d4d4 .div}
 
@@ -7648,56 +7707,6 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} The Lord liveth, \* and blessed be my God, my salvation.
 
-## Chapter Hymn Verse {#o79d28a4eb6a .div}
-
-[{from the Proper of Saints}]{.rubric}
-
-[Heb 9:11-12]{.rubric}
-
-[1]{.v} Brethren, Christ being come an High Priest of good things to come, by a greater and more perfect tabernacle, not made with hands, that is to say, not of this building neither by the blood of goats and calves, but by His Own Blood, He entered in once into the Holy Place, having obtained eternal redemption.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} With glad and joyous strains now let each street resound,\
-And let the laurel wreath each Christian brow entwine;\
-With torches waving bright, let old and young go forth,\
-And swell the train in solemn line.
-
-[4]{.v} Whilst we with bitter tears, with sighs and grief profound,\
-Wail o'er the saving blood, poured forth upon the tree,\
-Oh, deeply let us muse, and count the heavy price,\
-Which Christ hath paid to make us free.
-
-[5]{.v} The primal man of old, who fell by serpent's guile,\
-Brought death and many woes upon his fallen race;\
-But our new Adam, Christ, new life unto us gave,\
-And brought to all ne'er-ending grace.
-
-[6]{.v} To heaven's highest height, the wailing cry went up\
-Of him, who hung in pain, God's own eternal Son;\
-His saving, priceless blood, his Father's wrath appeased,\
-And for his sons full pardon won.
-
-[7]{.v} Whoe'er in that pure blood his guilty soul shall wash,\
-Shall from his stains be freed—be made as roses bright—\
-Shall vie with angels pure, shall please his King and Lord,\
-And precious shine in his glad sight.
-
-[8]{.v} Oh, from the path of right ne'er let thy steps depart,\
-But haste thee to the goal in virtue's peaceful ways;\
-thy God who reigns on high will e'er direct thy steps,\
-And crown thy deeds with blissful days.
-
-[9]{.v} Father of all things made, to us propitious be,\
-For whom thy own dear Son, his saving blood did spill;\
-O Holy Spirit, grant the souls by thee refreshed\
-Eternal bliss may ever fill.\
-Amen.
-
-[10]{.v} V. Being justified by the Blood of Christ.\
-[11]{.v} R. We shall be saved from wrath through Him.
-
 ## {#o79f1567b462 .div}
 
 [1]{.v} [Ant.]{.rubric} The Lord, the King of Apostles, \* O come, let us adore, Alleluia.
@@ -8091,36 +8100,6 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} The arms of the wicked \* shall be broken in pieces; but the Lord strengtheneth the just.
 
-## Chapter Hymn Verse {#o7ed51b6726d .div}
-
-[{from the Psalter for the day of the week}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} As fades the glowing orb of day,\
-To thee, great source of light, we pray;\
-Blest Three in One, to every heart\
-Thy beams of life and love impart.
-
-[4]{.v} At early dawn, at close of day,\
-To thee our vows we humbly pay;\
-May we, mid joys that never end,\
-With thy bright saints in homage bend.
-
-[5]{.v} To God the Father, and the Son,\
-And Holy Spirit, Three in One,\
-Be endless glory, as before\
-The world began, so evermore.\
-Amen.
-
-[6]{.v} V. Let the evening prayer ascend unto thee, O Lord.\
-[7]{.v} R. And let there descend upon us thy mercy.
-
 ## {#o7ee93138142 .div}
 
 [1]{.v} [Ant.]{.rubric} We will call upon thy name O Lord. We will relate thy wondrous works.
@@ -8150,7 +8129,7 @@ Amen.
 
 [{from the Psalter for the season of the Church year}]{.rubric}
 
-[1]{.v} [O]{.rubric} Light of Light, O Day-spring bright,\
+[1]{.v} O Light of Light, O Day-spring bright,\
 Co-equal in thy Father’s light:\
 Assist us, as with prayer and psalm\
 Thy servants break the twilight calm.
@@ -8165,7 +8144,7 @@ Bestow on us who trust in thee:\
 And as thy praises we declare,\
 O with acceptance hear our prayer.
 
-[4]{.v} [O]{.rubric} Father, that we ask be done,\
+[4]{.v} O Father, that we ask be done,\
 Through Jesus Christ, thine only Son;\
 Who, with the Holy Ghost and thee,\
 Doth live and reign eternally.\
@@ -8239,7 +8218,7 @@ But filled her soul with prayer's sweet food:\
 In other worlds she tastes the bliss\
 For which she left the joys of this.
 
-[6]{.v} [O]{.rubric} Christ, the strength of all the strong;\
+[6]{.v} O Christ, the strength of all the strong;\
 To whom our holiest deeds belong!\
 Through her prevailing prayers on high,\
 In mercy hear thy people's cry!
@@ -8527,7 +8506,7 @@ The wounds that shine as stars on high,\
 And, wondering, faithful witness bear,\
 And all that they have seen declare.
 
-[5]{.v} [O]{.rubric} Christ, most loving King, we pray,\
+[5]{.v} O Christ, most loving King, we pray,\
 Possess our inmost hearts today,\
 While grateful lips with glad acclaim\
 Sing fervent praises to thy name.
@@ -8711,6 +8690,56 @@ From the Holy Gospel according to Matthew
 
 [1]{.v} [Ant.]{.rubric} Blessed and holy is he \* that putteth his trust in the Lord, that declareth the decree of the Lord, and is set upon His holy hill.
 
+## Chapter Hymn Verse {#o8814715731d .div}
+
+[{from the Proper of Saints}]{.rubric}
+
+[Heb 9:11-12]{.rubric}
+
+[1]{.v} Brethren, Christ being come an High Priest of good things to come, by a greater and more perfect tabernacle, not made with hands, that is to say, not of this building neither by the blood of goats and calves, but by His Own Blood, He entered in once into the Holy Place, having obtained eternal redemption.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} With glad and joyous strains now let each street resound,\
+And let the laurel wreath each Christian brow entwine;\
+With torches waving bright, let old and young go forth,\
+And swell the train in solemn line.
+
+[4]{.v} Whilst we with bitter tears, with sighs and grief profound,\
+Wail o'er the saving blood, poured forth upon the tree,\
+Oh, deeply let us muse, and count the heavy price,\
+Which Christ hath paid to make us free.
+
+[5]{.v} The primal man of old, who fell by serpent's guile,\
+Brought death and many woes upon his fallen race;\
+But our new Adam, Christ, new life unto us gave,\
+And brought to all ne'er-ending grace.
+
+[6]{.v} To heaven's highest height, the wailing cry went up\
+Of him, who hung in pain, God's own eternal Son;\
+His saving, priceless blood, his Father's wrath appeased,\
+And for his sons full pardon won.
+
+[7]{.v} Whoe'er in that pure blood his guilty soul shall wash,\
+Shall from his stains be freed—be made as roses bright—\
+Shall vie with angels pure, shall please his King and Lord,\
+And precious shine in his glad sight.
+
+[8]{.v} Oh, from the path of right ne'er let thy steps depart,\
+But haste thee to the goal in virtue's peaceful ways;\
+thy God who reigns on high will e'er direct thy steps,\
+And crown thy deeds with blissful days.
+
+[9]{.v} Father of all things made, to us propitious be,\
+For whom thy own dear Son, his saving blood did spill;\
+O Holy Spirit, grant the souls by thee refreshed\
+Eternal bliss may ever fill.\
+Amen.
+
+[10]{.v} V. Being justified by the Blood of Christ.\
+[11]{.v} R. We shall be saved from wrath through Him.
+
 ## {#o88857b7e867 .div}
 
 [1]{.v} V. Grant, Lord, a blessing.\
@@ -8808,13 +8837,13 @@ Thou Virgin first and last, let us thy mercy see.
 [3]{.v} R. Intercede for us, O Mother of God.
 
 [4]{.v} Let us pray.\
-[O]{.rubric} God, who, by the fruitful virginity of blessed Mary, hast bestowed upon mankind the reward of eternal salvation: grant, we beseech thee, that we may experience her intercession, through whom we have been made worthy to receive the author of life, Our Lord Jesus Christ thy Son. Amen.\
+O God, who, by the fruitful virginity of blessed Mary, hast bestowed upon mankind the reward of eternal salvation: grant, we beseech thee, that we may experience her intercession, through whom we have been made worthy to receive the author of life, Our Lord Jesus Christ thy Son. Amen.\
 [5]{.v} V. May the divine assistance ✠ remain with us always.\
 [6]{.v} R. Amen.
 
 ## Final Antiphon of the Blessed Virgin Mary {#o894bc8b1db8 .div}
 
-[1]{.v} [O]{.rubric} Queen of heaven rejoice! alleluia:\
+[1]{.v} O Queen of heaven rejoice! alleluia:\
 For He whom thou didst merit to bear, alleluia,\
 Hath arisen as he said, alleluia.\
 Pray for us to God, alleluia.
@@ -8823,7 +8852,7 @@ Pray for us to God, alleluia.
 [3]{.v} R. Because the Lord is truly risen, alleluia.
 
 [4]{.v} Let us pray.\
-[O]{.rubric} God, who gave joy to the world through the resurrection of thy Son, our Lord Jesus Christ; grant, we beseech thee, that through his Mother, the Virgin Mary, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen.\
+O God, who gave joy to the world through the resurrection of thy Son, our Lord Jesus Christ; grant, we beseech thee, that through his Mother, the Virgin Mary, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen.\
 [5]{.v} V. May the divine assistance ✠ remain with us always.\
 [6]{.v} R. Amen.
 
@@ -8868,7 +8897,7 @@ Pray for us to God, alleluia.
 
 ## Hymn {#o8adbee60172 .div}
 
-[1]{.v} [O]{.rubric} strength and stay upholding all creation,\
+[1]{.v} O strength and stay upholding all creation,\
 Who ever dost thyself unmoved abide,\
 Yet day by day the light in due gradation\
 From hour to hour through all its changes guide:
@@ -8921,7 +8950,7 @@ Amen.
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who, by the fruitful virginity of the Blessed Mary, hast given unto mankind the rewards of everlasting life; grant, we beseech thee, that we may continually feel the might of her intercession, through whom we have worthily received the Author of our life, our Lord Jesus Christ, thy Son:\
+O God, Who, by the fruitful virginity of the Blessed Mary, hast given unto mankind the rewards of everlasting life; grant, we beseech thee, that we may continually feel the might of her intercession, through whom we have worthily received the Author of our life, our Lord Jesus Christ, thy Son:\
 Who with thee liveth and reigneth, in the unity of the Holy Spirit, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -9203,25 +9232,6 @@ Who livest and reignest with God the Father in the unity of the Holy Spirit, God
 [7]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
 [8]{.v} R. As it was in the beginning, is now, \* and ever shall be, world without end. Amen.
 
-## Chapter Responsory Verse {#o8f42d09b87b .div}
-
-[{from the Common or Feast}]{.rubric}
-
-[Wis 4:1]{.rubric}
-
-[1]{.v} [O]{.rubric} how beautiful is the chaste generation with glory: for the memory thereof is immortal: because it is known both with God and with men.\
-[2]{.v} R. Thanks be to God.
-
-[3]{.v} [℟.br.]{.rubric} God hath chosen her, and fore-chosen her, \* Alleluia, alleluia.\
-[4]{.v} R. God hath chosen her, and fore-chosen her, \* Alleluia, alleluia.\
-[5]{.v} V. He hath made her to dwell in His tabernacle.\
-[6]{.v} R. Alleluia, alleluia.\
-[7]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
-[8]{.v} R. God hath chosen her, and fore-chosen her, \* Alleluia, alleluia.
-
-[9]{.v} V. Grace is poured into thy lips, alleluia.\
-[10]{.v} R. Therefore God hath blessed thee for ever, alleluia.
-
 ## {#o8ffd7288d8f .div}
 
 [1]{.v} [Ant.]{.rubric} The king rejoices \* in Thy strength, O Lord. [‡]{.rubric}
@@ -9362,7 +9372,7 @@ Who livest and reignest with God the Father in the unity of the Holy Spirit, God
 
 [Sir 51:1-3]{.rubric}
 
-[1]{.v} [I]{.rubric} will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour. I will give glory to thy name: for thou hast been a helper and protector to me, and hast preserved my body from destruction.\
+[1]{.v} I will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour. I will give glory to thy name: for thou hast been a helper and protector to me, and hast preserved my body from destruction.\
 [2]{.v} R. Thanks be to God.
 
 [3]{.v} [℟.br.]{.rubric} In thy comeliness \* and in thy beauty.\
@@ -9400,7 +9410,7 @@ Who livest and reignest with God the Father in the unity of the Holy Spirit, God
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, our heavenly Father, Almighty and everlasting God, who has safely brought us to the beginning of this day: defend us by thy mighty power; and grant that this day we fall into no sin, but that all our doings may be ordered by thy governance, to do always what is righteous in thy sight.\
+O Lord, our heavenly Father, Almighty and everlasting God, who has safely brought us to the beginning of this day: defend us by thy mighty power; and grant that this day we fall into no sin, but that all our doings may be ordered by thy governance, to do always what is righteous in thy sight.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.\
 [5]{.v} V. O Lord, hear my prayer.\
@@ -9699,7 +9709,7 @@ Lesson from the book of Malachias
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} God, whose hand hath spread the sky,\
+[3]{.v} O God, whose hand hath spread the sky,\
 And all its shining hosts on high,\
 And painting it with fiery light,\
 Made it so beauteous and so bright:
@@ -9909,12 +9919,12 @@ So much power then as have preachers, so much ornament have the heavens. Wherefo
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} splendour of God’s glory bright,\
+[3]{.v} O splendour of God’s glory bright,\
 O thou that bringest light from light,\
 O light of light, light’s living spring,\
 O day, all days illumining.
 
-[4]{.v} [O]{.rubric} thou true sun, on us thy glance\
+[4]{.v} O thou true sun, on us thy glance\
 Let fall in royal radiance,\
 The Spirit’s sanctifying beam\
 Upon our earthly senses stream.
@@ -10044,7 +10054,7 @@ From nightly fears and fantasies;\
 Tread under foot our ghostly foe,\
 That no pollution we may know.
 
-[3]{.v} [O]{.rubric} Father, that we ask be done,\
+[3]{.v} O Father, that we ask be done,\
 Through Jesus Christ, thine only Son;\
 Who, with the Holy Ghost and thee,\
 Doth live and reign eternally.\
@@ -10082,7 +10092,7 @@ Amen.
 [2]{.v} R. Who made heaven and earth.\
 [3]{.v} [There follows an examination of conscience, or the Our Father said silently.]{.rubric}\
 Our Father, who art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done on earth as it is in heaven. Give us this day our daily bread. And forgive us our trespasses, as we forgive those who trespass against us. And lead us not into temptation: But deliver us from evil. Amen.\
-[I]{.rubric} confess to almighty God, to blessed Mary ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, and to all the Saints, that I have sinned exceedingly in thought, word and deed: [strikes his breast]{.rubric} through my fault, through my fault, through my most grievous fault. Therefore I beseech blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, and all the Saints, to pray for me to the Lord our God.\
+I confess to almighty God, to blessed Mary ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, and to all the Saints, that I have sinned exceedingly in thought, word and deed: [strikes his breast]{.rubric} through my fault, through my fault, through my most grievous fault. Therefore I beseech blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, and all the Saints, to pray for me to the Lord our God.\
 May almighty God have mercy on us, forgive us our sins, and bring us to everlasting life. Amen.\
 May the almighty ✠ and merciful Lord grant us pardon, absolution and remission of our sins. Amen.\
 [4]{.v} V. Turn us then, ✙︎ O God, our saviour:\
@@ -10155,6 +10165,25 @@ Our Father, who art in heaven, Hallowed be thy name. Thy kingdom come. Thy will 
 [4]{.v} [Absolution.]{.rubric} O Lord Jesus Christ, graciously hear the prayers of Thy servants, and have mercy upon us, Who livest and reignest with the Father, and the Holy Ghost, ever world without end.\
 [5]{.v} R. Amen.
 
+## Chapter Responsory Verse {#o9ee88ad2b5c .div}
+
+[{from the Common or Feast}]{.rubric}
+
+[Wis 4:1]{.rubric}
+
+[1]{.v} O how beautiful is the chaste generation with glory: for the memory thereof is immortal: because it is known both with God and with men.\
+[2]{.v} R. Thanks be to God.
+
+[3]{.v} [℟.br.]{.rubric} God hath chosen her, \* and fore-chosen her.\
+[4]{.v} R. God hath chosen her, \* and fore-chosen her.\
+[5]{.v} V. He hath made her to dwell in His tabernacle.\
+[6]{.v} R. And fore-chosen her.\
+[7]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
+[8]{.v} R. God hath chosen her, \* and fore-chosen her.
+
+[9]{.v} V. Grace is poured into thy lips.\
+[10]{.v} R. Therefore God hath blessed thee for ever.
+
 ## {#o9f3f58697c1 .div}
 
 [1]{.v} [Psalm 51 \[2\]]{.rubric}\
@@ -10169,6 +10198,36 @@ Our Father, who art in heaven, Hallowed be thy name. Thy kingdom come. Thy will 
 [10]{.v} [51:11]{.rubric} I will praise thee for ever, because thou hast done it: \* and I will wait on thy name, for it is good in the sight of thy saints.\
 [11]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
 [12]{.v} R. As it was in the beginning, is now, \* and ever shall be, world without end. Amen.
+
+## Chapter Hymn Verse {#o9f4694d8cea .div}
+
+[{from the Psalter for the day of the week}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} As fades the glowing orb of day,\
+To thee, great source of light, we pray;\
+Blest Three in One, to every heart\
+Thy beams of life and love impart.
+
+[4]{.v} At early dawn, at close of day,\
+To thee our vows we humbly pay;\
+May we, mid joys that never end,\
+With thy bright saints in homage bend.
+
+[5]{.v} To God the Father, and the Son,\
+And Holy Spirit, Three in One,\
+Be endless glory, as before\
+The world began, so evermore.\
+Amen.
+
+[6]{.v} V. Let the evening prayer ascend unto thee, O Lord.\
+[7]{.v} R. And let there descend upon us thy mercy.
 
 ## {#o9f58d66bd0c .div}
 
@@ -10971,6 +11030,61 @@ Amen.
 
 [1]{.v} [Ant.]{.rubric} The Lord hath blessed thee \* by his power, because by thee he hath brought our enemies to nought.
 
+## Chapter Hymn Verse {#oae2ca626cb8 .div}
+
+[{from the Psalter for the day of the week}]{.rubric}
+
+[Rom 6:9-10]{.rubric}
+
+[1]{.v} Knowing that Christ rising again from the dead, dieth now no more, death shall no more have dominion over him. For in that he died to sin, he died once; but in that he liveth, he liveth unto God.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} At the Lamb’s high feast we sing\
+Praise to our victorious King,\
+Who hath washed us in the tide\
+Flowing from his piercèd side.
+
+[4]{.v} Praise we him whose love divine\
+Gives the guests his blood for wine,\
+Gives his body for the feast,\
+Love the victim, love the priest.
+
+[5]{.v} Where the paschal blood is poured,\
+Death’s dark angel sheathes his sword;\
+Israel’s hosts triumphant go\
+Through the wave that drowns the foe.
+
+[6]{.v} Christ, the Lamb whose blood was shed,\
+Paschal victim, paschal bread;\
+With sincerity and love\
+Eat we manna from above.
+
+[7]{.v} Mighty victim from the sky,\
+Powers of hell beneath thee lie;\
+Death is conquered in the fight;\
+Thou hast brought us life and light.
+
+[8]{.v} Now thy banner thou dost wave;\
+Vanquished Satan and the grave;\
+Angels join his praise to tell —\
+See o’erthrown the prince of hell.
+
+[9]{.v} Paschal triumph, paschal joy,\
+Only sin can this destroy;\
+From the death of sin set free,\
+Souls re-born, dear Lord, in Thee.
+
+[10]{.v} Hymns of glory, songs of praise,\
+Father, unto thee we raise;\
+Risen Lord, all praise to thee,\
+Ever with the Spirit be.\
+Amen.
+
+[11]{.v} V. Stay with us, O Lord, alleluia.\
+[12]{.v} R. Because it is towards evening, alleluia.
+
 ## Psalms {#oae41937a80a .div}
 
 [{Psalms & Antiphons from Sunday}]{.rubric}
@@ -11012,7 +11126,7 @@ Amen.
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee to keep thy family continually in godliness, that they who do lean only upon the hope of thine heavenly grace, may evermore be defended by thy mighty power.\
+O Lord, we beseech thee to keep thy family continually in godliness, that they who do lean only upon the hope of thine heavenly grace, may evermore be defended by thy mighty power.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -11316,7 +11430,7 @@ Amen.
 
 [{from the Common or Feast}]{.rubric}
 
-[1]{.v} [O]{.rubric} God, of those that fought thy fight,\
+[1]{.v} O God, of those that fought thy fight,\
 Portion, and prize, and crown of light,\
 Break every bond of sin and shame\
 As now we praise thy martyr's name.
@@ -11416,6 +11530,41 @@ Lesson from the letter of St. Paul the Apostle to the Ephesians
 ## {#ob470edab978 .div}
 
 [1]{.v} [Ant.]{.rubric} Be valiant \* in battle, fight the ancient serpent and accept the eternal kingdom. Alleluia.
+
+## Chapter Hymn Verse {#ob4930c3e963 .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Sir 24:14]{.rubric}
+
+[1]{.v} From the beginning, and before the world, was I created, and unto the world to come I shall not cease to be, and in the holy dwelling place I have ministered before him.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} O glorious lady! throned on high\
+Above the star-illumined sky;\
+Thereto ordained, thy bosom lent\
+To thy Creator nourishment.
+
+[4]{.v} Through thy sweet offspring we receive\
+The bliss once lost through hapless Eve;\
+And heaven to mortals open lies\
+Now thou art portal of the skies.
+
+[5]{.v} Thou art the door of heaven's high King,\
+Light's gateway fair and glistering;\
+Life through a Virgin is restored;\
+Ye ransomed nations, praise the Lord!
+
+[6]{.v} All honour, laud, and glory be,\
+O Jesu, Virgin-born, to thee;\
+All glory, as is ever meet,\
+To Father and to Paraclete.\
+Amen.
+
+[7]{.v} V. Blessed art thou amongst women, alleluia.\
+[8]{.v} R. And blessed is the fruit of thy womb, alleluia.
 
 ## {#ob4f16ef9fc1 .div}
 
@@ -12119,7 +12268,7 @@ But filled her soul with prayer's sweet food:\
 In other worlds she tastes the bliss\
 For which she left the joys of this.
 
-[6]{.v} [O]{.rubric} Christ, the strength of all the strong;\
+[6]{.v} O Christ, the strength of all the strong;\
 To whom our holiest deeds belong!\
 Through her prevailing prayers on high,\
 In mercy hear thy people's cry!
@@ -12290,7 +12439,7 @@ Amen.
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} kind Creator, bow thine ear\
+[3]{.v} O kind Creator, bow thine ear\
 To mark the cry, to know the tear\
 Before thy throne of mercy spent\
 In this thy holy fast of Lent.
@@ -12482,7 +12631,7 @@ The foaming billows rage no more:\
 Lo! e’en the very Church’s rock\
 Melts at the crowing of the cock.
 
-[7]{.v} [O]{.rubric} let us then like men arise;\
+[7]{.v} O let us then like men arise;\
 The cock rebukes our slumbering eyes,\
 Bestirs who still in sleep would lie,\
 And shames who would their Lord deny.
@@ -12510,25 +12659,6 @@ Amen.
 
 [12]{.v} V. The Lord reigns, he is clothed with beauty.\
 [13]{.v} R. The Lord is clothed with strength, and has girded Himself with power.
-
-## Chapter Responsory Verse {#oc5e7184177a .div}
-
-[{from the Common or Feast}]{.rubric}
-
-[Wis 4:1]{.rubric}
-
-[1]{.v} [O]{.rubric} how beautiful is the chaste generation with glory: for the memory thereof is immortal: because it is known both with God and with men.\
-[2]{.v} R. Thanks be to God.
-
-[3]{.v} [℟.br.]{.rubric} God hath chosen her, \* and fore-chosen her.\
-[4]{.v} R. God hath chosen her, \* and fore-chosen her.\
-[5]{.v} V. He hath made her to dwell in His tabernacle.\
-[6]{.v} R. And fore-chosen her.\
-[7]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
-[8]{.v} R. God hath chosen her, \* and fore-chosen her.
-
-[9]{.v} V. Grace is poured into thy lips.\
-[10]{.v} R. Therefore God hath blessed thee for ever.
 
 ## {#oc6225ad5a03 .div}
 
@@ -12726,41 +12856,6 @@ Lesson from the second book of Machabees
 ## {#oc8424a9d8c4 .div}
 
 [1]{.v} [Ant.]{.rubric} Arise, O Lord, and be attentive to my judgment.
-
-## Chapter Hymn Verse {#oc8783b2feff .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Sir 24:14]{.rubric}
-
-[1]{.v} From the beginning, and before the world, was I created, and unto the world to come I shall not cease to be, and in the holy dwelling place I have ministered before him.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} [O]{.rubric} glorious lady! throned on high\
-Above the star-illumined sky;\
-Thereto ordained, thy bosom lent\
-To thy Creator nourishment.
-
-[4]{.v} Through thy sweet offspring we receive\
-The bliss once lost through hapless Eve;\
-And heaven to mortals open lies\
-Now thou art portal of the skies.
-
-[5]{.v} Thou art the door of heaven's high King,\
-Light's gateway fair and glistering;\
-Life through a Virgin is restored;\
-Ye ransomed nations, praise the Lord!
-
-[6]{.v} All honour, laud, and glory be,\
-O Jesu, Virgin-born, to thee;\
-All glory, as is ever meet,\
-To Father and to Paraclete.\
-Amen.
-
-[7]{.v} V. Blessed art thou amongst women, alleluia.\
-[8]{.v} R. And blessed is the fruit of thy womb, alleluia.
 
 ## {#oc8c04c43fbf .div}
 
@@ -13489,64 +13584,9 @@ Amen.
 
 [Isa 33:2]{.rubric}
 
-[4]{.v} [O]{.rubric} Lord, have mercy on us: for we have waited for thee: be thou our arm in the morning, and our salvation in the time of trouble.\
+[4]{.v} O Lord, have mercy on us: for we have waited for thee: be thou our arm in the morning, and our salvation in the time of trouble.\
 [5]{.v} V. But thou, O Lord, have mercy upon us.\
 [6]{.v} R. Thanks be to God.
-
-## Chapter Hymn Verse {#od2ba589141b .div}
-
-[{from the Psalter for the day of the week}]{.rubric}
-
-[Rom 6:9-10]{.rubric}
-
-[1]{.v} Knowing that Christ rising again from the dead, dieth now no more, death shall no more have dominion over him. For in that he died to sin, he died once; but in that he liveth, he liveth unto God.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} At the Lamb’s high feast we sing\
-Praise to our victorious King,\
-Who hath washed us in the tide\
-Flowing from his piercèd side.
-
-[4]{.v} Praise we him whose love divine\
-Gives the guests his blood for wine,\
-Gives his body for the feast,\
-Love the victim, love the priest.
-
-[5]{.v} Where the paschal blood is poured,\
-Death’s dark angel sheathes his sword;\
-Israel’s hosts triumphant go\
-Through the wave that drowns the foe.
-
-[6]{.v} Christ, the Lamb whose blood was shed,\
-Paschal victim, paschal bread;\
-With sincerity and love\
-Eat we manna from above.
-
-[7]{.v} Mighty victim from the sky,\
-Powers of hell beneath thee lie;\
-Death is conquered in the fight;\
-Thou hast brought us life and light.
-
-[8]{.v} Now thy banner thou dost wave;\
-Vanquished Satan and the grave;\
-Angels join his praise to tell —\
-See o’erthrown the prince of hell.
-
-[9]{.v} Paschal triumph, paschal joy,\
-Only sin can this destroy;\
-From the death of sin set free,\
-Souls re-born, dear Lord, in Thee.
-
-[10]{.v} Hymns of glory, songs of praise,\
-Father, unto thee we raise;\
-Risen Lord, all praise to thee,\
-Ever with the Spirit be.\
-Amen.
-
-[11]{.v} V. Stay with us, O Lord, alleluia.\
-[12]{.v} R. Because it is towards evening, alleluia.
 
 ## {#od300ace71ac .div}
 
@@ -13750,7 +13790,7 @@ And heaven the chant re-echo round;\
 Nor heaven nor earth too high can raise\
 The great Apostles' glorious praise.
 
-[4]{.v} [O]{.rubric} ye who, throned in glory dread,\
+[4]{.v} O ye who, throned in glory dread,\
 Shall judge the living and the dead,\
 Lights of the world forevermore!\
 To you the suppliant prayer we pour.
@@ -14152,7 +14192,7 @@ Amen.
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} God, of those that fought thy fight,\
+[3]{.v} O God, of those that fought thy fight,\
 Portion, and prize, and crown of light,\
 Break every bond of sin and shame\
 As now we praise thy martyr's name.
@@ -14196,7 +14236,7 @@ Amen.
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} great Creator of the sky,\
+[3]{.v} O great Creator of the sky,\
 Who wouldest not the floods on high\
 With earthly waters to confound,\
 But mad’st the firmament their bound;
@@ -14751,7 +14791,7 @@ O clement, O loving, O sweet Virgin Mary.
 [3]{.v} R. That we may be made worthy of the promises of Christ.
 
 [4]{.v} Let us pray.\
-[O]{.rubric} almighty, everlasting God, who by the cooperation of the Holy Spirit, didst prepare the body and soul of Mary, glorious Virgin and Mother, to become a worthy dwelling for Thy Son; grant that we who rejoice in her commemoration may, by her gracious intercession, be delivered from present evils and from everlasting death. Through the same Christ our Lord. Amen.\
+O almighty, everlasting God, who by the cooperation of the Holy Spirit, didst prepare the body and soul of Mary, glorious Virgin and Mother, to become a worthy dwelling for Thy Son; grant that we who rejoice in her commemoration may, by her gracious intercession, be delivered from present evils and from everlasting death. Through the same Christ our Lord. Amen.\
 [5]{.v} V. May the divine assistance ✠ remain with us always.\
 [6]{.v} R. Amen.
 
@@ -14958,7 +14998,7 @@ Amen.
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} glorious King of martyr hosts,\
+[3]{.v} O glorious King of martyr hosts,\
 Thou crown that each confessor boasts,\
 Who leadest to celestial day\
 Those who have cast earth's joys away:
@@ -15121,46 +15161,6 @@ Lesson from the second book of Machabees
 [11]{.v} [74:11]{.rubric} And I will break all the horns of sinners: \* but the horns of the just shall be exalted.\
 [12]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
 [13]{.v} R. As it was in the beginning, is now, \* and ever shall be, world without end. Amen.
-
-## Chapter Hymn Verse {#oe9f2737e1fe .div}
-
-[{from the Psalter for the day of the week}]{.rubric}
-
-[Isa 58:1]{.rubric}
-
-[1]{.v} Cry, cease not, lift up thy voice like a trumpet, and show my people their wicked doings, and the house of Jacob their sins.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} Jesu, salvation’s Sun Divine,\
-Within our inmost bosoms shine,\
-With light all darkness drive away\
-And give the world a better day.
-
-[4]{.v} Now days of grace with mercy flow,\
-O Lord, the gift of tears bestow,\
-To wash our stains in every part,\
-Whilst heavenly fire consumes the heart.
-
-[5]{.v} Rise, crystal tears, from that same source\
-From whence our sins derive their course;\
-Nor cease, till hardened hearts relent,\
-And softened by your streams, repent.
-
-[6]{.v} Behold, the happy days return,\
-The days of joy for them that mourn;\
-May we of their indulgence share,\
-And bless the God that grants our prayer.
-
-[7]{.v} May heaven and earth aloud proclaim\
-The Trinity’s almighty fame;\
-And we, restored to grace, rejoice\
-In newness both of heart and voice.\
-Amen.
-
-[8]{.v} V. God hath given His Angels charge over thee.\
-[9]{.v} R. To keep thee in all thy ways.
 
 ## {#oe9f614a3596 .div}
 

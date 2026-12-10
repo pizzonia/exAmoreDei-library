@@ -845,58 +845,6 @@ Has ei laudes turba dicébat: Hosánna, benedíctus, qui venit in nómine Dómin
 [9]{.v} V. Exsúrge, Christe, ádiuva nos.\
 [10]{.v} R. Et líbera nos propter nomen tuum.
 
-## Capitulum Hymnus Versus {#o2e0d0e087be .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[Phil 2:5-7]{.rubric}
-
-[1]{.v} Fratres: Hoc enim sentíte in vobis, quod et in Christo Iesu: qui, cum in forma Dei esset, non rapínam arbitrátus est esse se æquálem Deo: sed semetípsum exinanívit, formam servi accípiens, in similitúdinem hóminum factus, et hábitu invéntus ut homo.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} Vexílla Regis pródeunt;\
-Fulget Crucis mystérium,\
-Qua Vita mortem pértulit,\
-Et morte vitam prótulit.
-
-[4]{.v} Quæ, vulneráta lánceæ\
-Mucróne diro, críminum\
-Ut nos laváret sórdibus,\
-Manávit unda et sánguine.
-
-[5]{.v} Impléta sunt quæ cóncinit\
-David fidéli cármine,\
-Dicéndo natiónibus:\
-Regnávit a ligno Deus.
-
-[6]{.v} Arbor decóra et fúlgida,\
-Ornáta Regis púrpura,\
-Elécta digno stípite\
-Tam sancta membra tángere.
-
-[7]{.v} Beáta, cuius brácchiis\
-Prétium pepéndit sǽculi,\
-Statéra facta córporis,\
-Tulítque prædam tártari.
-
-[Sequens stropha dicitur flexis genibus.]{.rubric}
-
-[8]{.v} [O]{.rubric} Crux, ave, spes única,\
-Hoc Passiónis témpore\
-Piis adáuge grátiam,\
-Reísque dele crímina.
-
-[9]{.v} Te, fons salútis, Trínitas,\
-Colláudet omnis spíritus:\
-Quibus Crucis victóriam\
-Largíris, adde prǽmium.\
-Amen.
-
-[10]{.v} V. Éripe me, Dómine, ab hómine malo.\
-[11]{.v} R. A viro iníquo éripe me.
-
 ## {#o2ef364501fa .div}
 
 [1]{.v} [Psalmus 87 \[8\]]{.rubric}\
@@ -1632,6 +1580,58 @@ Amen.
 ## {#o6015a532e05 .div}
 
 [1]{.v} [Ant.]{.rubric} Pópule meus, quid feci tibi? aut quid moléstus fui? Respónde mihi.
+
+## Capitulum Hymnus Versus {#o606e1583cc4 .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[Phil 2:5-7]{.rubric}
+
+[1]{.v} Fratres: Hoc enim sentíte in vobis, quod et in Christo Iesu: qui, cum in forma Dei esset, non rapínam arbitrátus est esse se æquálem Deo: sed semetípsum exinanívit, formam servi accípiens, in similitúdinem hóminum factus, et hábitu invéntus ut homo.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} Vexílla Regis pródeunt;\
+Fulget Crucis mystérium,\
+Qua Vita mortem pértulit,\
+Et morte vitam prótulit.
+
+[4]{.v} Quæ, vulneráta lánceæ\
+Mucróne diro, críminum\
+Ut nos laváret sórdibus,\
+Manávit unda et sánguine.
+
+[5]{.v} Impléta sunt quæ cóncinit\
+David fidéli cármine,\
+Dicéndo natiónibus:\
+Regnávit a ligno Deus.
+
+[6]{.v} Arbor decóra et fúlgida,\
+Ornáta Regis púrpura,\
+Elécta digno stípite\
+Tam sancta membra tángere.
+
+[7]{.v} Beáta, cuius brácchiis\
+Prétium pepéndit sǽculi,\
+Statéra facta córporis,\
+Tulítque prædam tártari.
+
+[Sequens stropha dicitur flexis genibus.]{.rubric}
+
+[8]{.v} O Crux, ave, spes única,\
+Hoc Passiónis témpore\
+Piis adáuge grátiam,\
+Reísque dele crímina.
+
+[9]{.v} Te, fons salútis, Trínitas,\
+Colláudet omnis spíritus:\
+Quibus Crucis victóriam\
+Largíris, adde prǽmium.\
+Amen.
+
+[10]{.v} V. Éripe me, Dómine, ab hómine malo.\
+[11]{.v} R. A viro iníquo éripe me.
 
 ## {#o60c9ce2b6e9 .div}
 
@@ -2536,6 +2536,58 @@ Per Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in 
 
 [1]{.v} [Ant.]{.rubric} Exsúrge, Dómine, \* et iúdica causam meam.
 
+## Capitulum Hymnus Versus {#o96eb3b266b1 .div}
+
+[{ex Psalterio secundum diem}]{.rubric}
+
+[Ier 11:20]{.rubric}
+
+[1]{.v} Tu autem, Dómine Sábaoth, qui iúdicas iuste, et probas renes et corda, vídeam ultiónem tuam ex eis: tibi enim revelávi causam meam, Dómine, Deus meus.\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} Vexílla Regis pródeunt;\
+Fulget Crucis mystérium,\
+Qua Vita mortem pértulit,\
+Et morte vitam prótulit.
+
+[4]{.v} Quæ, vulneráta lánceæ\
+Mucróne diro, críminum\
+Ut nos laváret sórdibus,\
+Manávit unda et sánguine.
+
+[5]{.v} Impléta sunt quæ cóncinit\
+David fidéli cármine,\
+Dicéndo natiónibus:\
+Regnávit a ligno Deus.
+
+[6]{.v} Arbor decóra et fúlgida,\
+Ornáta Regis púrpura,\
+Elécta digno stípite\
+Tam sancta membra tángere.
+
+[7]{.v} Beáta, cuius brácchiis\
+Prétium pepéndit sǽculi,\
+Statéra facta córporis,\
+Tulítque prædam tártari.
+
+[Sequens stropha dicitur flexis genibus.]{.rubric}
+
+[8]{.v} O Crux, ave, spes única,\
+Hoc Passiónis témpore\
+Piis adáuge grátiam,\
+Reísque dele crímina.
+
+[9]{.v} Te, fons salútis, Trínitas,\
+Colláudet omnis spíritus:\
+Quibus Crucis victóriam\
+Largíris, adde prǽmium.\
+Amen.
+
+[10]{.v} V. Éripe me, Dómine, ab hómine malo.\
+[11]{.v} R. A viro iníquo éripe me.
+
 ## {#o97353d4bcc5 .div}
 
 [1]{.v} [Ant.]{.rubric} Fáciem meam non avérti ab increpántibus, et conspuéntibus in me.
@@ -3166,58 +3218,6 @@ Per Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in 
 ## {#oc00b9608652 .div}
 
 [1]{.v} [Ant.]{.rubric} Habitábit \* in tabernáculo tuo, requiéscet in monte sancto tuo.
-
-## Capitulum Hymnus Versus {#oc076c4b005a .div}
-
-[{ex Psalterio secundum diem}]{.rubric}
-
-[Ier 11:20]{.rubric}
-
-[1]{.v} Tu autem, Dómine Sábaoth, qui iúdicas iuste, et probas renes et corda, vídeam ultiónem tuam ex eis: tibi enim revelávi causam meam, Dómine, Deus meus.\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} Vexílla Regis pródeunt;\
-Fulget Crucis mystérium,\
-Qua Vita mortem pértulit,\
-Et morte vitam prótulit.
-
-[4]{.v} Quæ, vulneráta lánceæ\
-Mucróne diro, críminum\
-Ut nos laváret sórdibus,\
-Manávit unda et sánguine.
-
-[5]{.v} Impléta sunt quæ cóncinit\
-David fidéli cármine,\
-Dicéndo natiónibus:\
-Regnávit a ligno Deus.
-
-[6]{.v} Arbor decóra et fúlgida,\
-Ornáta Regis púrpura,\
-Elécta digno stípite\
-Tam sancta membra tángere.
-
-[7]{.v} Beáta, cuius brácchiis\
-Prétium pepéndit sǽculi,\
-Statéra facta córporis,\
-Tulítque prædam tártari.
-
-[Sequens stropha dicitur flexis genibus.]{.rubric}
-
-[8]{.v} [O]{.rubric} Crux, ave, spes única,\
-Hoc Passiónis témpore\
-Piis adáuge grátiam,\
-Reísque dele crímina.
-
-[9]{.v} Te, fons salútis, Trínitas,\
-Colláudet omnis spíritus:\
-Quibus Crucis victóriam\
-Largíris, adde prǽmium.\
-Amen.
-
-[10]{.v} V. Éripe me, Dómine, ab hómine malo.\
-[11]{.v} R. A viro iníquo éripe me.
 
 ## Capitulum Responsorium Versus {#oc0c49121153 .div}
 

@@ -93,61 +93,6 @@ Dagli Atti degli Apostoli
 [10]{.v} V. Ripieni di Spirito Santo, annunziavano coraggiosi la parola di Dio.\
 [11]{.v} R. Testimonianza della risurrezione di Gesù Cristo Signor nostro, alleluia, alleluia.
 
-## Capitolo Inno Verso {#o0bd599b162a .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Giac 1:17]{.rubric}
-
-[1]{.v} Carissimi: Ogni grazia eccellente e ogni dono perfetto viene dall'alto, scendendo dal Padre dei lumi, nel quale non è mutamento, né ombra di variazione.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Ammessi alla mensa regale dell'Agnello,\
-ornati di candide vesti,\
-dopo il passaggio del Mar Rosso,\
-inneggiamo a Cristo Principe.
-
-[4]{.v} Nella sua divina carità\
-egli ci offre da bere il sacro suo sangue\
-e, da sacerdote, immola\
-le membra del suo augusto corpo.
-
-[5]{.v} Dal sangue sparso sugli stipiti\
-rifugge l'angelo sterminatore,\
-si ritrae il mare diviso;\
-e i nemici sono sommersi nelle onde.
-
-[6]{.v} Ora la nostra Pasqua è Cristo:\
-Egli è la vittima pasquale\
-e il pane puro e salutare\
-per le anime pure.
-
-[7]{.v} [O]{.rubric} vera vittima del cielo,\
-per cui è domato l'inferno,\
-sono sciolti i vincoli della morte,\
-sono ricuperati i doni della vita.
-
-[8]{.v} Cristo vincitore, debellato l'inferno,\
-spiega il suo trofeo\
-e, riaperto il cielo,\
-riduce schiavo il re delle tenebre.
-
-[9]{.v} Affinché sempre tu sia\
-il gaudio pasquale delle anime, o Gesù,\
-libera noi rinati alla vita\
-dall'orribile morte della colpa.
-
-[10]{.v} [A]{.rubric} Dio Padre sia gloria\
-e al Figlio che risuscitò da morte,\
-e allo Spirito Santo\
-per tutti i secoli.\
-Amen.
-
-[11]{.v} V. Resta con noi, o Signore, alleluia.\
-[12]{.v} R. Perché si fa sera, alleluia.
-
 ## {#o0c4189f90d7 .div}
 
 [1]{.v} V. Dègnati, Signore, di benedirmi.\
@@ -1283,7 +1228,7 @@ Apo 22:13-21\
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
+O Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1406,6 +1351,61 @@ Apo 19:11-16\
 [12]{.v} R. Perciò facciam festa nel Signore, alleluia.\
 [13]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
 [14]{.v} R. Perciò facciam festa nel Signore, alleluia.
+
+## Capitolo Inno Verso {#o62b8156a596 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Giac 1:17]{.rubric}
+
+[1]{.v} Carissimi: Ogni grazia eccellente e ogni dono perfetto viene dall'alto, scendendo dal Padre dei lumi, nel quale non è mutamento, né ombra di variazione.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Ammessi alla mensa regale dell'Agnello,\
+ornati di candide vesti,\
+dopo il passaggio del Mar Rosso,\
+inneggiamo a Cristo Principe.
+
+[4]{.v} Nella sua divina carità\
+egli ci offre da bere il sacro suo sangue\
+e, da sacerdote, immola\
+le membra del suo augusto corpo.
+
+[5]{.v} Dal sangue sparso sugli stipiti\
+rifugge l'angelo sterminatore,\
+si ritrae il mare diviso;\
+e i nemici sono sommersi nelle onde.
+
+[6]{.v} Ora la nostra Pasqua è Cristo:\
+Egli è la vittima pasquale\
+e il pane puro e salutare\
+per le anime pure.
+
+[7]{.v} O vera vittima del cielo,\
+per cui è domato l'inferno,\
+sono sciolti i vincoli della morte,\
+sono ricuperati i doni della vita.
+
+[8]{.v} Cristo vincitore, debellato l'inferno,\
+spiega il suo trofeo\
+e, riaperto il cielo,\
+riduce schiavo il re delle tenebre.
+
+[9]{.v} Affinché sempre tu sia\
+il gaudio pasquale delle anime, o Gesù,\
+libera noi rinati alla vita\
+dall'orribile morte della colpa.
+
+[10]{.v} A Dio Padre sia gloria\
+e al Figlio che risuscitò da morte,\
+e allo Spirito Santo\
+per tutti i secoli.\
+Amen.
+
+[11]{.v} V. Resta con noi, o Signore, alleluia.\
+[12]{.v} R. Perché si fa sera, alleluia.
 
 ## {#o6357e34bfe5 .div}
 
@@ -1611,7 +1611,7 @@ Dagli Atti degli Apostoli
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che le menti dei fedeli fai d'una sola volontà: dà ai tuoi popoli e di amare ciò che comandi e di desiderare ciò che prometti; affinché tra le mondane vicende i nostri cuori stiano fissi là dove sono le vere gioie.\
+O Dio, che le menti dei fedeli fai d'una sola volontà: dà ai tuoi popoli e di amare ciò che comandi e di desiderare ciò che prometti; affinché tra le mondane vicende i nostri cuori stiano fissi là dove sono le vere gioie.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2249,7 +2249,7 @@ Apo 19:1-5\
 
 [Inno]{.rubric}
 
-[3]{.v} [L]{.rubric}'aurora imporpora il cielo,\
+[3]{.v} L'aurora imporpora il cielo,\
 l'aria echeggia di lodi,\
 il mondo trionfante giubila,\
 l'inferno atterrito freme.
@@ -2274,7 +2274,7 @@ il gaudio pasquale delle anime, o Gesù,\
 libera noi rinati alla vita\
 dall'orribile morte della colpa.
 
-[8]{.v} [A]{.rubric} Dio Padre sia gloria\
+[8]{.v} A Dio Padre sia gloria\
 e al Figlio che risuscitò da morte,\
 e allo Spirito Santo\
 per tutti i secoli.\
@@ -2332,7 +2332,7 @@ Amen.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
+O Dio, creatore del mondo, che hai dato al genere umano la legge del lavoro; concedici benigno, per l'esempio e il patrocinio di San Giuseppe, di compiere le opere che comandi e di ottenere la ricompensa che prometti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2344,7 +2344,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [2]{.v} R. Perché si fa sera, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che le menti dei fedeli fai d'una sola volontà: dà ai tuoi popoli e di amare ciò che comandi e di desiderare ciò che prometti; affinché tra le mondane vicende i nostri cuori stiano fissi là dove sono le vere gioie.\
+O Dio, che le menti dei fedeli fai d'una sola volontà: dà ai tuoi popoli e di amare ciò che comandi e di desiderare ciò che prometti; affinché tra le mondane vicende i nostri cuori stiano fissi là dove sono le vere gioie.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2447,61 +2447,6 @@ Apo 19:11-16\
 [12]{.v} R. Perché è compiuta la salvezza, e la potenza, e il regno del suo Cristo, alleluia, alleluia.\
 [13]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
 [14]{.v} R. Perché è compiuta la salvezza, e la potenza, e il regno del suo Cristo, alleluia, alleluia.
-
-## Capitolo Inno Verso {#ocd16e8829b8 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[1 Pet 2:11]{.rubric}
-
-[1]{.v} Carissimi: Io vi scongiuro che, come forestieri e pellegrini, vi asteniate dai desideri carnali che fan guerra all'anima.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Ammessi alla mensa regale dell'Agnello,\
-ornati di candide vesti,\
-dopo il passaggio del Mar Rosso,\
-inneggiamo a Cristo Principe.
-
-[4]{.v} Nella sua divina carità\
-egli ci offre da bere il sacro suo sangue\
-e, da sacerdote, immola\
-le membra del suo augusto corpo.
-
-[5]{.v} Dal sangue sparso sugli stipiti\
-rifugge l'angelo sterminatore,\
-si ritrae il mare diviso;\
-e i nemici sono sommersi nelle onde.
-
-[6]{.v} Ora la nostra Pasqua è Cristo:\
-Egli è la vittima pasquale\
-e il pane puro e salutare\
-per le anime pure.
-
-[7]{.v} [O]{.rubric} vera vittima del cielo,\
-per cui è domato l'inferno,\
-sono sciolti i vincoli della morte,\
-sono ricuperati i doni della vita.
-
-[8]{.v} Cristo vincitore, debellato l'inferno,\
-spiega il suo trofeo\
-e, riaperto il cielo,\
-riduce schiavo il re delle tenebre.
-
-[9]{.v} Affinché sempre tu sia\
-il gaudio pasquale delle anime, o Gesù,\
-libera noi rinati alla vita\
-dall'orribile morte della colpa.
-
-[10]{.v} [A]{.rubric} Dio Padre sia gloria\
-e al Figlio che risuscitò da morte,\
-e allo Spirito Santo\
-per tutti i secoli.\
-Amen.
-
-[11]{.v} V. Resta con noi, o Signore, alleluia.\
-[12]{.v} R. Perché si fa sera, alleluia.
 
 ## {#od2d1d636a8f .div}
 
@@ -2910,7 +2855,7 @@ Dagli Atti degli Apostoli.
 
 [Inno]{.rubric}
 
-[3]{.v} [L]{.rubric}'aurora imporpora il cielo,\
+[3]{.v} L'aurora imporpora il cielo,\
 l'aria echeggia di lodi,\
 il mondo trionfante giubila,\
 l'inferno atterrito freme.
@@ -2935,7 +2880,7 @@ il gaudio pasquale delle anime, o Gesù,\
 libera noi rinati alla vita\
 dall'orribile morte della colpa.
 
-[8]{.v} [A]{.rubric} Dio Padre sia gloria\
+[8]{.v} A Dio Padre sia gloria\
 e al Figlio che risuscitò da morte,\
 e allo Spirito Santo\
 per tutti i secoli.\
@@ -2943,6 +2888,61 @@ Amen.
 
 [9]{.v} V. Nella tua risurrezione, o Cristo, alleluia.\
 [10]{.v} R. Si rallegrino i cieli e la terra, alleluia.
+
+## Capitolo Inno Verso {#oeaaeae42eea .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[1 Pet 2:11]{.rubric}
+
+[1]{.v} Carissimi: Io vi scongiuro che, come forestieri e pellegrini, vi asteniate dai desideri carnali che fan guerra all'anima.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Ammessi alla mensa regale dell'Agnello,\
+ornati di candide vesti,\
+dopo il passaggio del Mar Rosso,\
+inneggiamo a Cristo Principe.
+
+[4]{.v} Nella sua divina carità\
+egli ci offre da bere il sacro suo sangue\
+e, da sacerdote, immola\
+le membra del suo augusto corpo.
+
+[5]{.v} Dal sangue sparso sugli stipiti\
+rifugge l'angelo sterminatore,\
+si ritrae il mare diviso;\
+e i nemici sono sommersi nelle onde.
+
+[6]{.v} Ora la nostra Pasqua è Cristo:\
+Egli è la vittima pasquale\
+e il pane puro e salutare\
+per le anime pure.
+
+[7]{.v} O vera vittima del cielo,\
+per cui è domato l'inferno,\
+sono sciolti i vincoli della morte,\
+sono ricuperati i doni della vita.
+
+[8]{.v} Cristo vincitore, debellato l'inferno,\
+spiega il suo trofeo\
+e, riaperto il cielo,\
+riduce schiavo il re delle tenebre.
+
+[9]{.v} Affinché sempre tu sia\
+il gaudio pasquale delle anime, o Gesù,\
+libera noi rinati alla vita\
+dall'orribile morte della colpa.
+
+[10]{.v} A Dio Padre sia gloria\
+e al Figlio che risuscitò da morte,\
+e allo Spirito Santo\
+per tutti i secoli.\
+Amen.
+
+[11]{.v} V. Resta con noi, o Signore, alleluia.\
+[12]{.v} R. Perché si fa sera, alleluia.
 
 ## {#oeb35d0e9a6b .div}
 
@@ -3225,7 +3225,7 @@ Dal libro dell'Apocalisse dell'Apostolo san Giovanni.
 [2]{.v} R. Perché si fa sera, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.\
+O Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -3236,7 +3236,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.\
+O Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 

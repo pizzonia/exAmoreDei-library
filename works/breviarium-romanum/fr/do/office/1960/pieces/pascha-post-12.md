@@ -120,7 +120,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [2]{.v} R. Et que Votre miséricorde descende sur nous.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
+Ô Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1116,7 +1116,7 @@ Du deuxième Livre de Samuel
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
+Ô Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1702,7 +1702,7 @@ Lecture du saint Évangile selon saint Marc
 
 [Livre 6 sur Luc 9, après le début]{.rubric}
 
-[7]{.v} [C]{.rubric}’est après que cette femme qui figurait l’Église, eut été guérie d’un flux de sang ; c’est après que les Apôtres eurent été choisis pour prêcher l’Évangile du royaume de Dieu, que Jésus-Christ distribua l’aliment de la grâce céleste. Et remarquez à qui il le dispense : ce n’est point à ceux qui demeurent oisifs, à ceux qui restent dans la ville, c’est-à-dire à ceux qui s’attardent dans la synagogue ou se complaisent dans les honneurs du siècle. Mais c’est à ceux qui, pour chercher le Christ, pénètrent jusqu’au désert. Ceux qui surmontent toute répugnance, ceux-là sont accueillis par le Christ, c’est avec eux que le Verbe de Dieu s’entretient, non des affaires de ce monde, mais du royaume de Dieu. Et si parmi eux il en est qui soient affligés de quelque infirmité corporelle, il leur accorde d’abord le bienfait de la guérison.\
+[7]{.v} C’est après que cette femme qui figurait l’Église, eut été guérie d’un flux de sang ; c’est après que les Apôtres eurent été choisis pour prêcher l’Évangile du royaume de Dieu, que Jésus-Christ distribua l’aliment de la grâce céleste. Et remarquez à qui il le dispense : ce n’est point à ceux qui demeurent oisifs, à ceux qui restent dans la ville, c’est-à-dire à ceux qui s’attardent dans la synagogue ou se complaisent dans les honneurs du siècle. Mais c’est à ceux qui, pour chercher le Christ, pénètrent jusqu’au désert. Ceux qui surmontent toute répugnance, ceux-là sont accueillis par le Christ, c’est avec eux que le Verbe de Dieu s’entretient, non des affaires de ce monde, mais du royaume de Dieu. Et si parmi eux il en est qui soient affligés de quelque infirmité corporelle, il leur accorde d’abord le bienfait de la guérison.\
 [8]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [9]{.v} R. Rendons grâces à Dieu.
 

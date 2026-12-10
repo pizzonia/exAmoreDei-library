@@ -444,7 +444,7 @@ Ma perché Abramo aveva prima abitato un' altra terra, cioè la regione dei Cald
 [2]{.v} R. Ne esultammo e ne siamo rallegrati.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che rimani offeso dalla colpa, ma placato dalla penitenza: riguarda benigno le preghiere del tuo popolo supplicante; e allontana i flagelli dell'ira tua che meritiamo per i nostri peccati.\
+O Dio, che rimani offeso dalla colpa, ma placato dalla penitenza: riguarda benigno le preghiere del tuo popolo supplicante; e allontana i flagelli dell'ira tua che meritiamo per i nostri peccati.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -521,7 +521,7 @@ Lettura del santo Vangelo secondo Luca
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che rimani offeso dalla colpa, ma placato dalla penitenza: riguarda benigno le preghiere del tuo popolo supplicante; e allontana i flagelli dell'ira tua che meritiamo per i nostri peccati.\
+O Dio, che rimani offeso dalla colpa, ma placato dalla penitenza: riguarda benigno le preghiere del tuo popolo supplicante; e allontana i flagelli dell'ira tua che meritiamo per i nostri peccati.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -692,7 +692,7 @@ Dal libro del Genesi
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 9]{.rubric}\
-[È]{.rubric} però da notare che si dice che il cieco riceve la vista quando Gesù si avvicina a Gerico. Gerico infatti significa luna: ora la luna nelle sacre scritture è considerata come immagine della debolezza della carne: perché decrescendo tutti i mesi, indica la debolezza del nostro corpo mortale. Mentre dunque il nostro Creatore si avvicina a Gerico, il cieco riacquista la vista: perché allorquando la divinità assunse la debole nostra carne, il genere umano ricevé quella luce che aveva perduta. Per il fatto invero che Dio si assoggettò a ciò ch'è umano, ne venne che l'uomo fu sollevato a ciò ch'è divino. E giustamente ci vien descritto questo cieco a sedere sulla via, accattando. Perché la stessa Verità dice: «Io sono la via» [Joan. 14,6]{.rubric}.\
+È però da notare che si dice che il cieco riceve la vista quando Gesù si avvicina a Gerico. Gerico infatti significa luna: ora la luna nelle sacre scritture è considerata come immagine della debolezza della carne: perché decrescendo tutti i mesi, indica la debolezza del nostro corpo mortale. Mentre dunque il nostro Creatore si avvicina a Gerico, il cieco riacquista la vista: perché allorquando la divinità assunse la debole nostra carne, il genere umano ricevé quella luce che aveva perduta. Per il fatto invero che Dio si assoggettò a ciò ch'è umano, ne venne che l'uomo fu sollevato a ciò ch'è divino. E giustamente ci vien descritto questo cieco a sedere sulla via, accattando. Perché la stessa Verità dice: «Io sono la via» [Joan. 14,6]{.rubric}.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -1108,7 +1108,7 @@ agli infermi sembra tornar la salute,\
 il ladro nasconde il ferro,\
 la fede ritorna ai caduti.
 
-[9]{.v} [O]{.rubric} Gesù, volgiti a quelli che cadono\
+[9]{.v} O Gesù, volgiti a quelli che cadono\
 e, rimirandoci, correggici;\
 se tu ci guardi, cadono le macchie\
 e nelle lacrime si lava la colpa.
@@ -1118,7 +1118,7 @@ e scaccia il sonno dall'anima;\
 per Te sia la nostra prima voce,\
 a Te sciogliamo i nostri voti.
 
-[11]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[11]{.v} A Dio Padre sia gloria,\
 e al Figlio suo unigenito,\
 insieme con lo Spirito Paraclito,\
 ora e per tutti i secoli. Amen.\
@@ -1360,7 +1360,7 @@ Dal libro del Genesi
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 6]{.rubric}\
-[A]{.rubric} condanna poi degli altri uomini e ad esprimere la divina bontà, si dice che Noè trovò grazia presso Dio. Con ciò si mostra ancora che le colpe degli altri non offuscano quest'uomo giusto, perché egli è conservato per essere il padre di tutto il genere umano. Ed egli non è lodato per la nobiltà dei natali, ma per il merito della sua giustizia e santità. Infatti la nobiltà d'un uomo dabbene, è il numero delle sue virtù: perché come la nobiltà degli uomini viene dagli uomini, così quella delle anime viene dalle virtù. Infatti una famiglia è illustre per lo splendore della stirpe, ma ciò che rende illustri le anime è lo splendore delle virtù.\
+A condanna poi degli altri uomini e ad esprimere la divina bontà, si dice che Noè trovò grazia presso Dio. Con ciò si mostra ancora che le colpe degli altri non offuscano quest'uomo giusto, perché egli è conservato per essere il padre di tutto il genere umano. Ed egli non è lodato per la nobiltà dei natali, ma per il merito della sua giustizia e santità. Infatti la nobiltà d'un uomo dabbene, è il numero delle sue virtù: perché come la nobiltà degli uomini viene dagli uomini, così quella delle anime viene dalle virtù. Infatti una famiglia è illustre per lo splendore della stirpe, ma ciò che rende illustri le anime è lo splendore delle virtù.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -1514,7 +1514,7 @@ Lettura del santo Vangelo secondo Matteo
 
 [Libr. 2 sul Sermone del Signore sul monte, cap. 12, tomo 4]{.rubric}
 
-[8]{.v} [È]{.rubric} chiaro che questi precetti tendono a dirigere tutta la nostra intenzione alle gioie interne; affinché, cercando la nostra ricompensa di fuori, non veniamo a conformarci al mondo e a perdere la promessa d'una felicità tanto più solida e sicura quanto è più intima, e colla quale «Dio ci ha scelti ad esser conformi alla immagine del Figlio suo» [Rom. 8,29]{.rubric}. Qui poi è da rilevare in modo speciale che ci può essere della vanità non solo nello splendore e nel lusso delle cose del corpo, ma anche nel vestire trascurato in segno di lutto; vanità tanto più pericolosa in quanto che inganna sotto il nome di pietà verso Dio.\
+[8]{.v} È chiaro che questi precetti tendono a dirigere tutta la nostra intenzione alle gioie interne; affinché, cercando la nostra ricompensa di fuori, non veniamo a conformarci al mondo e a perdere la promessa d'una felicità tanto più solida e sicura quanto è più intima, e colla quale «Dio ci ha scelti ad esser conformi alla immagine del Figlio suo» [Rom. 8,29]{.rubric}. Qui poi è da rilevare in modo speciale che ci può essere della vanità non solo nello splendore e nel lusso delle cose del corpo, ma anche nel vestire trascurato in segno di lutto; vanità tanto più pericolosa in quanto che inganna sotto il nome di pietà verso Dio.\
 [9]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [10]{.v} R. Grazie a Dio.
 
@@ -1982,7 +1982,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che ogni anno purifichi la tua Chiesa coll'osservanza Quaresimale: concedi alla tua famiglia, che raggiunga colle buone opere quel che si sforza di ottenere da te coll'astinenza.\
+O Dio, che ogni anno purifichi la tua Chiesa coll'osservanza Quaresimale: concedi alla tua famiglia, che raggiunga colle buone opere quel che si sforza di ottenere da te coll'astinenza.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2425,7 +2425,7 @@ agli infermi sembra tornar la salute,\
 il ladro nasconde il ferro,\
 la fede ritorna ai caduti.
 
-[9]{.v} [O]{.rubric} Gesù, volgiti a quelli che cadono\
+[9]{.v} O Gesù, volgiti a quelli che cadono\
 e, rimirandoci, correggici;\
 se tu ci guardi, cadono le macchie\
 e nelle lacrime si lava la colpa.
@@ -2435,7 +2435,7 @@ e scaccia il sonno dall'anima;\
 per Te sia la nostra prima voce,\
 a Te sciogliamo i nostri voti.
 
-[11]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[11]{.v} A Dio Padre sia gloria,\
 e al Figlio suo unigenito,\
 insieme con lo Spirito Paraclito,\
 ora e per tutti i secoli. Amen.\
@@ -2520,7 +2520,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [1]{.v} [Si omette il secondo O Signore, esaudisci la mia preghiera]{.rubric}\
 Preghiamo.\
-[O]{.rubric} Dio, che rimani offeso dalla colpa, ma placato dalla penitenza: riguarda benigno le preghiere del tuo popolo supplicante; e allontana i flagelli dell'ira tua che meritiamo per i nostri peccati.\
+O Dio, che rimani offeso dalla colpa, ma placato dalla penitenza: riguarda benigno le preghiere del tuo popolo supplicante; e allontana i flagelli dell'ira tua che meritiamo per i nostri peccati.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [2]{.v} R. Amen.
 

@@ -85,7 +85,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Lord, we beseech thee to cast thy bright beams of light upon our mind, that we may clearly see whatsoever things Thou wouldst have us to do, and have strength to do always that which is pleasing in thy sight.\
+O Lord, we beseech thee to cast thy bright beams of light upon our mind, that we may clearly see whatsoever things Thou wouldst have us to do, and have strength to do always that which is pleasing in thy sight.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -107,7 +107,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee mercifully to hear our prayers, and to stretch forth the right hand of thy power against all things that fight against us.\
+O Lord, we beseech thee mercifully to hear our prayers, and to stretch forth the right hand of thy power against all things that fight against us.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -197,7 +197,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty God, grant, we beseech thee, that the Sacred Fast may so cleanse us that thereby Thou mayest make us to come with clean hearts unto those holy ordinances which are now before us.\
+O Almighty God, grant, we beseech thee, that the Sacred Fast may so cleanse us that thereby Thou mayest make us to come with clean hearts unto those holy ordinances which are now before us.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -251,7 +251,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Almighty God, grant, we beseech thee, that the Sacred Fast may so cleanse us that thereby Thou mayest make us to come with clean hearts unto those holy ordinances which are now before us.\
+O Almighty God, grant, we beseech thee, that the Sacred Fast may so cleanse us that thereby Thou mayest make us to come with clean hearts unto those holy ordinances which are now before us.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -325,49 +325,9 @@ Neither dare we say here that by which some delude themselves, namely, that the 
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who seest that we have no power of ourselves to help ourselves, keep us both outwardly in our bodies, and inwardly in our souls, that we may be defended from all adversities which may happen to the body, and from all evil thoughts which may assault and hurt the soul.\
+O God, Who seest that we have no power of ourselves to help ourselves, keep us both outwardly in our bodies, and inwardly in our souls, that we may be defended from all adversities which may happen to the body, and from all evil thoughts which may assault and hurt the soul.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
-
-## Chapter Hymn Verse {#o313f2c449cf .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[2 Cor 6:1-2]{.rubric}
-
-[1]{.v} Brothers, we exhort you, that you receive not the grace of God in vain. For he saith: In an accepted time have I heard thee; and in the day of salvation have I helped thee.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} Jesu, salvation’s Sun Divine,\
-Within our inmost bosoms shine,\
-With light all darkness drive away\
-And give the world a better day.
-
-[4]{.v} Now days of grace with mercy flow,\
-O Lord, the gift of tears bestow,\
-To wash our stains in every part,\
-Whilst heavenly fire consumes the heart.
-
-[5]{.v} Rise, crystal tears, from that same source\
-From whence our sins derive their course;\
-Nor cease, till hardened hearts relent,\
-And softened by your streams, repent.
-
-[6]{.v} Behold, the happy days return,\
-The days of joy for them that mourn;\
-May we of their indulgence share,\
-And bless the God that grants our prayer.
-
-[7]{.v} May heaven and earth aloud proclaim\
-The Trinity’s almighty fame;\
-And we, restored to grace, rejoice\
-In newness both of heart and voice.\
-Amen.
-
-[8]{.v} V. God hath given His Angels charge over thee.\
-[9]{.v} R. To keep thee in all thy ways.
 
 ## {#o329a3f61bb9 .div}
 
@@ -658,7 +618,7 @@ The teaching of the law moved them to pride, and not to love, as though they swe
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, help thy servants, and grant unto their prayers this abiding effect of thy mercy that as they do make their boast in thee, that it is Thou which hast created and dost govern them, so Thou wilt renew in them the gifts wherewith Thou didst bountifully endow them, and wilt preserve what Thou hast renewed.\
+O Lord, help thy servants, and grant unto their prayers this abiding effect of thy mercy that as they do make their boast in thee, that it is Thou which hast created and dost govern them, so Thou wilt renew in them the gifts wherewith Thou didst bountifully endow them, and wilt preserve what Thou hast renewed.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -774,7 +734,7 @@ Continuation of the Holy Gospel according to Matthew
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty God, grant, we beseech thee, that the Sacred Fast may so cleanse us that thereby Thou mayest make us to come with clean hearts unto those holy ordinances which are now before us.\
+O Almighty God, grant, we beseech thee, that the Sacred Fast may so cleanse us that thereby Thou mayest make us to come with clean hearts unto those holy ordinances which are now before us.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -809,6 +769,46 @@ Turn us, O God of our salvation, and that the Fast of these Forty Days may profi
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
+## Chapter Hymn Verse {#o71237690cdc .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[1 Thess 4:1]{.rubric}
+
+[1]{.v} For the rest therefore, brethren, we pray and beseech you in the Lord Jesus, that as you have received from us, how you ought to walk, and to please God, so also you would walk, that you may abound the more.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} Jesu, salvation’s Sun Divine,\
+Within our inmost bosoms shine,\
+With light all darkness drive away\
+And give the world a better day.
+
+[4]{.v} Now days of grace with mercy flow,\
+O Lord, the gift of tears bestow,\
+To wash our stains in every part,\
+Whilst heavenly fire consumes the heart.
+
+[5]{.v} Rise, crystal tears, from that same source\
+From whence our sins derive their course;\
+Nor cease, till hardened hearts relent,\
+And softened by your streams, repent.
+
+[6]{.v} Behold, the happy days return,\
+The days of joy for them that mourn;\
+May we of their indulgence share,\
+And bless the God that grants our prayer.
+
+[7]{.v} May heaven and earth aloud proclaim\
+The Trinity’s almighty fame;\
+And we, restored to grace, rejoice\
+In newness both of heart and voice.\
+Amen.
+
+[8]{.v} V. God hath given His Angels charge over thee.\
+[9]{.v} R. To keep thee in all thy ways.
+
 ## Chapter Hymn Verse {#o7156ca9e884 .div}
 
 [{from the Proper of the season}]{.rubric}
@@ -820,7 +820,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} kind Creator, bow thine ear\
+[3]{.v} O kind Creator, bow thine ear\
 To mark the cry, to know the tear\
 Before thy throne of mercy spent\
 In this thy holy fast of Lent.
@@ -883,46 +883,6 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 ## {#o7551f170909 .div}
 
 [1]{.v} [Ant.]{.rubric} Praise God, ye heavens of heavens, and all ye waters.
-
-## Chapter Hymn Verse {#o75f9c5fdd10 .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[1 Thess 4:1]{.rubric}
-
-[1]{.v} For the rest therefore, brethren, we pray and beseech you in the Lord Jesus, that as you have received from us, how you ought to walk, and to please God, so also you would walk, that you may abound the more.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} Jesu, salvation’s Sun Divine,\
-Within our inmost bosoms shine,\
-With light all darkness drive away\
-And give the world a better day.
-
-[4]{.v} Now days of grace with mercy flow,\
-O Lord, the gift of tears bestow,\
-To wash our stains in every part,\
-Whilst heavenly fire consumes the heart.
-
-[5]{.v} Rise, crystal tears, from that same source\
-From whence our sins derive their course;\
-Nor cease, till hardened hearts relent,\
-And softened by your streams, repent.
-
-[6]{.v} Behold, the happy days return,\
-The days of joy for them that mourn;\
-May we of their indulgence share,\
-And bless the God that grants our prayer.
-
-[7]{.v} May heaven and earth aloud proclaim\
-The Trinity’s almighty fame;\
-And we, restored to grace, rejoice\
-In newness both of heart and voice.\
-Amen.
-
-[8]{.v} V. God hath given His Angels charge over thee.\
-[9]{.v} R. To keep thee in all thy ways.
 
 ## {#o76dc9ff1033 .div}
 
@@ -1008,7 +968,7 @@ If, therefore, the Lord would not have to be sold in the temple, even such thing
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, help thy servants, and grant unto their prayers this abiding effect of thy mercy that as they do make their boast in thee, that it is Thou which hast created and dost govern them, so Thou wilt renew in them the gifts wherewith Thou didst bountifully endow them, and wilt preserve what Thou hast renewed.\
+O Lord, help thy servants, and grant unto their prayers this abiding effect of thy mercy that as they do make their boast in thee, that it is Thou which hast created and dost govern them, so Thou wilt renew in them the gifts wherewith Thou didst bountifully endow them, and wilt preserve what Thou hast renewed.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1031,7 +991,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} kind Creator, bow thine ear\
+[3]{.v} O kind Creator, bow thine ear\
 To mark the cry, to know the tear\
 Before thy throne of mercy spent\
 In this thy holy fast of Lent.
@@ -1122,7 +1082,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Lord, we beseech thee mercifully to hear our prayers, and to stretch forth the right hand of thy power against all things that fight against us.\
+O Lord, we beseech thee mercifully to hear our prayers, and to stretch forth the right hand of thy power against all things that fight against us.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -1359,6 +1319,46 @@ Continuation of the Holy Gospel according to Matthew
 ## {#oafd3d380cfb .div}
 
 [1]{.v} [Ant.]{.rubric} Praise God, \* ye heavens of heavens, and all ye waters.
+
+## Chapter Hymn Verse {#ob1691999b7c .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[2 Cor 6:1-2]{.rubric}
+
+[1]{.v} Brothers, we exhort you, that you receive not the grace of God in vain. For he saith: In an accepted time have I heard thee; and in the day of salvation have I helped thee.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} Jesu, salvation’s Sun Divine,\
+Within our inmost bosoms shine,\
+With light all darkness drive away\
+And give the world a better day.
+
+[4]{.v} Now days of grace with mercy flow,\
+O Lord, the gift of tears bestow,\
+To wash our stains in every part,\
+Whilst heavenly fire consumes the heart.
+
+[5]{.v} Rise, crystal tears, from that same source\
+From whence our sins derive their course;\
+Nor cease, till hardened hearts relent,\
+And softened by your streams, repent.
+
+[6]{.v} Behold, the happy days return,\
+The days of joy for them that mourn;\
+May we of their indulgence share,\
+And bless the God that grants our prayer.
+
+[7]{.v} May heaven and earth aloud proclaim\
+The Trinity’s almighty fame;\
+And we, restored to grace, rejoice\
+In newness both of heart and voice.\
+Amen.
+
+[8]{.v} V. God hath given His Angels charge over thee.\
+[9]{.v} R. To keep thee in all thy ways.
 
 ## {#ob273ca9ab06 .div}
 
@@ -1606,7 +1606,7 @@ But, dearly beloved brethren, it behoved that the height of this understanding, 
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, may our prayers come up before thy presence, and do Thou mercifully rid thy Church of all wickedness.\
+O Lord, may our prayers come up before thy presence, and do Thou mercifully rid thy Church of all wickedness.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 

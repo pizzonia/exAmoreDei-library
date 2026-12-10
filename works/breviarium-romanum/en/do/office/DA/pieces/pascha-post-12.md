@@ -605,7 +605,7 @@ Lesson from the second book of Samuel
 [2]{.v} R. And let there descend upon us thy mercy.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Whose never-failing Providence ordereth all things both in heaven and earth, we humbly beseech thee to put away from us all hurtful things, and to give us those things which be profitable for us.\
+O God, Whose never-failing Providence ordereth all things both in heaven and earth, we humbly beseech thee to put away from us all hurtful things, and to give us those things which be profitable for us.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1189,7 +1189,7 @@ From the Book of Moral (Reflections upon Job), written by Pope St. Gregory the G
 [2]{.v} R. As incense in thy sight.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who hast prepared for them that love thee such good things as pass man's understanding; pour into our hearts such love toward thee, that we, loving thee in all things and above all things, may obtain thy promises, which exceed all that we can desire.\
+O God, Who hast prepared for them that love thee such good things as pass man's understanding; pour into our hearts such love toward thee, that we, loving thee in all things and above all things, may obtain thy promises, which exceed all that we can desire.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 

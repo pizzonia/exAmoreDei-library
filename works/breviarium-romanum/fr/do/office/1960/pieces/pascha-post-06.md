@@ -13,7 +13,7 @@ title: "1960 pascha-post-06"
 [3]{.v} R. Ainsi soit-il.
 
 [4]{.v} [Leçon 3]{.rubric}\
-[L]{.rubric}’Esprit Saint se voit donc d’une manière invisible, et, s’il n’est pas en nous, nous ne pouvons en avoir la connaissance. C’est ainsi que nous voyons aussi en nous-mêmes notre propre conscience. Nous voyons bien le visage d’un autre, et nous ne pouvons voir le nôtre. Au contraire, nous voyons notre propre conscience, et nous ne voyons pas celle d’autrui. Mais notre conscience ne peut jamais exister qu’en nous-mêmes, tandis que l’Esprit Saint peut être sans nous. Il nous est donné afin qu’il soit aussi en nous. Et, s’il n’est point en nous, il nous est impossible de le voir, de le connaître, comme il doit être vu et connu. Après avoir promis le Saint-Esprit, notre Seigneur ne voulant pas qu’on pût croire qu’il donnerait ce divin Paraclet pour le remplacer lui-même et qu’il cesserait ainsi d’être avec ses disciples, ajouta : « Je ne vous laisserai point orphelins ; je viendrai à vous. » Non content, donc, de nous avoir rendus les fils adoptifs de son Père, et d’avoir voulu que nous ayons pour Père, par un effet de la grâce, celui qui est son Père par nature, le Fils de Dieu fait preuve encore lui-même à notre égard d’une tendresse en quelque sorte paternelle, lorsqu’il dit : « Je ne vous laisserai point orphelins. »\
+L’Esprit Saint se voit donc d’une manière invisible, et, s’il n’est pas en nous, nous ne pouvons en avoir la connaissance. C’est ainsi que nous voyons aussi en nous-mêmes notre propre conscience. Nous voyons bien le visage d’un autre, et nous ne pouvons voir le nôtre. Au contraire, nous voyons notre propre conscience, et nous ne voyons pas celle d’autrui. Mais notre conscience ne peut jamais exister qu’en nous-mêmes, tandis que l’Esprit Saint peut être sans nous. Il nous est donné afin qu’il soit aussi en nous. Et, s’il n’est point en nous, il nous est impossible de le voir, de le connaître, comme il doit être vu et connu. Après avoir promis le Saint-Esprit, notre Seigneur ne voulant pas qu’on pût croire qu’il donnerait ce divin Paraclet pour le remplacer lui-même et qu’il cesserait ainsi d’être avec ses disciples, ajouta : « Je ne vous laisserai point orphelins ; je viendrai à vous. » Non content, donc, de nous avoir rendus les fils adoptifs de son Père, et d’avoir voulu que nous ayons pour Père, par un effet de la grâce, celui qui est son Père par nature, le Fils de Dieu fait preuve encore lui-même à notre égard d’une tendresse en quelque sorte paternelle, lorsqu’il dit : « Je ne vous laisserai point orphelins. »\
 [5]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [6]{.v} R. Rendons grâces à Dieu.
 
@@ -85,12 +85,12 @@ Où le cycle parcouru sept fois\
 Du septénaire mystérieux,\
 Annonce les temps bienheureux
 
-[3]{.v} [À]{.rubric} la troisième heure du jour,\
+[3]{.v} À la troisième heure du jour,\
 Soudain le monde tonne,\
 Aux Apôtres en prière\
 Il annonce que Dieu vient.
 
-[4]{.v} [C]{.rubric}’est donc de la lumière du Père\
+[4]{.v} C’est donc de la lumière du Père\
 Qu’est nourrit ce feu magnifique,\
 Qui remplit de la chaleur du Verbe\
 Les cœurs fidèles aux Christ.
@@ -201,7 +201,7 @@ Don du Dieu très-haut,\
 Source vive, feu, amour,\
 Et onction spirituelle.
 
-[5]{.v} [C]{.rubric}’est Vous l’Esprit aux sept dons,\
+[5]{.v} C’est Vous l’Esprit aux sept dons,\
 Le doigt de la droite paternelle,\
 C’est Vous la promesse du Père,\
 Qui enrichissez nos langues en leur donnant la parole.
@@ -221,7 +221,7 @@ Et de connaître aussi le Fils,\
 Et qu’en Vous, Esprit de l’Un et de l’Autre\
 Nous croyions en tout temps.
 
-[9]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[9]{.v} À Dieu le Père soit la gloire,\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet,\
 Dans les siècles des siècles.\
@@ -577,7 +577,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\
@@ -1022,7 +1022,7 @@ Don du Dieu très-haut,\
 Source vive, feu, amour,\
 Et onction spirituelle.
 
-[5]{.v} [C]{.rubric}’est Vous l’Esprit aux sept dons,\
+[5]{.v} C’est Vous l’Esprit aux sept dons,\
 Le doigt de la droite paternelle,\
 C’est Vous la promesse du Père,\
 Qui enrichissez nos langues en leur donnant la parole.
@@ -1042,7 +1042,7 @@ Et de connaître aussi le Fils,\
 Et qu’en Vous, Esprit de l’Un et de l’Autre\
 Nous croyions en tout temps.
 
-[9]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[9]{.v} À Dieu le Père soit la gloire,\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet,\
 Dans les siècles des siècles.\
@@ -1075,7 +1075,7 @@ Don du Dieu très-haut,\
 Source vive, feu, amour,\
 Et onction spirituelle.
 
-[3]{.v} [C]{.rubric}’est Vous l’Esprit aux sept dons,\
+[3]{.v} C’est Vous l’Esprit aux sept dons,\
 Le doigt de la droite paternelle,\
 C’est Vous la promesse du Père,\
 Qui enrichissez nos langues en leur donnant la parole.
@@ -1095,7 +1095,7 @@ Et de connaître aussi le Fils,\
 Et qu’en Vous, Esprit de l’Un et de l’Autre\
 Nous croyions en tout temps.
 
-[7]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[7]{.v} À Dieu le Père soit la gloire,\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet,\
 Dans les siècles des siècles.\
@@ -1218,6 +1218,36 @@ Que dirai-je des Juifs ? Les Pharisiens eux-mêmes lisaient les Écritures, et e
 [12]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
 [13]{.v} R. Son rayonnement est dans les nuées du ciel, et son nom demeure éternellement, alléluia.
 
+## Capitule Hymne Verset {#o6947d25bf9b .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Rm 11:33]{.rubric}
+
+[1]{.v} Ô profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Déjà le soleil de feu s’en va :\
+Ô vous, lumière éternelle, Unité,\
+Trinité bienheureuse, versez\
+Votre amour dans nos cœurs.
+
+[4]{.v} Le matin, nous chantons vos louanges,\
+Le soir, nous vous prions encore ;\
+Daignez, nous vous en supplions,\
+Que nous vous louions parmi les habitants des cieux.
+
+[5]{.v} Au Père, en même temps au Fils,\
+Et à vous, Esprit Saint,\
+Comme autrefois, ainsi toujours\
+Gloire dans tous les siècles.\
+Ainsi soit-il.
+
+[6]{.v} V. Bénissons le Père et le Fils ainsi que l’Esprit Saint.\
+[7]{.v} R. Louons-Le et exaltons-Le souverainement dans les siècles.
+
 ## {#o6a801534b4c .div}
 
 [1]{.v} V. Veuillez, Seigneur, bénir.\
@@ -1297,7 +1327,7 @@ Don du Dieu très-haut,\
 Source vive, feu, amour,\
 Et onction spirituelle.
 
-[5]{.v} [C]{.rubric}’est Vous l’Esprit aux sept dons,\
+[5]{.v} C’est Vous l’Esprit aux sept dons,\
 Le doigt de la droite paternelle,\
 C’est Vous la promesse du Père,\
 Qui enrichissez nos langues en leur donnant la parole.
@@ -1317,7 +1347,7 @@ Et de connaître aussi le Fils,\
 Et qu’en Vous, Esprit de l’Un et de l’Autre\
 Nous croyions en tout temps.
 
-[9]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[9]{.v} À Dieu le Père soit la gloire,\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet,\
 Dans les siècles des siècles.\
@@ -1333,7 +1363,7 @@ Ainsi soit-il.
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez donné le Saint-Esprit à vos Apôtres, accordez à Votre peuple l’objet de sa pieuse demande, afin que Vous procuriez aussi la paix à ceux que vous avez gratifiés de la foi.\
+Ô Dieu, qui avez donné le Saint-Esprit à vos Apôtres, accordez à Votre peuple l’objet de sa pieuse demande, afin que Vous procuriez aussi la paix à ceux que vous avez gratifiés de la foi.\
 Par le même Jésus-Christ notre Seigneur, Votre Fils, Lui qui vit règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1736,7 +1766,7 @@ Lorsque le temps de la Pâque fut accompli,\
 Dans le cycle sacré des jours\
 Où se fait légalement la remise des dettes.
 
-[7]{.v} [C]{.rubric}’est Vous, maintenant, Dieu très bon\
+[7]{.v} C’est Vous, maintenant, Dieu très bon\
 Que nous prions, prosternés ;\
 Accordez-nous les dons de l’Esprit,\
 Qui nous viennent du ciel.
@@ -1746,7 +1776,7 @@ Vous les avez remplis de Votre grâce.\
 Remettez-nous nos crimes\
 Et donnez-nous des jours paisibles.
 
-[9]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[9]{.v} À Dieu le Père soit la gloire\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet\
 Dans les siècles des siècles.\
@@ -2189,36 +2219,6 @@ Lecture du saint Évangile selon saint Luc
 
 [1]{.v} [Ant.]{.rubric} Je suis, dit le Seigneur, le pain vivant descendu du ciel, alléluia, alléluia.
 
-## Capitule Hymne Verset {#obbe5a9c2a6c .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Rm 11:33]{.rubric}
-
-[1]{.v} [Ô]{.rubric} profondeur des richesses de la sagesse et de la science de Dieu : Que ses jugements sont incompréhensibles, et ses voies impénétrables.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Déjà le soleil de feu s’en va :\
-Ô vous, lumière éternelle, Unité,\
-Trinité bienheureuse, versez\
-Votre amour dans nos cœurs.
-
-[4]{.v} Le matin, nous chantons vos louanges,\
-Le soir, nous vous prions encore ;\
-Daignez, nous vous en supplions,\
-Que nous vous louions parmi les habitants des cieux.
-
-[5]{.v} Au Père, en même temps au Fils,\
-Et à vous, Esprit Saint,\
-Comme autrefois, ainsi toujours\
-Gloire dans tous les siècles.\
-Ainsi soit-il.
-
-[6]{.v} V. Bénissons le Père et le Fils ainsi que l’Esprit Saint.\
-[7]{.v} R. Louons-Le et exaltons-Le souverainement dans les siècles.
-
 ## {#obd9ace3fbc8 .div}
 
 [1]{.v} V. Veuillez, Seigneur, bénir.\
@@ -2341,7 +2341,7 @@ Lorsque le temps de la Pâque fut accompli,\
 Dans le cycle sacré des jours\
 Où se fait légalement la remise des dettes.
 
-[7]{.v} [C]{.rubric}’est Vous, maintenant, Dieu très bon\
+[7]{.v} C’est Vous, maintenant, Dieu très bon\
 Que nous prions, prosternés ;\
 Accordez-nous les dons de l’Esprit,\
 Qui nous viennent du ciel.
@@ -2351,7 +2351,7 @@ Vous les avez remplis de Votre grâce.\
 Remettez-nous nos crimes\
 Et donnez-nous des jours paisibles.
 
-[9]{.v} [À]{.rubric} Dieu le Père soit la gloire\
+[9]{.v} À Dieu le Père soit la gloire\
 Et au Fils qui ressuscita des morts\
 Et au Paraclet\
 Dans les siècles des siècles.\
@@ -2512,7 +2512,7 @@ Lecture du saint Évangile selon saint Luc
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu qui, aujourd’hui, avez instruit les cœurs des fidèles par l’illumination du Saint-Esprit, donnez-nous par ce même Esprit, de goûter ce qui est bien et de jouir sans cesse de sa consolation.\
+Ô Dieu qui, aujourd’hui, avez instruit les cœurs des fidèles par l’illumination du Saint-Esprit, donnez-nous par ce même Esprit, de goûter ce qui est bien et de jouir sans cesse de sa consolation.\
 Par le même Jésus-Christ notre Seigneur, Votre Fils, Lui qui vit règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -2534,12 +2534,12 @@ Où le cycle parcouru sept fois\
 Du septénaire mystérieux,\
 Annonce les temps bienheureux
 
-[3]{.v} [À]{.rubric} la troisième heure du jour,\
+[3]{.v} À la troisième heure du jour,\
 Soudain le monde tonne,\
 Aux Apôtres en prière\
 Il annonce que Dieu vient.
 
-[4]{.v} [C]{.rubric}’est donc de la lumière du Père\
+[4]{.v} C’est donc de la lumière du Père\
 Qu’est nourrit ce feu magnifique,\
 Qui remplit de la chaleur du Verbe\
 Les cœurs fidèles aux Christ.

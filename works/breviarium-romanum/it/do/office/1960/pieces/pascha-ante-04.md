@@ -79,7 +79,7 @@ Lettura del santo Vangelo secondo Giovanni
 
 [Tratt. 44 su Giovanni, circa il principio]{.rubric}
 
-[7]{.v} [I]{.rubric} fatti stupendi e meravigliosi di nostro Signore Gesù Cristo sono insieme delle opere e delle parole: delle opere, perché sono fatti realmente avvenuti; delle parole, perché sono dei segni. Se pertanto riflettiamo al significato di questo miracolo, vedremo che il cieco rappresenta il genere umano. Questa cecità fu nel primo uomo il risultato del peccato, ed egli ci ha comunicato a tutti non solo il germe della morte, ma anche quello dell'iniquità. Ora se la cecità è l'infedeltà, e se l'illuminazione è la fede: chi è che Cristo ha trovato fedele quando venne sulla terra? Perché l'Apostolo nato dalla razza dei profeti, dice: «Fummo anche noi una volta per natura figli dell'ira come tutti gli altri» [Eph. 2,3]{.rubric}. Se fummo figli dell'ira, fummo anche figli della vendetta, figli del castigo, figli dell'inferno: come per natura, se non perché per il peccato del primo uomo, il vizio passò in noi come in natura? Se il vizio è divenuto per noi una (seconda) natura, ogni uomo nasce cieco quanto all'anima.\
+[7]{.v} I fatti stupendi e meravigliosi di nostro Signore Gesù Cristo sono insieme delle opere e delle parole: delle opere, perché sono fatti realmente avvenuti; delle parole, perché sono dei segni. Se pertanto riflettiamo al significato di questo miracolo, vedremo che il cieco rappresenta il genere umano. Questa cecità fu nel primo uomo il risultato del peccato, ed egli ci ha comunicato a tutti non solo il germe della morte, ma anche quello dell'iniquità. Ora se la cecità è l'infedeltà, e se l'illuminazione è la fede: chi è che Cristo ha trovato fedele quando venne sulla terra? Perché l'Apostolo nato dalla razza dei profeti, dice: «Fummo anche noi una volta per natura figli dell'ira come tutti gli altri» [Eph. 2,3]{.rubric}. Se fummo figli dell'ira, fummo anche figli della vendetta, figli del castigo, figli dell'inferno: come per natura, se non perché per il peccato del primo uomo, il vizio passò in noi come in natura? Se il vizio è divenuto per noi una (seconda) natura, ogni uomo nasce cieco quanto all'anima.\
 [8]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [9]{.v} R. Grazie a Dio.
 
@@ -149,7 +149,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che in grazia del digiuno dai il premio dei meriti ai giusti e il perdono ai peccatori, abbi pietà di noi supplicanti; cosicché la confessione della nostra reità valga a ottenerci la remissione dei peccati.\
+O Dio, che in grazia del digiuno dai il premio dei meriti ai giusti e il perdono ai peccatori, abbi pietà di noi supplicanti; cosicché la confessione della nostra reità valga a ottenerci la remissione dei peccati.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -192,6 +192,46 @@ Lettura del santo Vangelo secondo Giovanni
 ## {#o1b08b3abd07 .div}
 
 [1]{.v} [Ant.]{.rubric} Dopo che Gesù ebbe scacciato il demonio, il muto parlò, e le turbe si meravigliarono.
+
+## Capitolo Inno Verso {#o1be1790d119 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Gal 4:22-24]{.rubric}
+
+[1]{.v} Fratelli : Sta scritto che Abramo ebbe due figli: uno dalla schiava e l'altro dalla libera: ma quello dalla schiava nacque secondo la carne: quello poi dalla libera in virtù della promessa: e queste cose hanno un senso allegorico.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} O Gesù sole di salvezza,\
+risplendi nell'intimo delle anime\
+ora che, trascorsa la notte,\
+più gradito sulla terra rinasce il giorno.
+
+[4]{.v} In questo tempo così accettevole\
+concedici di lavare con abbondanti lacrime\
+le passioni del cuore,\
+così che la carità le bruci con gioia.
+
+[5]{.v} Dal fonte da cui derivò la colpa\
+fluiranno perenni lacrime,\
+se la virtù della penitenza\
+spezzerà la durezza del cuore.
+
+[6]{.v} Ecco, viene il giorno,\
+il tuo giorno, in cui tutto rifiorisce;\
+fa' che anche noi ci rallegriamo\
+d'essere ricondotti sulla via dalla tua destra.
+
+[7]{.v} L'universo intero ti adori,\
+o Trinità clemente;\
+e noi pure, rinnovati dalla grazia,\
+ti canteremo un nuovo cantico.\
+Amen
+
+[8]{.v} V. Iddio ha comandato agli Angeli suoi per te.\
+[9]{.v} R. Che ti custodiscano in tutte le tue vie.
 
 ## {#o233f2f7326a .div}
 
@@ -287,7 +327,7 @@ Lettura del santo Vangelo secondo Giovanni
 
 [Tratt. 24 su Giovanni]{.rubric}
 
-[7]{.v} [I]{.rubric} miracoli che ha fatto nostro Signore Gesù Cristo sono certo opere divine, ed eccitano la mente umana ad elevarsi da questi avvenimenti visibili fino a Dio. Egli infatti è di tal natura da non potersi vedere cogli occhi; d'altra parte i miracoli che non cessa di fare governano il mondo intero, e prendendosi cura di tutte le creature colpiscono meno a motivo della loro continuità, così che quasi nessuno si degna fare attenzione alle stupende meraviglie che Dio opera in ciascun grano di semenza: ond'è ch'egli si riservò, nel la sua misericordia, di operare a tempo opportuno certe meraviglie fuori del corso abituale e delle leggi ordinarie della natura ; affinché (gli uomini avvezzi a contemplare i miracoli) quotidiani senza annettervi valore, stupissero nel vederne dei non più grandi, ma meno ordinari.\
+[7]{.v} I miracoli che ha fatto nostro Signore Gesù Cristo sono certo opere divine, ed eccitano la mente umana ad elevarsi da questi avvenimenti visibili fino a Dio. Egli infatti è di tal natura da non potersi vedere cogli occhi; d'altra parte i miracoli che non cessa di fare governano il mondo intero, e prendendosi cura di tutte le creature colpiscono meno a motivo della loro continuità, così che quasi nessuno si degna fare attenzione alle stupende meraviglie che Dio opera in ciascun grano di semenza: ond'è ch'egli si riservò, nel la sua misericordia, di operare a tempo opportuno certe meraviglie fuori del corso abituale e delle leggi ordinarie della natura ; affinché (gli uomini avvezzi a contemplare i miracoli) quotidiani senza annettervi valore, stupissero nel vederne dei non più grandi, ma meno ordinari.\
 [8]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [9]{.v} R. Grazie a Dio.
 
@@ -315,7 +355,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che rinnovi il mondo per mezzo d'ineffabili sacramenti: fa che la tua Chiesa e profitti delle pratiche che hai istituito per condurla all'eternità, e non sia privata degli aiuti temporali.\
+O Dio, che rinnovi il mondo per mezzo d'ineffabili sacramenti: fa che la tua Chiesa e profitti delle pratiche che hai istituito per condurla all'eternità, e non sia privata degli aiuti temporali.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -560,7 +600,7 @@ Egli è dunque la luce che ha fatto questa luce. Amiamola, cerchiamo di comprend
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, istitutore e reggitore del tuo popolo: allontanane i peccati da cui è combattuto ; affinché, essendoti sempre accetto, riposi sicuro sotto la tua protezione.\
+O Dio, istitutore e reggitore del tuo popolo: allontanane i peccati da cui è combattuto ; affinché, essendoti sempre accetto, riposi sicuro sotto la tua protezione.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -777,46 +817,6 @@ Non sembrava dunque un gran peccato, vendere nel tempio ciò che si comprava per
 
 [9]{.v} V. Custodiscici, Signore, come la pupilla dell'occhio.\
 [10]{.v} R. Proteggici sotto l'ombra delle tue ali.
-
-## Capitolo Inno Verso {#o63ceb0e373d .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Gal 4:22-24]{.rubric}
-
-[1]{.v} Fratelli : Sta scritto che Abramo ebbe due figli: uno dalla schiava e l'altro dalla libera: ma quello dalla schiava nacque secondo la carne: quello poi dalla libera in virtù della promessa: e queste cose hanno un senso allegorico.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} [O]{.rubric} Gesù sole di salvezza,\
-risplendi nell'intimo delle anime\
-ora che, trascorsa la notte,\
-più gradito sulla terra rinasce il giorno.
-
-[4]{.v} In questo tempo così accettevole\
-concedici di lavare con abbondanti lacrime\
-le passioni del cuore,\
-così che la carità le bruci con gioia.
-
-[5]{.v} Dal fonte da cui derivò la colpa\
-fluiranno perenni lacrime,\
-se la virtù della penitenza\
-spezzerà la durezza del cuore.
-
-[6]{.v} Ecco, viene il giorno,\
-il tuo giorno, in cui tutto rifiorisce;\
-fa' che anche noi ci rallegriamo\
-d'essere ricondotti sulla via dalla tua destra.
-
-[7]{.v} [L]{.rubric}'universo intero ti adori,\
-o Trinità clemente;\
-e noi pure, rinnovati dalla grazia,\
-ti canteremo un nuovo cantico.\
-Amen
-
-[8]{.v} V. Iddio ha comandato agli Angeli suoi per te.\
-[9]{.v} R. Che ti custodiscano in tutte le tue vie.
 
 ## {#o64732a48654 .div}
 
@@ -1079,6 +1079,46 @@ Lettura del santo Vangelo secondo Matteo
 
 [1]{.v} [Ant.]{.rubric} Nessuno ti ha condannato, o donna? Nessuno, Signore. Neppure io ti condannerò: non peccar più.
 
+## Capitolo Inno Verso {#o8ae2ffc7a99 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Efe 5:1-2]{.rubric}
+
+[1]{.v} Fratelli: Siate imitatori di Dio, come figli carissimi: e camminate nella carità, ad imitazione di Cristo che ci ha amati, e per noi ha dato se stesso a Dio oblazione e ostia di soave odore.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} O Gesù sole di salvezza,\
+risplendi nell'intimo delle anime\
+ora che, trascorsa la notte,\
+più gradito sulla terra rinasce il giorno.
+
+[4]{.v} In questo tempo così accettevole\
+concedici di lavare con abbondanti lacrime\
+le passioni del cuore,\
+così che la carità le bruci con gioia.
+
+[5]{.v} Dal fonte da cui derivò la colpa\
+fluiranno perenni lacrime,\
+se la virtù della penitenza\
+spezzerà la durezza del cuore.
+
+[6]{.v} Ecco, viene il giorno,\
+il tuo giorno, in cui tutto rifiorisce;\
+fa' che anche noi ci rallegriamo\
+d'essere ricondotti sulla via dalla tua destra.
+
+[7]{.v} L'universo intero ti adori,\
+o Trinità clemente;\
+e noi pure, rinnovati dalla grazia,\
+ti canteremo un nuovo cantico.\
+Amen
+
+[8]{.v} V. Iddio ha comandato agli Angeli suoi per te.\
+[9]{.v} R. Che ti custodiscano in tutte le tue vie.
+
 ## {#o8afe69eb0c9 .div}
 
 [1]{.v} [Ant.]{.rubric} Tutti quelli che avevano infermi, li conducevano a Gesù, ed egli li guariva.
@@ -1090,7 +1130,7 @@ Lettura del santo Vangelo secondo Matteo
 [3]{.v} R. Amen.
 
 [4]{.v} [Lettura 3]{.rubric}\
-[E]{.rubric} bene a proposito cominciò (le sue guarigioni) di sabato, per mostrare ch'egli è il Creatore che ordina e concatena le opere sue, e continua qui l'opera ch'egli stesso aveva già cominciato: come un architetto che disponendosi a rinnovare una casa, comincia a demolire il vecchio non dalle fondamenta ma dall'alto. Così egli mette mano prima là (cioè il giorno) dove aveva lasciato: quindi comincia dalle cose minori per giungere alle maggiori. Liberare dal demonio lo possono anche gli uomini, ma in nome di Dio: comandare ai morti di risorgere appartiene solo alla potenza divina. Forse anche questa donna, suocera di Simone e Andrea, era la figura della nostra carne che languiva per le varie febbri delle sue colpe, consumata da' desideri smodati, dalle sue diverse passioni. Direi che un affetto (disordinato) non è minor febbre di quella che fa sentire il calore (nel corpo). L'una brucia l'anima, l'altra il corpo. Infatti nostra febbre è l'avarizia: nostra febbre è la cupidigia: nostra febbre è la lussuria: nostra febbre è l'ambizione: nostra febbre è l'iracondia.\
+E bene a proposito cominciò (le sue guarigioni) di sabato, per mostrare ch'egli è il Creatore che ordina e concatena le opere sue, e continua qui l'opera ch'egli stesso aveva già cominciato: come un architetto che disponendosi a rinnovare una casa, comincia a demolire il vecchio non dalle fondamenta ma dall'alto. Così egli mette mano prima là (cioè il giorno) dove aveva lasciato: quindi comincia dalle cose minori per giungere alle maggiori. Liberare dal demonio lo possono anche gli uomini, ma in nome di Dio: comandare ai morti di risorgere appartiene solo alla potenza divina. Forse anche questa donna, suocera di Simone e Andrea, era la figura della nostra carne che languiva per le varie febbri delle sue colpe, consumata da' desideri smodati, dalle sue diverse passioni. Direi che un affetto (disordinato) non è minor febbre di quella che fa sentire il calore (nel corpo). L'una brucia l'anima, l'altra il corpo. Infatti nostra febbre è l'avarizia: nostra febbre è la cupidigia: nostra febbre è la lussuria: nostra febbre è l'ambizione: nostra febbre è l'iracondia.\
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 
@@ -1126,7 +1166,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [1]{.v} [Si omette il secondo O Signore, esaudisci la mia preghiera]{.rubric}\
 Preghiamo.\
-[O]{.rubric} Dio, che in grazia del digiuno dai il premio dei meriti ai giusti e il perdono ai peccatori, abbi pietà di noi supplicanti; cosicché la confessione della nostra reità valga a ottenerci la remissione dei peccati.\
+O Dio, che in grazia del digiuno dai il premio dei meriti ai giusti e il perdono ai peccatori, abbi pietà di noi supplicanti; cosicché la confessione della nostra reità valga a ottenerci la remissione dei peccati.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [2]{.v} R. Amen.
 
@@ -1277,46 +1317,6 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 ## {#oa8b0df73321 .div}
 
 [1]{.v} [Ant.]{.rubric} Ma Gesù, passando \* in mezzo a loro, se ne andò.
-
-## Capitolo Inno Verso {#oa9a235bb9ac .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Efe 5:1-2]{.rubric}
-
-[1]{.v} Fratelli: Siate imitatori di Dio, come figli carissimi: e camminate nella carità, ad imitazione di Cristo che ci ha amati, e per noi ha dato se stesso a Dio oblazione e ostia di soave odore.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} [O]{.rubric} Gesù sole di salvezza,\
-risplendi nell'intimo delle anime\
-ora che, trascorsa la notte,\
-più gradito sulla terra rinasce il giorno.
-
-[4]{.v} In questo tempo così accettevole\
-concedici di lavare con abbondanti lacrime\
-le passioni del cuore,\
-così che la carità le bruci con gioia.
-
-[5]{.v} Dal fonte da cui derivò la colpa\
-fluiranno perenni lacrime,\
-se la virtù della penitenza\
-spezzerà la durezza del cuore.
-
-[6]{.v} Ecco, viene il giorno,\
-il tuo giorno, in cui tutto rifiorisce;\
-fa' che anche noi ci rallegriamo\
-d'essere ricondotti sulla via dalla tua destra.
-
-[7]{.v} [L]{.rubric}'universo intero ti adori,\
-o Trinità clemente;\
-e noi pure, rinnovati dalla grazia,\
-ti canteremo un nuovo cantico.\
-Amen
-
-[8]{.v} V. Iddio ha comandato agli Angeli suoi per te.\
-[9]{.v} R. Che ti custodiscano in tutte le tue vie.
 
 ## {#oaaeb5f6b60b .div}
 
@@ -1563,7 +1563,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[I]{.rubric} digiuni di questa santa osservanza, Signore, e ci assicurino un aumento di vera pietà, e l'assistenza continua della tua benevolenza.\
+I digiuni di questa santa osservanza, Signore, e ci assicurino un aumento di vera pietà, e l'assistenza continua della tua benevolenza.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1626,7 +1626,7 @@ Lettura del santo Vangelo secondo Giovanni
 [3]{.v} R. Amen.
 
 [4]{.v} [Lettura 2]{.rubric}\
-[L]{.rubric}'aver il Signore cominciato a operare le due guarigioni di sabato significa ch'egli voleva cominciare la creazione del nuovo uomo lo stesso giorno che terminò l'antica creazione: e mostra fin dal principio che il Figlio di Dio non è soggetto alla legge, ma è al disopra della legge: e ch'egli non aboliva la legge, ma la compiva. Infatti il mondo non è stato fatto per mezzo della legge, ma del Verbo, sì come leggiamo: «Dal Verbo del Signore sono stati fatti i cieli» [Ps. 32,3]{.rubric}. La legge dunque non viene abolita, ma si completa: così che si rinnova l'umanità decaduta. Onde anche l'Apostolo dice: «Spogliandovi dell'uomo vecchio, rivestitevi del nuovo che è stato creato secondo Dio» [Coloss. 3,9]{.rubric}.\
+L'aver il Signore cominciato a operare le due guarigioni di sabato significa ch'egli voleva cominciare la creazione del nuovo uomo lo stesso giorno che terminò l'antica creazione: e mostra fin dal principio che il Figlio di Dio non è soggetto alla legge, ma è al disopra della legge: e ch'egli non aboliva la legge, ma la compiva. Infatti il mondo non è stato fatto per mezzo della legge, ma del Verbo, sì come leggiamo: «Dal Verbo del Signore sono stati fatti i cieli» [Ps. 32,3]{.rubric}. La legge dunque non viene abolita, ma si completa: così che si rinnova l'umanità decaduta. Onde anche l'Apostolo dice: «Spogliandovi dell'uomo vecchio, rivestitevi del nuovo che è stato creato secondo Dio» [Coloss. 3,9]{.rubric}.\
 [5]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [6]{.v} R. Grazie a Dio.
 
@@ -1699,45 +1699,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [1]{.v} [Ant.]{.rubric} In verità vi dico, che nessun profeta è ben accolto nella sua patria.
 
-## {#oec9304f0618 .div}
-
-[1]{.v} [Ant.]{.rubric} Se due di voi sulla terra andranno d'accordo: nel domandare qualsiasi cosa, qualunque essa sia, sarà loro concessa dal Padre mio, dice il Signore.
-
-## {#of01cd19ceb6 .div}
-
-[1]{.v} [Ant.]{.rubric} Signore, \* vedo che tu sei profeta: i nostri padri hanno adorato in questo monte.
-
-## {#of056a9176be .div}
-
-[1]{.v} [Ant.]{.rubric} Dopo che Gesù ebbe scacciato \* il demonio, il muto parlò, e le turbe si meravigliarono.
-
-## Orazione {#of09ad74c517 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[1]{.v} [Si omette il secondo O Signore, esaudisci la mia preghiera]{.rubric}\
-Preghiamo.\
-[O]{.rubric} Dio, che rinnovi il mondo per mezzo d'ineffabili sacramenti: fa che la tua Chiesa e profitti delle pratiche che hai istituito per condurla all'eternità, e non sia privata degli aiuti temporali.\
-Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
-[2]{.v} R. Amen.
-
-## {#of1bef11dac6 .div}
-
-[1]{.v} [Ant.]{.rubric} Gesù alzati gli occhi, \* nel vedere la gran turba venuta a lui, disse a Filippo: Dove compreremo il pane da far mangiare questa gente? diceva ciò per metterlo alla prova: perché egli sapeva bene quel che avrebbe fatto.
-
-## {#of202e8aea2b .div}
-
-[1]{.v} [Ant.]{.rubric} Disfate questo tempio, \* rispose il Signore ; e io in tre giorni lo rialzerò: ma egli parlava del tempio del suo corpo.
-
-## {#of35bb92800f .div}
-
-[1]{.v} [Ant.]{.rubric} Gesù, chinatosi, scriveva in terra: Chi è tra voi senza peccato, scagli la pietra contro di lei.
-
-## {#of56192dc948 .div}
-
-[1]{.v} [Ant.]{.rubric} E i demoni uscivano \* da molti gridando e dicendo: Tu sei il Cristo il Figlio di Dio ma egli li sgridava per impedire loro di dire che sapevano ch'egli era il Cristo.
-
-## Capitolo Inno Verso {#of5bcd7c7314 .div}
+## Capitolo Inno Verso {#oe80efd7c5e1 .div}
 
 [{dal Proprio del tempo}]{.rubric}
 
@@ -1758,7 +1720,7 @@ dalla lancia crudele,\
 sgorgano acqua e sangue\
 che lavano lo spirito colpevole.
 
-[5]{.v} [E]{.rubric} in tal modo si avvera\
+[5]{.v} E in tal modo si avvera\
 quanto David cantò\
 dicendo alle nazioni:\
 Iddio regnò dall'albero (Ps. 95,10).
@@ -1788,6 +1750,44 @@ Amen.
 
 [10]{.v} V. Liberami, o Signore, dall'uomo cattivo.\
 [11]{.v} R. Liberami dall'uomo iniquo.
+
+## {#oec9304f0618 .div}
+
+[1]{.v} [Ant.]{.rubric} Se due di voi sulla terra andranno d'accordo: nel domandare qualsiasi cosa, qualunque essa sia, sarà loro concessa dal Padre mio, dice il Signore.
+
+## {#of01cd19ceb6 .div}
+
+[1]{.v} [Ant.]{.rubric} Signore, \* vedo che tu sei profeta: i nostri padri hanno adorato in questo monte.
+
+## {#of056a9176be .div}
+
+[1]{.v} [Ant.]{.rubric} Dopo che Gesù ebbe scacciato \* il demonio, il muto parlò, e le turbe si meravigliarono.
+
+## Orazione {#of09ad74c517 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[1]{.v} [Si omette il secondo O Signore, esaudisci la mia preghiera]{.rubric}\
+Preghiamo.\
+O Dio, che rinnovi il mondo per mezzo d'ineffabili sacramenti: fa che la tua Chiesa e profitti delle pratiche che hai istituito per condurla all'eternità, e non sia privata degli aiuti temporali.\
+Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
+[2]{.v} R. Amen.
+
+## {#of1bef11dac6 .div}
+
+[1]{.v} [Ant.]{.rubric} Gesù alzati gli occhi, \* nel vedere la gran turba venuta a lui, disse a Filippo: Dove compreremo il pane da far mangiare questa gente? diceva ciò per metterlo alla prova: perché egli sapeva bene quel che avrebbe fatto.
+
+## {#of202e8aea2b .div}
+
+[1]{.v} [Ant.]{.rubric} Disfate questo tempio, \* rispose il Signore ; e io in tre giorni lo rialzerò: ma egli parlava del tempio del suo corpo.
+
+## {#of35bb92800f .div}
+
+[1]{.v} [Ant.]{.rubric} Gesù, chinatosi, scriveva in terra: Chi è tra voi senza peccato, scagli la pietra contro di lei.
+
+## {#of56192dc948 .div}
+
+[1]{.v} [Ant.]{.rubric} E i demoni uscivano \* da molti gridando e dicendo: Tu sei il Cristo il Figlio di Dio ma egli li sgridava per impedire loro di dire che sapevano ch'egli era il Cristo.
 
 ## {#of6e2b7e3039 .div}
 

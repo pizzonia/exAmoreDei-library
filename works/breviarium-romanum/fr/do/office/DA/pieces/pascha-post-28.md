@@ -34,7 +34,7 @@ title: "DA pascha-post-28"
 
 [Livre 3, Commentaire sur le chapitre 18 de S. Matthieu]{.rubric}
 
-[9]{.v} [C]{.rubric}’est une habitude, chez les Syriens et surtout les Palestiniens, de toujours mêler à leurs propos quelque parabole. Ainsi, les auditeurs saisissent par des comparaisons et des exemples ce qu’un simple précepte ne peut leur faire entendre. Par la comparaison du roi et maître et du serviteur qui devait dix mille talents et qui obtint de son maître la remise qu’il implorait, le Seigneur prescrit à Pierre de remettre à ses compagnons de service les péchés moins considérables. Car si ce roi et maître remet si facilement les dix mille talents que son serviteur lui doit, à combien plus forte raison les serviteurs doivent-ils remettre de moindres dettes à leurs compagnons de service ?\
+[9]{.v} C’est une habitude, chez les Syriens et surtout les Palestiniens, de toujours mêler à leurs propos quelque parabole. Ainsi, les auditeurs saisissent par des comparaisons et des exemples ce qu’un simple précepte ne peut leur faire entendre. Par la comparaison du roi et maître et du serviteur qui devait dix mille talents et qui obtint de son maître la remise qu’il implorait, le Seigneur prescrit à Pierre de remettre à ses compagnons de service les péchés moins considérables. Car si ce roi et maître remet si facilement les dix mille talents que son serviteur lui doit, à combien plus forte raison les serviteurs doivent-ils remettre de moindres dettes à leurs compagnons de service ?\
 [10]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [11]{.v} R. Rendons grâces à Dieu.
 
@@ -137,7 +137,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [2]{.v} R. La puissance est Son vêtement, et la force Sa ceinture.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, notre refuge et notre force, écoutez favorablement les pieuses supplications de votre Église, vous l’auteur même de toute pitié, et faites que nous obtenions sûrement ce que nous demandons avec foi.\
+Ô Dieu, notre refuge et notre force, écoutez favorablement les pieuses supplications de votre Église, vous l’auteur même de toute pitié, et faites que nous obtenions sûrement ce que nous demandons avec foi.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -179,7 +179,7 @@ Pour plus de clarté, prenons un exemple. Si l’un de nous commet un adultère,
 [2]{.v} R. Comme l’encens devant votre face.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, notre refuge et notre force, écoutez favorablement les pieuses supplications de votre Église, vous l’auteur même de toute pitié, et faites que nous obtenions sûrement ce que nous demandons avec foi.\
+Ô Dieu, notre refuge et notre force, écoutez favorablement les pieuses supplications de votre Église, vous l’auteur même de toute pitié, et faites que nous obtenions sûrement ce que nous demandons avec foi.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -198,7 +198,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, notre refuge et notre force, écoutez favorablement les pieuses supplications de votre Église, vous l’auteur même de toute pitié, et faites que nous obtenions sûrement ce que nous demandons avec foi.\
+Ô Dieu, notre refuge et notre force, écoutez favorablement les pieuses supplications de votre Église, vous l’auteur même de toute pitié, et faites que nous obtenions sûrement ce que nous demandons avec foi.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -208,7 +208,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [2]{.v} R. Et que Votre miséricorde descende sur nous.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, notre refuge et notre force, écoutez favorablement les pieuses supplications de votre Église, vous l’auteur même de toute pitié, et faites que nous obtenions sûrement ce que nous demandons avec foi.\
+Ô Dieu, notre refuge et notre force, écoutez favorablement les pieuses supplications de votre Église, vous l’auteur même de toute pitié, et faites que nous obtenions sûrement ce que nous demandons avec foi.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 

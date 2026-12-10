@@ -167,7 +167,7 @@ Lecture du saint Évangile selon saint Marc
 
 [Jc 1:21]{.rubric}
 
-[1]{.v} [C]{.rubric}’est pourquoi, rejetant toute impureté et tout excès de malice, recevez avec douceur la parole semée en vous et capable de sauver vos âmes.\
+[1]{.v} C’est pourquoi, rejetant toute impureté et tout excès de malice, recevez avec douceur la parole semée en vous et capable de sauver vos âmes.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [℟.br.]{.rubric} Les disciples se sont réjouis, \* Alléluia, alléluia.\
@@ -479,7 +479,7 @@ Lecture du saint Évangile selon saint Jean
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [Hymne]{.rubric}
@@ -504,7 +504,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\
@@ -647,7 +647,7 @@ De l’Épître du bienheureux Apôtre Jacques
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [℟.br.]{.rubric} Dieu s’est élevé au milieu des acclamations, \* Alléluia, alléluia.\
@@ -877,12 +877,12 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [Hymne]{.rubric}
 
-[3]{.v} [L]{.rubric}’aurore empourpre le ciel,\
+[3]{.v} L’aurore empourpre le ciel,\
 L’air retentit de louanges,\
 Le monde triomphe dans l’allégresse,\
 L’enfer s’épouvante et frémit.
 
-[4]{.v} [C]{.rubric}’est l’heure où le Roi tout puissant,\
+[4]{.v} C’est l’heure où le Roi tout puissant,\
 Entraîne sur ses pas vers la lumière de vie,\
 L’armée des anciens pères affranchie des ténèbres,\
 Où la mort les retenait captifs.
@@ -1024,7 +1024,7 @@ Demeurant au ciel notre récompense,\
 Vous qui gouvernez l’univers créé,\
 Triomphant des joies du monde.
 
-[6]{.v} [D]{.rubric}’ici-bas, nous vous demandons instamment,\
+[6]{.v} D’ici-bas, nous vous demandons instamment,\
 Pardonnez toutes les offenses,\
 Élevez vers vous les cœurs,\
 Par la vertu de la céleste grâce.
@@ -1034,7 +1034,7 @@ Par la vertu de la céleste grâce.
 Vous écartiez de nous les châtiments mérités,\
 Vous rendiez les couronnes perdues.
 
-[8]{.v} [Ô]{.rubric} Jésus, gloire vous soit rendue\
+[8]{.v} Ô Jésus, gloire vous soit rendue\
 Qui, vainqueur, remontez dans les cieux,\
 Ainsi qu’au Père et au Saint-Esprit,\
 Dans les siècles éternels !\
@@ -1219,7 +1219,7 @@ Amen.
 [2]{.v} R. Car le soir tombe, alléluia.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
+Ô Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1412,6 +1412,61 @@ Sermon de saint Léon, Pape
 [13]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
 [14]{.v} R. Dans votre force, alléluia.
 
+## Capitule Hymne Verset {#o7aaff8033cb .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Jc 1:22-24]{.rubric}
+
+[1]{.v} Mes bien-aimés, mettez la parole en pratique et ne vous contentez pas de l’écouter : ce serait vous tromper vous-mêmes. Celui qui écoute la parole sans la mettre en pratique, ressemble à un homme qui regarde dans un miroir son visage naturel et qui, après s’être regardé, s’en va et oublie aussitôt comment il est.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Au festin royal de l’Agneau,\
+Convives revêtus de robes blanches,\
+Après le passage de la Mer Rouge,\
+Chantons au Christ notre Chef,
+
+[4]{.v} Dont la divine charité\
+Nous verse à boire Son sang sacré.\
+Son amour est le prêtre\
+Qui immole les membres de Son corps divin.
+
+[5]{.v} L’Ange dévastateur recule\
+Devant le sang qui couvre les portes ;\
+La mer divisée s’enfuit ;\
+Les ennemis sombrent dans les flots.
+
+[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
+C’est Lui la victime pascale,\
+Et, pour les âmes pures,\
+Le pur azyme de sincérité.
+
+[7]{.v} Ô vraie victime envoyée du ciel,\
+Qui commande aux enfers,\
+Rompt les chaînes de la mort,\
+Nous rend les récompenses de la vie.
+
+[8]{.v} Vainqueur, les enfers terrassés,\
+Le Christ déploie ses trophées ;\
+Il ouvre le ciel\
+Et traîne en captif le roi des ténèbres.
+
+[9]{.v} Pour être toujours, ô Jésus,\
+La joie pascale de nos âmes,\
+Délivrez de la mort cruelle du péché\
+Ceux que Vous avez fait renaître à la vie.
+
+[10]{.v} Gloire soit à Dieu le Père,\
+Et au Fils qui ressuscita des morts\
+Et au Paraclet,\
+Pour les siècles éternels.\
+Amen.
+
+[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
+[12]{.v} R. Car le soir tombe, alléluia.
+
 ## {#o7ace9ef22d5 .div}
 
 [1]{.v} V. Veuillez, Seigneur, bénir.\
@@ -1494,7 +1549,7 @@ De la deuxième Épître du bienheureux Apôtre Pierre
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
+Ô Dieu, de qui procèdent tous les biens, accordez à nos supplications que, sous Votre inspiration, nous ayons souci de ce qui est droit et que, sous Votre gouvernement, nous le réalisions.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -2091,61 +2146,6 @@ Lecture du saint Évangile selon saint Jean
 [1]{.v} V. Dieu S’est élevé au milieu des acclamations, alléluia.\
 [2]{.v} R. Et le Seigneur au son de la trompette, alléluia.
 
-## Capitule Hymne Verset {#ob96fe47b28a .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Jc 1:22-24]{.rubric}
-
-[1]{.v} Mes bien-aimés, mettez la parole en pratique et ne vous contentez pas de l’écouter : ce serait vous tromper vous-mêmes. Celui qui écoute la parole sans la mettre en pratique, ressemble à un homme qui regarde dans un miroir son visage naturel et qui, après s’être regardé, s’en va et oublie aussitôt comment il est.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Au festin royal de l’Agneau,\
-Convives revêtus de robes blanches,\
-Après le passage de la Mer Rouge,\
-Chantons au Christ notre Chef,
-
-[4]{.v} Dont la divine charité\
-Nous verse à boire Son sang sacré.\
-Son amour est le prêtre\
-Qui immole les membres de Son corps divin.
-
-[5]{.v} [L]{.rubric}’Ange dévastateur recule\
-Devant le sang qui couvre les portes ;\
-La mer divisée s’enfuit ;\
-Les ennemis sombrent dans les flots.
-
-[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
-C’est Lui la victime pascale,\
-Et, pour les âmes pures,\
-Le pur azyme de sincérité.
-
-[7]{.v} [Ô]{.rubric} vraie victime envoyée du ciel,\
-Qui commande aux enfers,\
-Rompt les chaînes de la mort,\
-Nous rend les récompenses de la vie.
-
-[8]{.v} Vainqueur, les enfers terrassés,\
-Le Christ déploie ses trophées ;\
-Il ouvre le ciel\
-Et traîne en captif le roi des ténèbres.
-
-[9]{.v} Pour être toujours, ô Jésus,\
-La joie pascale de nos âmes,\
-Délivrez de la mort cruelle du péché\
-Ceux que Vous avez fait renaître à la vie.
-
-[10]{.v} Gloire soit à Dieu le Père,\
-Et au Fils qui ressuscita des morts\
-Et au Paraclet,\
-Pour les siècles éternels.\
-Amen.
-
-[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
-[12]{.v} R. Car le soir tombe, alléluia.
-
 ## {#ob9dd929ca8b .div}
 
 [1]{.v} V. Veuillez, Seigneur, bénir.\
@@ -2175,7 +2175,7 @@ De l’Épître du bienheureux Apôtre Jacques
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [Hymne]{.rubric}
@@ -2200,7 +2200,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\
@@ -2356,7 +2356,7 @@ De la deuxième Épître du bienheureux Apôtre Pierre
 [3]{.v} R. Ainsi soit-il.
 
 [4]{.v} [Leçon 2]{.rubric}\
-[C]{.rubric}’est pourquoi quand il dit : « Père, l’heure est venue, glorifiez votre Fils », il montre que le temps tout entier, et ce qu’il fera, et le moment où il fera et laissera faire, tout est disposé par celui qui n’est pas soumis au temps. Car ce qui doit arriver à chaque instant a ses causes efficientes dans la Sagesse de Dieu, dans laquelle il n’y a aucune succession de temps. Qu’on ne croie donc pas que cette heure est venue sous la pression du destin, mais au contraire par une ordonnance de Dieu. Ce n’est point non plus une nécessité imposée par les astres, qui a tissé la trame de la Passion du Christ, car il est inadmissible que les astres aient forcé de mourir le Créateur des astres.\
+C’est pourquoi quand il dit : « Père, l’heure est venue, glorifiez votre Fils », il montre que le temps tout entier, et ce qu’il fera, et le moment où il fera et laissera faire, tout est disposé par celui qui n’est pas soumis au temps. Car ce qui doit arriver à chaque instant a ses causes efficientes dans la Sagesse de Dieu, dans laquelle il n’y a aucune succession de temps. Qu’on ne croie donc pas que cette heure est venue sous la pression du destin, mais au contraire par une ordonnance de Dieu. Ce n’est point non plus une nécessité imposée par les astres, qui a tissé la trame de la Passion du Christ, car il est inadmissible que les astres aient forcé de mourir le Créateur des astres.\
 [5]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [6]{.v} R. Rendons grâces à Dieu.
 
@@ -2451,7 +2451,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\
@@ -2831,7 +2831,7 @@ De l’Épître du bienheureux Apôtre Jacques
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [Hymne]{.rubric}
@@ -2856,7 +2856,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\
@@ -2880,12 +2880,12 @@ Amen.
 
 [Hymne]{.rubric}
 
-[3]{.v} [L]{.rubric}’aurore empourpre le ciel,\
+[3]{.v} L’aurore empourpre le ciel,\
 L’air retentit de louanges,\
 Le monde triomphe dans l’allégresse,\
 L’enfer s’épouvante et frémit.
 
-[4]{.v} [C]{.rubric}’est l’heure où le Roi tout puissant,\
+[4]{.v} C’est l’heure où le Roi tout puissant,\
 Entraîne sur ses pas vers la lumière de vie,\
 L’armée des anciens pères affranchie des ténèbres,\
 Où la mort les retenait captifs.
@@ -2989,7 +2989,7 @@ De l’Épître du bienheureux Apôtre Jacques
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [Hymne]{.rubric}
@@ -3014,7 +3014,7 @@ Vous pousse à réparer nos malheurs ;\
 Et faites-nous jouir\
 De la bienheureuse lumière de Votre visage.
 
-[7]{.v} [Ô]{.rubric} Vous, guide et voie qui mènent aux cieux,\
+[7]{.v} Ô Vous, guide et voie qui mènent aux cieux,\
 Soyez le but de nos cœurs ;\
 Soyez la joie dans les larmes ;\
 Soyez la douce récompense de notre vie.\
@@ -3077,7 +3077,7 @@ Demeurant au ciel notre récompense,\
 Vous qui gouvernez l’univers créé,\
 Triomphant des joies du monde.
 
-[6]{.v} [D]{.rubric}’ici-bas, nous vous demandons instamment,\
+[6]{.v} D’ici-bas, nous vous demandons instamment,\
 Pardonnez toutes les offenses,\
 Élevez vers vous les cœurs,\
 Par la vertu de la céleste grâce.
@@ -3087,7 +3087,7 @@ Par la vertu de la céleste grâce.
 Vous écartiez de nous les châtiments mérités,\
 Vous rendiez les couronnes perdues.
 
-[8]{.v} [Ô]{.rubric} Jésus, gloire vous soit rendue\
+[8]{.v} Ô Jésus, gloire vous soit rendue\
 Qui, vainqueur, remontez dans les cieux,\
 Ainsi qu’au Père et au Saint-Esprit,\
 Dans les siècles éternels !\
@@ -3123,7 +3123,7 @@ Commencement de l’Épître du bienheureux Apôtre Jacques
 
 [Ac 1:1-2]{.rubric}
 
-[1]{.v} [J]{.rubric}’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
+[1]{.v} J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [℟.br.]{.rubric} Dieu s’est élevé au milieu des acclamations, \* Alléluia, alléluia.\

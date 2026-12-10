@@ -247,7 +247,7 @@ Qui avez produit le flambeau des jours\
 Vous avez préludé à l’origine de ce monde,\
 En allumant les premiers éclats de ces astres nouveaux.
 
-[4]{.v} [Ô]{.rubric} vous, qui nous apprenez à donner le nom de jour\
+[4]{.v} Ô vous, qui nous apprenez à donner le nom de jour\
 À l’espace qui s’étend du matin jusqu’au soir,\
 Un noir chaos menace encore de nous envelopper :\
 Écoutez nos prières, et voyez nos larmes.
@@ -446,7 +446,7 @@ Mais parce qu’auparavant il avait eu un autre pays, le pays des Chaldéens, d�
 [2]{.v} R. Nous en avons exulté et nous nous en sommes délectés.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu qui, offensé par la faute, êtes apaisé par la pénitence ; regardez favorablement les prières de votre peuple suppliant et détournez les coups de votre colère, que nous méritons par nos péchés.\
+Ô Dieu qui, offensé par la faute, êtes apaisé par la pénitence ; regardez favorablement les prières de votre peuple suppliant et détournez les coups de votre colère, que nous méritons par nos péchés.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -523,7 +523,7 @@ Lecture du saint Évangile selon saint Luc
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu qui, offensé par la faute, êtes apaisé par la pénitence ; regardez favorablement les prières de votre peuple suppliant et détournez les coups de votre colère, que nous méritons par nos péchés.\
+Ô Dieu qui, offensé par la faute, êtes apaisé par la pénitence ; regardez favorablement les prières de votre peuple suppliant et détournez les coups de votre colère, que nous méritons par nos péchés.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -723,7 +723,7 @@ Lecture du saint Évangile selon saint Marc
 
 [Livre 2, chapitre 28 sur le chapitre 6 de S. Marc, tome 4]{.rubric}
 
-[8]{.v} [L]{.rubric}’effort des disciples en train de ramer et le vent qui leur était contraire symbolisent les labeurs variés de la sainte Église qui, au milieu des flots d’un monde hostile et des souffles des esprits mauvais, s’efforce d’arriver au repos de la patrie céleste, comme à la sûre solidité de la côte. Le texte dit avec raison que la barque était au milieu de la mer et Jésus seul sur le rivage, car parfois l’Église est non seulement éprouvée, mais encore souillée par les persécutions des Gentils, si bien qu’il semblerait que son Rédempteur l’ait totalement abandonnée pour le moment.\
+[8]{.v} L’effort des disciples en train de ramer et le vent qui leur était contraire symbolisent les labeurs variés de la sainte Église qui, au milieu des flots d’un monde hostile et des souffles des esprits mauvais, s’efforce d’arriver au repos de la patrie céleste, comme à la sûre solidité de la côte. Le texte dit avec raison que la barque était au milieu de la mer et Jésus seul sur le rivage, car parfois l’Église est non seulement éprouvée, mais encore souillée par les persécutions des Gentils, si bien qu’il semblerait que son Rédempteur l’ait totalement abandonnée pour le moment.\
 [9]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [10]{.v} R. Rendons grâces à Dieu.
 
@@ -767,7 +767,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [Livre 2, chapitre 28 sur le chapitre 6 de S. Marc, tome 4]{.rubric}
 
-[9]{.v} [L]{.rubric}’effort des disciples en train de ramer et le vent qui leur était contraire symbolisent les labeurs variés de la sainte Église qui, au milieu des flots d’un monde hostile et des souffles des esprits mauvais, s’efforce d’arriver au repos de la patrie céleste, comme à la sûre solidité de la côte. Le texte dit avec raison que la barque était au milieu de la mer et Jésus seul sur le rivage, car parfois l’Église est non seulement éprouvée, mais encore souillée par les persécutions des Gentils, si bien qu’il semblerait que son Rédempteur l’ait totalement abandonnée pour le moment.\
+[9]{.v} L’effort des disciples en train de ramer et le vent qui leur était contraire symbolisent les labeurs variés de la sainte Église qui, au milieu des flots d’un monde hostile et des souffles des esprits mauvais, s’efforce d’arriver au repos de la patrie céleste, comme à la sûre solidité de la côte. Le texte dit avec raison que la barque était au milieu de la mer et Jésus seul sur le rivage, car parfois l’Église est non seulement éprouvée, mais encore souillée par les persécutions des Gentils, si bien qu’il semblerait que son Rédempteur l’ait totalement abandonnée pour le moment.\
 [10]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [11]{.v} R. Rendons grâces à Dieu.
 
@@ -868,7 +868,7 @@ Qui avez produit le flambeau des jours\
 Vous avez préludé à l’origine de ce monde,\
 En allumant les premiers éclats de ces astres nouveaux.
 
-[4]{.v} [Ô]{.rubric} vous, qui nous apprenez à donner le nom de jour\
+[4]{.v} Ô vous, qui nous apprenez à donner le nom de jour\
 À l’espace qui s’étend du matin jusqu’au soir,\
 Un noir chaos menace encore de nous envelopper :\
 Écoutez nos prières, et voyez nos larmes.
@@ -1090,12 +1090,12 @@ Annonce à tous, les veilles de la nuit\
 Déjà sa voix, guide des voyageurs,\
 Appelle la lumière du soleil.
 
-[5]{.v} [À]{.rubric} cette voix, l’étoile du matin stimulée,\
+[5]{.v} À cette voix, l’étoile du matin stimulée,\
 Vient dissiper les ténèbres de la nuit,\
 À cette voix, les esprits de mensonges,\
 Se retirent et cessent de nous tenter.
 
-[6]{.v} [À]{.rubric} cette voix, le nautonier reprend vigueur,\
+[6]{.v} À cette voix, le nautonier reprend vigueur,\
 Les flots se calment sur la mer,\
 À cette voix, le fondement de l’Église,\
 Pierre, en ses larmes a noyé son forfait.
@@ -1105,12 +1105,12 @@ Le coq réveille ceux qui sont couchés,\
 Il stimule les somnolents,\
 Il fait honte à ceux qui refusent de se lever.
 
-[8]{.v} [À]{.rubric} la voix du coq, l’espoir se ranime\
+[8]{.v} À la voix du coq, l’espoir se ranime\
 Et la santé revient aux malades ;\
 Le fer du larron se remet au fourreau,\
 La confiance renaît dans le cœur du pécheur.
 
-[9]{.v} [Ô]{.rubric} Jésus, nous succombons, jetez sur nous les yeux,\
+[9]{.v} Ô Jésus, nous succombons, jetez sur nous les yeux,\
 Et en nous regardant, corrigez-nous.\
 Votre regard rendra pur notre cœur\
 Et nos larmes laveront nos souillures.
@@ -1362,7 +1362,7 @@ Du Livre de la Genèse
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 6]{.rubric}\
-[C]{.rubric}’est pour condamner les autres hommes et nous manifester la bonté divine, que l’Écriture nous dit que Noé a trouvé grâce devant Dieu. On voit en même temps que l’homme juste n’est point noirci par les crimes des pécheurs, puisque Noé, loin de périr, est réservé pour être le père de toute une race. Il est loué, non pas à cause de la noblesse de sa naissance, mais à raison du mérite de sa justice et de sa sainteté. Ce qui fait la race de l’homme de bien, c’est la noblesse de ses vertus. Les familles humaines sont ennoblies par la noblesse de leur race, celle des âmes leur vient de leurs vertus. Une famille est illustre par la splendeur de sa race : c’est l’éclat des vertus qui, de sa grâce, illustre les âmes.\
+C’est pour condamner les autres hommes et nous manifester la bonté divine, que l’Écriture nous dit que Noé a trouvé grâce devant Dieu. On voit en même temps que l’homme juste n’est point noirci par les crimes des pécheurs, puisque Noé, loin de périr, est réservé pour être le père de toute une race. Il est loué, non pas à cause de la noblesse de sa naissance, mais à raison du mérite de sa justice et de sa sainteté. Ce qui fait la race de l’homme de bien, c’est la noblesse de ses vertus. Les familles humaines sont ennoblies par la noblesse de leur race, celle des âmes leur vient de leurs vertus. Une famille est illustre par la splendeur de sa race : c’est l’éclat des vertus qui, de sa grâce, illustre les âmes.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -1426,7 +1426,7 @@ Du livre de saint Ambroise, Évêque, sur le Patriarche Abraham
 
 [Livre 1, chapitre 2]{.rubric}
 
-[6]{.v} [C]{.rubric}’est un homme vraiment grand qu’Abraham, glorieux par la parure de beaucoup de vertus, et que la philosophie n’a jamais pu égaler, même par ses aspirations. Car en somme l’idéal de ses rêves est au-dessous de ce que cet homme a fait, et la foi en la simple vérité est plus grande que l’ambitieux mensonge de l’éloquence. Considérons donc ce que fut la dévotion dans cet homme. Car cette vertu tient le premier rang, en tant que fondement des autres, et c’est à bon droit que Dieu l’a exigée de lui tout d’abord en disant : « Sors de ton pays et de ta parenté et de la maison de ton père. » Il eût suffi de dire : « De ton pays. » Car c’était sortir en même temps de la parenté, sortir de la maison paternelle.\
+[6]{.v} C’est un homme vraiment grand qu’Abraham, glorieux par la parure de beaucoup de vertus, et que la philosophie n’a jamais pu égaler, même par ses aspirations. Car en somme l’idéal de ses rêves est au-dessous de ce que cet homme a fait, et la foi en la simple vérité est plus grande que l’ambitieux mensonge de l’éloquence. Considérons donc ce que fut la dévotion dans cet homme. Car cette vertu tient le premier rang, en tant que fondement des autres, et c’est à bon droit que Dieu l’a exigée de lui tout d’abord en disant : « Sors de ton pays et de ta parenté et de la maison de ton père. » Il eût suffi de dire : « De ton pays. » Car c’était sortir en même temps de la parenté, sortir de la maison paternelle.\
 [7]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [8]{.v} R. Rendons grâces à Dieu.
 
@@ -2409,12 +2409,12 @@ Annonce à tous, les veilles de la nuit\
 Déjà sa voix, guide des voyageurs,\
 Appelle la lumière du soleil.
 
-[5]{.v} [À]{.rubric} cette voix, l’étoile du matin stimulée,\
+[5]{.v} À cette voix, l’étoile du matin stimulée,\
 Vient dissiper les ténèbres de la nuit,\
 À cette voix, les esprits de mensonges,\
 Se retirent et cessent de nous tenter.
 
-[6]{.v} [À]{.rubric} cette voix, le nautonier reprend vigueur,\
+[6]{.v} À cette voix, le nautonier reprend vigueur,\
 Les flots se calment sur la mer,\
 À cette voix, le fondement de l’Église,\
 Pierre, en ses larmes a noyé son forfait.
@@ -2424,12 +2424,12 @@ Le coq réveille ceux qui sont couchés,\
 Il stimule les somnolents,\
 Il fait honte à ceux qui refusent de se lever.
 
-[8]{.v} [À]{.rubric} la voix du coq, l’espoir se ranime\
+[8]{.v} À la voix du coq, l’espoir se ranime\
 Et la santé revient aux malades ;\
 Le fer du larron se remet au fourreau,\
 La confiance renaît dans le cœur du pécheur.
 
-[9]{.v} [Ô]{.rubric} Jésus, nous succombons, jetez sur nous les yeux,\
+[9]{.v} Ô Jésus, nous succombons, jetez sur nous les yeux,\
 Et en nous regardant, corrigez-nous.\
 Votre regard rendra pur notre cœur\
 Et nos larmes laveront nos souillures.
@@ -2524,7 +2524,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [1]{.v} [on omet le deuxième Seigneur, exaucez ma prière]{.rubric}\
 Prions.\
-[Ô]{.rubric} Dieu qui, offensé par la faute, êtes apaisé par la pénitence ; regardez favorablement les prières de votre peuple suppliant et détournez les coups de votre colère, que nous méritons par nos péchés.\
+Ô Dieu qui, offensé par la faute, êtes apaisé par la pénitence ; regardez favorablement les prières de votre peuple suppliant et détournez les coups de votre colère, que nous méritons par nos péchés.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [2]{.v} R. Ainsi soit-il.
 

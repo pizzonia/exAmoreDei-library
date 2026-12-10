@@ -442,7 +442,7 @@ Come think that the glorification of the Son by the Father was that “He spared
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who dost every year gladden us by the solemn memorial of thine Apostles Philip and James, grant us grace, we beseech thee, not only to rejoice because of their worthy deeds, but also to tread in their footsteps.\
+O God, Who dost every year gladden us by the solemn memorial of thine Apostles Philip and James, grant us grace, we beseech thee, not only to rejoice because of their worthy deeds, but also to tread in their footsteps.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -610,7 +610,7 @@ Amen.
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty and everlasting God, grant that our will be ever meekly subject unto thy will, and our heart ever honestly ready to serve thy majesty.\
+O Almighty and everlasting God, grant that our will be ever meekly subject unto thy will, and our heart ever honestly ready to serve thy majesty.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -862,7 +862,7 @@ From the Holy Gospel according to Mark
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
+O God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1070,6 +1070,60 @@ The great Athanasius said clearly: Mary is not only the Mother of God, but also 
 [10]{.v} V. Hail, Mother of Christ, sharing in his passion, Queen of all the world.\
 [11]{.v} R. And thine own soul a sword shall pierce. Alleluia.
 
+## Chapter Hymn Verse {#o3de5c7c4bab .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Jas 1:22-24]{.rubric}
+
+[1]{.v} My beloved: But be ye doers of the word, and not hearers only, deceiving your own selves. For if a man be a hearer of the word, and not a doer, he shall be compared to a man beholding his own countenance in a glass. For he beheld himself, and went his way, and presently forgot what manner of man he was.\
+[2]{.v} R. Thanks be to God.
+
+[3]{.v} [Hymn]{.rubric}[{Doxology: Pasch}]{.rubric}\
+At the Lamb’s high feast we sing\
+Praise to our victorious King,\
+Who hath washed us in the tide\
+Flowing from his piercèd side.
+
+[4]{.v} Praise we him whose love divine\
+Gives the guests his blood for wine,\
+Gives his body for the feast,\
+Love the victim, love the priest.
+
+[5]{.v} Where the paschal blood is poured,\
+Death’s dark angel sheathes his sword;\
+Israel’s hosts triumphant go\
+Through the wave that drowns the foe.
+
+[6]{.v} Christ, the Lamb whose blood was shed,\
+Paschal victim, paschal bread;\
+With sincerity and love\
+Eat we manna from above.
+
+[7]{.v} Mighty victim from the sky,\
+Powers of hell beneath thee lie;\
+Death is conquered in the fight;\
+Thou hast brought us life and light.
+
+[8]{.v} Now thy banner thou dost wave;\
+Vanquished Satan and the grave;\
+Angels join his praise to tell —\
+See o’erthrown the prince of hell.
+
+[9]{.v} Paschal triumph, paschal joy,\
+Only sin can this destroy;\
+From the death of sin set free,\
+Souls re-born, dear Lord, in Thee.
+
+[10]{.v} Hymns of glory, songs of praise,\
+Father, unto Thee we raise;\
+Risen Lord, all praise to Thee,\
+Ever with the Spirit be\
+Amen.
+
+[11]{.v} V. Stay with us, O Lord, alleluia.\
+[12]{.v} R. Because it is towards evening, alleluia.
+
 ## {#o3f4858734f7 .div}
 
 [1]{.v} [Ant.]{.rubric} The Lord in Sion, alleluia: is great and high, alleluia.
@@ -1267,60 +1321,6 @@ Ascending o'er the stars today;\
 All glory, as is ever meet,\
 To Father and to Paraclete.\
 Amen.
-
-## Chapter Hymn Verse {#o517ac184ee7 .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Jas 1:22-24]{.rubric}
-
-[1]{.v} My beloved: But be ye doers of the word, and not hearers only, deceiving your own selves. For if a man be a hearer of the word, and not a doer, he shall be compared to a man beholding his own countenance in a glass. For he beheld himself, and went his way, and presently forgot what manner of man he was.\
-[2]{.v} R. Thanks be to God.
-
-[3]{.v} [Hymn]{.rubric}[{Doxology: Pasch}]{.rubric}\
-At the Lamb’s high feast we sing\
-Praise to our victorious King,\
-Who hath washed us in the tide\
-Flowing from his piercèd side.
-
-[4]{.v} Praise we him whose love divine\
-Gives the guests his blood for wine,\
-Gives his body for the feast,\
-Love the victim, love the priest.
-
-[5]{.v} Where the paschal blood is poured,\
-Death’s dark angel sheathes his sword;\
-Israel’s hosts triumphant go\
-Through the wave that drowns the foe.
-
-[6]{.v} Christ, the Lamb whose blood was shed,\
-Paschal victim, paschal bread;\
-With sincerity and love\
-Eat we manna from above.
-
-[7]{.v} Mighty victim from the sky,\
-Powers of hell beneath thee lie;\
-Death is conquered in the fight;\
-Thou hast brought us life and light.
-
-[8]{.v} Now thy banner thou dost wave;\
-Vanquished Satan and the grave;\
-Angels join his praise to tell —\
-See o’erthrown the prince of hell.
-
-[9]{.v} Paschal triumph, paschal joy,\
-Only sin can this destroy;\
-From the death of sin set free,\
-Souls re-born, dear Lord, in Thee.
-
-[10]{.v} Hymns of glory, songs of praise,\
-Father, unto Thee we raise;\
-Risen Lord, all praise to Thee,\
-Ever with the Spirit be\
-Amen.
-
-[11]{.v} V. Stay with us, O Lord, alleluia.\
-[12]{.v} R. Because it is towards evening, alleluia.
 
 ## {#o51e000affe8 .div}
 
@@ -1666,6 +1666,41 @@ Then it was that a better instructed faith began intellectually to approach the 
 
 [9]{.v} V. I ascend to my Father and to your Father, alleluia.\
 [10]{.v} R. To my God and your God, alleluia.
+
+## Chapter Hymn Verse {#o6822d2e1d65 .div}
+
+[{from the Proper of Saints}]{.rubric}
+
+[Sir 24:5; 24:7]{.rubric}
+
+[1]{.v} I came out of the mouth of the most High, the firstborn before all creatures: I dwelt in the highest places, and my throne is in a pillar of a cloud.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} O glorious lady! throned on high\
+Above the star-illumined sky;\
+Thereto ordained, thy bosom lent\
+To thy Creator nourishment.
+
+[4]{.v} Through thy sweet offspring we receive\
+The bliss once lost through hapless Eve;\
+And heaven to mortals open lies\
+Now thou art portal of the skies.
+
+[5]{.v} Thou art the door of heaven's high King,\
+Light's gateway fair and glistering;\
+Life through a Virgin is restored;\
+Ye ransomed nations, praise the Lord!
+
+[6]{.v} All honour, laud, and glory be,\
+O Jesu, Virgin-born, to thee;\
+All glory, as is ever meet,\
+To Father and to Paraclete.\
+Amen.
+
+[7]{.v} V. The Virgin Mary ascended to heaven. Alleluia.\
+[8]{.v} R. With Christ she reigns for ever. Alleluia.
 
 ## {#o68f0ae1fbf7 .div}
 
@@ -2164,7 +2199,7 @@ But if he hath utterly broken his promise, if he hath fallen away to work iniqui
 
 [Sir 24:5; 24:7]{.rubric}
 
-[1]{.v} [I]{.rubric} came out of the mouth of the most High, the firstborn before all creatures: I dwelt in the highest places, and my throne is in a pillar of a cloud.\
+[1]{.v} I came out of the mouth of the most High, the firstborn before all creatures: I dwelt in the highest places, and my throne is in a pillar of a cloud.\
 [2]{.v} R. Thanks be to God.
 
 [Hymn]{.rubric}
@@ -2257,7 +2292,7 @@ But filled her soul with prayer's sweet food:\
 In other worlds she tastes the bliss\
 For which she left the joys of this.
 
-[6]{.v} [O]{.rubric} Christ, the strength of all the strong;\
+[6]{.v} O Christ, the strength of all the strong;\
 To whom our holiest deeds belong!\
 Through her prevailing prayers on high,\
 In mercy hear thy people's cry!
@@ -2277,7 +2312,7 @@ Amen.
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
+O God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -2337,7 +2372,7 @@ From the Sermons of Pope St. Leo the Great.
 
 [Sir 24:5; 24:7]{.rubric}
 
-[1]{.v} [I]{.rubric} came out of the mouth of the most High, the firstborn before all creatures: I dwelt in the highest places, and my throne is in a pillar of a cloud.\
+[1]{.v} I came out of the mouth of the most High, the firstborn before all creatures: I dwelt in the highest places, and my throne is in a pillar of a cloud.\
 [2]{.v} R. Thanks be to God.
 
 [3]{.v} [℟.br.]{.rubric} Hail, queen of mercy, \* Alleluia, alleluia.\
@@ -2388,7 +2423,7 @@ From the Sermons of Pope St. Leo the Great.
 
 [{Doxology: Asc}]{.rubric}
 
-[1]{.v} [O]{.rubric} God of truth, O Lord of might,\
+[1]{.v} O God of truth, O Lord of might,\
 Who orderest time and change aright,\
 Who send’st the early morning ray,\
 And light’st the glow of perfect day:
@@ -2658,7 +2693,7 @@ The wounds that shine as stars on high,\
 And, wondering, faithful witness bear,\
 And all that they have seen declare.
 
-[5]{.v} [O]{.rubric} Christ, most loving King, we pray,\
+[5]{.v} O Christ, most loving King, we pray,\
 Possess our inmost hearts today,\
 While grateful lips with glad acclaim\
 Sing fervent praises to thy name.
@@ -3044,7 +3079,7 @@ Continuation of the Holy Gospel according to John
 [2]{.v} R. Let heaven and earth rejoice, alleluia.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
+O God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3092,41 +3127,6 @@ But as for us, dearly beloved brethren, we are the real philosophers, whose wisd
 [10]{.v} \* There was a noise as of many waters the clouds sent out a sound, alleluia, alleluia, alleluia.\
 [11]{.v} V. thy lightnings lightened the world the earth saw it and shook.\
 [12]{.v} R. There was a noise as of many waters the clouds sent out a sound, alleluia, alleluia, alleluia.
-
-## Chapter Hymn Verse {#obfb0a214178 .div}
-
-[{from the Proper of Saints}]{.rubric}
-
-[Sir 24:5; 24:7]{.rubric}
-
-[1]{.v} [I]{.rubric} came out of the mouth of the most High, the firstborn before all creatures: I dwelt in the highest places, and my throne is in a pillar of a cloud.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} [O]{.rubric} glorious lady! throned on high\
-Above the star-illumined sky;\
-Thereto ordained, thy bosom lent\
-To thy Creator nourishment.
-
-[4]{.v} Through thy sweet offspring we receive\
-The bliss once lost through hapless Eve;\
-And heaven to mortals open lies\
-Now thou art portal of the skies.
-
-[5]{.v} Thou art the door of heaven's high King,\
-Light's gateway fair and glistering;\
-Life through a Virgin is restored;\
-Ye ransomed nations, praise the Lord!
-
-[6]{.v} All honour, laud, and glory be,\
-O Jesu, Virgin-born, to thee;\
-All glory, as is ever meet,\
-To Father and to Paraclete.\
-Amen.
-
-[7]{.v} V. The Virgin Mary ascended to heaven. Alleluia.\
-[8]{.v} R. With Christ she reigns for ever. Alleluia.
 
 ## {#oc13173aea09 .div}
 
@@ -3406,7 +3406,7 @@ Amen.
 [2]{.v} R. Let heaven and earth rejoice, alleluia.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, of Whom it cometh that the minds of thy faithful people be all of one will, grant unto the same thy people that they may love the thing which Thou commandest, and desire that which Thou dost promise, that so, amid the sundry and manifold changes of the world, our hearts may surely there be fixed, where true joys are to be found.\
+O God, of Whom it cometh that the minds of thy faithful people be all of one will, grant unto the same thy people that they may love the thing which Thou commandest, and desire that which Thou dost promise, that so, amid the sundry and manifold changes of the world, our hearts may surely there be fixed, where true joys are to be found.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3443,7 +3443,7 @@ From the Holy Gospel according to Mark
 
 [29th on the Gospels]{.rubric}
 
-[8]{.v} [I]{.rubric} may be allowed to say that the disciples' slowness to believe that the Lord had indeed risen from the dead, was not so much their weakness as our strength. In consequence of their doubts, the fact of the Resurrection was demonstrated by many infallible proofs. These proofs we read and acknowledge. What then assureth our faith, if not their doubt? For my part, I put my trust in Thomas, who doubted long, much more than in Mary Magdalene, who believed at once. Through his doubting, he came actually to handle the holes of the Wounds, and thereby closed up any wound of doubt in our hearts.\
+[8]{.v} I may be allowed to say that the disciples' slowness to believe that the Lord had indeed risen from the dead, was not so much their weakness as our strength. In consequence of their doubts, the fact of the Resurrection was demonstrated by many infallible proofs. These proofs we read and acknowledge. What then assureth our faith, if not their doubt? For my part, I put my trust in Thomas, who doubted long, much more than in Mary Magdalene, who believed at once. Through his doubting, he came actually to handle the holes of the Wounds, and thereby closed up any wound of doubt in our hearts.\
 [9]{.v} V. But thou, O Lord, have mercy upon us.\
 [10]{.v} R. Thanks be to God.
 
@@ -3773,7 +3773,7 @@ When they hear the voice of temptation inviting to deadly sin, but are not drawn
 
 [{from the Common or Feast}]{.rubric}
 
-[1]{.v} [O]{.rubric} God, of those that fought thy fight,\
+[1]{.v} O God, of those that fought thy fight,\
 Portion, and prize, and crown of light,\
 Break every bond of sin and shame\
 As now we praise thy martyr's name.
@@ -3878,7 +3878,7 @@ Amen.
 
 [{Doxology: Asc}]{.rubric}
 
-[1]{.v} [O]{.rubric} strength and stay upholding all creation,\
+[1]{.v} O strength and stay upholding all creation,\
 Who ever dost thyself unmoved abide,\
 Yet day by day the light in due gradation\
 From hour to hour through all its changes guide:
@@ -3893,28 +3893,6 @@ Ascending o’er the stars to-day;\
 All glory, as is ever meet,\
 To Father and to Paraclete.\
 Amen.
-
-## {#oe5cc06be306 .div}
-
-[2]{.v} V. Grant, Lord, a blessing.\
-[3]{.v} [Benediction.]{.rubric} May the Spirit's fire Divine in our hearts enkindled shine.\
-[4]{.v} R. Amen.
-
-[5]{.v} [Reading 6]{.rubric}\
-From the Encyclical Letter of Pope Pius XII
-
-[Ad cæli Reginam, diei 11 Octobris 1954]{.rubric}
-
-[6]{.v} From the documents of ancient Christianity, from the prayers of the liturgy, from the innate religious sense of the Christian people, from works of art, from all sides we gather witnesses which assert that the Virgin Mother of God excelleth in queenly dignity. And we have set forth the reasons which sacred theology deduces from the treasury of divine faith to confirm the same truth. All these witnesses form a sort of chorus, proclaiming far and wide the supreme queenly honour granted to the Mother of God and man, who is above all created things and exalted over the choirs of Angels to reign in heaven. Thus it is that after mature and thoughtful consideration we have been persuaded that great benefits would flow to the Church if, like a light that illumines more brightly when placed in its stand, this solidly proved truth were to shine out more clearly to all, and so, by Our Apostolic Authority, we decree and institute the feast of Mary, Queen, which is to be celebrated every year on the thirty-first day of May throughout the world.\
-[7]{.v} V. But thou, O Lord, have mercy upon us.\
-[8]{.v} R. Thanks be to God.
-
-[9]{.v} R. A great sign appeared in heaven:\
-[10]{.v} \* A woman clothed with the sun, and the moon was under her feet, and upon her head a crown of twelve stars. Alleluia.\
-[11]{.v} V. Whose Son reigneth forever.\
-[12]{.v} R. A woman clothed with the sun, and the moon was under her feet, and upon her head a crown of twelve stars. Alleluia.\
-[13]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
-[14]{.v} R. A woman clothed with the sun, and the moon was under her feet, and upon her head a crown of twelve stars. Alleluia.
 
 ## {#oe5d63b67143 .div}
 
@@ -4150,7 +4128,7 @@ From the Holy Gospel according to John
 [4]{.v} R. Amen.
 
 [5]{.v} [Reading 6]{.rubric}\
-[I]{.rubric} tell you how grievous an outrage against God it is not to believe in the resurrection. If we shall not rise again, then did Christ die in vain, then is Christ not risen. For if \[if He rose at all,\] He rose for us, and if He had not us to rise for, then He is plainly not risen. In Him the world, in Him the heavens, in Him the earth rose again. For there shall be “a new heaven, and a new earth” [Apoc. xxi. 1.]{.rubric} For Himself He needed not to rise Whom the bands of death held not. For although He died as Man, yet was He free in the netherworld itself. Wouldest thou hear how free? “I am as a man that hath no strength, free among the dead” [Ps. lxxxvii. 6.]{.rubric} O how free Who was able to take up his life again at will [John x. 18]{.rubric}, even as it is written that He said “Destroy this Temple, and in three days I will raise it up” [John ii. 19.]{.rubric} O how free Who descended into hell only to redeem others therefrom.\
+I tell you how grievous an outrage against God it is not to believe in the resurrection. If we shall not rise again, then did Christ die in vain, then is Christ not risen. For if \[if He rose at all,\] He rose for us, and if He had not us to rise for, then He is plainly not risen. In Him the world, in Him the heavens, in Him the earth rose again. For there shall be “a new heaven, and a new earth” [Apoc. xxi. 1.]{.rubric} For Himself He needed not to rise Whom the bands of death held not. For although He died as Man, yet was He free in the netherworld itself. Wouldest thou hear how free? “I am as a man that hath no strength, free among the dead” [Ps. lxxxvii. 6.]{.rubric} O how free Who was able to take up his life again at will [John x. 18]{.rubric}, even as it is written that He said “Destroy this Temple, and in three days I will raise it up” [John ii. 19.]{.rubric} O how free Who descended into hell only to redeem others therefrom.\
 [6]{.v} V. But thou, O Lord, have mercy upon us.\
 [7]{.v} R. Thanks be to God.
 
@@ -4196,7 +4174,7 @@ From the Holy Gospel according to John
 [2]{.v} R. Because it is towards evening, alleluia.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
+O God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -4258,6 +4236,28 @@ From the Holy Gospel according to Mark
 [12]{.v} \* That He may abide with you for ever, even the Spirit of truth. Alleluia.\
 [13]{.v} V. For if I go not away, the Comforter will not come unto you; but if I depart, I will send Him unto you.\
 [14]{.v} R. That He may abide with you for ever, even the Spirit of truth. Alleluia.
+
+## {#of5772aa165e .div}
+
+[2]{.v} V. Grant, Lord, a blessing.\
+[3]{.v} [Benediction.]{.rubric} May the Spirit's fire Divine in our hearts enkindled shine.\
+[4]{.v} R. Amen.
+
+[5]{.v} [Reading 6]{.rubric}\
+From the Encyclical Letter of Pope Pius XII
+
+[Ad cæli Reginam, diei 11 Octobris 1954]{.rubric}
+
+[6]{.v} From the documents of ancient Christianity, from the prayers of the liturgy, from the innate religious sense of the Christian people, from works of art, from all sides we gather witnesses which assert that the Virgin Mother of God excelleth in queenly dignity. And we have set forth the reasons which sacred theology deduces from the treasury of divine faith to confirm the same truth. All these witnesses form a sort of chorus, proclaiming far and wide the supreme queenly honour granted to the Mother of God and man, who is above all created things and exalted over the choirs of Angels to reign in heaven. Thus it is that after mature and thoughtful consideration we have been persuaded that great benefits would flow to the Church if, like a light that illumines more brightly when placed in its stand, this solidly proved truth were to shine out more clearly to all, and so, by Our Apostolic Authority, we decree and institute the feast of Mary, Queen, which is to be celebrated every year on the thirty-first day of May throughout the world.\
+[7]{.v} V. But thou, O Lord, have mercy upon us.\
+[8]{.v} R. Thanks be to God.
+
+[9]{.v} R. A great sign appeared in heaven:\
+[10]{.v} \* A woman clothed with the sun, and the moon was under her feet, and upon her head a crown of twelve stars. Alleluia.\
+[11]{.v} V. Whose Son reigneth forever.\
+[12]{.v} R. A woman clothed with the sun, and the moon was under her feet, and upon her head a crown of twelve stars. Alleluia.\
+[13]{.v} V. Glory be to the Father, and to the Son, \* and to the Holy Ghost.\
+[14]{.v} R. A woman clothed with the sun, and the moon was under her feet, and upon her head a crown of twelve stars. Alleluia.
 
 ## Chapter Hymn Verse {#of5f8bb3b1ae .div}
 

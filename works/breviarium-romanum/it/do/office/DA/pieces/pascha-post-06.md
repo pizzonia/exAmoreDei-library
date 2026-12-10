@@ -87,7 +87,7 @@ di conoscere anche il Figlio e,\
 che tu sei lo Spirito che procede dall'uno e dall'altro,\
 di crederlo in ogni tempo.
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -159,7 +159,7 @@ aveva la figura d'una lingua,\
 perché fosser nelle parole eloquenti\
 e nella carità ferventi.
 
-[5]{.v} [D]{.rubric}'ognun la lingua parlano;\
+[5]{.v} D'ognun la lingua parlano;\
 stupiscono le turbe dei Gentili,\
 e credono ebbri di vino\
 quelli che lo Spirito di sé avea ripieni.
@@ -174,12 +174,12 @@ con volto preghiam dimesso:\
 i doni discesi dal cielo\
 comunicaci del tuo Spirito.
 
-[8]{.v} [E]{.rubric} come i sacri petti\
+[8]{.v} E come i sacri petti\
 riempisti colla tua grazia:\
 così rimetti a noi le colpe\
 e dacci tempi tranquilli.
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -227,7 +227,7 @@ Lettura del santo Vangelo secondo Luca
 
 [Libro 6 al capo 9 di Luca]{.rubric}
 
-[8]{.v} [I]{.rubric} precetti evangelici ci insegnano come deve essere colui che annunzia il regno di Dio: senza bastone, senza bisaccia, senza calzatura, senza pane, senza denaro, cioè ch'egli non cerchi né gli aiuti né gli appoggi del mondo, ma che, forte della sua fede, pensi che tanto più troverà queste cose quanto meno le cercherà. Queste stesse parole si possono, se vuolsi, intendere anche come un insegnamento a spiritualizzare gli affetti del nostro cuore: il cuore, infatti, sembra spogliarsi come d'una veste materiale, allorquando, non contento di respingere l'ambizione e disprezzare le ricchezze, rinunzia ancora alle seduzioni della carne. Ai predicatori del Vangelo è dato prima di tutto il precetto generale di portare la pace, di conservare la costanza, di osservare le leggi che impone l'ospitalità: poi si afferma essere disdicevole per un predicatore del regno celeste di correre di casa in casa, e misconoscere le leggi dell'inviolabile ospitalità.\
+[8]{.v} I precetti evangelici ci insegnano come deve essere colui che annunzia il regno di Dio: senza bastone, senza bisaccia, senza calzatura, senza pane, senza denaro, cioè ch'egli non cerchi né gli aiuti né gli appoggi del mondo, ma che, forte della sua fede, pensi che tanto più troverà queste cose quanto meno le cercherà. Queste stesse parole si possono, se vuolsi, intendere anche come un insegnamento a spiritualizzare gli affetti del nostro cuore: il cuore, infatti, sembra spogliarsi come d'una veste materiale, allorquando, non contento di respingere l'ambizione e disprezzare le ricchezze, rinunzia ancora alle seduzioni della carne. Ai predicatori del Vangelo è dato prima di tutto il precetto generale di portare la pace, di conservare la costanza, di osservare le leggi che impone l'ospitalità: poi si afferma essere disdicevole per un predicatore del regno celeste di correre di casa in casa, e misconoscere le leggi dell'inviolabile ospitalità.\
 [9]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [10]{.v} R. Grazie a Dio.
 
@@ -383,7 +383,7 @@ Togli l'ardor nocivo,\
 Dona salute ai corpi\
 E vera pace ai cuori.
 
-[3]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[3]{.v} A Dio Padre sia gloria,\
 e al Figlio che risuscitò da morte,\
 e allo Spirito Santo,\
 per i secoli dei secoli.\
@@ -437,7 +437,7 @@ ecco risponde Pietro,\
 e mostra che i perfidi mentiscono,\
 lo mostra colla testimonianza di Gioele (Joël. 2, 28).
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -542,7 +542,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 2]{.rubric}\
-[L]{.rubric}'aver il Signore cominciato a operare le due guarigioni di sabato significa ch'egli voleva cominciare la creazione del nuovo uomo lo stesso giorno che terminò l'antica creazione: e mostra fin da principio che il Figlio di Dio non è soggetto alla legge, ma è al disopra della legge: e ch'egli non aboliva la legge, ma la compiva. Infatti il mondo non è stato fatto per mezzo della legge, ma del verbo, siccome leggiamo: «Dal Verbo del Signore sono stati fatti i cieli» [Ps. 32, 6]{.rubric}. La legge dunque non viene abolita, ma si completa: così che si rinnovi l'umanità decaduta. Onde anche l'Apostolo dice: «Spogliandovi dell'uomo vecchio, rivestitevi del nuovo che è stato creato secondo Dio» [Coloss. 3, 9]{.rubric}.\
+L'aver il Signore cominciato a operare le due guarigioni di sabato significa ch'egli voleva cominciare la creazione del nuovo uomo lo stesso giorno che terminò l'antica creazione: e mostra fin da principio che il Figlio di Dio non è soggetto alla legge, ma è al disopra della legge: e ch'egli non aboliva la legge, ma la compiva. Infatti il mondo non è stato fatto per mezzo della legge, ma del verbo, siccome leggiamo: «Dal Verbo del Signore sono stati fatti i cieli» [Ps. 32, 6]{.rubric}. La legge dunque non viene abolita, ma si completa: così che si rinnovi l'umanità decaduta. Onde anche l'Apostolo dice: «Spogliandovi dell'uomo vecchio, rivestitevi del nuovo che è stato creato secondo Dio» [Coloss. 3, 9]{.rubric}.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -560,7 +560,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che quest'oggi colla luce dello Spirito Santo hai ammaestrato i cuori dei fedeli: dà a noi di gustare ciò che secondo il medesimo Spirito è bene, e di godere sempre della sua consolazione.\
+O Dio, che quest'oggi colla luce dello Spirito Santo hai ammaestrato i cuori dei fedeli: dà a noi di gustare ciò che secondo il medesimo Spirito è bene, e di godere sempre della sua consolazione.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con il medesimo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -684,7 +684,7 @@ Sermone di san Marco Vescovo
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, fortezza di quelli che sperano in te, ascolta propizio le nostre preghiere: e siccome senza di te nulla può l'umana debolezza, concedici l'aiuto della tua grazia; affinché nell'eseguire i tuoi comandamenti, ti piacciamo e colla volontà e coll'opera.\
+O Dio, fortezza di quelli che sperano in te, ascolta propizio le nostre preghiere: e siccome senza di te nulla può l'umana debolezza, concedici l'aiuto della tua grazia; affinché nell'eseguire i tuoi comandamenti, ti piacciamo e colla volontà e coll'opera.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1085,7 +1085,7 @@ Siccome il nostro Redentore è asceso in cielo, adesso giudica tutte le cose e a
 
 [Atti 2:6]{.rubric}
 
-[1]{.v} [E]{.rubric} udito quel rumore, accorsero in folla, e rimasero attoniti perché ciascuno li udiva parlare nella propria lingua.\
+[1]{.v} E udito quel rumore, accorsero in folla, e rimasero attoniti perché ciascuno li udiva parlare nella propria lingua.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Lo Spirito Paraclito, \* Alleluia, alleluia.\
@@ -1200,7 +1200,7 @@ ecco risponde Pietro,\
 e mostra che i perfidi mentiscono,\
 lo mostra colla testimonianza di Gioele (Joël. 2, 28).
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -1378,7 +1378,7 @@ Ma se questo precetto sui doveri dell'ospitalità, nel suo senso letterale, è d
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 3]{.rubric}\
-[E]{.rubric} bene a proposito cominciò (le sue guarigioni) di sabato, per mostrare ch'egli è il Creatore che ordina e concatena le opere sue, e continua qui l'opera ch'egli stesso aveva già cominciato: come un architetto che disponendosi a rinnovare una casa, comincia a demolire il vecchio non dalle fondamenta ma dall'alto. Così egli mette mano prima là (cioè il giorno) dove aveva lasciato: quindi comincia dalle cose minori per giungere alle maggiori. Liberare dal demonio lo possono anche gli uomini, ma in nome di Dio: comandare ai morti di risorgere appartiene solo alla potenza divina. Forse anche questa donna, suocera di Simone e Andrea, era la figura della nostra carne che languiva per le varie febbri delle sue colpe, consumata da' desideri smodati, dalle sue diverse passioni. Direi che un affetto (disordinato) non è minor febbre di quella che fa sentire il calore (nel corpo). L'una brucia l'anima, l'altra il corpo. Infatti nostra febbre è l'avarizia: nostra febbre è la cupidigia: nostra febbre è la lussuria: nostra febbre è l'ambizione: nostra febbre è l'iracondia.\
+E bene a proposito cominciò (le sue guarigioni) di sabato, per mostrare ch'egli è il Creatore che ordina e concatena le opere sue, e continua qui l'opera ch'egli stesso aveva già cominciato: come un architetto che disponendosi a rinnovare una casa, comincia a demolire il vecchio non dalle fondamenta ma dall'alto. Così egli mette mano prima là (cioè il giorno) dove aveva lasciato: quindi comincia dalle cose minori per giungere alle maggiori. Liberare dal demonio lo possono anche gli uomini, ma in nome di Dio: comandare ai morti di risorgere appartiene solo alla potenza divina. Forse anche questa donna, suocera di Simone e Andrea, era la figura della nostra carne che languiva per le varie febbri delle sue colpe, consumata da' desideri smodati, dalle sue diverse passioni. Direi che un affetto (disordinato) non è minor febbre di quella che fa sentire il calore (nel corpo). L'una brucia l'anima, l'altra il corpo. Infatti nostra febbre è l'avarizia: nostra febbre è la cupidigia: nostra febbre è la lussuria: nostra febbre è l'ambizione: nostra febbre è l'iracondia.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -1477,7 +1477,7 @@ e conosciamo anche il Figlio,\
 e crediamo in ogni tempo\
 che sei Io Spirito di entrambi.
 
-[7]{.v} [A]{.rubric} Dio Padre sia gloria\
+[7]{.v} A Dio Padre sia gloria\
 e al Figlio che risuscitò da morte,\
 e allo Spirito Santo,\
 per tutti i secoli.\
@@ -1556,7 +1556,7 @@ Lettura del santo Vangelo secondo Giovanni
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 6]{.rubric}\
-[I]{.rubric} custodi del cielo gli corrono incontro e fanno aprire le porte, affinché egli rientri in possesso della sua gloria antica. Ma essi non riconoscono questo Dio, che s'è rivestito dell'abbietto indumento della nostra vita, e le cui vesti sono rosse per essere passato attraverso il torchio dei mali dell'umanità. Ond'è ch'essi interrogano di nuovo quelli che l'accompagnano con queste parole: «Chi è questo Re della gloria?» E non si risponde più: «Il forte e potente nella battaglia»; ma: «Il Signore degli eserciti» [Ps. 23, 10]{.rubric} che ha ottenuto il principato del mondo, che ha riunito tutto in se stesso come in un compendio, che ha ristabilito ; tutte le cose nel loro primiero stato: «questo è il Re della gloria».\
+I custodi del cielo gli corrono incontro e fanno aprire le porte, affinché egli rientri in possesso della sua gloria antica. Ma essi non riconoscono questo Dio, che s'è rivestito dell'abbietto indumento della nostra vita, e le cui vesti sono rosse per essere passato attraverso il torchio dei mali dell'umanità. Ond'è ch'essi interrogano di nuovo quelli che l'accompagnano con queste parole: «Chi è questo Re della gloria?» E non si risponde più: «Il forte e potente nella battaglia»; ma: «Il Signore degli eserciti» [Ps. 23, 10]{.rubric} che ha ottenuto il principato del mondo, che ha riunito tutto in se stesso come in un compendio, che ha ristabilito ; tutte le cose nel loro primiero stato: «questo è il Re della gloria».\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -1669,7 +1669,7 @@ di conoscere anche il Figlio e,\
 che tu sei lo Spirito che procede dall'uno e dall'altro,\
 di crederlo in ogni tempo.
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -1677,36 +1677,6 @@ Amen.
 
 [10]{.v} V. Parlavano gli Apostoli in varie lingue, alleluia.\
 [11]{.v} R. Delle grandezze di Dio, alleluia.
-
-## Capitolo Inno Verso {#o69fa8008de7 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Già si nasconde l'infuocato sole:\
-tu, luce perenne,\
-Unità e Trinità beata,\
-infondi luce nei nostri cuori.
-
-[4]{.v} Te al mattino con il cantico della lode,\
-te alla sera supplichiamo,\
-affinché ti degni concederci\
-di lodarti tra i celesti.
-
-[5]{.v} Al Padre, al Figlio\
-e a te , o Spirito Santo,\
-come fu in passato,\
-così sia gloria continua per tutti i secoli.\
-Amen.
-
-[6]{.v} V. Benediciamo il Padre e il Figlio e lo Spirito Santo.\
-[7]{.v} R. Lodiamolo e sopraesaltiamolo per i secoli.
 
 ## Orazione {#o6b4dc989adb .div}
 
@@ -1796,7 +1766,7 @@ Come Giuseppe venduto dai fratelli figurò nostro Signore venduto: così Enoch t
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 5]{.rubric}\
-[E]{.rubric} perché colui che contiene in sé tutte le cose, si accomoda, dovunque trovasi, alla capacità di chi lo riceve (non solamente, infatti, si fa uomo cogli uomini, ma anche quand'è cogli Angeli si abbassa al loro modo di conversare) perciò i portieri del cielo domandano: «Chi è questo Re della gloria» [Ps. 23, 8.]{.rubric}. (Gli altri Angeli) rispondono loro e dicono ch'egli è il forte e potente nella battaglia, quegli che doveva combattere contro colui che teneva la natura umana prigioniera nella sua schiavitù, e doveva rovesciare colui che aveva l'impero della morte: così che, dopo aver superato questo terribilissimo nemico, potesse affrancare il genere umano e dargli la libertà e la pace.\
+E perché colui che contiene in sé tutte le cose, si accomoda, dovunque trovasi, alla capacità di chi lo riceve (non solamente, infatti, si fa uomo cogli uomini, ma anche quand'è cogli Angeli si abbassa al loro modo di conversare) perciò i portieri del cielo domandano: «Chi è questo Re della gloria» [Ps. 23, 8.]{.rubric}. (Gli altri Angeli) rispondono loro e dicono ch'egli è il forte e potente nella battaglia, quegli che doveva combattere contro colui che teneva la natura umana prigioniera nella sua schiavitù, e doveva rovesciare colui che aveva l'impero della morte: così che, dopo aver superato questo terribilissimo nemico, potesse affrancare il genere umano e dargli la libertà e la pace.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -1898,12 +1868,12 @@ Sia lungi ogni demenza:\
 Temprino i cibi sobrii\
 Dei sensi l'insolenza.
 
-[4]{.v} [E]{.rubric} allor che il giorno spengasi\
+[4]{.v} E allor che il giorno spengasi\
 E l'aere si oscuri,\
 A Dio cantiamo gloria,\
 Per l'astinenza puri.
 
-[5]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[5]{.v} A Dio Padre sia gloria,\
 e al Figlio che risuscitò da morte,\
 e allo Spirito Santo,\
 per i secoli dei secoli.\
@@ -2108,7 +2078,7 @@ aveva la figura d'una lingua,\
 perché fosser nelle parole eloquenti\
 e nella carità ferventi.
 
-[5]{.v} [D]{.rubric}'ognun la lingua parlano;\
+[5]{.v} D'ognun la lingua parlano;\
 stupiscono le turbe dei Gentili,\
 e credono ebbri di vino\
 quelli che lo Spirito di sé avea ripieni.
@@ -2123,12 +2093,12 @@ con volto preghiam dimesso:\
 i doni discesi dal cielo\
 comunicaci del tuo Spirito.
 
-[8]{.v} [E]{.rubric} come i sacri petti\
+[8]{.v} E come i sacri petti\
 riempisti colla tua grazia:\
 così rimetti a noi le colpe\
 e dacci tempi tranquilli.
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\
@@ -2160,7 +2130,7 @@ Un corpo formato di terra è dunque collocato nel più alto dei cieli: delle oss
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 9]{.rubric}\
-[E]{.rubric} giustamente il Signore è chiamato uccello, perché sostenne in aria un corpo di carne. Chiunque non ha creduto ch'egli è asceso al cielo, ha ignorato la via dell'uccello. Di questa solennità dice il Salmista: «La tua magnificenza s'è elevata al disopra dei cieli» [Ps. 8, 2]{.rubric} Di essa dice di nuovo: «Dio ascese tra voti di giubilo, e il Signore al suono della tromba» [Ps. 46, 6]{.rubric}. Di essa dice ancora: «Ascendendo in alto, menò schiava la schiavitù, diede dei doni agli uomini» [Ps. 67, 19; Ephes. 4, 8.]{.rubric}. Infatti ascendendo in alto menò schiava la schiavitù: perché colla potenza della sua incorruttibilità annientò la nostra corruzione. Diede poi dei doni agli uomini, perché mandando dall'alto lo Spirito Santo, ad alcuni diede il linguaggio della sapienza, ad altri il linguaggio della scienza, ad altri l'operazione dei miracoli, ad altri il dono delle guarigioni, ad altri ogni specie di lingue, ad altri l'interpretazione delle favelle.\
+E giustamente il Signore è chiamato uccello, perché sostenne in aria un corpo di carne. Chiunque non ha creduto ch'egli è asceso al cielo, ha ignorato la via dell'uccello. Di questa solennità dice il Salmista: «La tua magnificenza s'è elevata al disopra dei cieli» [Ps. 8, 2]{.rubric} Di essa dice di nuovo: «Dio ascese tra voti di giubilo, e il Signore al suono della tromba» [Ps. 46, 6]{.rubric}. Di essa dice ancora: «Ascendendo in alto, menò schiava la schiavitù, diede dei doni agli uomini» [Ps. 67, 19; Ephes. 4, 8.]{.rubric}. Infatti ascendendo in alto menò schiava la schiavitù: perché colla potenza della sua incorruttibilità annientò la nostra corruzione. Diede poi dei doni agli uomini, perché mandando dall'alto lo Spirito Santo, ad alcuni diede il linguaggio della sapienza, ad altri il linguaggio della scienza, ad altri l'operazione dei miracoli, ad altri il dono delle guarigioni, ad altri ogni specie di lingue, ad altri l'interpretazione delle favelle.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -3076,7 +3046,7 @@ Lettura del santo Vangelo secondo Giovanni
 
 [{Doxology: Pent}]{.rubric}
 
-[1]{.v} [O]{.rubric} Dio, forza conservatrice del mondo,\
+[1]{.v} O Dio, forza conservatrice del mondo,\
 che, pur rimanendo immobile in Te stesso,\
 regoli il tempo col vario succedersi\
 della luce del giorno;
@@ -3086,7 +3056,7 @@ affinché la nostra vita mai si estingua;\
 ma ci attenda la gloria eterna\
 come premio di una santa morte.
 
-[3]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[3]{.v} A Dio Padre sia gloria,\
 e al Figlio che risuscitò da morte,\
 e allo Spirito Santo,\
 per i secoli dei secoli.\
@@ -3103,7 +3073,7 @@ Amen.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che quest'oggi hai ammaestrato i cuori dei fedeli colla luce dello Spirito Santo: dà a noi di gustare ciò che secondo il medesimo Spirito è bene, e di godere sempre della sua consolazione.\
+O Dio, che quest'oggi hai ammaestrato i cuori dei fedeli colla luce dello Spirito Santo: dà a noi di gustare ciò che secondo il medesimo Spirito è bene, e di godere sempre della sua consolazione.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con il medesimo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -3117,7 +3087,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 
 [Atti 2:6]{.rubric}
 
-[1]{.v} [E]{.rubric} udito quel rumore, accorsero in folla, e rimasero attoniti perché ciascuno li udiva parlare nella propria lingua.\
+[1]{.v} E udito quel rumore, accorsero in folla, e rimasero attoniti perché ciascuno li udiva parlare nella propria lingua.\
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [℟.br.]{.rubric} Lo Spirito Paraclito, \* Alleluia, alleluia.\
@@ -3207,7 +3177,7 @@ In quell'occasione: Mentre gli undici discepoli erano a tavola apparve loro Ges�
 
 [Dalla stessa Omelia 29]{.rubric}
 
-[8]{.v} [E]{.rubric} il Signore Gesù, dopo che ebbe parlato loro, fu assunto in cielo e si assise alla destra di Dio» [Marc. 16,14]{.rubric}. Sappiamo dall'Antico Testamento che Elia fu rapito in cielo. Ma altra cosa è il cielo aereo, altra il cielo etereo. Il cielo aereo è prossimo alla terra: ond'è che diciamo gli uccelli «del cielo», perché li vediamo volare per l'aria. Elia pertanto fu sollevato nel cielo aereo per essere trasportato all'istante in qualche regione appartata della terra dove può vivere già in un grande riposo di corpo e di spirito, fino a quando ritorni alla fine del mondo e paghi il suo tributo alla morte. Ché egli ha dilazionato la sua morte, non l'ha sfuggita: il nostro Redentore invece, appunto perché non l'allontanò, la superò, e, risorgendo, la sconfisse, e coll'ascensione fece risplendere la gloria della sua risurrezione.\
+[8]{.v} E il Signore Gesù, dopo che ebbe parlato loro, fu assunto in cielo e si assise alla destra di Dio» [Marc. 16,14]{.rubric}. Sappiamo dall'Antico Testamento che Elia fu rapito in cielo. Ma altra cosa è il cielo aereo, altra il cielo etereo. Il cielo aereo è prossimo alla terra: ond'è che diciamo gli uccelli «del cielo», perché li vediamo volare per l'aria. Elia pertanto fu sollevato nel cielo aereo per essere trasportato all'istante in qualche regione appartata della terra dove può vivere già in un grande riposo di corpo e di spirito, fino a quando ritorni alla fine del mondo e paghi il suo tributo alla morte. Ché egli ha dilazionato la sua morte, non l'ha sfuggita: il nostro Redentore invece, appunto perché non l'allontanò, la superò, e, risorgendo, la sconfisse, e coll'ascensione fece risplendere la gloria della sua risurrezione.\
 [9]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [10]{.v} R. Grazie a Dio.
 
@@ -3325,7 +3295,7 @@ Onde la voce della medesima Chiesa applica a sé queste parole di Salomone: «Ec
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che desti ai tuoi Apostoli lo Spirito Santo: concedi al tuo popolo l'effetto della sua pia domanda; così che a quelli cui hai data la fede, tu largisca anche la pace.\
+O Dio, che desti ai tuoi Apostoli lo Spirito Santo: concedi al tuo popolo l'effetto della sua pia domanda; così che a quelli cui hai data la fede, tu largisca anche la pace.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con il medesimo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -3358,7 +3328,7 @@ Ma come si prescrive la gratitudine per il benefizio dell'ospitalità; così anc
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 6]{.rubric}\
-[A]{.rubric} questo nemico voi avete professato di rinunziare: e in questa professione non agli uomini, ma a Dio e a' suoi Angeli che la registrano voi avete detto: Rinunzio. Rinunziate non solo colle parole, ma ancora coi costumi: non solo col suono della lingua, ma ancora colla condotta della vita: non solo col rumor delle labbra, ma ancora colla testimonianza delle opere. Sappiate che avete ingaggiato una lotta con un nemico astuto, antico e che pare talvolta assopito: ch'esso, dopo la vostra rinunzia, non trovi più in voi le sue opere, non abbia più diritto di ridurvi in sua servitù. Tu, infatti, o Cristiano, sei sorpreso e scoperto quando fai una cosa e ne professi un'altra: fedele di nome, ti smentisci colle tue opere, non mantenendo fede alla tua promessa: ora entrando in chiesa a farvi orazione, e un momento dopo negli spettacoli a mescolare impudentemente la tua voce con quella degli istrioni. Che hai tu di comune colle pompe del diavolo, alle quali hai rinunziato?\
+A questo nemico voi avete professato di rinunziare: e in questa professione non agli uomini, ma a Dio e a' suoi Angeli che la registrano voi avete detto: Rinunzio. Rinunziate non solo colle parole, ma ancora coi costumi: non solo col suono della lingua, ma ancora colla condotta della vita: non solo col rumor delle labbra, ma ancora colla testimonianza delle opere. Sappiate che avete ingaggiato una lotta con un nemico astuto, antico e che pare talvolta assopito: ch'esso, dopo la vostra rinunzia, non trovi più in voi le sue opere, non abbia più diritto di ridurvi in sua servitù. Tu, infatti, o Cristiano, sei sorpreso e scoperto quando fai una cosa e ne professi un'altra: fedele di nome, ti smentisci colle tue opere, non mantenendo fede alla tua promessa: ora entrando in chiesa a farvi orazione, e un momento dopo negli spettacoli a mescolare impudentemente la tua voce con quella degli istrioni. Che hai tu di comune colle pompe del diavolo, alle quali hai rinunziato?\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -3451,6 +3421,36 @@ Dalla prima Lettera dell'Apostolo san Giovanni
 [11]{.v} V. E trovandosi con essi a mensa, comandò loro di non allontanarsi da Gerusalemme, ma di aspettare ciò che il Padre aveva promesso.\
 [12]{.v} R. E sotto i loro sguardi, si levò in alto, alleluia: e una nube lo tolse ai loro occhi, alleluia.
 
+## Capitolo Inno Verso {#of54b4daeb7d .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O abisso delle ricchezze della sapienza e della scienza di Dio: quanto sono incomprensibili i suoi giudizi, e imperscrutabili le sue vie!\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Già si nasconde l'infuocato sole:\
+tu, luce perenne,\
+Unità e Trinità beata,\
+infondi luce nei nostri cuori.
+
+[4]{.v} Te al mattino con il cantico della lode,\
+te alla sera supplichiamo,\
+affinché ti degni concederci\
+di lodarti tra i celesti.
+
+[5]{.v} Al Padre, al Figlio\
+e a te , o Spirito Santo,\
+come fu in passato,\
+così sia gloria continua per tutti i secoli.\
+Amen.
+
+[6]{.v} V. Benediciamo il Padre e il Figlio e lo Spirito Santo.\
+[7]{.v} R. Lodiamolo e sopraesaltiamolo per i secoli.
+
 ## {#of57dd08f4e8 .div}
 
 [1]{.v} [Salmo 103 \[3\]]{.rubric}\
@@ -3535,7 +3535,7 @@ di conoscere anche il Figlio e,\
 che tu sei lo Spirito che procede dall'uno e dall'altro,\
 di crederlo in ogni tempo.
 
-[9]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[9]{.v} A Dio Padre sia gloria,\
 e al Figlio, che risuscitò\
 da morte, e al Paraclito,\
 per i secoli dei secoli.\

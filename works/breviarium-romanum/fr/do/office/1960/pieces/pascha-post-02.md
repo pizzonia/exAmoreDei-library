@@ -93,61 +93,6 @@ Des Actes des Apôtres
 [10]{.v} V. Remplis de l’Esprit Saint, ils prêchaient avec assurance la parole de Dieu.\
 [11]{.v} R. Témoignage à la résurrection de Jésus-Christ Notre Seigneur, alléluia, alléluia.
 
-## Capitule Hymne Verset {#o0bd599b162a .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Jc 1:17]{.rubric}
-
-[1]{.v} Mes bien-aimés, toute grâce excellente et tout don parfait vient d’en-haut et descend du Père des lumières, en qui il n’y a ni changement ni vicissitude.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Au festin royal de l’Agneau,\
-Convives revêtus de robes blanches,\
-Après le passage de la Mer Rouge,\
-Chantons au Christ notre Chef,
-
-[4]{.v} Dont la divine charité\
-Nous verse à boire Son sang sacré.\
-Son amour est le prêtre\
-Qui immole les membres de Son corps divin.
-
-[5]{.v} [L]{.rubric}’Ange dévastateur recule\
-Devant le sang qui couvre les portes ;\
-La mer divisée s’enfuit ;\
-Les ennemis sombrent dans les flots.
-
-[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
-C’est Lui la victime pascale,\
-Et, pour les âmes pures,\
-Le pur azyme de sincérité.
-
-[7]{.v} [Ô]{.rubric} vraie victime envoyée du ciel,\
-Qui commande aux enfers,\
-Rompt les chaînes de la mort,\
-Nous rend les récompenses de la vie.
-
-[8]{.v} Vainqueur, les enfers terrassés,\
-Le Christ déploie ses trophées ;\
-Il ouvre le ciel\
-Et traîne en captif le roi des ténèbres.
-
-[9]{.v} Pour être toujours, ô Jésus,\
-La joie pascale de nos âmes,\
-Délivrez de la mort cruelle du péché\
-Ceux que Vous avez fait renaître à la vie.
-
-[10]{.v} Gloire soit à Dieu le Père,\
-Et au Fils qui ressuscita des morts\
-Et au Paraclet,\
-Pour les siècles éternels.\
-Amen.
-
-[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
-[12]{.v} R. Car le soir tombe, alléluia.
-
 ## {#o0c4189f90d7 .div}
 
 [1]{.v} V. Veuillez, Seigneur, bénir.\
@@ -1429,6 +1374,61 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [13]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
 [14]{.v} R. Mangeons donc la Pâque, dans le Seigneur, alléluia.
 
+## Capitule Hymne Verset {#o62b8156a596 .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Jc 1:17]{.rubric}
+
+[1]{.v} Mes bien-aimés, toute grâce excellente et tout don parfait vient d’en-haut et descend du Père des lumières, en qui il n’y a ni changement ni vicissitude.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Au festin royal de l’Agneau,\
+Convives revêtus de robes blanches,\
+Après le passage de la Mer Rouge,\
+Chantons au Christ notre Chef,
+
+[4]{.v} Dont la divine charité\
+Nous verse à boire Son sang sacré.\
+Son amour est le prêtre\
+Qui immole les membres de Son corps divin.
+
+[5]{.v} L’Ange dévastateur recule\
+Devant le sang qui couvre les portes ;\
+La mer divisée s’enfuit ;\
+Les ennemis sombrent dans les flots.
+
+[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
+C’est Lui la victime pascale,\
+Et, pour les âmes pures,\
+Le pur azyme de sincérité.
+
+[7]{.v} Ô vraie victime envoyée du ciel,\
+Qui commande aux enfers,\
+Rompt les chaînes de la mort,\
+Nous rend les récompenses de la vie.
+
+[8]{.v} Vainqueur, les enfers terrassés,\
+Le Christ déploie ses trophées ;\
+Il ouvre le ciel\
+Et traîne en captif le roi des ténèbres.
+
+[9]{.v} Pour être toujours, ô Jésus,\
+La joie pascale de nos âmes,\
+Délivrez de la mort cruelle du péché\
+Ceux que Vous avez fait renaître à la vie.
+
+[10]{.v} Gloire soit à Dieu le Père,\
+Et au Fils qui ressuscita des morts\
+Et au Paraclet,\
+Pour les siècles éternels.\
+Amen.
+
+[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
+[12]{.v} R. Car le soir tombe, alléluia.
+
 ## {#o6357e34bfe5 .div}
 
 [1]{.v} [Ant.]{.rubric} Et Il entra \* avec eux et tandis qu’Il était à table avec eux, voici qu’Il prit du pain, le bénit, le rompit et Il le leur présentait, alléluia, alléluia.
@@ -2280,12 +2280,12 @@ Du Livre de l’Apocalypse du bienheureux Apôtre Jean
 
 [Hymne]{.rubric}
 
-[3]{.v} [L]{.rubric}’aurore empourpre le ciel,\
+[3]{.v} L’aurore empourpre le ciel,\
 L’air retentit de louanges,\
 Le monde triomphe dans l’allégresse,\
 L’enfer s’épouvante et frémit.
 
-[4]{.v} [C]{.rubric}’est l’heure où le Roi tout puissant,\
+[4]{.v} C’est l’heure où le Roi tout puissant,\
 Entraîne sur ses pas vers la lumière de vie,\
 L’armée des anciens pères affranchie des ténèbres,\
 Où la mort les retenait captifs.
@@ -2482,62 +2482,6 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [12]{.v} R. Parce qu’ils se sont accomplis, le salut, la puissance et la royauté de son Christ, alléluia, alléluia,\
 [13]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
 [14]{.v} R. Parce qu’ils se sont accomplis, le salut, la puissance et la royauté de son Christ, alléluia, alléluia,
-
-## Capitule Hymne Verset {#ocd16e8829b8 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[1 Pe 2:11]{.rubric}
-
-[1]{.v} Mes bien-aimés, je vous exhorte, comme des étrangers et des voyageurs, à vous abstenir des convoitises de la chair, qui font la guerre à l’âme.\
-Nous rendons grâce à Dieu\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Au festin royal de l’Agneau,\
-Convives revêtus de robes blanches,\
-Après le passage de la Mer Rouge,\
-Chantons au Christ notre Chef,
-
-[4]{.v} Dont la divine charité\
-Nous verse à boire Son sang sacré.\
-Son amour est le prêtre\
-Qui immole les membres de Son corps divin.
-
-[5]{.v} [L]{.rubric}’Ange dévastateur recule\
-Devant le sang qui couvre les portes ;\
-La mer divisée s’enfuit ;\
-Les ennemis sombrent dans les flots.
-
-[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
-C’est Lui la victime pascale,\
-Et, pour les âmes pures,\
-Le pur azyme de sincérité.
-
-[7]{.v} [Ô]{.rubric} vraie victime envoyée du ciel,\
-Qui commande aux enfers,\
-Rompt les chaînes de la mort,\
-Nous rend les récompenses de la vie.
-
-[8]{.v} Vainqueur, les enfers terrassés,\
-Le Christ déploie ses trophées ;\
-Il ouvre le ciel\
-Et traîne en captif le roi des ténèbres.
-
-[9]{.v} Pour être toujours, ô Jésus,\
-La joie pascale de nos âmes,\
-Délivrez de la mort cruelle du péché\
-Ceux que Vous avez fait renaître à la vie.
-
-[10]{.v} Gloire soit à Dieu le Père,\
-Et au Fils qui ressuscita des morts\
-Et au Paraclet,\
-Pour les siècles éternels.\
-Amen.
-
-[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
-[12]{.v} R. Car le soir tombe, alléluia.
 
 ## {#od2d1d636a8f .div}
 
@@ -2947,12 +2891,12 @@ Nous rendons grâce à Dieu\
 
 [Hymne]{.rubric}
 
-[3]{.v} [L]{.rubric}’aurore empourpre le ciel,\
+[3]{.v} L’aurore empourpre le ciel,\
 L’air retentit de louanges,\
 Le monde triomphe dans l’allégresse,\
 L’enfer s’épouvante et frémit.
 
-[4]{.v} [C]{.rubric}’est l’heure où le Roi tout puissant,\
+[4]{.v} C’est l’heure où le Roi tout puissant,\
 Entraîne sur ses pas vers la lumière de vie,\
 L’armée des anciens pères affranchie des ténèbres,\
 Où la mort les retenait captifs.
@@ -2980,6 +2924,62 @@ Amen.
 
 [9]{.v} V. Ô Christ, en Votre résurrection, alléluia.\
 [10]{.v} R. Que les cieux et la terre se réjouissent, alléluia.
+
+## Capitule Hymne Verset {#oeaaeae42eea .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[1 Pe 2:11]{.rubric}
+
+[1]{.v} Mes bien-aimés, je vous exhorte, comme des étrangers et des voyageurs, à vous abstenir des convoitises de la chair, qui font la guerre à l’âme.\
+Nous rendons grâce à Dieu\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Au festin royal de l’Agneau,\
+Convives revêtus de robes blanches,\
+Après le passage de la Mer Rouge,\
+Chantons au Christ notre Chef,
+
+[4]{.v} Dont la divine charité\
+Nous verse à boire Son sang sacré.\
+Son amour est le prêtre\
+Qui immole les membres de Son corps divin.
+
+[5]{.v} L’Ange dévastateur recule\
+Devant le sang qui couvre les portes ;\
+La mer divisée s’enfuit ;\
+Les ennemis sombrent dans les flots.
+
+[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
+C’est Lui la victime pascale,\
+Et, pour les âmes pures,\
+Le pur azyme de sincérité.
+
+[7]{.v} Ô vraie victime envoyée du ciel,\
+Qui commande aux enfers,\
+Rompt les chaînes de la mort,\
+Nous rend les récompenses de la vie.
+
+[8]{.v} Vainqueur, les enfers terrassés,\
+Le Christ déploie ses trophées ;\
+Il ouvre le ciel\
+Et traîne en captif le roi des ténèbres.
+
+[9]{.v} Pour être toujours, ô Jésus,\
+La joie pascale de nos âmes,\
+Délivrez de la mort cruelle du péché\
+Ceux que Vous avez fait renaître à la vie.
+
+[10]{.v} Gloire soit à Dieu le Père,\
+Et au Fils qui ressuscita des morts\
+Et au Paraclet,\
+Pour les siècles éternels.\
+Amen.
+
+[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
+[12]{.v} R. Car le soir tombe, alléluia.
 
 ## {#oeb35d0e9a6b .div}
 
@@ -3266,7 +3266,7 @@ Du Livre de l’Apocalypse du bienheureux Apôtre Jean
 [2]{.v} R. Car le soir tombe, alléluia.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.\
+Ô Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -3277,7 +3277,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.\
+Ô Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 

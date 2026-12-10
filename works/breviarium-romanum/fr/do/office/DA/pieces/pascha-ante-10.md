@@ -129,12 +129,12 @@ Annonce à tous, les veilles de la nuit\
 Déjà sa voix, guide des voyageurs,\
 Appelle la lumière du soleil.
 
-[5]{.v} [À]{.rubric} cette voix, l’étoile du matin stimulée,\
+[5]{.v} À cette voix, l’étoile du matin stimulée,\
 Vient dissiper les ténèbres de la nuit,\
 À cette voix, les esprits de mensonges,\
 Se retirent et cessent de nous tenter.
 
-[6]{.v} [À]{.rubric} cette voix, le nautonier reprend vigueur,\
+[6]{.v} À cette voix, le nautonier reprend vigueur,\
 Les flots se calment sur la mer,\
 À cette voix, le fondement de l’Église,\
 Pierre, en ses larmes a noyé son forfait.
@@ -144,12 +144,12 @@ Le coq réveille ceux qui sont couchés,\
 Il stimule les somnolents,\
 Il fait honte à ceux qui refusent de se lever.
 
-[8]{.v} [À]{.rubric} la voix du coq, l’espoir se ranime\
+[8]{.v} À la voix du coq, l’espoir se ranime\
 Et la santé revient aux malades ;\
 Le fer du larron se remet au fourreau,\
 La confiance renaît dans le cœur du pécheur.
 
-[9]{.v} [Ô]{.rubric} Jésus, nous succombons, jetez sur nous les yeux,\
+[9]{.v} Ô Jésus, nous succombons, jetez sur nous les yeux,\
 Et en nous regardant, corrigez-nous.\
 Votre regard rendra pur notre cœur\
 Et nos larmes laveront nos souillures.
@@ -513,7 +513,7 @@ Qui avez produit le flambeau des jours\
 Vous avez préludé à l’origine de ce monde,\
 En allumant les premiers éclats de ces astres nouveaux.
 
-[4]{.v} [Ô]{.rubric} vous, qui nous apprenez à donner le nom de jour\
+[4]{.v} Ô vous, qui nous apprenez à donner le nom de jour\
 À l’espace qui s’étend du matin jusqu’au soir,\
 Un noir chaos menace encore de nous envelopper :\
 Écoutez nos prières, et voyez nos larmes.
@@ -886,7 +886,7 @@ Du Livre de la Genèse
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui voyez que nous ne mettons notre confiance en aucune action qui soit nôtre, accordez-nous la faveur d’être défendus contre tout ce qui nous est contraire, par la protection du Docteur des nations.\
+Ô Dieu, qui voyez que nous ne mettons notre confiance en aucune action qui soit nôtre, accordez-nous la faveur d’être défendus contre tout ce qui nous est contraire, par la protection du Docteur des nations.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -978,7 +978,7 @@ Le Seigneur ne cesse donc en aucun temps d’envoyer des ouvriers pour cultiver 
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui voyez que nous ne mettons notre confiance en aucune action qui soit nôtre, accordez-nous la faveur d’être défendus contre tout ce qui nous est contraire, par la protection du Docteur des nations.\
+Ô Dieu, qui voyez que nous ne mettons notre confiance en aucune action qui soit nôtre, accordez-nous la faveur d’être défendus contre tout ce qui nous est contraire, par la protection du Docteur des nations.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1007,7 +1007,7 @@ Lui, cependant, dormait. Ses disciples venant à lui l’éveillèrent et lui di
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 5]{.rubric}\
-[C]{.rubric}’est ainsi que par un seul homme le péché est entré dans le monde, et, avec le péché, la mort, qui a passé à tous les hommes, de par celui en qui tous ont péché. Ce que l’Apôtre appelle ici le monde, c’est l’humanité entière. Tel était donc l’état des choses. Toute la masse du genre humain gisait condamnée dans le mal et même roulait et était précipitée de maux en maux. Associé aux Anges coupables, l’homme subissait les peines très méritées de son impie prévarication.\
+C’est ainsi que par un seul homme le péché est entré dans le monde, et, avec le péché, la mort, qui a passé à tous les hommes, de par celui en qui tous ont péché. Ce que l’Apôtre appelle ici le monde, c’est l’humanité entière. Tel était donc l’état des choses. Toute la masse du genre humain gisait condamnée dans le mal et même roulait et était précipitée de maux en maux. Associé aux Anges coupables, l’homme subissait les peines très méritées de son impie prévarication.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 

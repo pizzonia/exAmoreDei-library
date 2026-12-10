@@ -36,7 +36,7 @@ Lecture du saint Évangile selon saint Luc
 
 [Épître 151 à Algasius, question 6, tome 3]{.rubric}
 
-[8]{.v} [L]{.rubric}’intendant de richesses malhonnêtes reçoit un éloge de la bouche de son maître pour s’être préparé une sorte de justice avec le fruit même de sa malhonnêteté, et le maître lésé loue la prudence de l’intendant parce qu’en portant préjudice à son maître, il a, dans son intérêt personnel, agi prudemment. Le Christ ne peut subir aucun dommage et toujours incline à la clémence. Combien plus ne louera-t-il pas ses disciples s’ils ont exercé la miséricorde à l’égard de ceux qui croiront en lui ?\
+[8]{.v} L’intendant de richesses malhonnêtes reçoit un éloge de la bouche de son maître pour s’être préparé une sorte de justice avec le fruit même de sa malhonnêteté, et le maître lésé loue la prudence de l’intendant parce qu’en portant préjudice à son maître, il a, dans son intérêt personnel, agi prudemment. Le Christ ne peut subir aucun dommage et toujours incline à la clémence. Combien plus ne louera-t-il pas ses disciples s’ils ont exercé la miséricorde à l’égard de ceux qui croiront en lui ?\
 [9]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [10]{.v} R. Rendons grâces à Dieu.
 
@@ -255,7 +255,7 @@ On comprend la suite : Celui qui est fidèle pour très peu de chose, ce qui veu
 [2]{.v} R. La puissance est Son vêtement, et la force Sa ceinture.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
+Ô Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -462,7 +462,7 @@ Du premier Livre des Rois
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
+Ô Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -491,7 +491,7 @@ Presque toutes les énergies du corps s’affaiblissent chez les vieillards ; la
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
+Ô Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -552,7 +552,7 @@ Lecture du saint Évangile selon saint Matthieu
 [2]{.v} R. Comme l’encens devant votre face.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
+Ô Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -651,7 +651,7 @@ Du premier Livre des Rois
 
 [Épître 151 à Algasius, question 6, tome 3]{.rubric}
 
-[9]{.v} [L]{.rubric}’intendant de richesses malhonnêtes reçoit un éloge de la bouche de son maître pour s’être préparé une sorte de justice avec le fruit même de sa malhonnêteté, et le maître lésé loue la prudence de l’intendant parce qu’en portant préjudice à son maître, il a, dans son intérêt personnel, agi prudemment. Le Christ ne peut subir aucun dommage et toujours incline à la clémence. Combien plus ne louera-t-il pas ses disciples s’ils ont exercé la miséricorde à l’égard de ceux qui croiront en lui ?\
+[9]{.v} L’intendant de richesses malhonnêtes reçoit un éloge de la bouche de son maître pour s’être préparé une sorte de justice avec le fruit même de sa malhonnêteté, et le maître lésé loue la prudence de l’intendant parce qu’en portant préjudice à son maître, il a, dans son intérêt personnel, agi prudemment. Le Christ ne peut subir aucun dommage et toujours incline à la clémence. Combien plus ne louera-t-il pas ses disciples s’ils ont exercé la miséricorde à l’égard de ceux qui croiront en lui ?\
 [10]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [11]{.v} R. Rendons grâces à Dieu.
 

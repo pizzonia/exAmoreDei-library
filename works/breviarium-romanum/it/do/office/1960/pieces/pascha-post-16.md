@@ -306,7 +306,7 @@ Dal quarto libro dei Re
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
+O Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -548,7 +548,7 @@ Dal quarto libro dei Re
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
+O Dio, che manifesti la tua potenza massimamente nel perdonare e compatire: moltiplica su noi la tua misericordia; affinché, correndo verso le tue promesse, tu ci faccia partecipi dei beni celesti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 

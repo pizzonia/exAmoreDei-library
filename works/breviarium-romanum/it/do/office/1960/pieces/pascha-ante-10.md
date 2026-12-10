@@ -554,7 +554,7 @@ agli infermi sembra tornar la salute,\
 il ladro nasconde il ferro,\
 la fede ritorna ai caduti.
 
-[9]{.v} [O]{.rubric} Gesù, volgiti a quelli che cadono\
+[9]{.v} O Gesù, volgiti a quelli che cadono\
 e, rimirandoci, correggici;\
 se tu ci guardi, cadono le macchie\
 e nelle lacrime si lava la colpa.
@@ -564,7 +564,7 @@ e scaccia il sonno dall'anima;\
 per Te sia la nostra prima voce,\
 a Te sciogliamo i nostri voti.
 
-[11]{.v} [A]{.rubric} Dio Padre sia gloria,\
+[11]{.v} A Dio Padre sia gloria,\
 e al Figlio suo unigenito,\
 insieme con lo Spirito Paraclito,\
 ora e per tutti i secoli. Amen.\
@@ -1167,7 +1167,7 @@ Incomincia il libro del Genesi.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che vedi come noi non abbiamo fiducia in nessuna delle nostre risorse: concedi benigno, che siamo difesi contro tutte le avversità dalla protezione del Dottore delle Genti.\
+O Dio, che vedi come noi non abbiamo fiducia in nessuna delle nostre risorse: concedi benigno, che siamo difesi contro tutte le avversità dalla protezione del Dottore delle Genti.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 

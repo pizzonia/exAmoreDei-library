@@ -66,7 +66,7 @@ From the Holy Gospel according to John
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.\
+O Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -108,7 +108,7 @@ From the Holy Gospel according to Matthew
 
 [38th on the Gospels]{.rubric}
 
-[7]{.v} [I]{.rubric} remember that I have often said that, in the Holy Gospel, the Church as she now is, is called the kingdom of heaven, for the kingdom of heaven is indeed the assembly of the righteous. The Lord hath said by the mouth of His Prophet: The heaven is My throne. [Isa. lxvi. 1.]{.rubric} Solomon saith: The throne of wisdom is the soul of the righteous. And Paul saith that Christ is the power of God and the wisdom of God. [1 Cor. i. 24.]{.rubric} From these passages we may clearly gather that if wisdom be God, and wisdom's throne be the soul of the righteous, and God's throne be the heaven, then the soul of the righteous is heaven. Hence also the Psalmist saith, speaking of holy preachers: The heavens declare the glory of God. [xviii. 2.]{.rubric}\
+[7]{.v} I remember that I have often said that, in the Holy Gospel, the Church as she now is, is called the kingdom of heaven, for the kingdom of heaven is indeed the assembly of the righteous. The Lord hath said by the mouth of His Prophet: The heaven is My throne. [Isa. lxvi. 1.]{.rubric} Solomon saith: The throne of wisdom is the soul of the righteous. And Paul saith that Christ is the power of God and the wisdom of God. [1 Cor. i. 24.]{.rubric} From these passages we may clearly gather that if wisdom be God, and wisdom's throne be the soul of the righteous, and God's throne be the heaven, then the soul of the righteous is heaven. Hence also the Psalmist saith, speaking of holy preachers: The heavens declare the glory of God. [xviii. 2.]{.rubric}\
 [8]{.v} V. But thou, O Lord, have mercy upon us.\
 [9]{.v} R. Thanks be to God.
 
@@ -154,7 +154,7 @@ From the Holy Gospel according to Matthew
 [2]{.v} R. And let there descend upon us thy mercy.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.\
+O Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 

@@ -47,11 +47,11 @@ Et du sang de votre Fils.
 Que j’obtienne, ô Vierge, d’être défendu\
 Par vous au jour du jugement.
 
-[7]{.v} [Ô]{.rubric} Christ, quand il me faudra sortir de cette vie,\
+[7]{.v} Ô Christ, quand il me faudra sortir de cette vie,\
 Accordez-moi, par Votre Mère,\
 D’arriver à la palme de la victoire.
 
-[8]{.v} [À]{.rubric} l’heure où mon corps va mourir,\
+[8]{.v} À l’heure où mon corps va mourir,\
 À mon âme, faites obtenir\
 La gloire du paradis.\
 Ainsi soit-il.
@@ -793,6 +793,58 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [1]{.v} [Ant.]{.rubric} Des étrangers se sont dressés contre Moi et des puissants ont poursuivi Mon âme.
 
+## Capitule Hymne Verset {#o2ae5e0f9439 .div}
+
+[{du Psautier du jour}]{.rubric}
+
+[Jr 11:20]{.rubric}
+
+[1]{.v} Mais Vous, Seigneur des armées, qui jugez justement, et qui sondez les reins et les cœurs, faites-moi voir Votre vengeance sur eux ; car je Vous ai confié ma cause.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} L’étendard du Roi s’avance,\
+Il resplendit, le mystère de la Croix,\
+Où la vie supporta la mort\
+Et par la mort donna la vie.
+
+[4]{.v} C’est elle qui, blessée\
+Par le fer cruel de la lance,\
+Pour nous laver de nos souillures,\
+Laissa couler l’eau et le sang.
+
+[5]{.v} Ainsi donc se trouve accompli\
+Ce que chanta David en un Psaume fidèle,\
+Quand il annonçait aux nations\
+Que Dieu régnerait par le bois.
+
+[6]{.v} Arbre éclatant, resplendissant,\
+Orné de la pourpre du Roi,\
+Issu d’un lignage assez noble\
+Pour toucher des membres si saints !
+
+[7]{.v} Heureux es-tu, car à ton bois\
+La rançon du monde a pendu,\
+Balance où fut pesé le corps\
+Qui ravit la proie des enfers !
+
+[La strophe suivante se dit à genoux]{.rubric}
+
+[8]{.v} Ô Croix, salut, unique espoir,\
+En ce jour triomphant,\
+Des fidèles augmente la grâce,\
+Des pécheurs efface les crimes.
+
+[9]{.v} Source du salut, Trinité,\
+Que tout esprit Vous glorifie :\
+La Croix nous donne la victoire :\
+Ajoutez-y la récompense.\
+Ainsi soit-il.
+
+[10]{.v} V. Délivrez-moi, Seigneur, du malfaiteur.\
+[11]{.v} R. Sauvez-moi de l’impie.
+
 ## {#o2b2a52c130e .div}
 
 [2]{.v} V. Veuillez, père, bénir.\
@@ -971,61 +1023,6 @@ Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne av
 
 [1]{.v} [Ant.]{.rubric} La fête des Juifs \* approchait, et les princes des prêtres cherchaient comment ils feraient mourir Jésus ; mais ils craignaient le peuple.
 
-## Capitule Hymne Verset {#o30935867bd8 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Is 53:1-2]{.rubric}
-
-[1]{.v} Qui a cru à ce qu’il a entendu de nous ? Et à qui le bras du Seigneur a-t-il été révélé ? Et Il montera comme une branche menue devant Lui et comme un rejeton d’une terre altérée.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Debout au pied de la Croix,\
-À laquelle son Fils était suspendu,\
-La Mère de douleurs pleurait.
-
-[4]{.v} Un glaive a transpercé\
-Son âme qui gémit\
-Plongée dans la peine et la désolation.
-
-[5]{.v} Oh ! qu’elle fut triste\
-Et affligée cette Mère bénie\
-Du Fils unique de Dieu.
-
-[6]{.v} Elle était en proie à l’amertume\
-Et à la douleur, cette tendre Mère,\
-À la vue des souffrances de son auguste Fils.
-
-[7]{.v} Quel est l’homme qui pourrait retenir ses larmes,\
-S’il voyait la Mère du Christ\
-Dans un tel supplice ?
-
-[8]{.v} Qui pourrait contempler sans être contristé,\
-La Mère du Christ\
-Souffrant avec son Fils ?
-
-[9]{.v} Pour toutes les fautes humaines,\
-Elle vit Jésus dans la peine\
-Et sous les fouets meurtri.
-
-[10]{.v} Elle vit son doux Fils\
-Mourant, et sans consolation\
-Jusqu’au dernier soupir.
-
-[11]{.v} [Ô]{.rubric} Mère, source d’amour,\
-Faites-moi ressentir la force de votre douleur,\
-Afin que je pleure avec vous.
-
-[12]{.v} Faites qu’en aimant le Christ-Dieu,\
-Mon cœur devienne tout ardent\
-Et qu’ainsi je Lui plaise.\
-Ainsi soit-il.
-
-[13]{.v} V. Priez pour nous Vierge des douleurs.\
-[14]{.v} R. Afin que nous soyons rendus dignes des promesses du Christ.
-
 ## {#o30fef1518dd .div}
 
 [1]{.v} [Ant.]{.rubric} Mon esprit s’est angoissé à Mon sujet et, en Moi, Mon cœur a été troublé.
@@ -1163,7 +1160,7 @@ Ainsi soit- il.
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 8]{.rubric}\
-[C]{.rubric}’était à cette source de saine doctrine que l’Apôtre Paul avait puisé, quand il disait : « Si quelqu’un n’a pas soin des siens, et surtout de ceux de sa maison, il a renoncé à la foi et il est pire qu’un infidèle. » Y a-t-il des personnes plus proches les unes des autres que les parents ne le sont de leurs enfants, ou les enfants de leurs parents ? Le maître à l’école de qui se forment les saints, nous donnait donc en lui-même l’exemple pour confirmer un de ses plus précieux commandements, car s’il pourvoyait à l’avenir de Marie en lui donnant un autre fils qui tiendrait sa place, il n’agissait pas comme Dieu à l’égard d’une servante créée et gouvernée par lui, mais comme homme à l’égard d’une Mère qui lui avait donné le jour et qu’il laissait en cette vie.\
+C’était à cette source de saine doctrine que l’Apôtre Paul avait puisé, quand il disait : « Si quelqu’un n’a pas soin des siens, et surtout de ceux de sa maison, il a renoncé à la foi et il est pire qu’un infidèle. » Y a-t-il des personnes plus proches les unes des autres que les parents ne le sont de leurs enfants, ou les enfants de leurs parents ? Le maître à l’école de qui se forment les saints, nous donnait donc en lui-même l’exemple pour confirmer un de ses plus précieux commandements, car s’il pourvoyait à l’avenir de Marie en lui donnant un autre fils qui tiendrait sa place, il n’agissait pas comme Dieu à l’égard d’une servante créée et gouvernée par lui, mais comme homme à l’égard d’une Mère qui lui avait donné le jour et qu’il laissait en cette vie.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -1325,7 +1322,7 @@ Lecture du saint Évangile selon saint Jean
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que célébrant avec respect le souvenir de ses douleurs, nous recueillions les heureux fruits de votre passion :\
+Ô Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que célébrant avec respect le souvenir de ses douleurs, nous recueillions les heureux fruits de votre passion :\
 Vous qui étant Dieu, vivez et régnez dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1822,7 +1819,7 @@ Jérusalem, Jérusalem, reviens au Seigneur ton Dieu.
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 2]{.rubric}\
-[C]{.rubric}’était l’hiver, et Jésus se promenait dans le temple, sous le portique de Salomon. Les Juifs donc l’entourèrent et lui dirent : « Jusqu’à quand tiendras-tu notre esprit en suspens ? Si tu es le Christ, dis-le-nous ouvertement. » Ils ne désiraient point connaître la vérité, mais ils cherchaient l’occasion de calomnier le Sauveur. « C’était l’hiver », et ils étaient froids, car ils ne faisaient aucun effort pour s’approcher de ce feu divin. Si s’en approcher c’est croire, alors qui croit s’en approche, et qui refuse de croire s’en éloigne. Ce n’est point par les pieds du corps, c’est par les affections que l’âme se meut.\
+C’était l’hiver, et Jésus se promenait dans le temple, sous le portique de Salomon. Les Juifs donc l’entourèrent et lui dirent : « Jusqu’à quand tiendras-tu notre esprit en suspens ? Si tu es le Christ, dis-le-nous ouvertement. » Ils ne désiraient point connaître la vérité, mais ils cherchaient l’occasion de calomnier le Sauveur. « C’était l’hiver », et ils étaient froids, car ils ne faisaient aucun effort pour s’approcher de ce feu divin. Si s’en approcher c’est croire, alors qui croit s’en approche, et qui refuse de croire s’en éloigne. Ce n’est point par les pieds du corps, c’est par les affections que l’âme se meut.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -2329,7 +2326,7 @@ L’eau et le sang en ont jailli,\
 Et ce fleuve lave la terre\
 La mer, les astres, l’univers.
 
-[5]{.v} [Ô]{.rubric} Croix fidèle,\
+[5]{.v} Ô Croix fidèle,\
 Arbre unique, noble entre tous,\
 Nulle forêt n’en produit de pareil\
 En feuillage, en fleurs et en fruits :\
@@ -2717,7 +2714,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que célébrant avec respect le souvenir de ses douleurs, nous recueillions les heureux fruits de votre passion :\
+Ô Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que célébrant avec respect le souvenir de ses douleurs, nous recueillions les heureux fruits de votre passion :\
 Vous qui étant Dieu, vivez et régnez dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -2910,6 +2907,58 @@ Tant que je vivrai !
 Me tenir, debout avec vous,\
 Dans votre plainte et votre souffrance.\
 Ainsi soit-il.
+
+## Capitule Hymne Verset {#o887a17ac495 .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Ph 2:5-7]{.rubric}
+
+[1]{.v} Mes frères : Ayez en vous les mêmes sentiments dont était animé le Christ Jésus : bien qu’il fût Dieu par nature, il n’a pas retenu avidement son égalité avec Dieu, mais il s’est anéanti lui-même en prenant la condition d’esclave, en devenant semblable aux hommes, à l’extérieur absolument comme un homme.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} L’étendard du Roi s’avance,\
+Il resplendit, le mystère de la Croix,\
+Où la vie supporta la mort\
+Et par la mort donna la vie.
+
+[4]{.v} C’est elle qui, blessée\
+Par le fer cruel de la lance,\
+Pour nous laver de nos souillures,\
+Laissa couler l’eau et le sang.
+
+[5]{.v} Ainsi donc se trouve accompli\
+Ce que chanta David en un Psaume fidèle,\
+Quand il annonçait aux nations\
+Que Dieu régnerait par le bois.
+
+[6]{.v} Arbre éclatant, resplendissant,\
+Orné de la pourpre du Roi,\
+Issu d’un lignage assez noble\
+Pour toucher des membres si saints !
+
+[7]{.v} Heureux es-tu, car à ton bois\
+La rançon du monde a pendu,\
+Balance où fut pesé le corps\
+Qui ravit la proie des enfers !
+
+[La strophe suivante se dit à genoux]{.rubric}
+
+[8]{.v} Ô Croix, salut, unique espoir,\
+En ce jour triomphant,\
+Des fidèles augmente la grâce,\
+Des pécheurs efface les crimes.
+
+[9]{.v} Source du salut, Trinité,\
+Que tout esprit Vous glorifie :\
+La Croix nous donne la victoire :\
+Ajoutez-y la récompense.\
+Ainsi soit-il.
+
+[10]{.v} V. Délivrez-moi, Seigneur, du malfaiteur.\
+[11]{.v} R. Sauvez-moi de l’impie.
 
 ## Oraison {#o899905c6c0f .div}
 
@@ -3630,7 +3679,7 @@ Sermon de saint Bernard, Abbé
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que célébrant avec respect le souvenir de ses douleurs, nous recueillions les heureux fruits de votre passion :\
+Ô Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que célébrant avec respect le souvenir de ses douleurs, nous recueillions les heureux fruits de votre passion :\
 Vous qui étant Dieu, vivez et régnez dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -3927,64 +3976,12 @@ Sermon de saint Léon, Pape
 
 [Sur le Psaume 63 verset 7]{.rubric}
 
-[2]{.v} [L]{.rubric}’homme s’approchera du cœur profond et Dieu sera exalté. » Ils ont dit : qui nous verra ? Ils se sont épuisés en réflexions, en réflexions pour leurs mauvais desseins. Et voici que l’homme a accédé à ces desseins eux-mêmes, il a souffert qu’on le prenne comme un homme. Car il ne serait pas pris s’il n’était homme ; il ne serait pas vu s’il n’était homme ; il ne serait pas frappé s’il n’était homme ; il ne serait pas crucifié et ne mourrait pas s’il n’était homme. L’homme s’est donc présenté à toutes ces passions qui, sur lui, n’auraient aucun pouvoir s’il n’était homme. Mais s’il n’était pas homme, l’homme ne serait pas délivré. Il s’est donc approché, l’homme, du cœur profond, du cœur secret, présentant l’homme sous ses aspects humains et gardant le caractère divin au dedans : cachant la nature divine, dans laquelle il est égal au Père et montrant la nature de serviteur, par laquelle il est inférieur au Père.
+[2]{.v} L’homme s’approchera du cœur profond et Dieu sera exalté. » Ils ont dit : qui nous verra ? Ils se sont épuisés en réflexions, en réflexions pour leurs mauvais desseins. Et voici que l’homme a accédé à ces desseins eux-mêmes, il a souffert qu’on le prenne comme un homme. Car il ne serait pas pris s’il n’était homme ; il ne serait pas vu s’il n’était homme ; il ne serait pas frappé s’il n’était homme ; il ne serait pas crucifié et ne mourrait pas s’il n’était homme. L’homme s’est donc présenté à toutes ces passions qui, sur lui, n’auraient aucun pouvoir s’il n’était homme. Mais s’il n’était pas homme, l’homme ne serait pas délivré. Il s’est donc approché, l’homme, du cœur profond, du cœur secret, présentant l’homme sous ses aspects humains et gardant le caractère divin au dedans : cachant la nature divine, dans laquelle il est égal au Père et montrant la nature de serviteur, par laquelle il est inférieur au Père.
 
 [3]{.v} R. Il s’est retiré, notre Pasteur, source d’eau vive. À son trépas, le soleil s’est obscurci :\
 [4]{.v} \* Car celui-là a été capturé, qui tenait captif le premier homme. Aujourd’hui, les portes de la mort et ses serrures, notre Sauveur les a pareillement brisées.\
 [5]{.v} V. Il a détruit les clôtures de l’enfer et a renversé les puissances du diable.\
 [6]{.v} R. Car celui-là a été capturé, qui tenait captif le premier homme. Aujourd’hui, les portes de la mort et ses serrures, notre Sauveur les a pareillement brisées.
-
-## Capitule Hymne Verset {#oafe598a3534 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Ph 2:5-7]{.rubric}
-
-[1]{.v} Mes frères : Ayez en vous les mêmes sentiments dont était animé le Christ Jésus : bien qu’il fût Dieu par nature, il n’a pas retenu avidement son égalité avec Dieu, mais il s’est anéanti lui-même en prenant la condition d’esclave, en devenant semblable aux hommes, à l’extérieur absolument comme un homme.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [L]{.rubric}’étendard du Roi s’avance,\
-Il resplendit, le mystère de la Croix,\
-Où la vie supporta la mort\
-Et par la mort donna la vie.
-
-[4]{.v} [C]{.rubric}’est elle qui, blessée\
-Par le fer cruel de la lance,\
-Pour nous laver de nos souillures,\
-Laissa couler l’eau et le sang.
-
-[5]{.v} Ainsi donc se trouve accompli\
-Ce que chanta David en un Psaume fidèle,\
-Quand il annonçait aux nations\
-Que Dieu régnerait par le bois.
-
-[6]{.v} Arbre éclatant, resplendissant,\
-Orné de la pourpre du Roi,\
-Issu d’un lignage assez noble\
-Pour toucher des membres si saints !
-
-[7]{.v} Heureux es-tu, car à ton bois\
-La rançon du monde a pendu,\
-Balance où fut pesé le corps\
-Qui ravit la proie des enfers !
-
-[La strophe suivante se dit à genoux]{.rubric}
-
-[8]{.v} [Ô]{.rubric} Croix, salut, unique espoir,\
-En ce jour triomphant,\
-Des fidèles augmente la grâce,\
-Des pécheurs efface les crimes.
-
-[9]{.v} Source du salut, Trinité,\
-Que tout esprit Vous glorifie :\
-La Croix nous donne la victoire :\
-Ajoutez-y la récompense.\
-Ainsi soit-il.
-
-[10]{.v} V. Délivrez-moi, Seigneur, du malfaiteur.\
-[11]{.v} R. Sauvez-moi de l’impie.
 
 ## {#ob0ce9273d20 .div}
 
@@ -4525,7 +4522,7 @@ L’eau et le sang en ont jailli,\
 Et ce fleuve lave la terre\
 La mer, les astres, l’univers.
 
-[5]{.v} [Ô]{.rubric} Croix fidèle,\
+[5]{.v} Ô Croix fidèle,\
 Arbre unique, noble entre tous,\
 Nulle forêt n’en produit de pareil\
 En feuillage, en fleurs et en fruits :\
@@ -4599,6 +4596,61 @@ Ainsi soit-il.
 [11]{.v} V. Des rayons sortaient de Ses mains, là était cachée Sa puissance car ce sont Ses mains.\
 [12]{.v} R. Ornées du prix du salut de l’homme, comme s’il s’agissait de jacinthes.
 
+## Capitule Hymne Verset {#ocb9a534aa64 .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Is 53:1-2]{.rubric}
+
+[1]{.v} Qui a cru à ce qu’il a entendu de nous ? Et à qui le bras du Seigneur a-t-il été révélé ? Et Il montera comme une branche menue devant Lui et comme un rejeton d’une terre altérée.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Debout au pied de la Croix,\
+À laquelle son Fils était suspendu,\
+La Mère de douleurs pleurait.
+
+[4]{.v} Un glaive a transpercé\
+Son âme qui gémit\
+Plongée dans la peine et la désolation.
+
+[5]{.v} Oh ! qu’elle fut triste\
+Et affligée cette Mère bénie\
+Du Fils unique de Dieu.
+
+[6]{.v} Elle était en proie à l’amertume\
+Et à la douleur, cette tendre Mère,\
+À la vue des souffrances de son auguste Fils.
+
+[7]{.v} Quel est l’homme qui pourrait retenir ses larmes,\
+S’il voyait la Mère du Christ\
+Dans un tel supplice ?
+
+[8]{.v} Qui pourrait contempler sans être contristé,\
+La Mère du Christ\
+Souffrant avec son Fils ?
+
+[9]{.v} Pour toutes les fautes humaines,\
+Elle vit Jésus dans la peine\
+Et sous les fouets meurtri.
+
+[10]{.v} Elle vit son doux Fils\
+Mourant, et sans consolation\
+Jusqu’au dernier soupir.
+
+[11]{.v} Ô Mère, source d’amour,\
+Faites-moi ressentir la force de votre douleur,\
+Afin que je pleure avec vous.
+
+[12]{.v} Faites qu’en aimant le Christ-Dieu,\
+Mon cœur devienne tout ardent\
+Et qu’ainsi je Lui plaise.\
+Ainsi soit-il.
+
+[13]{.v} V. Priez pour nous Vierge des douleurs.\
+[14]{.v} R. Afin que nous soyons rendus dignes des promesses du Christ.
+
 ## {#ocbface87286 .div}
 
 [1]{.v} V. Délivrez-moi de mes ennemis, ô mon Dieu.\
@@ -4636,58 +4688,6 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 ## {#od20ef0e15da .div}
 
 [1]{.v} [Ant.]{.rubric} Dans la paix a été établi son lieu et dans Sion son habitation.
-
-## Capitule Hymne Verset {#od317fb91229 .div}
-
-[{du Psautier du jour}]{.rubric}
-
-[Jr 11:20]{.rubric}
-
-[1]{.v} Mais Vous, Seigneur des armées, qui jugez justement, et qui sondez les reins et les cœurs, faites-moi voir Votre vengeance sur eux ; car je Vous ai confié ma cause.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} [L]{.rubric}’étendard du Roi s’avance,\
-Il resplendit, le mystère de la Croix,\
-Où la vie supporta la mort\
-Et par la mort donna la vie.
-
-[4]{.v} [C]{.rubric}’est elle qui, blessée\
-Par le fer cruel de la lance,\
-Pour nous laver de nos souillures,\
-Laissa couler l’eau et le sang.
-
-[5]{.v} Ainsi donc se trouve accompli\
-Ce que chanta David en un Psaume fidèle,\
-Quand il annonçait aux nations\
-Que Dieu régnerait par le bois.
-
-[6]{.v} Arbre éclatant, resplendissant,\
-Orné de la pourpre du Roi,\
-Issu d’un lignage assez noble\
-Pour toucher des membres si saints !
-
-[7]{.v} Heureux es-tu, car à ton bois\
-La rançon du monde a pendu,\
-Balance où fut pesé le corps\
-Qui ravit la proie des enfers !
-
-[La strophe suivante se dit à genoux]{.rubric}
-
-[8]{.v} [Ô]{.rubric} Croix, salut, unique espoir,\
-En ce jour triomphant,\
-Des fidèles augmente la grâce,\
-Des pécheurs efface les crimes.
-
-[9]{.v} Source du salut, Trinité,\
-Que tout esprit Vous glorifie :\
-La Croix nous donne la victoire :\
-Ajoutez-y la récompense.\
-Ainsi soit-il.
-
-[10]{.v} V. Délivrez-moi, Seigneur, du malfaiteur.\
-[11]{.v} R. Sauvez-moi de l’impie.
 
 ## {#od3225afc488 .div}
 
@@ -5193,7 +5193,7 @@ L’eau et le sang en ont jailli,\
 Et ce fleuve lave la terre\
 La mer, les astres, l’univers.
 
-[5]{.v} [Ô]{.rubric} Croix fidèle,\
+[5]{.v} Ô Croix fidèle,\
 Arbre unique, noble entre tous,\
 Nulle forêt n’en produit de pareil\
 En feuillage, en fleurs et en fruits :\
@@ -5386,7 +5386,7 @@ Vous me chercherez, et vous ne me trouverez pas, et là où je suis vous ne pouv
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 3]{.rubric}\
-[N]{.rubric}’est-ce pas de ses membres, en effet, que le Sauveur doit dire à la fin des temps : « Chaque fois que vous l’avez fait à l’un de ces plus petits d’entre mes frères, c’est à moi que vous l’avez fait » ? Vous avez distribué votre superflu, mais vous avez soulagé mes pieds. « La maison fut remplie de l’odeur du parfum » : le monde s’est rempli de la bonne renommée, car la bonne odeur, c’est la bonne renommée. Ceux qui vivent mal et qui portent le nom de chrétiens font injure à Jésus-Christ : c’est de ceux-là qu’il est dit : « À cause de vous, le nom de Dieu est blasphémé. » Mais, si à cause d’eux le nom de Dieu est blasphémé, à cause des bons, le nom du Seigneur est comblé de louanges. Écoutez l’Apôtre : « Nous sommes, dit-il, une bonne odeur du Christ en tous lieux. »\
+N’est-ce pas de ses membres, en effet, que le Sauveur doit dire à la fin des temps : « Chaque fois que vous l’avez fait à l’un de ces plus petits d’entre mes frères, c’est à moi que vous l’avez fait » ? Vous avez distribué votre superflu, mais vous avez soulagé mes pieds. « La maison fut remplie de l’odeur du parfum » : le monde s’est rempli de la bonne renommée, car la bonne odeur, c’est la bonne renommée. Ceux qui vivent mal et qui portent le nom de chrétiens font injure à Jésus-Christ : c’est de ceux-là qu’il est dit : « À cause de vous, le nom de Dieu est blasphémé. » Mais, si à cause d’eux le nom de Dieu est blasphémé, à cause des bons, le nom du Seigneur est comblé de louanges. Écoutez l’Apôtre : « Nous sommes, dit-il, une bonne odeur du Christ en tous lieux. »\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -5547,7 +5547,7 @@ Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne av
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que célébrant avec respect le souvenir de ses douleurs, nous recueillions les heureux fruits de votre passion :\
+Ô Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que célébrant avec respect le souvenir de ses douleurs, nous recueillions les heureux fruits de votre passion :\
 Vous qui étant Dieu, vivez et régnez dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 

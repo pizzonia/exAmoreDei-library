@@ -62,7 +62,7 @@ Come, visit every soul of Thine,\
 And fill with Thy celestial flame\
 The hearts which Thou Thyself didst frame.
 
-[4]{.v} [O]{.rubric} gift of God, Thine is the sweet\
+[4]{.v} O gift of God, Thine is the sweet\
 Consoling name of Paraclete\
 And spring of life and fire and love\
 And unction flowing from above.
@@ -164,12 +164,12 @@ The nations deem them maddened,\
 And drunk with wine the prophets call,\
 Whom God's good Spirit gladdened;
 
-[5a]{.v} [A]{.rubric} marvel this—in mystery done—\
+[5a]{.v} A marvel this—in mystery done—\
 The holy paschaltide outrun,\
 By numbers told, whose reckoning won\
 Remission for the saddened.
 
-[6]{.v} [O]{.rubric} God most Holy, thee we pray,\
+[6]{.v} O God most Holy, thee we pray,\
 With reverent brow low bending,\
 Grant us the Spirit's gifts today\
 The gifts from heaven descending;
@@ -378,7 +378,7 @@ Amen.
 
 [{Doxology: Pent}]{.rubric}
 
-[1]{.v} [O]{.rubric} God of truth, O Lord of might,\
+[1]{.v} O God of truth, O Lord of might,\
 Who orderest time and change aright,\
 Who send’st the early morning ray,\
 And light’st the glow of perfect day:
@@ -524,7 +524,7 @@ From the Holy Gospel according to Mark
 [2]{.v} R. Hath prepared his throne, alleluia.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty and everlasting God, grant that our will be ever meekly subject unto thy will, and our heart ever honestly ready to serve thy majesty.\
+O Almighty and everlasting God, grant that our will be ever meekly subject unto thy will, and our heart ever honestly ready to serve thy majesty.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -567,7 +567,7 @@ That the Lord began to heal on the Sabbath-day showeth in a figure how that the 
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who on this day didst teach the hearts of thy faithful people, by the sending to them the light of thine Holy Spirit, grant us by the same Spirit to have a right judgment in all things, and evermore to rejoice in His holy comfort.\
+O God, Who on this day didst teach the hearts of thy faithful people, by the sending to them the light of thine Holy Spirit, grant us by the same Spirit to have a right judgment in all things, and evermore to rejoice in His holy comfort.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -893,7 +893,7 @@ Lesson from the first letter of St. John the Apostle
 [4]{.v} R. Amen.
 
 [5]{.v} [Reading 3]{.rubric}\
-[O]{.rubric} Thou that judgest, learn to forgive thou that art sick, to pray. If thou doubt of the pardon of thy sins, because of their grievousness, get thee to the Church, that she may pray for thee, and that the Lord, accepting her countenance, may grant to her petitions what He refuses to thine. And although we are bound to accept this history as one of fact, and to believe that the body of the paralytic was healed yet remember thou also his inward cure, unto whom his sins were forgiven. The Jews said: “Who can forgive sins but God alone?” And in these words they confessed the Godhead of Him Who forgave the sins of the paralytic, and themselves condemned their own unbelief in Him Whose work they acknowledged, but Whose Person they denied.\
+O Thou that judgest, learn to forgive thou that art sick, to pray. If thou doubt of the pardon of thy sins, because of their grievousness, get thee to the Church, that she may pray for thee, and that the Lord, accepting her countenance, may grant to her petitions what He refuses to thine. And although we are bound to accept this history as one of fact, and to believe that the body of the paralytic was healed yet remember thou also his inward cure, unto whom his sins were forgiven. The Jews said: “Who can forgive sins but God alone?” And in these words they confessed the Godhead of Him Who forgave the sins of the paralytic, and themselves condemned their own unbelief in Him Whose work they acknowledged, but Whose Person they denied.\
 [6]{.v} V. But thou, O Lord, have mercy upon us.\
 [7]{.v} R. Thanks be to God.
 
@@ -1113,7 +1113,7 @@ Since therefore, our Redeemer is ascended up into heaven, and even now is Judge 
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty and everlasting God, grant that our will be ever meekly subject unto thy will, and our heart ever honestly ready to serve thy majesty.\
+O Almighty and everlasting God, grant that our will be ever meekly subject unto thy will, and our heart ever honestly ready to serve thy majesty.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1461,7 +1461,7 @@ Come, visit every soul of Thine,\
 And fill with Thy celestial flame\
 The hearts which Thou Thyself didst frame.
 
-[2]{.v} [O]{.rubric} gift of God, Thine is the sweet\
+[2]{.v} O gift of God, Thine is the sweet\
 Consoling name of Paraclete\
 And spring of life and fire and love\
 And unction flowing from above.
@@ -1586,7 +1586,7 @@ The keepers run to the gates, and bid the doors unfold, that the Lord may enter 
 [2]{.v} R. And the Lord with the sound of trumpet, alleluia.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty and everlasting God, grant that our will be ever meekly subject unto thy will, and our heart ever honestly ready to serve thy majesty.\
+O Almighty and everlasting God, grant that our will be ever meekly subject unto thy will, and our heart ever honestly ready to serve thy majesty.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1653,7 +1653,7 @@ Come, visit every soul of Thine,\
 And fill with Thy celestial flame\
 The hearts which Thou Thyself didst frame.
 
-[4]{.v} [O]{.rubric} gift of God, Thine is the sweet\
+[4]{.v} O gift of God, Thine is the sweet\
 Consoling name of Paraclete\
 And spring of life and fire and love\
 And unction flowing from above.
@@ -1687,36 +1687,6 @@ Amen
 [10]{.v} V. The Apostles spoke in diverse tongues, alleluia.\
 [11]{.v} R. The wonderful works of God, alleluia.
 
-## Chapter Hymn Verse {#o69fa8008de7 .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} As fades the glowing orb of day,\
-To thee, great source of light, we pray;\
-Blest Three in One, to every heart\
-Thy beams of life and love impart.
-
-[4]{.v} At early dawn, at close of day,\
-To thee our vows we humbly pay;\
-May we, mid joys that never end,\
-With thy bright saints in homage bend.
-
-[5]{.v} To God the Father, and the Son,\
-And Holy Spirit, Three in One,\
-Be endless glory, as before\
-The world began, so evermore.\
-Amen.
-
-[6]{.v} V. Bless we the Father, and the Son, and the Holy Ghost.\
-[7]{.v} R. Let us praise Him and exalt Him above all for ever.
-
 ## Prayer {#o6b4dc989adb .div}
 
 [{from the Proper of the season}]{.rubric}
@@ -1724,7 +1694,7 @@ Amen.
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} most merciful God, we beseech thee to grant unto thy Church that, forasmuch as she is gathered together in the Holy Ghost, no assaults of her enemies may be able to trouble her.\
+O most merciful God, we beseech thee to grant unto thy Church that, forasmuch as she is gathered together in the Holy Ghost, no assaults of her enemies may be able to trouble her.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2122,12 +2092,12 @@ The nations deem them maddened,\
 And drunk with wine the prophets call,\
 Whom God's good Spirit gladdened;
 
-[5a]{.v} [A]{.rubric} marvel this—in mystery done—\
+[5a]{.v} A marvel this—in mystery done—\
 The holy paschaltide outrun,\
 By numbers told, whose reckoning won\
 Remission for the saddened.
 
-[6]{.v} [O]{.rubric} God most Holy, thee we pray,\
+[6]{.v} O God most Holy, thee we pray,\
 With reverent brow low bending,\
 Grant us the Spirit's gifts today\
 The gifts from heaven descending;
@@ -2960,7 +2930,7 @@ There are many such, who try to persuade men to live good lives but not to be Ch
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee, that thy Holy Spirit may dwell in us in much power, mercifully cleansing our hearts, and shielding us from all things hurtful.\
+O Lord, we beseech thee, that thy Holy Spirit may dwell in us in much power, mercifully cleansing our hearts, and shielding us from all things hurtful.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3091,7 +3061,7 @@ Continuation of the Holy Gospel according to John
 
 [{Doxology: Pent}]{.rubric}
 
-[1]{.v} [O]{.rubric} strength and stay upholding all creation,\
+[1]{.v} O strength and stay upholding all creation,\
 Who ever dost thyself unmoved abide,\
 Yet day by day the light in due gradation\
 From hour to hour through all its changes guide:
@@ -3118,7 +3088,7 @@ Amen.
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who on this day didst teach the hearts of thy faithful people, by the sending to them the light of thine Holy Spirit, grant us by the same Spirit to have a right judgment in all things, and evermore to rejoice in His holy comfort.\
+O God, Who on this day didst teach the hearts of thy faithful people, by the sending to them the light of thine Holy Spirit, grant us by the same Spirit to have a right judgment in all things, and evermore to rejoice in His holy comfort.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3184,7 +3154,7 @@ Lesson from the first letter of St. John the Apostle
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee, that the Comforter, Which proceeded from thee, may enlighten our minds, and lead us into all truth, even as thy Son hath promised unto us.\
+O Lord, we beseech thee, that the Comforter, Which proceeded from thee, may enlighten our minds, and lead us into all truth, even as thy Son hath promised unto us.\
 Who with thee liveth and reigneth, in the unity of the same Holy Spirit, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3296,7 +3266,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee, that the Comforter, Which proceeded from thee, may enlighten our minds, and lead us into all truth, even as thy Son hath promised unto us.\
+O Lord, we beseech thee, that the Comforter, Which proceeded from thee, may enlighten our minds, and lead us into all truth, even as thy Son hath promised unto us.\
 Who with thee liveth and reigneth, in the unity of the same Holy Spirit, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3339,7 +3309,7 @@ Hence it is that Solomon hath put into the mouth of the, (same) Church the words
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who didst give thine Holy Spirit unto thine Apostles, grant unto thy people the effectual fruit of their godly supplications, and as Thou hast given them faith, give them also peace.\
+O God, Who didst give thine Holy Spirit unto thine Apostles, grant unto thy people the effectual fruit of their godly supplications, and as Thou hast given them faith, give them also peace.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3414,7 +3384,7 @@ We have made profession of renouncing the enemy. At the moment of that professio
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} most merciful God, we beseech thee to grant unto thy Church that, forasmuch as she is gathered together in the Holy Ghost, no assaults of her enemies may be able to trouble her.\
+O most merciful God, we beseech thee to grant unto thy Church that, forasmuch as she is gathered together in the Holy Ghost, no assaults of her enemies may be able to trouble her.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3464,6 +3434,36 @@ Lesson from the first letter of St. John the Apostle
 [10]{.v} \* And while they beheld, He was taken up, and a cloud received Him out of their sight. Alleluia.\
 [11]{.v} V. And, eating together with them, He commanded them that they should not depart from Jerusalem, but wait for the Promise of the Father.\
 [12]{.v} R. And while they beheld, He was taken up, and a cloud received Him out of their sight. Alleluia.
+
+## Chapter Hymn Verse {#of54b4daeb7d .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} As fades the glowing orb of day,\
+To thee, great source of light, we pray;\
+Blest Three in One, to every heart\
+Thy beams of life and love impart.
+
+[4]{.v} At early dawn, at close of day,\
+To thee our vows we humbly pay;\
+May we, mid joys that never end,\
+With thy bright saints in homage bend.
+
+[5]{.v} To God the Father, and the Son,\
+And Holy Spirit, Three in One,\
+Be endless glory, as before\
+The world began, so evermore.\
+Amen.
+
+[6]{.v} V. Bless we the Father, and the Son, and the Holy Ghost.\
+[7]{.v} R. Let us praise Him and exalt Him above all for ever.
 
 ## {#of57dd08f4e8 .div}
 
@@ -3524,7 +3524,7 @@ Come, visit every soul of Thine,\
 And fill with Thy celestial flame\
 The hearts which Thou Thyself didst frame.
 
-[4]{.v} [O]{.rubric} gift of God, Thine is the sweet\
+[4]{.v} O gift of God, Thine is the sweet\
 Consoling name of Paraclete\
 And spring of life and fire and love\
 And unction flowing from above.

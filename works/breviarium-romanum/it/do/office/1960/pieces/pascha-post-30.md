@@ -12,7 +12,7 @@ title: "1960 pascha-post-30"
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[A]{.rubric} Dio, che conosci come noi, esposti a tanti pericoli, per l'umana fragilità non possiamo sostenerci: dacci la salute dell'anima e del corpo; affinché col tuo aiuto superiamo quanto soffriamo per i nostri peccati.\
+A Dio, che conosci come noi, esposti a tanti pericoli, per l'umana fragilità non possiamo sostenerci: dacci la salute dell'anima e del corpo; affinché col tuo aiuto superiamo quanto soffriamo per i nostri peccati.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -54,7 +54,7 @@ Lettura del santo Vangelo secondo Matteo
 
 [Libro 1 Commento al cap. 9 di Matteo]{.rubric}
 
-[7]{.v} [L]{.rubric}'ottavo miracolo è quello d'uno dei maggiorenti, che non volendo essere escluso dal mistero della vera circoncisione, domanda che gli sia risuscitata la sua figlia: ma ecco una donna, che soffriva perdita di sangue, penetra attraverso il corteo ed è guarita all'ottavo luogo; così che la figlia del maggiorente esclusa da questo posto, non ha che il nono, conforme a quanto è detto nei Salmi: «L'Etiopia s'affretterà a stendere le sue mani a Dio» (Ps. 67,32»; e: «Quando sarà entrata la totalità dei Gentili, allora sarà salvo tutto Israele» [Rom. 11,25]{.rubric}.\
+[7]{.v} L'ottavo miracolo è quello d'uno dei maggiorenti, che non volendo essere escluso dal mistero della vera circoncisione, domanda che gli sia risuscitata la sua figlia: ma ecco una donna, che soffriva perdita di sangue, penetra attraverso il corteo ed è guarita all'ottavo luogo; così che la figlia del maggiorente esclusa da questo posto, non ha che il nono, conforme a quanto è detto nei Salmi: «L'Etiopia s'affretterà a stendere le sue mani a Dio» (Ps. 67,32»; e: «Quando sarà entrata la totalità dei Gentili, allora sarà salvo tutto Israele» [Rom. 11,25]{.rubric}.\
 [8]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [9]{.v} R. Grazie a Dio.
 

@@ -140,7 +140,7 @@ Continuation of the Holy Gospel according to John
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty God, grant, we beseech thee, that we who are chastened by this hallowed fast, may be gladdened by holy earnestness, and that as earthly attractions grow dimmer, things heavenly may grow clearer.\
+O Almighty God, grant, we beseech thee, that we who are chastened by this hallowed fast, may be gladdened by holy earnestness, and that as earthly attractions grow dimmer, things heavenly may grow clearer.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -203,7 +203,7 @@ From the Sermons of St. Basil the Great, Archbishop (of Caesarea-in-Pontus.)
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Lord, we pray thee, that thy grace may make fruitful the toil of this our godly exercise, since it shall nothing avail us to have fasted, if our Fast be not pleasing in thy most gracious sight.\
+O Lord, we pray thee, that thy grace may make fruitful the toil of this our godly exercise, since it shall nothing avail us to have fasted, if our Fast be not pleasing in thy most gracious sight.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -213,7 +213,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, shield us by thy protection, and keep us ever from all iniquity.\
+O Lord, shield us by thy protection, and keep us ever from all iniquity.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -261,6 +261,46 @@ It was well that He began to heal on the Sabbath, that He might show Himself to 
 ## {#o1f00ac5831c .div}
 
 [1]{.v} [Ant.]{.rubric} Woman, hath no man condemned thee?
+
+## Chapter Hymn Verse {#o207a12e32cd .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Gal 4:22-24]{.rubric}
+
+[1]{.v} Brothers: For it is written that Abraham had two sons: the one by a bondwoman, and the other by a free woman. But he who was of the bondwoman, was born according to the flesh: but he of the free woman, was by promise, which things are said by an allegory.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} Jesu, salvation’s Sun Divine,\
+Within our inmost bosoms shine,\
+With light all darkness drive away\
+And give the world a better day.
+
+[4]{.v} Now days of grace with mercy flow,\
+O Lord, the gift of tears bestow,\
+To wash our stains in every part,\
+Whilst heavenly fire consumes the heart.
+
+[5]{.v} Rise, crystal tears, from that same source\
+From whence our sins derive their course;\
+Nor cease, till hardened hearts relent,\
+And softened by your streams, repent.
+
+[6]{.v} Behold, the happy days return,\
+The days of joy for them that mourn;\
+May we of their indulgence share,\
+And bless the God that grants our prayer.
+
+[7]{.v} May heaven and earth aloud proclaim\
+The Trinity’s almighty fame;\
+And we, restored to grace, rejoice\
+In newness both of heart and voice.\
+Amen.
+
+[8]{.v} V. God hath given His Angels charge over thee.\
+[9]{.v} R. To keep thee in all thy ways.
 
 ## {#o250177f814f .div}
 
@@ -316,7 +356,7 @@ This miracle, then, is brought to bear upon our bodies, that our souls may there
 
 [34th Tract on John]{.rubric}
 
-[9]{.v} [I]{.rubric} take it that these words of the Lord: “I am the Light of the world” are sufficiently clear to all men who have eyes which see that Light. At the same time, such men as have no eyes except those which are in their bodies, are surprised to find our Lord Jesus Christ saying, “I am the Light of the world”. And that we might not want somebody to say, “Is our Lord Jesus Christ, then, the same sun that riseth and setteth every day?” There have actually been heretics who did say it. The Manicheans believed that that sun which we see with our bodily eyes, and to see which is plain and common to beasts as well as men, was the Lord Christ.\
+[9]{.v} I take it that these words of the Lord: “I am the Light of the world” are sufficiently clear to all men who have eyes which see that Light. At the same time, such men as have no eyes except those which are in their bodies, are surprised to find our Lord Jesus Christ saying, “I am the Light of the world”. And that we might not want somebody to say, “Is our Lord Jesus Christ, then, the same sun that riseth and setteth every day?” There have actually been heretics who did say it. The Manicheans believed that that sun which we see with our bodily eyes, and to see which is plain and common to beasts as well as men, was the Lord Christ.\
 [10]{.v} V. But thou, O Lord, have mercy upon us.\
 [11]{.v} R. Thanks be to God.
 
@@ -411,6 +451,58 @@ From the Holy Gospel according to John
 [12]{.v} \* And when the elders saw that his face shone, they marvelled and were sore afraid.\
 [13]{.v} V. And when he came down from Mount Sinai with the two tables of testimony in his hand, he wist not that his face shone, because that God had spoken with him.\
 [14]{.v} R. And when the elders saw that his face shone, they marvelled and were sore afraid.
+
+## Chapter Hymn Verse {#o36a0c9381ec .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Heb 9:11-12]{.rubric}
+
+[1]{.v} But Christ, being come an high priest of the good things to come, by a greater and more perfect tabernacle not made with hand, that is, not of this creation: Neither by the blood of goats, or of calves, but by his own blood, entered once into the holies, having obtained eternal redemption.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} Abroad the regal banners fly,\
+Now shines the cross’s mystery;\
+Upon it Life did death endure,\
+And yet by death did life procure.
+
+[4]{.v} Who, wounded with a direful spear,\
+Did, purposely to wash us clear\
+From stain of sin, pour out a flood\
+Of precious water mixed with blood.
+
+[5]{.v} That which the prophet-king of old\
+Hath in mysterious verse foretold,\
+Is now accomplished, whilst we see\
+God ruling nations from a tree.
+
+[6]{.v} O lovely and refulgent tree,\
+Adorned with purpled majesty;\
+Culled from a worthy stock, to bear\
+Those limbs which sanctifièd were.
+
+[7]{.v} Blest tree, whose happy branches bore\
+The wealth that did the world restore;\
+The beam that did that body weigh\
+Which raised up hell’s expected prey.
+
+[The following verse is said on bended knee.]{.rubric}
+
+[8]{.v} O Cross, our one reliance, hail!\
+This holy Passiontide avail\
+To give fresh merit to the saint,\
+And pardon to the penitent.
+
+[9]{.v} Blest Trinity, salvation’s spring,\
+May every soul thy praises sing;\
+To those thou grantest conquest by\
+The holy cross, rewards apply.\
+Amen.
+
+[10]{.v} V. Deliver me, O Lord, from the evil man.\
+[11]{.v} R. Rescue me from the unjust man.
 
 ## {#o385e4178b10 .div}
 
@@ -529,7 +621,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we pray thee, that thy grace may make fruitful the toil of this our godly exercise, since it shall nothing avail us to have fasted, if our Fast be not pleasing in thy most gracious sight.\
+O Lord, we pray thee, that thy grace may make fruitful the toil of this our godly exercise, since it shall nothing avail us to have fasted, if our Fast be not pleasing in thy most gracious sight.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -701,49 +793,9 @@ Continuation of the Holy Gospel according to John
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Almighty God, grant, we beseech thee, that we who are chastened by this hallowed fast, may be gladdened by holy earnestness, and that as earthly attractions grow dimmer, things heavenly may grow clearer.\
+O Almighty God, grant, we beseech thee, that we who are chastened by this hallowed fast, may be gladdened by holy earnestness, and that as earthly attractions grow dimmer, things heavenly may grow clearer.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
-
-## Chapter Hymn Verse {#o4946e6d962f .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Gal 4:22-24]{.rubric}
-
-[1]{.v} Brothers: For it is written that Abraham had two sons: the one by a bondwoman, and the other by a free woman. But he who was of the bondwoman, was born according to the flesh: but he of the free woman, was by promise, which things are said by an allegory.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} Jesu, salvation’s Sun Divine,\
-Within our inmost bosoms shine,\
-With light all darkness drive away\
-And give the world a better day.
-
-[4]{.v} Now days of grace with mercy flow,\
-O Lord, the gift of tears bestow,\
-To wash our stains in every part,\
-Whilst heavenly fire consumes the heart.
-
-[5]{.v} Rise, crystal tears, from that same source\
-From whence our sins derive their course;\
-Nor cease, till hardened hearts relent,\
-And softened by your streams, repent.
-
-[6]{.v} Behold, the happy days return,\
-The days of joy for them that mourn;\
-May we of their indulgence share,\
-And bless the God that grants our prayer.
-
-[7]{.v} May heaven and earth aloud proclaim\
-The Trinity’s almighty fame;\
-And we, restored to grace, rejoice\
-In newness both of heart and voice.\
-Amen.
-
-[8]{.v} V. God hath given His Angels charge over thee.\
-[9]{.v} R. To keep thee in all thy ways.
 
 ## Prayer {#o4967ea09b57 .div}
 
@@ -765,7 +817,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} God, the Teacher and Shepherd of all thy people, free the same from all sins which do assail them, that so they may ever be pleasing in thy sight and safe under thy shelter.\
+O God, the Teacher and Shepherd of all thy people, free the same from all sins which do assail them, that so they may ever be pleasing in thy sight and safe under thy shelter.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -955,7 +1007,7 @@ But some man will say: How shall Lazarus be a type of the sinner, and yet the Lo
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty God, grant, we beseech thee, that as many as, to afflict the body, do abstain from meats, may, by following after righteousness, fast from sin.\
+O Almighty God, grant, we beseech thee, that as many as, to afflict the body, do abstain from meats, may, by following after righteousness, fast from sin.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1085,7 +1137,7 @@ The Saviour then doth not lightly excuse Himself that He had wrought none of His
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} God, who dost quicken the whole world anew by thine unspeakable Sacraments, grant, we beseech thee, that thy Church may both profit by whatsoever Thou hast ordained touching the things which are eternal, nor be comfortless of such help as is needful unto her touching the things which are temporal.\
+O God, who dost quicken the whole world anew by thine unspeakable Sacraments, grant, we beseech thee, that thy Church may both profit by whatsoever Thou hast ordained touching the things which are eternal, nor be comfortless of such help as is needful unto her touching the things which are temporal.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -1095,7 +1147,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Lord, we beseech thee, that the observance of this holy fast may avail us both to the increase of godliness in our conversation, and the stablishing upon us of the help of thy mercy.\
+O Lord, we beseech thee, that the observance of this holy fast may avail us both to the increase of godliness in our conversation, and the stablishing upon us of the help of thy mercy.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -1151,7 +1203,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty God, grant, we beseech thee, that as many as, to afflict the body, do abstain from meats, may, by following after righteousness, fast from sin.\
+O Almighty God, grant, we beseech thee, that as many as, to afflict the body, do abstain from meats, may, by following after righteousness, fast from sin.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1202,7 +1254,7 @@ And many lepers were in Israel in the days of Eliseus the Prophet, and none of t
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee mercifully to shed abroad thy grace into our hearts, that we who are now denying carnal meats to our bodily cravings, may have power likewise to withhold from the same all yielding to the deathful lusts of sin.\
+O Lord, we beseech thee mercifully to shed abroad thy grace into our hearts, that we who are now denying carnal meats to our bodily cravings, may have power likewise to withhold from the same all yielding to the deathful lusts of sin.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1404,7 +1456,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Almighty God, grant, we beseech thee, that as many as, to afflict the body, do abstain from meats, may, by following after righteousness, fast from sin.\
+O Almighty God, grant, we beseech thee, that as many as, to afflict the body, do abstain from meats, may, by following after righteousness, fast from sin.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -1414,7 +1466,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, the Teacher and Shepherd of all thy people, free the same from all sins which do assail them, that so they may ever be pleasing in thy sight and safe under thy shelter.\
+O God, the Teacher and Shepherd of all thy people, free the same from all sins which do assail them, that so they may ever be pleasing in thy sight and safe under thy shelter.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1534,7 +1586,7 @@ We have heard this great mystery. Ask of a man: Art thou a Christian? He answere
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee, that the observance of this holy fast may avail us both to the increase of godliness in our conversation, and the stablishing upon us of the help of thy mercy.\
+O Lord, we beseech thee, that the observance of this holy fast may avail us both to the increase of godliness in our conversation, and the stablishing upon us of the help of thy mercy.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1643,7 +1695,7 @@ And the Scribes and Pharisees brought unto Him a woman taken in adultery; and wh
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee, that the observance of this holy fast may avail us both to the increase of godliness in our conversation, and the stablishing upon us of the help of thy mercy.\
+O Lord, we beseech thee, that the observance of this holy fast may avail us both to the increase of godliness in our conversation, and the stablishing upon us of the help of thy mercy.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1707,7 +1759,7 @@ But the right faith of the Catholic Church damneth such comment, and recogniseth
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, who dost quicken the whole world anew by thine unspeakable Sacraments, grant, we beseech thee, that thy Church may both profit by whatsoever Thou hast ordained touching the things which are eternal, nor be comfortless of such help as is needful unto her touching the things which are temporal.\
+O God, who dost quicken the whole world anew by thine unspeakable Sacraments, grant, we beseech thee, that thy Church may both profit by whatsoever Thou hast ordained touching the things which are eternal, nor be comfortless of such help as is needful unto her touching the things which are temporal.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1721,7 +1773,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, have mercy upon thy people, and be graciously pleased to grant relief unto the same, who are ever toiling amid the storms of diverse tribulations.\
+O Lord, have mercy upon thy people, and be graciously pleased to grant relief unto the same, who are ever toiling amid the storms of diverse tribulations.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1827,7 +1879,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee graciously to hear our supplications, and evermore help and defend all them to whom Thou hast given the mind to pray.\
+O Lord, we beseech thee graciously to hear our supplications, and evermore help and defend all them to whom Thou hast given the mind to pray.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1859,7 +1911,7 @@ It is fasting which giveth wisdom to lawgivers; fasting which is the trustiest k
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} God, Who by means of fasting dost give unto the righteous the reward of their good works, and unto sinners pardon; have mercy upon us, we beseech thee, and grant that we, humbly confessing our guiltiness, may so be enabled to obtain thy forgiveness.\
+O God, Who by means of fasting dost give unto the righteous the reward of their good works, and unto sinners pardon; have mercy upon us, we beseech thee, and grant that we, humbly confessing our guiltiness, may so be enabled to obtain thy forgiveness.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -1940,7 +1992,7 @@ Lesson from the book of Genesis
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who by means of fasting dost give unto the righteous the reward of their good works, and unto sinners pardon; have mercy upon us, we beseech thee, and grant that we, humbly confessing our guiltiness, may so be enabled to obtain thy forgiveness.\
+O God, Who by means of fasting dost give unto the righteous the reward of their good works, and unto sinners pardon; have mercy upon us, we beseech thee, and grant that we, humbly confessing our guiltiness, may so be enabled to obtain thy forgiveness.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1955,7 +2007,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who by means of fasting dost give unto the righteous the reward of their good works, and unto sinners pardon; have mercy upon us, we beseech thee, and grant that we, humbly confessing our guiltiness, may so be enabled to obtain thy forgiveness.\
+O God, Who by means of fasting dost give unto the righteous the reward of their good works, and unto sinners pardon; have mercy upon us, we beseech thee, and grant that we, humbly confessing our guiltiness, may so be enabled to obtain thy forgiveness.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1969,7 +2021,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we beseech thee mercifully to shed abroad thy grace into our hearts, that we who are now denying carnal meats to our bodily cravings, may have power likewise to withhold from the same all yielding to the deathful lusts of sin.\
+O Lord, we beseech thee mercifully to shed abroad thy grace into our hearts, that we who are now denying carnal meats to our bodily cravings, may have power likewise to withhold from the same all yielding to the deathful lusts of sin.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1983,7 +2035,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Lord, shield us by thy protection, and keep us ever from all iniquity.\
+O Lord, shield us by thy protection, and keep us ever from all iniquity.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -2049,7 +2101,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [Hymn]{.rubric}
 
-[3]{.v} [O]{.rubric} kind Creator, bow thine ear\
+[3]{.v} O kind Creator, bow thine ear\
 To mark the cry, to know the tear\
 Before thy throne of mercy spent\
 In this thy holy fast of Lent.
@@ -2181,58 +2233,6 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [9]{.v} V. He will overshadow thee with his shoulders.\
 [10]{.v} R. And under his wings thou shalt trust.
 
-## Chapter Hymn Verse {#obdfcf2ece1a .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Heb 9:11-12]{.rubric}
-
-[1]{.v} But Christ, being come an high priest of the good things to come, by a greater and more perfect tabernacle not made with hand, that is, not of this creation: Neither by the blood of goats, or of calves, but by his own blood, entered once into the holies, having obtained eternal redemption.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} Abroad the regal banners fly,\
-Now shines the cross’s mystery;\
-Upon it Life did death endure,\
-And yet by death did life procure.
-
-[4]{.v} Who, wounded with a direful spear,\
-Did, purposely to wash us clear\
-From stain of sin, pour out a flood\
-Of precious water mixed with blood.
-
-[5]{.v} That which the prophet-king of old\
-Hath in mysterious verse foretold,\
-Is now accomplished, whilst we see\
-God ruling nations from a tree.
-
-[6]{.v} [O]{.rubric} lovely and refulgent tree,\
-Adorned with purpled majesty;\
-Culled from a worthy stock, to bear\
-Those limbs which sanctifièd were.
-
-[7]{.v} Blest tree, whose happy branches bore\
-The wealth that did the world restore;\
-The beam that did that body weigh\
-Which raised up hell’s expected prey.
-
-[The following verse is said on bended knee.]{.rubric}
-
-[8]{.v} [O]{.rubric} Cross, our one reliance, hail!\
-This holy Passiontide avail\
-To give fresh merit to the saint,\
-And pardon to the penitent.
-
-[9]{.v} Blest Trinity, salvation’s spring,\
-May every soul thy praises sing;\
-To those thou grantest conquest by\
-The holy cross, rewards apply.\
-Amen.
-
-[10]{.v} V. Deliver me, O Lord, from the evil man.\
-[11]{.v} R. Rescue me from the unjust man.
-
 ## Prayer {#oc09acdaaa03 .div}
 
 [{from the Proper of the season}]{.rubric}
@@ -2274,7 +2274,7 @@ From the Book upon holy Joseph written by St. Ambrose, Bishop [of Milan.]{.rubri
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} Almighty God, grant, we beseech thee, that we who are chastened by this hallowed fast, may be gladdened by holy earnestness, and that as earthly attractions grow dimmer, things heavenly may grow clearer.\
+O Almighty God, grant, we beseech thee, that we who are chastened by this hallowed fast, may be gladdened by holy earnestness, and that as earthly attractions grow dimmer, things heavenly may grow clearer.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2439,7 +2439,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Lord, we beseech thee mercifully to shed abroad thy grace into our hearts, that we who are now denying carnal meats to our bodily cravings, may have power likewise to withhold from the same all yielding to the deathful lusts of sin.\
+O Lord, we beseech thee mercifully to shed abroad thy grace into our hearts, that we who are now denying carnal meats to our bodily cravings, may have power likewise to withhold from the same all yielding to the deathful lusts of sin.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -2460,7 +2460,7 @@ Continuation of the Holy Gospel according to John
 
 [34th Tract on John]{.rubric}
 
-[8]{.v} [I]{.rubric} take it that these words of the Lord: “I am the Light of the world” are sufficiently clear to all men who have eyes which see that Light. At the same time, such men as have no eyes except those which are in their bodies, are surprised to find our Lord Jesus Christ saying, “I am the Light of the world”. And that we might not want somebody to say, “Is our Lord Jesus Christ, then, the same sun that riseth and setteth every day?” There have actually been heretics who did say it. The Manicheans believed that that sun which we see with our bodily eyes, and to see which is plain and common to beasts as well as men, was the Lord Christ.\
+[8]{.v} I take it that these words of the Lord: “I am the Light of the world” are sufficiently clear to all men who have eyes which see that Light. At the same time, such men as have no eyes except those which are in their bodies, are surprised to find our Lord Jesus Christ saying, “I am the Light of the world”. And that we might not want somebody to say, “Is our Lord Jesus Christ, then, the same sun that riseth and setteth every day?” There have actually been heretics who did say it. The Manicheans believed that that sun which we see with our bodily eyes, and to see which is plain and common to beasts as well as men, was the Lord Christ.\
 [9]{.v} V. But thou, O Lord, have mercy upon us.\
 [10]{.v} R. Thanks be to God.
 
@@ -2539,46 +2539,6 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 ## {#odf9ac795bd7 .div}
 
 [1]{.v} [Ant.]{.rubric} Kings of the earth, and all people, praise God.
-
-## Chapter Hymn Verse {#oe30772c53f9 .div}
-
-[{from the Proper of the season}]{.rubric}
-
-[Eph 5:1-2]{.rubric}
-
-[1]{.v} Be ye, therefore, followers of God, as most dear children; And walk in love, as Christ also hath loved us, and hath delivered himself for us, an oblation and a sacrifice to God for an odour of sweetness.\
-[2]{.v} R. Thanks be to God.
-
-[Hymn]{.rubric}
-
-[3]{.v} Jesu, salvation’s Sun Divine,\
-Within our inmost bosoms shine,\
-With light all darkness drive away\
-And give the world a better day.
-
-[4]{.v} Now days of grace with mercy flow,\
-O Lord, the gift of tears bestow,\
-To wash our stains in every part,\
-Whilst heavenly fire consumes the heart.
-
-[5]{.v} Rise, crystal tears, from that same source\
-From whence our sins derive their course;\
-Nor cease, till hardened hearts relent,\
-And softened by your streams, repent.
-
-[6]{.v} Behold, the happy days return,\
-The days of joy for them that mourn;\
-May we of their indulgence share,\
-And bless the God that grants our prayer.
-
-[7]{.v} May heaven and earth aloud proclaim\
-The Trinity’s almighty fame;\
-And we, restored to grace, rejoice\
-In newness both of heart and voice.\
-Amen.
-
-[8]{.v} V. God hath given His Angels charge over thee.\
-[9]{.v} R. To keep thee in all thy ways.
 
 ## {#oe402e7d5ee4 .div}
 
@@ -2692,7 +2652,7 @@ Let us then carefully regard what this same holy Evangelist saith in the beginni
 
 [1]{.v} [skip second O Lord, hear my prayer]{.rubric}\
 Let us pray.\
-[O]{.rubric} Lord, have mercy upon thy people, and be graciously pleased to grant relief unto the same, who are ever toiling amid the storms of diverse tribulations.\
+O Lord, have mercy upon thy people, and be graciously pleased to grant relief unto the same, who are ever toiling amid the storms of diverse tribulations.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [2]{.v} R. Amen.
 
@@ -2700,13 +2660,53 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 
 [1]{.v} [Ant.]{.rubric} If two of you shall agree on earth as touching anything that they shall ask, it shall be done for them of My Father, saith the Lord.
 
+## Chapter Hymn Verse {#oee014ba64fb .div}
+
+[{from the Proper of the season}]{.rubric}
+
+[Eph 5:1-2]{.rubric}
+
+[1]{.v} Be ye, therefore, followers of God, as most dear children; And walk in love, as Christ also hath loved us, and hath delivered himself for us, an oblation and a sacrifice to God for an odour of sweetness.\
+[2]{.v} R. Thanks be to God.
+
+[Hymn]{.rubric}
+
+[3]{.v} Jesu, salvation’s Sun Divine,\
+Within our inmost bosoms shine,\
+With light all darkness drive away\
+And give the world a better day.
+
+[4]{.v} Now days of grace with mercy flow,\
+O Lord, the gift of tears bestow,\
+To wash our stains in every part,\
+Whilst heavenly fire consumes the heart.
+
+[5]{.v} Rise, crystal tears, from that same source\
+From whence our sins derive their course;\
+Nor cease, till hardened hearts relent,\
+And softened by your streams, repent.
+
+[6]{.v} Behold, the happy days return,\
+The days of joy for them that mourn;\
+May we of their indulgence share,\
+And bless the God that grants our prayer.
+
+[7]{.v} May heaven and earth aloud proclaim\
+The Trinity’s almighty fame;\
+And we, restored to grace, rejoice\
+In newness both of heart and voice.\
+Amen.
+
+[8]{.v} V. God hath given His Angels charge over thee.\
+[9]{.v} R. To keep thee in all thy ways.
+
 ## {#oee491589734 .div}
 
 [1]{.v} V. God hath given His Angels charge over thee.\
 [2]{.v} R. To keep thee in all thy ways.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, who dost quicken the whole world anew by thine unspeakable Sacraments, grant, we beseech thee, that thy Church may both profit by whatsoever Thou hast ordained touching the things which are eternal, nor be comfortless of such help as is needful unto her touching the things which are temporal.\
+O God, who dost quicken the whole world anew by thine unspeakable Sacraments, grant, we beseech thee, that thy Church may both profit by whatsoever Thou hast ordained touching the things which are eternal, nor be comfortless of such help as is needful unto her touching the things which are temporal.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2829,7 +2829,7 @@ Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in th
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} Lord, we pray thee, that thy grace may make fruitful the toil of this our godly exercise, since it shall nothing avail us to have fasted, if our Fast be not pleasing in thy most gracious sight.\
+O Lord, we pray thee, that thy grace may make fruitful the toil of this our godly exercise, since it shall nothing avail us to have fasted, if our Fast be not pleasing in thy most gracious sight.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 

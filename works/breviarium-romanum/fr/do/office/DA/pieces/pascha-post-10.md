@@ -262,7 +262,7 @@ Du premier Livre de Samuel
 
 [Des Encycliques du Pape Pie XI]{.rubric}
 
-[6]{.v} [À]{.rubric} quel point cette expiation, cette réparation sont nécessaires, surtout de nos jours, on le comprendra sans peine, comme Nous le disions au début, en considérant d’un regard le monde « plongé dans le mal » \[18\]. De toutes parts, en effet, monte vers Nous la clameur gémissante des peuples, dont les chefs ou les gouvernants se sont tous ensemble dressés et ligués contre le Seigneur et son Église. Mais est encore attristant l’état de tant de fidèles, lavés au baptême dans le sang de l’Agneau sans tache et comblés de ses grâces, appartenant à tous les rangs de la société, qui, affligés d’une ignorance incroyable des choses divines, empoisonnés d’erreurs, se traînent dans le vice loin de la maison du Père, sans qu’un rayon de lumière de la vraie foi les éclaire, sans que l’espoir du bonheur futur les réjouisse, sans que l’ardeur de la charité les ranime et les réchauffe, de telle sorte qu’ils semblent vraiment être plongés dans les ténèbres et assis à l’ombre de la mort.\
+[6]{.v} À quel point cette expiation, cette réparation sont nécessaires, surtout de nos jours, on le comprendra sans peine, comme Nous le disions au début, en considérant d’un regard le monde « plongé dans le mal » \[18\]. De toutes parts, en effet, monte vers Nous la clameur gémissante des peuples, dont les chefs ou les gouvernants se sont tous ensemble dressés et ligués contre le Seigneur et son Église. Mais est encore attristant l’état de tant de fidèles, lavés au baptême dans le sang de l’Agneau sans tache et comblés de ses grâces, appartenant à tous les rangs de la société, qui, affligés d’une ignorance incroyable des choses divines, empoisonnés d’erreurs, se traînent dans le vice loin de la maison du Père, sans qu’un rayon de lumière de la vraie foi les éclaire, sans que l’espoir du bonheur futur les réjouisse, sans que l’ardeur de la charité les ranime et les réchauffe, de telle sorte qu’ils semblent vraiment être plongés dans les ténèbres et assis à l’ombre de la mort.\
 [7]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [8]{.v} R. Rendons grâces à Dieu.
 
@@ -973,7 +973,7 @@ Le Christ Prêtre, ayant souffert\
 De façon sanglante et mystique,\
 Offrit un double sacrifice.
 
-[7]{.v} [À]{.rubric} Celui qui nous aime qui ne rendrait son amour ?\
+[7]{.v} À Celui qui nous aime qui ne rendrait son amour ?\
 Quel racheté ne le chérirait pas\
 Et dans ce Cœur ne se choisirait pas\
 Une demeure éternelle ?
@@ -1302,7 +1302,7 @@ Selon la lettre, l’eau ne coula pas confondue avec le sang. En effet les insen
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez préparé des biens invisibles à ceux qui Vous aiment, versez en nos cœurs le sentiment de Votre amour afin que, Vous aimant en toutes choses, nous obtenions Vos promesses, qui excèdent tout désir.\
+Ô Dieu, qui avez préparé des biens invisibles à ceux qui Vous aiment, versez en nos cœurs le sentiment de Votre amour afin que, Vous aimant en toutes choses, nous obtenions Vos promesses, qui excèdent tout désir.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1337,7 +1337,7 @@ Comme un fleuve septiforme,\
 Pour que nous y lavions nos robes\
 Dans le sang de l’Agneau.
 
-[7]{.v} [C]{.rubric}’est une honte de revenir aux crimes\
+[7]{.v} C’est une honte de revenir aux crimes\
 Qui blesseraient ce Cœur bienheureux :\
 Attisons plutôt dans nos cœurs\
 Les flammes, indices de l’amour.
@@ -1494,7 +1494,7 @@ Comme un fleuve septiforme,\
 Pour que nous y lavions nos robes\
 Dans le sang de l’Agneau.
 
-[7]{.v} [C]{.rubric}’est une honte de revenir aux crimes\
+[7]{.v} C’est une honte de revenir aux crimes\
 Qui blesseraient ce Cœur bienheureux :\
 Attisons plutôt dans nos cœurs\
 Les flammes, indices de l’amour.
@@ -1801,7 +1801,7 @@ Du premier Livre de Samuel
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 8]{.rubric}\
-[C]{.rubric}’est encore en vue de ce mystère que la première femme fut tirée du côté de l’homme durant son sommeil, et qu’elle fut appelée vie et mère des vivants. C’était la figure d’un grand bien avant le grand mal de la prévarication. Ici le second Adam, inclinant la tête, s’endormit sur la Croix, pour qu’une Épouse lui fût formée par ce qui s’épancha de son côté durant son sommeil. Ô mort par qui les morts retrouvent la vie ! Quoi de plus pur que ce sang ? Quoi de plus salutaire que cette blessure ? « Et celui qui a vu, dit-il, en a rendu témoignage, et son témoignage est vrai – et il sait qu’il dit vrai –, afin que vous croyez vous aussi. » Il n’a pas dit : afin que vous sachiez, vous aussi, mais « afin que vous croyez » : car il sait, celui qui a vu, et à son témoignage doit croire celui qui n’a pas vu. À la foi en effet il appartient de croire plutôt que de voir.\
+C’est encore en vue de ce mystère que la première femme fut tirée du côté de l’homme durant son sommeil, et qu’elle fut appelée vie et mère des vivants. C’était la figure d’un grand bien avant le grand mal de la prévarication. Ici le second Adam, inclinant la tête, s’endormit sur la Croix, pour qu’une Épouse lui fût formée par ce qui s’épancha de son côté durant son sommeil. Ô mort par qui les morts retrouvent la vie ! Quoi de plus pur que ce sang ? Quoi de plus salutaire que cette blessure ? « Et celui qui a vu, dit-il, en a rendu témoignage, et son témoignage est vrai – et il sait qu’il dit vrai –, afin que vous croyez vous aussi. » Il n’a pas dit : afin que vous sachiez, vous aussi, mais « afin que vous croyez » : car il sait, celui qui a vu, et à son témoignage doit croire celui qui n’a pas vu. À la foi en effet il appartient de croire plutôt que de voir.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -2877,7 +2877,7 @@ Aussi, ce qui me manque de ma part, je le prends du Cœur du Seigneur, car les m
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 5]{.rubric}\
-[À]{.rubric} ces maux vient mettre un comble soit la mollesse ou la lâcheté de ceux qui – tels les disciples endormis ou fugitifs, chancelant dans leur foi – désertent misérablement le Christ agonisant d’angoisse ou entouré des satellites de Satan, soit la perfidie de ceux qui, à l’exemple du traître Judas, ont l’audace sacrilège de participer au sacrifice de l’autel et passent à l’ennemi. On ne peut vraiment s’empêcher de penser que semblent être proches les temps prédits par Notre-Seigneur : « Et à cause des progrès croissants de l’iniquité, la charité d’un grand nombre se refroidira ». À pieusement méditer ainsi, tous les fidèles ne pourront que s’enflammer d’amour pour le Christ souffrant. Avec un zèle plus vif ils voudront expier leurs fautes et celles d’autrui, réparer les torts faits à l’honneur du Christ et travailler au salut éternel des âmes.\
+À ces maux vient mettre un comble soit la mollesse ou la lâcheté de ceux qui – tels les disciples endormis ou fugitifs, chancelant dans leur foi – désertent misérablement le Christ agonisant d’angoisse ou entouré des satellites de Satan, soit la perfidie de ceux qui, à l’exemple du traître Judas, ont l’audace sacrilège de participer au sacrifice de l’autel et passent à l’ennemi. On ne peut vraiment s’empêcher de penser que semblent être proches les temps prédits par Notre-Seigneur : « Et à cause des progrès croissants de l’iniquité, la charité d’un grand nombre se refroidira ». À pieusement méditer ainsi, tous les fidèles ne pourront que s’enflammer d’amour pour le Christ souffrant. Avec un zèle plus vif ils voudront expier leurs fautes et celles d’autrui, réparer les torts faits à l’honneur du Christ et travailler au salut éternel des âmes.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -3229,7 +3229,7 @@ Du Premier Livre de Samuel
 [2]{.v} R. Et que Votre miséricorde descende sur nous.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez préparé des biens invisibles à ceux qui Vous aiment, versez en nos cœurs le sentiment de Votre amour afin que, Vous aimant en toutes choses, nous obtenions Vos promesses, qui excèdent tout désir.\
+Ô Dieu, qui avez préparé des biens invisibles à ceux qui Vous aiment, versez en nos cœurs le sentiment de Votre amour afin que, Vous aimant en toutes choses, nous obtenions Vos promesses, qui excèdent tout désir.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 

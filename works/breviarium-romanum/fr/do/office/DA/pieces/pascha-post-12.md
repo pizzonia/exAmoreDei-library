@@ -35,7 +35,7 @@ title: "DA pascha-post-12"
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 9]{.rubric}\
-[C]{.rubric}’est donc un ordre mystérieux toujours observé : d’abord la rémission des péchés guérit les blessures spirituelles, ensuite la céleste nourriture est accordée avec largesse. Et cependant, cette foule n’est pas encore appelée à se nourrir des aliments les plus substantiels : ces cœurs, vides d’une foi solide, ne sont pas restaurés par le corps et le sang du Christ. « Je ne vous ai donné que du lait, dit l’Apôtre, vous ne pouviez encore supporter autre chose, et d’ailleurs vous en êtes encore incapables. » Ici, les cinq pains rappellent le lait : la nourriture plus substantielle, c’est le corps du Christ ; le breuvage plus fortifiant, c’est le sang du Seigneur.\
+C’est donc un ordre mystérieux toujours observé : d’abord la rémission des péchés guérit les blessures spirituelles, ensuite la céleste nourriture est accordée avec largesse. Et cependant, cette foule n’est pas encore appelée à se nourrir des aliments les plus substantiels : ces cœurs, vides d’une foi solide, ne sont pas restaurés par le corps et le sang du Christ. « Je ne vous ai donné que du lait, dit l’Apôtre, vous ne pouviez encore supporter autre chose, et d’ailleurs vous en êtes encore incapables. » Ici, les cinq pains rappellent le lait : la nourriture plus substantielle, c’est le corps du Christ ; le breuvage plus fortifiant, c’est le sang du Seigneur.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -102,7 +102,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 
 [Livre 6 sur Luc 9, après le début]{.rubric}
 
-[9]{.v} [C]{.rubric}’est après que cette femme qui figurait l’Église, eut été guérie d’un flux de sang ; c’est après que les Apôtres eurent été choisis pour prêcher l’Évangile du royaume de Dieu, que Jésus-Christ distribua l’aliment de la grâce céleste. Et remarquez à qui il le dispense : ce n’est point à ceux qui demeurent oisifs, à ceux qui restent dans la ville, c’est-à-dire à ceux qui s’attardent dans la synagogue ou se complaisent dans les honneurs du siècle. Mais c’est à ceux qui, pour chercher le Christ, pénètrent jusqu’au désert. Ceux qui surmontent toute répugnance, ceux-là sont accueillis par le Christ, c’est avec eux que le Verbe de Dieu s’entretient, non des affaires de ce monde, mais du royaume de Dieu. Et si parmi eux il en est qui soient affligés de quelque infirmité corporelle, il leur accorde d’abord le bienfait de la guérison.\
+[9]{.v} C’est après que cette femme qui figurait l’Église, eut été guérie d’un flux de sang ; c’est après que les Apôtres eurent été choisis pour prêcher l’Évangile du royaume de Dieu, que Jésus-Christ distribua l’aliment de la grâce céleste. Et remarquez à qui il le dispense : ce n’est point à ceux qui demeurent oisifs, à ceux qui restent dans la ville, c’est-à-dire à ceux qui s’attardent dans la synagogue ou se complaisent dans les honneurs du siècle. Mais c’est à ceux qui, pour chercher le Christ, pénètrent jusqu’au désert. Ceux qui surmontent toute répugnance, ceux-là sont accueillis par le Christ, c’est avec eux que le Verbe de Dieu s’entretient, non des affaires de ce monde, mais du royaume de Dieu. Et si parmi eux il en est qui soient affligés de quelque infirmité corporelle, il leur accorde d’abord le bienfait de la guérison.\
 [10]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [11]{.v} R. Rendons grâces à Dieu.
 
@@ -337,7 +337,7 @@ Lecture du saint Évangile selon saint Marc
 
 [Livre 6 sur Luc 9, après le début]{.rubric}
 
-[8]{.v} [C]{.rubric}’est après que cette femme qui figurait l’Église, eut été guérie d’un flux de sang ; c’est après que les Apôtres eurent été choisis pour prêcher l’Évangile du royaume de Dieu, que Jésus-Christ distribua l’aliment de la grâce céleste. Et remarquez à qui il le dispense : ce n’est point à ceux qui demeurent oisifs, à ceux qui restent dans la ville, c’est-à-dire à ceux qui s’attardent dans la synagogue ou se complaisent dans les honneurs du siècle. Mais c’est à ceux qui, pour chercher le Christ, pénètrent jusqu’au désert. Ceux qui surmontent toute répugnance, ceux-là sont accueillis par le Christ, c’est avec eux que le Verbe de Dieu s’entretient, non des affaires de ce monde, mais du royaume de Dieu. Et si parmi eux il en est qui soient affligés de quelque infirmité corporelle, il leur accorde d’abord le bienfait de la guérison.\
+[8]{.v} C’est après que cette femme qui figurait l’Église, eut été guérie d’un flux de sang ; c’est après que les Apôtres eurent été choisis pour prêcher l’Évangile du royaume de Dieu, que Jésus-Christ distribua l’aliment de la grâce céleste. Et remarquez à qui il le dispense : ce n’est point à ceux qui demeurent oisifs, à ceux qui restent dans la ville, c’est-à-dire à ceux qui s’attardent dans la synagogue ou se complaisent dans les honneurs du siècle. Mais c’est à ceux qui, pour chercher le Christ, pénètrent jusqu’au désert. Ceux qui surmontent toute répugnance, ceux-là sont accueillis par le Christ, c’est avec eux que le Verbe de Dieu s’entretient, non des affaires de ce monde, mais du royaume de Dieu. Et si parmi eux il en est qui soient affligés de quelque infirmité corporelle, il leur accorde d’abord le bienfait de la guérison.\
 [9]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [10]{.v} R. Rendons grâces à Dieu.
 
@@ -605,7 +605,7 @@ Du deuxième Livre de Samuel
 [2]{.v} R. Et que Votre miséricorde descende sur nous.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
+Ô Dieu, dont la providence ne se trompe jamais dans ses plans, nous Vous demandons humblement de détourner de nous tout ce qui nous serait nuisible et de nous accorder ce qui doit nous être utile.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1189,7 +1189,7 @@ Du livre des Morales, de saint Grégoire, Pape
 [2]{.v} R. Comme l’encens devant votre face.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez préparé des biens invisibles à ceux qui Vous aiment, versez en nos cœurs le sentiment de Votre amour afin que, Vous aimant en toutes choses, nous obtenions Vos promesses, qui excèdent tout désir.\
+Ô Dieu, qui avez préparé des biens invisibles à ceux qui Vous aiment, versez en nos cœurs le sentiment de Votre amour afin que, Vous aimant en toutes choses, nous obtenions Vos promesses, qui excèdent tout désir.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1502,7 +1502,7 @@ Du deuxième Livre de Samuel
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 6]{.rubric}\
-[C]{.rubric}’est d’eux qu’on a raison de dire qu’ils ne sauraient plus être des terres de prémices. Et de fait, ces âmes superbes ne donnent pas de fruits nouveaux, étant demeurées dans l’infidélité à la venue du Rédempteur, et n’ayant pas voulu suivre les premiers enseignements de la foi. Et tandis que la sainte Église, dès le début, s’est montrée précocement féconde par la multitude des Nations qu’elle a engendrées, c’est à peine si, dans les derniers temps, elle recueillera quelques Juifs qu’elle pourra trouver encore, les ramassant comme une tardive récolte et les servant comme des fruits d’arrière-saison.\
+C’est d’eux qu’on a raison de dire qu’ils ne sauraient plus être des terres de prémices. Et de fait, ces âmes superbes ne donnent pas de fruits nouveaux, étant demeurées dans l’infidélité à la venue du Rédempteur, et n’ayant pas voulu suivre les premiers enseignements de la foi. Et tandis que la sainte Église, dès le début, s’est montrée précocement féconde par la multitude des Nations qu’elle a engendrées, c’est à peine si, dans les derniers temps, elle recueillera quelques Juifs qu’elle pourra trouver encore, les ramassant comme une tardive récolte et les servant comme des fruits d’arrière-saison.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 

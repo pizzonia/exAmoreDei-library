@@ -30,7 +30,7 @@ Lettura del santo Vangelo secondo Luca
 
 [Luc 16:1-9]{.rubric}
 
-[6]{.v} [n]{.rubric} quell'occasione: Gesù disse ai suoi discepoli questa parabola: C'era un uomo ricco, che aveva un fattore, il quale fu accusato davanti a lui, di dissipargli i beni. Eccetera.
+[6]{.v} n quell'occasione: Gesù disse ai suoi discepoli questa parabola: C'era un uomo ricco, che aveva un fattore, il quale fu accusato davanti a lui, di dissipargli i beni. Eccetera.
 
 [7]{.v} Omelia di san Girolamo Prete
 
@@ -128,7 +128,7 @@ Lettura del santo Vangelo secondo Luca
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[S]{.rubric}'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
+S'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -255,7 +255,7 @@ Perciò soggiunge: «Chi e fedele nel poco» cioè nelle cose materiali, «è fe
 [2]{.v} R. Si è rivestito di potenza, e si è cinto di valore.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
+O Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -462,7 +462,7 @@ Dal terzo libro dei Re
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
+O Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -491,7 +491,7 @@ Quasi tutte le forze del corpo vengono meno nei vecchi, e mentre cresce la sola 
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
+O Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -552,7 +552,7 @@ Lettura del santo Vangelo secondo Matteo
 [2]{.v} R. Come incenso al tuo cospetto.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
+O Dio, la cui provvidenza non falla nelle sue disposizioni: ti supplichiamo umilmente, e di allontanare ogni cosa nociva, e di concederci tutto quello che possa giovarci.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -600,7 +600,7 @@ Né con ciò voglio dire che i giovani e gli uomini ancora vigorosi, quelli alme
 [2]{.v} R. E discenda su di noi la tua misericordia.
 
 [3]{.v} Preghiamo.\
-[S]{.rubric}'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
+S'aprano le orecchie della tua misericordia, o Signore, alle preghiere dei supplicanti: e, perché tu possa appagare i desideri dei richiedenti, fa che domandino cose che ti sono gradite.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -645,7 +645,7 @@ Dal terzo libro dei Re
 
 [Luc 16:1-9]{.rubric}
 
-[7]{.v} [n]{.rubric} quell'occasione: Gesù disse ai suoi discepoli questa parabola: C'era un uomo ricco, che aveva un fattore, il quale fu accusato davanti a lui, di dissipargli i beni. Eccetera.
+[7]{.v} n quell'occasione: Gesù disse ai suoi discepoli questa parabola: C'era un uomo ricco, che aveva un fattore, il quale fu accusato davanti a lui, di dissipargli i beni. Eccetera.
 
 [8]{.v} Omelia di san Girolamo Prete
 

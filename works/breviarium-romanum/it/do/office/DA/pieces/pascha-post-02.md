@@ -9,7 +9,7 @@ title: "DA pascha-post-02"
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
+O Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -253,6 +253,61 @@ Apo 19:6-10\
 [12]{.v} R. Perché è compiuta la salvezza, e la potenza, e il regno del suo Cristo, alleluia, alleluia.\
 [13]{.v} V. Gloria al Padre, e al Figlio, \* e allo Spirito Santo.\
 [14]{.v} R. Perché è compiuta la salvezza, e la potenza, e il regno del suo Cristo, alleluia, alleluia.
+
+## Capitolo Inno Verso {#o0e455fd0a03 .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[1 Pet 2:11]{.rubric}
+
+[1]{.v} Carissimi: Io vi scongiuro che, come forestieri e pellegrini, vi asteniate dai desideri carnali che fan guerra all'anima.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Ammessi alla mensa regale dell'Agnello,\
+ornati di candide vesti,\
+dopo il passaggio del Mar Rosso,\
+inneggiamo a Cristo Principe.
+
+[4]{.v} Nella sua divina carità\
+egli ci offre da bere il sacro suo sangue\
+e, da sacerdote, immola\
+le membra del suo augusto corpo.
+
+[5]{.v} Dal sangue sparso sugli stipiti\
+rifugge l'angelo sterminatore,\
+si ritrae il mare diviso;\
+e i nemici sono sommersi nelle onde.
+
+[6]{.v} Ora la nostra Pasqua è Cristo:\
+Egli è la vittima pasquale\
+e il pane puro e salutare\
+per le anime pure.
+
+[7]{.v} O vera vittima del cielo,\
+per cui è domato l'inferno,\
+sono sciolti i vincoli della morte,\
+sono ricuperati i doni della vita.
+
+[8]{.v} Cristo vincitore, debellato l'inferno,\
+spiega il suo trofeo\
+e, riaperto il cielo,\
+riduce schiavo il re delle tenebre.
+
+[9]{.v} Affinché sempre tu sia\
+il gaudio pasquale delle anime, o Gesù,\
+libera noi rinati alla vita\
+dall'orribile morte della colpa.
+
+[10]{.v} A Dio Padre sia gloria\
+e al Figlio che risuscitò da morte,\
+e allo Spirito Santo\
+per tutti i secoli.\
+Amen.
+
+[11]{.v} V. Resta con noi, o Signore, alleluia.\
+[12]{.v} R. Perché si fa sera, alleluia.
 
 ## {#o0f1a7e30d52 .div}
 
@@ -648,6 +703,61 @@ Dal libro dell'Apocalisse dell'Apostolo san Giovanni.
 [9]{.v} V. Glorificherò il tuo nome, alleluia.\
 [10]{.v} R. Perché sei stato per me un aiuto e protettore, alleluia.
 
+## Capitolo Inno Verso {#o28a3ddcdbab .div}
+
+[{dal Proprio del tempo}]{.rubric}
+
+[Giac 1:17]{.rubric}
+
+[1]{.v} Carissimi: Ogni grazia eccellente e ogni dono perfetto viene dall'alto, scendendo dal Padre dei lumi, nel quale non è mutamento, né ombra di variazione.\
+[2]{.v} R. Grazie a Dio.
+
+[Inno]{.rubric}
+
+[3]{.v} Ammessi alla mensa regale dell'Agnello,\
+ornati di candide vesti,\
+dopo il passaggio del Mar Rosso,\
+inneggiamo a Cristo Principe.
+
+[4]{.v} Nella sua divina carità\
+egli ci offre da bere il sacro suo sangue\
+e, da sacerdote, immola\
+le membra del suo augusto corpo.
+
+[5]{.v} Dal sangue sparso sugli stipiti\
+rifugge l'angelo sterminatore,\
+si ritrae il mare diviso;\
+e i nemici sono sommersi nelle onde.
+
+[6]{.v} Ora la nostra Pasqua è Cristo:\
+Egli è la vittima pasquale\
+e il pane puro e salutare\
+per le anime pure.
+
+[7]{.v} O vera vittima del cielo,\
+per cui è domato l'inferno,\
+sono sciolti i vincoli della morte,\
+sono ricuperati i doni della vita.
+
+[8]{.v} Cristo vincitore, debellato l'inferno,\
+spiega il suo trofeo\
+e, riaperto il cielo,\
+riduce schiavo il re delle tenebre.
+
+[9]{.v} Affinché sempre tu sia\
+il gaudio pasquale delle anime, o Gesù,\
+libera noi rinati alla vita\
+dall'orribile morte della colpa.
+
+[10]{.v} A Dio Padre sia gloria\
+e al Figlio che risuscitò da morte,\
+e allo Spirito Santo\
+per tutti i secoli.\
+Amen.
+
+[11]{.v} V. Resta con noi, o Signore, alleluia.\
+[12]{.v} R. Perché si fa sera, alleluia.
+
 ## {#o28c021b9f07 .div}
 
 [2]{.v} V. Dègnati, padre, di benedirmi.\
@@ -701,7 +811,7 @@ Ma ci sembra dover spiegare perché san Matteo cominciò la sua enumerazione gen
 [2]{.v} R. E principe d'ogni sua possessione, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
+O Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -756,7 +866,7 @@ Perché dunque stava sottomesso ad essi, che erano assai al disotto della natura
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [Inno]{.rubric}[{Doxology: Pasch}]{.rubric}\
-[L]{.rubric}'aurora imporpora il cielo,\
+L'aurora imporpora il cielo,\
 l'aria echeggia di lodi,\
 il mondo trionfante giubila,\
 l'inferno atterrito freme.
@@ -797,7 +907,7 @@ Amen.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
+O Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -913,7 +1023,7 @@ Dal libro del Genesi
 [2]{.v} R. E la tua destra mi sostenne, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
+O Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -977,7 +1087,7 @@ Lettura del santo Vangelo secondo Luca
 
 [Libro 2 sulla Concordanza dei Vangeli]{.rubric}
 
-[8]{.v} [È]{.rubric} evidente che dicendo (l'Evangelista): «E lo si credeva figlio di Giuseppe» [Luc. 3,23]{.rubric} l'ha detto per quelli che lo credevano nato da Giuseppe, come nascono gli altri uomini. Quanto poi a quelli che sono sorpresi che altri progenitori enumeri Matteo discendendo da David fino a Giuseppe, e altri Luca ascendendo da Giuseppe fino a David, è facile osservare che Giuseppe ha potuto avere due padri, uno che l'ha generato e un altro che l'ha adottato. Infatti era antica usanza, anche presso il popolo di Dio, che coloro che non avevano figli, ne adottassero per averne. Così s'intende Luca aver preso come padre di Giuseppe non colui che l'ha generato, ma che l'ha adottato, e sono i progenitori di quest'ultimo ch'egli enumera nel suo Vangelo risalendo fino a David.\
+[8]{.v} È evidente che dicendo (l'Evangelista): «E lo si credeva figlio di Giuseppe» [Luc. 3,23]{.rubric} l'ha detto per quelli che lo credevano nato da Giuseppe, come nascono gli altri uomini. Quanto poi a quelli che sono sorpresi che altri progenitori enumeri Matteo discendendo da David fino a Giuseppe, e altri Luca ascendendo da Giuseppe fino a David, è facile osservare che Giuseppe ha potuto avere due padri, uno che l'ha generato e un altro che l'ha adottato. Infatti era antica usanza, anche presso il popolo di Dio, che coloro che non avevano figli, ne adottassero per averne. Così s'intende Luca aver preso come padre di Giuseppe non colui che l'ha generato, ma che l'ha adottato, e sono i progenitori di quest'ultimo ch'egli enumera nel suo Vangelo risalendo fino a David.\
 [9]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [10]{.v} R. Grazie a Dio.
 
@@ -1146,7 +1256,7 @@ Amen.
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 9]{.rubric}\
-[E]{.rubric} ci sono di quelli che amando più i beni della terra che le loro pecore, non meritano più il nome di pastore: e di questi subito si soggiunge: «Il mercenario invece, e chi non è pastore, e padrone delle sue pecore, se vede venire il lupo, abbandona le pecore e fugge». Non pastore, ma mercenario vien chiamato chi pasce le pecore del Signore non per motivo di amore sincero, ma per vantaggi temporali. È un mercenario colui che tiene il luogo di pastore, ma non cerca il bene delle anime: colui che appetisce con avidità le comodità della vita presente, che si compiace dell'onore che è unito alla sua carica, si nutre di guadagni temporali e si rallegra dei riguardi che gli usano gli uomini.\
+E ci sono di quelli che amando più i beni della terra che le loro pecore, non meritano più il nome di pastore: e di questi subito si soggiunge: «Il mercenario invece, e chi non è pastore, e padrone delle sue pecore, se vede venire il lupo, abbandona le pecore e fugge». Non pastore, ma mercenario vien chiamato chi pasce le pecore del Signore non per motivo di amore sincero, ma per vantaggi temporali. È un mercenario colui che tiene il luogo di pastore, ma non cerca il bene delle anime: colui che appetisce con avidità le comodità della vita presente, che si compiace dell'onore che è unito alla sua carica, si nutre di guadagni temporali e si rallegra dei riguardi che gli usano gli uomini.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -1669,7 +1779,7 @@ La via che dobbiamo seguire, ad onta della morte, ci è stata mostrata; l'esempi
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.\
+O Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1682,7 +1792,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che ci rallegri coll'annuale solennità dei tuoi Apostoli Filippo e Giacomo: concedi, che, come godiamo dei loro meriti, così ne seguiamo gli esempi.\
+O Dio, che ci rallegri coll'annuale solennità dei tuoi Apostoli Filippo e Giacomo: concedi, che, come godiamo dei loro meriti, così ne seguiamo gli esempi.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -1722,7 +1832,7 @@ Sermone di san Bernardino da Siena
 
 [Sermone su S. Giuseppe]{.rubric}
 
-[6]{.v} [È]{.rubric} regola generale di tutte le grazie singolari concesse a qualche creatura ragionevole, che, ogni volta che la bontà divina sceglie qualcuno per onorarlo d'una grazia singolare o elevarlo ad uno stato sublime, gli doni tutti i carismi, che alla persona così eletta e al suo ufficio sono necessari, e l'adorni largamente di questi doni. Il che s'è verificato soprattutto in san Giuseppe, padre putativo di nostro Signore Gesù Cristo, e vero sposo della Regina del mondo e della Sovrana degli Angeli; il quale fu scelto dall'eterno Padre a fedele nutrizio e custode dei suoi principali tesori, cioè del suo Figlio e della sua Sposa: ufficio ch'egli adempì fedelissimamente. Al quale perciò il Signore disse: « Servo buono e fedele, entra nel gaudio del tuo Signore» [Matth. 25,21]{.rubric}.\
+[6]{.v} È regola generale di tutte le grazie singolari concesse a qualche creatura ragionevole, che, ogni volta che la bontà divina sceglie qualcuno per onorarlo d'una grazia singolare o elevarlo ad uno stato sublime, gli doni tutti i carismi, che alla persona così eletta e al suo ufficio sono necessari, e l'adorni largamente di questi doni. Il che s'è verificato soprattutto in san Giuseppe, padre putativo di nostro Signore Gesù Cristo, e vero sposo della Regina del mondo e della Sovrana degli Angeli; il quale fu scelto dall'eterno Padre a fedele nutrizio e custode dei suoi principali tesori, cioè del suo Figlio e della sua Sposa: ufficio ch'egli adempì fedelissimamente. Al quale perciò il Signore disse: « Servo buono e fedele, entra nel gaudio del tuo Signore» [Matth. 25,21]{.rubric}.\
 [7]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [8]{.v} R. Grazie a Dio.
 
@@ -1738,7 +1848,7 @@ Sermone di san Bernardino da Siena
 [4]{.v} R. Amen.
 
 [5]{.v} [Lettura 6]{.rubric}\
-[L]{.rubric}'Evangelista ricorda ancora aver un Angelo portato dal cielo il nome di Gesù, per mostrare anche con ciò essere questo parto mirabile, dal momento che il suo nome fu rivelato a Giuseppe da un Angelo e (da un Angelo) inviato da Dio. Invero questo nome non è imposto senza motivo, contenendo esso certamente mille tesori di beni. E perciò anche l'Angelo l'interpreta in modo da animare l'afflitto a dolci speranze; invitandolo ancora con ciò a credere alle sue parole. Noi infatti ci lasciamo persuadere facilmente di cose prospere e prestiamo fede prontamente a cose liete. «Perché egli, dice, libererà il suo popolo dai loro peccati». Con ciò s'indica pure la novità del benefìcio. Infatti egli annunzia la liberazione del suo popolo non da una guerra visibile né dalla spada dei barbari, ma, quel che è assai più importante, dai loro peccati: cosa che non fu mai possibile fare da nessun uomo.\
+L'Evangelista ricorda ancora aver un Angelo portato dal cielo il nome di Gesù, per mostrare anche con ciò essere questo parto mirabile, dal momento che il suo nome fu rivelato a Giuseppe da un Angelo e (da un Angelo) inviato da Dio. Invero questo nome non è imposto senza motivo, contenendo esso certamente mille tesori di beni. E perciò anche l'Angelo l'interpreta in modo da animare l'afflitto a dolci speranze; invitandolo ancora con ciò a credere alle sue parole. Noi infatti ci lasciamo persuadere facilmente di cose prospere e prestiamo fede prontamente a cose liete. «Perché egli, dice, libererà il suo popolo dai loro peccati». Con ciò s'indica pure la novità del benefìcio. Infatti egli annunzia la liberazione del suo popolo non da una guerra visibile né dalla spada dei barbari, ma, quel che è assai più importante, dai loro peccati: cosa che non fu mai possibile fare da nessun uomo.\
 [6]{.v} V. E tu, o Signore, abbi pietà di noi.\
 [7]{.v} R. Grazie a Dio.
 
@@ -1760,7 +1870,7 @@ Sermone di san Bernardino da Siena
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che le menti dei fedeli fai d'una sola volontà: dà ai tuoi popoli e di amare ciò che comandi e di desiderare ciò che prometti; affinché tra le mondane vicende i nostri cuori stiano fissi là dove sono le vere gioie.\
+O Dio, che le menti dei fedeli fai d'una sola volontà: dà ai tuoi popoli e di amare ciò che comandi e di desiderare ciò che prometti; affinché tra le mondane vicende i nostri cuori stiano fissi là dove sono le vere gioie.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2247,7 +2357,7 @@ Dagli Atti degli Apostoli
 [2]{.v} R. E il suo frutto fu dolce al mio palato, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
+O Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -2302,7 +2412,7 @@ Amen.
 [2]{.v} R. Perché si fa sera, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.
+O Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.
 
 [Commemoratio pro Octava S. Joseph]{.rubric}
 
@@ -2490,7 +2600,7 @@ Dal libro dell'Apocalisse dell'Apostolo san Giovanni.
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che ci rallegri coll'annuale solennità dei tuoi Apostoli Filippo e Giacomo: concedi, che, come godiamo dei loro meriti, così ne seguiamo gli esempi.\
+O Dio, che ci rallegri coll'annuale solennità dei tuoi Apostoli Filippo e Giacomo: concedi, che, come godiamo dei loro meriti, così ne seguiamo gli esempi.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2503,7 +2613,7 @@ Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con t
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che ci rallegri coll'annuale solennità dei tuoi Apostoli Filippo e Giacomo: concedi, che, come godiamo dei loro meriti, così ne seguiamo gli esempi.\
+O Dio, che ci rallegri coll'annuale solennità dei tuoi Apostoli Filippo e Giacomo: concedi, che, come godiamo dei loro meriti, così ne seguiamo gli esempi.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2606,7 +2716,7 @@ Lettura del santo Vangelo secondo Luca
 [1]{.v} V. O Signore, esaudisci la mia preghiera.\
 [2]{.v} R. E il mio grido giunga fino a Te.\
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.\
+O Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -2629,61 +2739,6 @@ Sermone di san Leone Papa
 [10]{.v} \* Chi rimane in me, e io in lui, questi porta molto frutto, alleluia, alleluia\
 [11]{.v} V. Come il Padre ha amato me, così anch'io ho amato voi.\
 [12]{.v} R. Chi rimane in me, e io in lui, questi porta molto frutto, alleluia, alleluia
-
-## Capitolo Inno Verso {#obaaeb1bba11 .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[1 Pet 2:11]{.rubric}
-
-[1]{.v} Carissimi: Io vi scongiuro che, come forestieri e pellegrini, vi asteniate dai desideri carnali che fan guerra all'anima.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Ammessi alla mensa regale dell'Agnello,\
-ornati di candide vesti,\
-dopo il passaggio del Mar Rosso,\
-inneggiamo a Cristo Principe.
-
-[4]{.v} Nella sua divina carità\
-egli ci offre da bere il sacro suo sangue\
-e, da sacerdote, immola\
-le membra del suo augusto corpo.
-
-[5]{.v} Dal sangue sparso sugli stipiti\
-rifugge l'angelo sterminatore,\
-si ritrae il mare diviso;\
-e i nemici sono sommersi nelle onde.
-
-[6]{.v} Ora la nostra Pasqua è Cristo:\
-Egli è la vittima pasquale\
-e il pane puro e salutare\
-per le anime pure.
-
-[7]{.v} [O]{.rubric} vera vittima del cielo,\
-per cui è domato l'inferno,\
-sono sciolti i vincoli della morte,\
-sono ricuperati i doni della vita.
-
-[8]{.v} Cristo vincitore, debellato l'inferno,\
-spiega il suo trofeo\
-e, riaperto il cielo,\
-riduce schiavo il re delle tenebre.
-
-[9]{.v} Affinché sempre tu sia\
-il gaudio pasquale delle anime, o Gesù,\
-libera noi rinati alla vita\
-dall'orribile morte della colpa.
-
-[10]{.v} [A]{.rubric} Dio Padre sia gloria\
-e al Figlio che risuscitò da morte,\
-e allo Spirito Santo\
-per tutti i secoli.\
-Amen.
-
-[11]{.v} V. Resta con noi, o Signore, alleluia.\
-[12]{.v} R. Perché si fa sera, alleluia.
 
 ## {#obad99ef1774 .div}
 
@@ -2961,7 +3016,7 @@ Apo 19:11-16\
 [2]{.v} R. Perché si fa sera, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che le menti dei fedeli fai d'una sola volontà: dà ai tuoi popoli e di amare ciò che comandi e di desiderare ciò che prometti; affinché tra le mondane vicende i nostri cuori stiano fissi là dove sono le vere gioie.\
+O Dio, che le menti dei fedeli fai d'una sola volontà: dà ai tuoi popoli e di amare ciò che comandi e di desiderare ciò che prometti; affinché tra le mondane vicende i nostri cuori stiano fissi là dove sono le vere gioie.\
 Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -3178,7 +3233,7 @@ La seconda natività è, dico, più onorata della prima. Poiché qui il Dio dell
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} Giuseppe, onor dei celesti,\
+[3]{.v} O Giuseppe, onor dei celesti,\
 o speranza certa della nostra vita e colonna del mondo,\
 le lodi che giulivi noi ti cantiamo\
 accogli benigno.
@@ -3286,7 +3341,7 @@ Giuseppe ebbe per Cristo la più ardente carità. Infatti, chi negherà che, ten
 [2]{.v} R. Si rallegrino i cieli e la terra, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.
+O Dio, che mostri agli erranti la luce della tua verità affinché possano ritornare sulla via della giustizia: dà a quanti si professano di essere cristiani, e di rigettare ciò che è contrario a questo nome, e di praticare ciò che gli è conforme.
 
 [Commemoratio pro Octava S. Joseph]{.rubric}
 
@@ -3553,7 +3608,7 @@ Tuttavia nonostante questi fatti e altri miracoli, i discepoli rimanevano agitat
 [2]{.v} R. Si rallegrino i cieli e la terra, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che coll'abbassamento del Figlio tuo hai rialzato il mondo decaduto: concedi ai tuoi fedeli una perpetua letizia; così che, dopo averli liberati dai pericoli della morte eterna, faccia loro godere i gaudi eterni.\
+O Dio, che coll'abbassamento del Figlio tuo hai rialzato il mondo decaduto: concedi ai tuoi fedeli una perpetua letizia; così che, dopo averli liberati dai pericoli della morte eterna, faccia loro godere i gaudi eterni.\
 Per il medesimo nostro Signore Gesù Cristo, tuo Figlio, che è Dio, e vive e regna con te, in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen.
 
@@ -3775,61 +3830,6 @@ Dagli Atti degli Apostoli
 [11]{.v} V. Egli è morto una volta soltanto per i nostri peccati, ed è risuscitato per la nostra giustificazione\
 [12]{.v} R. Ma ora egli vive, e vive per Iddio, alleluia, alleluia.
 
-## Capitolo Inno Verso {#of12e0bc4a8b .div}
-
-[{dal Proprio del tempo}]{.rubric}
-
-[Giac 1:17]{.rubric}
-
-[1]{.v} Carissimi: Ogni grazia eccellente e ogni dono perfetto viene dall'alto, scendendo dal Padre dei lumi, nel quale non è mutamento, né ombra di variazione.\
-[2]{.v} R. Grazie a Dio.
-
-[Inno]{.rubric}
-
-[3]{.v} Ammessi alla mensa regale dell'Agnello,\
-ornati di candide vesti,\
-dopo il passaggio del Mar Rosso,\
-inneggiamo a Cristo Principe.
-
-[4]{.v} Nella sua divina carità\
-egli ci offre da bere il sacro suo sangue\
-e, da sacerdote, immola\
-le membra del suo augusto corpo.
-
-[5]{.v} Dal sangue sparso sugli stipiti\
-rifugge l'angelo sterminatore,\
-si ritrae il mare diviso;\
-e i nemici sono sommersi nelle onde.
-
-[6]{.v} Ora la nostra Pasqua è Cristo:\
-Egli è la vittima pasquale\
-e il pane puro e salutare\
-per le anime pure.
-
-[7]{.v} [O]{.rubric} vera vittima del cielo,\
-per cui è domato l'inferno,\
-sono sciolti i vincoli della morte,\
-sono ricuperati i doni della vita.
-
-[8]{.v} Cristo vincitore, debellato l'inferno,\
-spiega il suo trofeo\
-e, riaperto il cielo,\
-riduce schiavo il re delle tenebre.
-
-[9]{.v} Affinché sempre tu sia\
-il gaudio pasquale delle anime, o Gesù,\
-libera noi rinati alla vita\
-dall'orribile morte della colpa.
-
-[10]{.v} [A]{.rubric} Dio Padre sia gloria\
-e al Figlio che risuscitò da morte,\
-e allo Spirito Santo\
-per tutti i secoli.\
-Amen.
-
-[11]{.v} V. Resta con noi, o Signore, alleluia.\
-[12]{.v} R. Perché si fa sera, alleluia.
-
 ## Capitolo Inno Verso {#of19881da32e .div}
 
 [{dal Proprio del tempo}]{.rubric}
@@ -3840,7 +3840,7 @@ Amen.
 [2]{.v} R. Grazie a Dio.
 
 [3]{.v} [Inno]{.rubric}[{Doxology: Pasch}]{.rubric}\
-[L]{.rubric}'aurora imporpora il cielo,\
+L'aurora imporpora il cielo,\
 l'aria echeggia di lodi,\
 il mondo trionfante giubila,\
 l'inferno atterrito freme.
@@ -3938,7 +3938,7 @@ Ora, dice, Giuseppe suo sposo essendo giusto. Giusto qui vuol dire perfetto in o
 [2]{.v} R. E principe d'ogni sua possessione, alleluia.
 
 [3]{.v} Preghiamo.\
-[O]{.rubric} Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
+O Dio, che con ineffabile provvidenza ti degnasti di eleggere il beato Giuseppe a sposo della tua santissima Madre: concedi, che come lo veneriamo protettore in terra, così meritiamo d'averlo intercessore nei cieli:\
 Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per tutti i secoli dei secoli.\
 [4]{.v} R. Amen
 
@@ -3974,7 +3974,7 @@ Tu che sei Dio, e vivi e regni con Dio Padre in unità con lo Spirito Santo, per
 
 [Inno]{.rubric}
 
-[3]{.v} [O]{.rubric} Giuseppe, onor dei celesti,\
+[3]{.v} O Giuseppe, onor dei celesti,\
 o speranza certa della nostra vita e colonna del mondo,\
 le lodi che giulivi noi ti cantiamo\
 accogli benigno.

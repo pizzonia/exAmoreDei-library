@@ -1218,6 +1218,36 @@ Quid de istis dicam? Ecce ipsi pharisǽi legébant, et in eo quod legébant, Chr
 [12]{.v} V. Glória Patri, et Fílio, \* et Spirítui Sancto.\
 [13]{.v} R. Spécies eius in núbibus cæli, et nomen eius in ætérnum pérmanet, allelúia.
 
+## Capitulum Hymnus Versus {#o6947d25bf9b .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O Altitúdo divitiárum sapiéntiæ, et sciéntiæ Dei, quam incomprehensibília sunt iudícia eius, et investigábiles viæ eius!\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} Iam sol recédit ígneus:\
+Tu, lux perénnis, Únitas,\
+Nostris, beáta Trínitas,\
+Infúnde lumen córdibus.
+
+[4]{.v} Te mane laudum cármine,\
+Te deprecámur véspere;\
+Dignéris ut te súpplices\
+Laudémus inter cǽlites.
+
+[5]{.v} Patri, simúlque Fílio,\
+Tibíque, Sancte Spíritus,\
+Sicut fuit, sit iúgiter\
+Sæclum per omne glória.\
+Amen.
+
+[6]{.v} V. Benedicámus Patrem et Fílium cum Sancto Spíritu.\
+[7]{.v} R. Laudémus et superexaltémus eum in sǽcula.
+
 ## {#o6a801534b4c .div}
 
 [1]{.v} V. Iube, Dómine, benedícere.\
@@ -2188,36 +2218,6 @@ Léctio sancti Evangélii secúndum Lucam
 ## {#ob9e536c590c .div}
 
 [1]{.v} [Ant.]{.rubric} Ego sum panis vivus, dicit Dóminus, qui de cælo descéndi, allelúia, allelúia.
-
-## Capitulum Hymnus Versus {#obbe5a9c2a6c .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} Altitúdo divitiárum sapiéntiæ, et sciéntiæ Dei, quam incomprehensibília sunt iudícia eius, et investigábiles viæ eius!\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} Iam sol recédit ígneus:\
-Tu, lux perénnis, Únitas,\
-Nostris, beáta Trínitas,\
-Infúnde lumen córdibus.
-
-[4]{.v} Te mane laudum cármine,\
-Te deprecámur véspere;\
-Dignéris ut te súpplices\
-Laudémus inter cǽlites.
-
-[5]{.v} Patri, simúlque Fílio,\
-Tibíque, Sancte Spíritus,\
-Sicut fuit, sit iúgiter\
-Sæclum per omne glória.\
-Amen.
-
-[6]{.v} V. Benedicámus Patrem et Fílium cum Sancto Spíritu.\
-[7]{.v} R. Laudémus et superexaltémus eum in sǽcula.
 
 ## {#obd9ace3fbc8 .div}
 

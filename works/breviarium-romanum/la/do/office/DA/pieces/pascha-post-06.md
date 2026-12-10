@@ -1717,36 +1717,6 @@ Amen.
 [10]{.v} V. Loquebántur váriis linguis Apóstoli, allelúja.\
 [11]{.v} R. Magnália Dei, allelúja.
 
-## Capitulum Hymnus Versus {#o69fa8008de7 .div}
-
-[{ex Proprio de Tempore}]{.rubric}
-
-[Rom 11:33]{.rubric}
-
-[1]{.v} [O]{.rubric} Altitúdo divitiárum sapiéntiæ, et sciéntiæ Dei, quam incomprehensibília sunt judícia ejus, et investigábiles viæ ejus!\
-[2]{.v} R. Deo grátias.
-
-[Hymnus]{.rubric}
-
-[3]{.v} Jam sol recédit ígneus:\
-Tu, lux perénnis, Únitas,\
-Nostris, beáta Trínitas,\
-Infúnde lumen córdibus.
-
-[4]{.v} Te mane laudum cármine,\
-Te deprecámur véspere;\
-Dignéris ut te súpplices\
-Laudémus inter cǽlites.
-
-[5]{.v} Patri, simúlque Fílio,\
-Tibíque, Sancte Spíritus,\
-Sicut fuit, sit júgiter\
-Sæclum per omne glória.\
-Amen.
-
-[6]{.v} V. Benedicámus Patrem et Fílium cum Sancto Spíritu.\
-[7]{.v} R. Laudémus et superexaltémus eum in sǽcula.
-
 ## Oratio {#o6b4dc989adb .div}
 
 [{ex Proprio de Tempore}]{.rubric}
@@ -3545,6 +3515,36 @@ De Epístola prima beáti Joánnis Apóstoli
 [10]{.v} \* Et, vidéntibus illis, elevátus est, allelúja: et nubes suscépit eum ab óculis eórum, allelúja.\
 [11]{.v} V. Et convéscens, præcépit eis, ab Jerosólymis ne discéderent, sed exspectárent promissiónem Patris.\
 [12]{.v} R. Et, vidéntibus illis, elevátus est, allelúja: et nubes suscépit eum ab óculis eórum, allelúja.
+
+## Capitulum Hymnus Versus {#of54b4daeb7d .div}
+
+[{ex Proprio de Tempore}]{.rubric}
+
+[Rom 11:33]{.rubric}
+
+[1]{.v} O Altitúdo divitiárum sapiéntiæ, et sciéntiæ Dei, quam incomprehensibília sunt judícia ejus, et investigábiles viæ ejus!\
+[2]{.v} R. Deo grátias.
+
+[Hymnus]{.rubric}
+
+[3]{.v} Jam sol recédit ígneus:\
+Tu, lux perénnis, Únitas,\
+Nostris, beáta Trínitas,\
+Infúnde lumen córdibus.
+
+[4]{.v} Te mane laudum cármine,\
+Te deprecámur véspere;\
+Dignéris ut te súpplices\
+Laudémus inter cǽlites.
+
+[5]{.v} Patri, simúlque Fílio,\
+Tibíque, Sancte Spíritus,\
+Sicut fuit, sit júgiter\
+Sæclum per omne glória.\
+Amen.
+
+[6]{.v} V. Benedicámus Patrem et Fílium cum Sancto Spíritu.\
+[7]{.v} R. Laudémus et superexaltémus eum in sǽcula.
 
 ## {#of57dd08f4e8 .div}
 

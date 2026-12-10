@@ -240,7 +240,7 @@ Du deuxième Livre des Rois
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui manifestez surtout votre puissance par le pardon et la pitié, redoublez envers nous Votre miséricorde, de sorte que, courant aux biens que Vous nous avez promis, nous obtenions de Vous ces biens célestes.\
+Ô Dieu, qui manifestez surtout votre puissance par le pardon et la pitié, redoublez envers nous Votre miséricorde, de sorte que, courant aux biens que Vous nous avez promis, nous obtenions de Vous ces biens célestes.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -298,7 +298,7 @@ Lecture du saint Évangile selon saint Luc
 [2]{.v} R. Et que Votre miséricorde descende sur nous.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui manifestez surtout votre puissance par le pardon et la pitié, redoublez envers nous Votre miséricorde, de sorte que, courant aux biens que Vous nous avez promis, nous obtenions de Vous ces biens célestes.\
+Ô Dieu, qui manifestez surtout votre puissance par le pardon et la pitié, redoublez envers nous Votre miséricorde, de sorte que, courant aux biens que Vous nous avez promis, nous obtenions de Vous ces biens célestes.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -330,7 +330,7 @@ Du deuxième Livre des Rois
 [2]{.v} R. Comme l’encens devant votre face.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui manifestez surtout votre puissance par le pardon et la pitié, redoublez envers nous Votre miséricorde, de sorte que, courant aux biens que Vous nous avez promis, nous obtenions de Vous ces biens célestes.\
+Ô Dieu, qui manifestez surtout votre puissance par le pardon et la pitié, redoublez envers nous Votre miséricorde, de sorte que, courant aux biens que Vous nous avez promis, nous obtenions de Vous ces biens célestes.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -416,7 +416,7 @@ Du deuxième Livre des Rois
 [2]{.v} R. La puissance est Son vêtement, et la force Sa ceinture.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui manifestez surtout votre puissance par le pardon et la pitié, redoublez envers nous Votre miséricorde, de sorte que, courant aux biens que Vous nous avez promis, nous obtenions de Vous ces biens célestes.\
+Ô Dieu, qui manifestez surtout votre puissance par le pardon et la pitié, redoublez envers nous Votre miséricorde, de sorte que, courant aux biens que Vous nous avez promis, nous obtenions de Vous ces biens célestes.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -679,7 +679,7 @@ On indique pour quelle faute elle a subi la peine de sa ruine : c’est « parce
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui manifestez surtout votre puissance par le pardon et la pitié, redoublez envers nous Votre miséricorde, de sorte que, courant aux biens que Vous nous avez promis, nous obtenions de Vous ces biens célestes.\
+Ô Dieu, qui manifestez surtout votre puissance par le pardon et la pitié, redoublez envers nous Votre miséricorde, de sorte que, courant aux biens que Vous nous avez promis, nous obtenions de Vous ces biens célestes.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 

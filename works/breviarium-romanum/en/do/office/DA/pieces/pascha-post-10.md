@@ -508,7 +508,7 @@ Lesson from the first book of Samuel
 [2]{.v} R. For I am meek and lowly in Heart.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, the protector of all them that trust in thee, without whom nothing is strong, nothing is holy; increase and multiply upon us thy mercy, that thou being our ruler and guide, we may so pass through things temporal, that we finally lose not the things eternal.
+O God, the protector of all them that trust in thee, without whom nothing is strong, nothing is holy; increase and multiply upon us thy mercy, that thou being our ruler and guide, we may so pass through things temporal, that we finally lose not the things eternal.
 
 [Commemoratio de Octava SSmi Cordis Jesu]{.rubric}
 
@@ -1302,7 +1302,7 @@ The water flowed not forth intermingled with the blood. For if it had so done, i
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who hast prepared for them that love thee such good things as pass man's understanding; pour into our hearts such love toward thee, that we, loving thee in all things and above all things, may obtain thy promises, which exceed all that we can desire.\
+O God, Who hast prepared for them that love thee such good things as pass man's understanding; pour into our hearts such love toward thee, that we, loving thee in all things and above all things, may obtain thy promises, which exceed all that we can desire.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -1327,7 +1327,7 @@ Our guilt it was that drave,\
 Our wicked deeds that to its point\
 Such cruel sharpness gave.
 
-[5]{.v} [O]{.rubric} wounded heart, whence sprang\
+[5]{.v} O wounded heart, whence sprang\
 The Church, the Saviour's bride;\
 Thou door of our salvation's ark\
 Set in its mystic side.
@@ -1484,7 +1484,7 @@ Our guilt it was that drave,\
 Our wicked deeds that to its point\
 Such cruel sharpness gave.
 
-[5]{.v} [O]{.rubric} wounded heart, whence sprang\
+[5]{.v} O wounded heart, whence sprang\
 The Church, the Saviour's bride;\
 Thou door of our salvation's ark\
 Set in its mystic side.
@@ -1958,7 +1958,7 @@ Lesson from the first book of Samuel
 [4]{.v} R. Amen.
 
 [5]{.v} [Reading 8]{.rubric}\
-[O]{.rubric} fear, then, for the ship where wisdom steereth, false teaching is not known, and faith swelleth the sails. How shall she be troubled, whose Lord is Himself the Church's sure Foundation It is where faith is weak that there is fear where love is perfect, there there is safety. To many it is commanded to loose their nets, but to Peter only to “Launch out into the deep,” that is, into the depths of doctrine. What indeed is there so deep, as to gaze upon the depth of all riches, to recognise the Son of God, and to take up the confession of His Divine generation This is a thing which the mind is not able to grasp by the searchings of man's reason, but which is embraced by an hearty faith.\
+O fear, then, for the ship where wisdom steereth, false teaching is not known, and faith swelleth the sails. How shall she be troubled, whose Lord is Himself the Church's sure Foundation It is where faith is weak that there is fear where love is perfect, there there is safety. To many it is commanded to loose their nets, but to Peter only to “Launch out into the deep,” that is, into the depths of doctrine. What indeed is there so deep, as to gaze upon the depth of all riches, to recognise the Son of God, and to take up the confession of His Divine generation This is a thing which the mind is not able to grasp by the searchings of man's reason, but which is embraced by an hearty faith.\
 [6]{.v} V. But thou, O Lord, have mercy upon us.\
 [7]{.v} R. Thanks be to God.
 
@@ -2213,7 +2213,7 @@ From the Holy Gospel according to Luke
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, the protector of all them that trust in thee, without whom nothing is strong, nothing is holy; increase and multiply upon us thy mercy, that thou being our ruler and guide, we may so pass through things temporal, that we finally lose not the things eternal.\
+O God, the protector of all them that trust in thee, without whom nothing is strong, nothing is holy; increase and multiply upon us thy mercy, that thou being our ruler and guide, we may so pass through things temporal, that we finally lose not the things eternal.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -2952,7 +2952,7 @@ From a Sermon by St. Bernard the Abbot
 [1]{.v} V. O Lord, hear my prayer.\
 [2]{.v} R. And let my cry come unto thee.\
 [3]{.v} Let us pray.\
-[O]{.rubric} God, who hast suffered the Heart of thy Son to be wounded by our sins, and in that very Heart hast bestowed on us the abundant riches of thy love: grant that the devout homage of our hearts, which we render unto him, may of thy mercy be deemed a recompence acceptable in thy sight.\
+O God, who hast suffered the Heart of thy Son to be wounded by our sins, and in that very Heart hast bestowed on us the abundant riches of thy love: grant that the devout homage of our hearts, which we render unto him, may of thy mercy be deemed a recompence acceptable in thy sight.\
 Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 
@@ -3224,7 +3224,7 @@ Lesson from the first book of Samuel
 [2]{.v} R. And let there descend upon us thy mercy.
 
 [3]{.v} Let us pray.\
-[O]{.rubric} God, Who hast prepared for them that love thee such good things as pass man's understanding; pour into our hearts such love toward thee, that we, loving thee in all things and above all things, may obtain thy promises, which exceed all that we can desire.\
+O God, Who hast prepared for them that love thee such good things as pass man's understanding; pour into our hearts such love toward thee, that we, loving thee in all things and above all things, may obtain thy promises, which exceed all that we can desire.\
 Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.\
 [4]{.v} R. Amen.
 

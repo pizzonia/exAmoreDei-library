@@ -263,6 +263,61 @@ Lecture du saint Évangile selon saint Jean
 [13]{.v} V. Gloire au Père, au Fils, \* et au Saint-Esprit.\
 [14]{.v} R. Parce qu’ils se sont accomplis, le salut, la puissance et la royauté de son Christ, alléluia, alléluia,
 
+## Capitule Hymne Verset {#o0e455fd0a03 .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[1 Pe 2:11]{.rubric}
+
+[1]{.v} Mes bien-aimés, je vous exhorte, comme des étrangers et des voyageurs, à vous abstenir des convoitises de la chair, qui font la guerre à l’âme.\
+Nous rendons grâce à Dieu\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
+Au festin royal de l’Agneau,\
+Convives revêtus de robes blanches,\
+Après le passage de la Mer Rouge,\
+Chantons au Christ notre Chef,
+
+[4]{.v} Dont la divine charité\
+Nous verse à boire Son sang sacré.\
+Son amour est le prêtre\
+Qui immole les membres de Son corps divin.
+
+[5]{.v} L’Ange dévastateur recule\
+Devant le sang qui couvre les portes ;\
+La mer divisée s’enfuit ;\
+Les ennemis sombrent dans les flots.
+
+[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
+C’est Lui la victime pascale,\
+Et, pour les âmes pures,\
+Le pur azyme de sincérité.
+
+[7]{.v} Ô vraie victime envoyée du ciel,\
+Qui commande aux enfers,\
+Rompt les chaînes de la mort,\
+Nous rend les récompenses de la vie.
+
+[8]{.v} Vainqueur, les enfers terrassés,\
+Le Christ déploie ses trophées ;\
+Il ouvre le ciel\
+Et traîne en captif le roi des ténèbres.
+
+[9]{.v} Pour être toujours, ô Jésus,\
+La joie pascale de nos âmes,\
+Délivrez de la mort cruelle du péché\
+Ceux que Vous avez fait renaître à la vie.
+
+[10]{.v} À Dieu le Père soit la gloire,\
+Ainsi qu’au Fils ressuscité des morts,\
+Et au Consolateur,\
+Durant les siècles éternels.\
+Ainsi soit-il.
+
+[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
+[12]{.v} R. Car le soir tombe, alléluia.
+
 ## {#o0f1a7e30d52 .div}
 
 [2]{.v} V. Veuillez, père, bénir.\
@@ -315,7 +370,7 @@ Ce n’est pas sans un dessein providentiel, que le silence fut gardé vis-à-vi
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 9]{.rubric}\
-[C]{.rubric}’est en effet un ouvrier, Celui qui a fabriqué la machine du monde avec une puissance non seulement admirable, mais encore ineffable. Comme un savant architecte, il a suspendu le ciel dans les hauteurs, affermi la terre par sa pesanteur même, donné pour bornes aux mers les cailloux des rivages. Il est l’auteur d’un travail, Celui qui, pour établir une certaine mesure, abat les faîtes de l’orgueil et élève les profondeurs de l’humilité. Il est artisan, Celui qui retranche de notre vie les œuvres vaines, et conserve toutes les œuvres bonnes. Il est artisan, Celui dont « la cognée est déjà mise à notre racine », selon la menace de Jean-Baptiste, pour que tout arbre dépassant les bornes d’une juste discrétion soit coupé jusqu’à la racine et jeté au feu, tandis que celui qui aura la mesure de la vérité sera destiné aux célestes constructions.\
+C’est en effet un ouvrier, Celui qui a fabriqué la machine du monde avec une puissance non seulement admirable, mais encore ineffable. Comme un savant architecte, il a suspendu le ciel dans les hauteurs, affermi la terre par sa pesanteur même, donné pour bornes aux mers les cailloux des rivages. Il est l’auteur d’un travail, Celui qui, pour établir une certaine mesure, abat les faîtes de l’orgueil et élève les profondeurs de l’humilité. Il est artisan, Celui qui retranche de notre vie les œuvres vaines, et conserve toutes les œuvres bonnes. Il est artisan, Celui dont « la cognée est déjà mise à notre racine », selon la menace de Jean-Baptiste, pour que tout arbre dépassant les bornes d’une juste discrétion soit coupé jusqu’à la racine et jeté au feu, tandis que celui qui aura la mesure de la vérité sera destiné aux célestes constructions.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -479,7 +534,7 @@ Des Actes des Apôtres
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 5]{.rubric}\
-[L]{.rubric}’Évangile ne trompe pas non plus. Or on y lit : « Et son père et sa mère étaient dans l’admiration des choses que l’on disait de Lui. » Et ailleurs : « Ses parents allaient tous les ans à Jérusalem. » Puis, un peu plus loin : « Et sa Mère lui dit : “Mon Fils, pourquoi as-tu agi ainsi envers nous ? Voilà que votre père et moi, tout affligés, nous te cherchions”. » Mais Jésus, pour montrer qu’il avait au-dessus d’eux un Père qui l’a engendré en dehors de toute Mère, « leur répondit : Pourquoi me cherchiez-vous ? Ignoriez-vous qu’il faut que je sois aux choses qui regardent le service de mon Père ? » Et de plus, afin de ne point laisser croire que, par cette parole, il les reniait pour ses parents, l’Évangéliste, poursuivant, ajoute : « Mais eux ne comprirent pas ce qu’il leur disait. Il descendit ensuite avec eux et vint à Nazareth, et il leur était soumis. » Soumis à qui, si ce n’est à ses parents ? Et qui était soumis, sinon Jésus-Christ, qui, « étant dans la forme de Dieu, n’a pas cru que ce fût une usurpation de se faire égal à Dieu » ?\
+L’Évangile ne trompe pas non plus. Or on y lit : « Et son père et sa mère étaient dans l’admiration des choses que l’on disait de Lui. » Et ailleurs : « Ses parents allaient tous les ans à Jérusalem. » Puis, un peu plus loin : « Et sa Mère lui dit : “Mon Fils, pourquoi as-tu agi ainsi envers nous ? Voilà que votre père et moi, tout affligés, nous te cherchions”. » Mais Jésus, pour montrer qu’il avait au-dessus d’eux un Père qui l’a engendré en dehors de toute Mère, « leur répondit : Pourquoi me cherchiez-vous ? Ignoriez-vous qu’il faut que je sois aux choses qui regardent le service de mon Père ? » Et de plus, afin de ne point laisser croire que, par cette parole, il les reniait pour ses parents, l’Évangéliste, poursuivant, ajoute : « Mais eux ne comprirent pas ce qu’il leur disait. Il descendit ensuite avec eux et vint à Nazareth, et il leur était soumis. » Soumis à qui, si ce n’est à ses parents ? Et qui était soumis, sinon Jésus-Christ, qui, « étant dans la forme de Dieu, n’a pas cru que ce fût une usurpation de se faire égal à Dieu » ?\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -660,6 +715,60 @@ Du Livre de l’Apocalypse du bienheureux Apôtre Jean
 [9]{.v} V. Je louerai votre Nom, alléluia.\
 [10]{.v} R. Car vous avez été pour moi un soutien et un défenseur, alléluia.
 
+## Capitule Hymne Verset {#o28a3ddcdbab .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[Jc 1:17]{.rubric}
+
+[1]{.v} Mes bien-aimés, toute grâce excellente et tout don parfait vient d’en-haut et descend du Père des lumières, en qui il n’y a ni changement ni vicissitude.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
+Au festin royal de l’Agneau,\
+Convives revêtus de robes blanches,\
+Après le passage de la Mer Rouge,\
+Chantons au Christ notre Chef,
+
+[4]{.v} Dont la divine charité\
+Nous verse à boire Son sang sacré.\
+Son amour est le prêtre\
+Qui immole les membres de Son corps divin.
+
+[5]{.v} L’Ange dévastateur recule\
+Devant le sang qui couvre les portes ;\
+La mer divisée s’enfuit ;\
+Les ennemis sombrent dans les flots.
+
+[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
+C’est Lui la victime pascale,\
+Et, pour les âmes pures,\
+Le pur azyme de sincérité.
+
+[7]{.v} Ô vraie victime envoyée du ciel,\
+Qui commande aux enfers,\
+Rompt les chaînes de la mort,\
+Nous rend les récompenses de la vie.
+
+[8]{.v} Vainqueur, les enfers terrassés,\
+Le Christ déploie ses trophées ;\
+Il ouvre le ciel\
+Et traîne en captif le roi des ténèbres.
+
+[9]{.v} Pour être toujours, ô Jésus,\
+La joie pascale de nos âmes,\
+Délivrez de la mort cruelle du péché\
+Ceux que Vous avez fait renaître à la vie.
+
+[10]{.v} À Dieu le Père soit la gloire,\
+Ainsi qu’au Fils ressuscité des morts,\
+Et au Consolateur,\
+Durant les siècles éternels.\
+Ainsi soit-il.
+
+[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
+[12]{.v} R. Car le soir tombe, alléluia.
+
 ## {#o28c021b9f07 .div}
 
 [2]{.v} V. Veuillez, père, bénir.\
@@ -769,12 +878,12 @@ Nous rendons grâce à Dieu\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
-[L]{.rubric}’aurore empourpre le ciel,\
+L’aurore empourpre le ciel,\
 L’air retentit de louanges,\
 Le monde triomphe dans l’allégresse,\
 L’enfer s’épouvante et frémit.
 
-[4]{.v} [C]{.rubric}’est l’heure où le Roi tout puissant,\
+[4]{.v} C’est l’heure où le Roi tout puissant,\
 Entraîne sur ses pas vers la lumière de vie,\
 L’armée des anciens pères affranchie des ténèbres,\
 Où la mort les retenait captifs.
@@ -794,7 +903,7 @@ La joie pascale de nos âmes,\
 Daignez sauver de la cruelle mort du péché\
 Ceux que vous avez fait renaître à la vie.
 
-[8]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[8]{.v} À Dieu le Père soit la gloire,\
 Ainsi qu’au Fils ressuscité des morts,\
 Et au Consolateur,\
 Durant les siècles éternels.\
@@ -882,7 +991,7 @@ Si vous considérez saint Joseph par rapport à toute l’Église du Christ, n�
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 5]{.rubric}\
-[C]{.rubric}’est pendant ces jours que le Seigneur se joint à deux disciples comme compagnon de voyage, et qu’afin de dissiper toutes les ténèbres de nos doutes, il reproche à ces hommes craintifs et tremblants leur lenteur à croire. Leurs cœurs illuminés font jaillir la flamme de la foi et, de tièdes, ils deviennent tout ardents, tandis que le Seigneur découvre le sens des Écritures. À la fraction du pain aussi, les yeux des convives s’ouvrent. Combien plus heureusement alors furent ouverts les yeux de ces disciples, auxquels fut manifestée la glorification de leur propre nature, que ne l’avaient été ceux de nos premiers parents, pour sentir la honte de leur prévarication.\
+C’est pendant ces jours que le Seigneur se joint à deux disciples comme compagnon de voyage, et qu’afin de dissiper toutes les ténèbres de nos doutes, il reproche à ces hommes craintifs et tremblants leur lenteur à croire. Leurs cœurs illuminés font jaillir la flamme de la foi et, de tièdes, ils deviennent tout ardents, tandis que le Seigneur découvre le sens des Écritures. À la fraction du pain aussi, les yeux des convives s’ouvrent. Combien plus heureusement alors furent ouverts les yeux de ces disciples, auxquels fut manifestée la glorification de leur propre nature, que ne l’avaient été ceux de nos premiers parents, pour sentir la honte de leur prévarication.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -1693,7 +1802,7 @@ Par le mépris de la mort, il nous a montré la voie que nous devons suivre, il 
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.\
+Ô Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1748,7 +1857,7 @@ Sermon de saint Bernardin de Sienne
 
 [Sermon 1 sur S. Joseph]{.rubric}
 
-[6]{.v} [C]{.rubric}’est une règle universelle pour toutes les grâces accordées à quelque créature raisonnable : lorsque la bonté divine choisit quelqu’un pour l’honorer d’une grâce singulière ou l’élever à un état sublime, toujours elle accorde à cet élu tous les dons qui sont nécessaires à sa personne et à l’accomplissement de sa mission, et elle l’orne libéralement de ces dons. Ce principe s’est surtout vérifié en saint Joseph, père putatif de notre Seigneur Jésus-Christ, et véritable époux de la Reine du monde, de la Souveraine des Anges. Choisi par le Père éternel pour être le fidèle nourricier et le gardien de ses plus grands trésors, c’est-à-dire de son Fils et de son épouse, il s’est acquitté très fidèlement de son office. Aussi le Seigneur lui a dit : « Serviteur bon et fidèle, entre dans la joie de ton Seigneur. »\
+[6]{.v} C’est une règle universelle pour toutes les grâces accordées à quelque créature raisonnable : lorsque la bonté divine choisit quelqu’un pour l’honorer d’une grâce singulière ou l’élever à un état sublime, toujours elle accorde à cet élu tous les dons qui sont nécessaires à sa personne et à l’accomplissement de sa mission, et elle l’orne libéralement de ces dons. Ce principe s’est surtout vérifié en saint Joseph, père putatif de notre Seigneur Jésus-Christ, et véritable époux de la Reine du monde, de la Souveraine des Anges. Choisi par le Père éternel pour être le fidèle nourricier et le gardien de ses plus grands trésors, c’est-à-dire de son Fils et de son épouse, il s’est acquitté très fidèlement de son office. Aussi le Seigneur lui a dit : « Serviteur bon et fidèle, entre dans la joie de ton Seigneur. »\
 [7]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [8]{.v} R. Rendons grâces à Dieu.
 
@@ -1764,7 +1873,7 @@ Sermon de saint Bernardin de Sienne
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 6]{.rubric}\
-[L]{.rubric}’Évangéliste mentionne encore qu’un Ange est venu du ciel apporter le nom de Jésus. Il le fait afin de partir de ce qu’il nous apprend, (à savoir que son nom fut révélé à Joseph par un Ange, et par un Ange envoyé de Dieu), pour montrer cet enfantement comme digne d’étonnement et d’admiration. Son nom même n’a pas été choisi sans motif, car il contient en abondance des biens précieux. Aussi l’Ange l’interprète-t-il lui-même en excitant aux plus douces espérances Joseph, alors attristé, et en l’invitant de cette manière à croire à son discours. Nous sommes, en effet, portés à admettre avec facilité la perspective d’événements heureux, et nous ajoutons foi promptement à des circonstances favorables. « C’est lui-même, dit-il, qui délivrera le peuple de ses péchés. » Un genre de bienfait tout nouveau se trouve ici promis. Ce n’est pas d’une guerre visible, ni du glaive des barbares, mais c’est de ses prévarications que le peuple sera délivré, bienfait qui, de loin, surpasse les précédents et que jamais il ne fut possible à nul homme d’accorder.\
+L’Évangéliste mentionne encore qu’un Ange est venu du ciel apporter le nom de Jésus. Il le fait afin de partir de ce qu’il nous apprend, (à savoir que son nom fut révélé à Joseph par un Ange, et par un Ange envoyé de Dieu), pour montrer cet enfantement comme digne d’étonnement et d’admiration. Son nom même n’a pas été choisi sans motif, car il contient en abondance des biens précieux. Aussi l’Ange l’interprète-t-il lui-même en excitant aux plus douces espérances Joseph, alors attristé, et en l’invitant de cette manière à croire à son discours. Nous sommes, en effet, portés à admettre avec facilité la perspective d’événements heureux, et nous ajoutons foi promptement à des circonstances favorables. « C’est lui-même, dit-il, qui délivrera le peuple de ses péchés. » Un genre de bienfait tout nouveau se trouve ici promis. Ce n’est pas d’une guerre visible, ni du glaive des barbares, mais c’est de ses prévarications que le peuple sera délivré, bienfait qui, de loin, surpasse les précédents et que jamais il ne fut possible à nul homme d’accorder.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -2329,7 +2438,7 @@ Amen.
 [2]{.v} R. Car le soir tombe, alléluia.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.
+Ô Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.
 
 [Commemoratio pro Octava S. Joseph]{.rubric}
 
@@ -2633,7 +2742,7 @@ Lecture du saint Évangile selon saint Luc
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.\
+Ô Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -2656,61 +2765,6 @@ Sermon de saint Léon, Pape
 [10]{.v} \* Celui qui demeure en moi et moi en lui, celui-là porte beaucoup de fruit, alléluia, alléluia.\
 [11]{.v} V. Comme mon Père m’a aimé, ainsi je vous ai aimés.\
 [12]{.v} R. Celui qui demeure en moi et moi en lui, celui-là porte beaucoup de fruit, alléluia, alléluia.
-
-## Capitule Hymne Verset {#obaaeb1bba11 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[1 Pe 2:11]{.rubric}
-
-[1]{.v} Mes bien-aimés, je vous exhorte, comme des étrangers et des voyageurs, à vous abstenir des convoitises de la chair, qui font la guerre à l’âme.\
-Nous rendons grâce à Dieu\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
-Au festin royal de l’Agneau,\
-Convives revêtus de robes blanches,\
-Après le passage de la Mer Rouge,\
-Chantons au Christ notre Chef,
-
-[4]{.v} Dont la divine charité\
-Nous verse à boire Son sang sacré.\
-Son amour est le prêtre\
-Qui immole les membres de Son corps divin.
-
-[5]{.v} [L]{.rubric}’Ange dévastateur recule\
-Devant le sang qui couvre les portes ;\
-La mer divisée s’enfuit ;\
-Les ennemis sombrent dans les flots.
-
-[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
-C’est Lui la victime pascale,\
-Et, pour les âmes pures,\
-Le pur azyme de sincérité.
-
-[7]{.v} [Ô]{.rubric} vraie victime envoyée du ciel,\
-Qui commande aux enfers,\
-Rompt les chaînes de la mort,\
-Nous rend les récompenses de la vie.
-
-[8]{.v} Vainqueur, les enfers terrassés,\
-Le Christ déploie ses trophées ;\
-Il ouvre le ciel\
-Et traîne en captif le roi des ténèbres.
-
-[9]{.v} Pour être toujours, ô Jésus,\
-La joie pascale de nos âmes,\
-Délivrez de la mort cruelle du péché\
-Ceux que Vous avez fait renaître à la vie.
-
-[10]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
-Ainsi qu’au Fils ressuscité des morts,\
-Et au Consolateur,\
-Durant les siècles éternels.\
-Ainsi soit-il.
-
-[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
-[12]{.v} R. Car le soir tombe, alléluia.
 
 ## {#obad99ef1774 .div}
 
@@ -3313,7 +3367,7 @@ Joseph eut pour le Christ la plus ardente charité. Qui niera, je vous le demand
 [2]{.v} R. Que les cieux et la terre se réjouissent, alléluia.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.
+Ô Dieu, qui montrez aux égarés, pour qu’ils puissent revenir au chemin de la justice, la lumière de la vérité, donnez à tous ceux qui font profession d’être chrétiens, de rejeter ce qui est contraire à ce nom et de s’attacher à ce qui lui est conforme.
 
 [Commemoratio pro Octava S. Joseph]{.rubric}
 
@@ -3508,7 +3562,7 @@ Amen.
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 8]{.rubric}\
-[S]{.rubric}’il n’y avait pas d’utilité pour nous à le croire, le même Apôtre ne l’inculquerait pas si soigneusement à Timothée, en lui disant : « Souviens-toi que le Seigneur Jésus-Christ, de la race de David, est ressuscité d’entre les morts, selon mon Évangile. » Pourquoi le disciple du saint Évangile se troublerait-il de ce que Jésus-Christ, né de la Vierge sans avoir Joseph pour père, n’en est pas moins appelé fils de David, alors que l’Évangéliste saint Matthieu conduit la série des générations, non pas jusqu’à Marie, mais jusqu’à Joseph ? Il le fait parce que la personne de l’époux de la Vierge devait être mise en honneur de préférence, à cause du sexe viril. Pour n’avoir pas connu d’alliance charnelle, Joseph n’en est pas moins époux. Car saint Matthieu lui-même, qui raconte que Marie a conçu de l’Esprit Saint, rapportera qu’elle fut appelée par l’Ange « épouse de Joseph ».\
+S’il n’y avait pas d’utilité pour nous à le croire, le même Apôtre ne l’inculquerait pas si soigneusement à Timothée, en lui disant : « Souviens-toi que le Seigneur Jésus-Christ, de la race de David, est ressuscité d’entre les morts, selon mon Évangile. » Pourquoi le disciple du saint Évangile se troublerait-il de ce que Jésus-Christ, né de la Vierge sans avoir Joseph pour père, n’en est pas moins appelé fils de David, alors que l’Évangéliste saint Matthieu conduit la série des générations, non pas jusqu’à Marie, mais jusqu’à Joseph ? Il le fait parce que la personne de l’époux de la Vierge devait être mise en honneur de préférence, à cause du sexe viril. Pour n’avoir pas connu d’alliance charnelle, Joseph n’en est pas moins époux. Car saint Matthieu lui-même, qui raconte que Marie a conçu de l’Esprit Saint, rapportera qu’elle fut appelée par l’Ange « épouse de Joseph ».\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -3578,7 +3632,7 @@ Devant ces miracles et d’autres encore, les disciples étaient agités de pens
 [2]{.v} R. Que les cieux et la terre se réjouissent, alléluia.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu qui, par l’humiliation de Votre Fils, avez relevé le monde abattu, accordez à Vos fidèles la joie sans fin ; afin que ceux que Vous avez arrachés aux risques d’une mort définitive, Vous les fassiez jouir des joies éternelles.\
+Ô Dieu qui, par l’humiliation de Votre Fils, avez relevé le monde abattu, accordez à Vos fidèles la joie sans fin ; afin que ceux que Vous avez arrachés aux risques d’une mort définitive, Vous les fassiez jouir des joies éternelles.\
 Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -3799,60 +3853,6 @@ Des Actes des Apôtres
 [11]{.v} V. Il est mort une fois pour toutes pour nos péchés et il est ressuscité pour notre justification.\
 [12]{.v} R. La vie qu’il vit, il la vit pour Dieu, alléluia, alléluia.
 
-## Capitule Hymne Verset {#of12e0bc4a8b .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[Jc 1:17]{.rubric}
-
-[1]{.v} Mes bien-aimés, toute grâce excellente et tout don parfait vient d’en-haut et descend du Père des lumières, en qui il n’y a ni changement ni vicissitude.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
-Au festin royal de l’Agneau,\
-Convives revêtus de robes blanches,\
-Après le passage de la Mer Rouge,\
-Chantons au Christ notre Chef,
-
-[4]{.v} Dont la divine charité\
-Nous verse à boire Son sang sacré.\
-Son amour est le prêtre\
-Qui immole les membres de Son corps divin.
-
-[5]{.v} [L]{.rubric}’Ange dévastateur recule\
-Devant le sang qui couvre les portes ;\
-La mer divisée s’enfuit ;\
-Les ennemis sombrent dans les flots.
-
-[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
-C’est Lui la victime pascale,\
-Et, pour les âmes pures,\
-Le pur azyme de sincérité.
-
-[7]{.v} [Ô]{.rubric} vraie victime envoyée du ciel,\
-Qui commande aux enfers,\
-Rompt les chaînes de la mort,\
-Nous rend les récompenses de la vie.
-
-[8]{.v} Vainqueur, les enfers terrassés,\
-Le Christ déploie ses trophées ;\
-Il ouvre le ciel\
-Et traîne en captif le roi des ténèbres.
-
-[9]{.v} Pour être toujours, ô Jésus,\
-La joie pascale de nos âmes,\
-Délivrez de la mort cruelle du péché\
-Ceux que Vous avez fait renaître à la vie.
-
-[10]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
-Ainsi qu’au Fils ressuscité des morts,\
-Et au Consolateur,\
-Durant les siècles éternels.\
-Ainsi soit-il.
-
-[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
-[12]{.v} R. Car le soir tombe, alléluia.
-
 ## Capitule Hymne Verset {#of19881da32e .div}
 
 [{du Propre du Temps}]{.rubric}
@@ -3863,12 +3863,12 @@ Ainsi soit-il.
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
-[L]{.rubric}’aurore empourpre le ciel,\
+L’aurore empourpre le ciel,\
 L’air retentit de louanges,\
 Le monde triomphe dans l’allégresse,\
 L’enfer s’épouvante et frémit.
 
-[4]{.v} [C]{.rubric}’est l’heure où le Roi tout puissant,\
+[4]{.v} C’est l’heure où le Roi tout puissant,\
 Entraîne sur ses pas vers la lumière de vie,\
 L’armée des anciens pères affranchie des ténèbres,\
 Où la mort les retenait captifs.
@@ -3888,7 +3888,7 @@ La joie pascale de nos âmes,\
 Daignez sauver de la cruelle mort du péché\
 Ceux que vous avez fait renaître à la vie.
 
-[8]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[8]{.v} À Dieu le Père soit la gloire,\
 Ainsi qu’au Fils ressuscité des morts,\
 Et au Consolateur,\
 Durant les siècles éternels.\

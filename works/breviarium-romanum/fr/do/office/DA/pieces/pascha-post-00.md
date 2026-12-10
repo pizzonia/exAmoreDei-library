@@ -169,7 +169,7 @@ Sermon de saint Léon, Pape
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui nous réjouissez par la solennité annuelle de la résurrection du Seigneur, accordez-nous cette faveur que, par la célébration de ces fêtes temporelles, nous méritions d’arriver aux joies éternelles.\
+Ô Dieu, qui nous réjouissez par la solennité annuelle de la résurrection du Seigneur, accordez-nous cette faveur que, par la célébration de ces fêtes temporelles, nous méritions d’arriver aux joies éternelles.\
 Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -243,7 +243,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu qui, par la solennité pascale, avez apporté au monde la guérison, nous vous le demandons, favorisez votre peuple des dons du ciel, pour qu’il mérite d’obtenir la parfaite liberté et progresse pour la vie éternelle.\
+Ô Dieu qui, par la solennité pascale, avez apporté au monde la guérison, nous vous le demandons, favorisez votre peuple des dons du ciel, pour qu’il mérite d’obtenir la parfaite liberté et progresse pour la vie éternelle.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -288,7 +288,7 @@ Il engagea donc la conversation, leur reprocha la dureté de leur intelligence, 
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 2]{.rubric}\
-[C]{.rubric}’est bien dans notre corps que nous ressusciterons, car ce corps est semé corps animal et ressuscite corps spirituel. Mais celui-ci est plus subtil, celui-là plus grossier parce qu’encore engagé dans la condition de notre déchéance terrestre. Comment, en effet, ne serait-ce pas un corps, ce qui garde les marques des blessures, les traces des cicatrices que le Seigneur offrit à palper ? En quoi, non seulement il confirme notre foi, mais il excite notre dévotion, ayant mieux aimé emporter au ciel les blessures reçues pour nous, que les faire disparaître, pour montrer à Dieu le Père le prix de notre affranchissement. C’est ainsi que le Père le met à sa droite, embrassant le trophée de notre salut ; c’est ainsi qu’il nous a montré les Martyrs avec la couronne de leurs cicatrices.\
+C’est bien dans notre corps que nous ressusciterons, car ce corps est semé corps animal et ressuscite corps spirituel. Mais celui-ci est plus subtil, celui-là plus grossier parce qu’encore engagé dans la condition de notre déchéance terrestre. Comment, en effet, ne serait-ce pas un corps, ce qui garde les marques des blessures, les traces des cicatrices que le Seigneur offrit à palper ? En quoi, non seulement il confirme notre foi, mais il excite notre dévotion, ayant mieux aimé emporter au ciel les blessures reçues pour nous, que les faire disparaître, pour montrer à Dieu le Père le prix de notre affranchissement. C’est ainsi que le Père le met à sa droite, embrassant le trophée de notre salut ; c’est ainsi qu’il nous a montré les Martyrs avec la couronne de leurs cicatrices.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -430,7 +430,7 @@ Lecture du saint Évangile selon saint Luc
 
 [Livre 2 sur Luc]{.rubric}
 
-[8]{.v} [À]{.rubric} la vérité, les secrets et les mystères de Dieu sont cachés et, selon la parole d’un Prophète, il n’est pas facile aux hommes de pénétrer ses desseins ; cependant, par les autres actions et instructions du Sauveur, nous pouvons comprendre que ce n’est pas sans un dessein particulier que celle-là a été choisie pour enfanter le Seigneur, qui était l’épouse d’un homme. Mais pourquoi n’a-t-elle pas été mère avant d’être épousée ? De crainte, peut-être, qu’on ne l’accusât d’adultère.\
+[8]{.v} À la vérité, les secrets et les mystères de Dieu sont cachés et, selon la parole d’un Prophète, il n’est pas facile aux hommes de pénétrer ses desseins ; cependant, par les autres actions et instructions du Sauveur, nous pouvons comprendre que ce n’est pas sans un dessein particulier que celle-là a été choisie pour enfanter le Seigneur, qui était l’épouse d’un homme. Mais pourquoi n’a-t-elle pas été mère avant d’être épousée ? De crainte, peut-être, qu’on ne l’accusât d’adultère.\
 [9]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [10]{.v} R. Rendons grâces à Dieu.
 
@@ -494,6 +494,60 @@ En effet nous savons que Pierre est pêcheur et Matthieu percepteur d’impôts.
 ## {#o38d31913e16 .div}
 
 [1]{.v} [Ant.]{.rubric} Répondant aux femmes, l’Ange leur dit : ne craignez pas car je sais que vous cherchez Jésus, alléluia.
+
+## Capitule Hymne Verset {#o3955b0efab5 .div}
+
+[{du Propre du Temps}]{.rubric}
+
+[1 Pe 2:21-22]{.rubric}
+
+[1]{.v} Mes bien-aimés, le Christ a souffert pour nous, vous laissant un exemple pour que vous suiviez ses traces, lui qui n’a point commis de péché et dans la bouche de qui ne s’est pas trouvé de mensonge.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
+Au festin royal de l’Agneau,\
+Convives revêtus de robes blanches,\
+Après le passage de la Mer Rouge,\
+Chantons au Christ notre Chef,
+
+[4]{.v} Dont la divine charité\
+Nous verse à boire Son sang sacré.\
+Son amour est le prêtre\
+Qui immole les membres de Son corps divin.
+
+[5]{.v} L’Ange dévastateur recule\
+Devant le sang qui couvre les portes ;\
+La mer divisée s’enfuit ;\
+Les ennemis sombrent dans les flots.
+
+[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
+C’est Lui la victime pascale,\
+Et, pour les âmes pures,\
+Le pur azyme de sincérité.
+
+[7]{.v} Ô vraie victime envoyée du ciel,\
+Qui commande aux enfers,\
+Rompt les chaînes de la mort,\
+Nous rend les récompenses de la vie.
+
+[8]{.v} Vainqueur, les enfers terrassés,\
+Le Christ déploie ses trophées ;\
+Il ouvre le ciel\
+Et traîne en captif le roi des ténèbres.
+
+[9]{.v} Pour être toujours, ô Jésus,\
+La joie pascale de nos âmes,\
+Délivrez de la mort cruelle du péché\
+Ceux que Vous avez fait renaître à la vie.
+
+[10]{.v} À Dieu le Père soit la gloire,\
+Ainsi qu’au Fils ressuscité des morts,\
+Et au Consolateur,\
+Durant les siècles éternels.\
+Ainsi soit-il.
+
+[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
+[12]{.v} R. Car le soir tombe, alléluia.
 
 ## {#o395f82b5679 .div}
 
@@ -613,7 +667,7 @@ Lecture du saint Évangile selon saint Jean
 
 [Homélie 26 sur les Évangiles]{.rubric}
 
-[8]{.v} [À]{.rubric} cette lecture de l’Évangile, une première question frappe notre esprit. Comment, après la résurrection, le corps du Seigneur fut-il véritable, lui qui put, portes closes, s’introduire auprès des disciples ? Mais il nous faut savoir qu’une œuvre divine, si la raison la comprend, n’a plus rien de merveilleux. D’ailleurs, la foi n’a plus de mérite si la raison humaine lui fournit une preuve expérimentale. Quant à ces œuvres de notre Rédempteur, qui, d’elles-mêmes ne peuvent être comprises, c’est d’après une autre de ses actions qu’il faut en juger, de sorte qu’en face de choses étonnantes, notre foi trouve son appui dans des choses plus étonnantes encore. En effet, ce corps du Seigneur qui s’introduisit auprès des disciples, portes closes, c’est celui qui, pour apparaître aux yeux humains à sa naissance, sortit du sein clos de la Vierge. Qu’y a-t-il donc d’étonnant à ce qu’il s’introduise, portes closes, après sa résurrection, celui qui désormais devait vivre pour l’éternité, alors que venant pour mourir, il était sorti, sans l’ouvrir, du sein de la Vierge ?\
+[8]{.v} À cette lecture de l’Évangile, une première question frappe notre esprit. Comment, après la résurrection, le corps du Seigneur fut-il véritable, lui qui put, portes closes, s’introduire auprès des disciples ? Mais il nous faut savoir qu’une œuvre divine, si la raison la comprend, n’a plus rien de merveilleux. D’ailleurs, la foi n’a plus de mérite si la raison humaine lui fournit une preuve expérimentale. Quant à ces œuvres de notre Rédempteur, qui, d’elles-mêmes ne peuvent être comprises, c’est d’après une autre de ses actions qu’il faut en juger, de sorte qu’en face de choses étonnantes, notre foi trouve son appui dans des choses plus étonnantes encore. En effet, ce corps du Seigneur qui s’introduisit auprès des disciples, portes closes, c’est celui qui, pour apparaître aux yeux humains à sa naissance, sortit du sein clos de la Vierge. Qu’y a-t-il donc d’étonnant à ce qu’il s’introduise, portes closes, après sa résurrection, celui qui désormais devait vivre pour l’éternité, alors que venant pour mourir, il était sorti, sans l’ouvrir, du sein de la Vierge ?\
 [9]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [10]{.v} R. Rendons grâces à Dieu.
 
@@ -692,7 +746,7 @@ Lecture du Livre du Prophète Isaïe
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu qui, aujourd’hui, nous avez ouvert l’accès de l’éternité par le triomphe sur la mort de Votre Fils unique, aidez de Votre secours les vœux que Votre inspiration a devancés.\
+Ô Dieu qui, aujourd’hui, nous avez ouvert l’accès de l’éternité par le triomphe sur la mort de Votre Fils unique, aidez de Votre secours les vœux que Votre inspiration a devancés.\
 Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -728,7 +782,7 @@ Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne av
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu qui, par l’humiliation de Votre Fils, avez relevé le monde abattu, accordez à Vos fidèles la joie sans fin ; afin que ceux que Vous avez arrachés aux risques d’une mort définitive, Vous les fassiez jouir des joies éternelles.\
+Ô Dieu qui, par l’humiliation de Votre Fils, avez relevé le monde abattu, accordez à Vos fidèles la joie sans fin ; afin que ceux que Vous avez arrachés aux risques d’une mort définitive, Vous les fassiez jouir des joies éternelles.\
 Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -821,46 +875,6 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [10]{.v} \* Alléluia, alléluia, alléluia.\
 [11]{.v} V. En effet, le Christ notre Pâque a été immolé.\
 [12]{.v} R. Alléluia, alléluia, alléluia.
-
-## Capitule Hymne Verset {#o4f7c10fe16c .div}
-
-[{du Propre des Saints}]{.rubric}
-
-[Pr 28:20 ; 27:18]{.rubric}
-
-[1]{.v} [L]{.rubric}’homme fidèle sera beaucoup loué. Et celui qui est le gardien de son Seigneur sera glorifié.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[Hymne]{.rubric}
-
-[3]{.v} Celui dont nous, fidèles, célébrons la gloire ;\
-Celui dont nous chantons le glorieux triomphe,\
-Joseph est entré aujourd’hui\
-Dans les délices de l’éternelle vie.
-
-[4]{.v} Mortel heureux, trois fois heureux,\
-Qui à la dernière heure vit,\
-Autour de sa couche, le Christ et la Vierge\
-L’assister d’un visage serein.
-
-[5]{.v} Vainqueur de la mort,\
-Libre des liens de la chair,\
-Un doux sommeil l’a emporté vers l’éternel séjour ;\
-Et son front est ceint d’un diadème éclatant.
-
-[6]{.v} Maintenant qu’il règne, supplions-le tous\
-De nous être propice. Qu’il obtienne\
-Le pardon de nos fautes et nous procure\
-La paix avec le ciel.
-
-[7]{.v} [À]{.rubric} Vous la louange, à Vous l’honneur,\
-Trinité divine, Roi suprême,\
-Dont la main a placé une couronne d’or\
-Pour jamais sur le front du serviteur fidèle.\
-Amen.
-
-[8]{.v} V. La bouche du juste redira la sagesse, alléluia.\
-[9]{.v} R. Et sa langue publiera la justice, alléluia.
 
 ## {#o4fad20cd726 .div}
 
@@ -982,7 +996,7 @@ Si ce Joseph, vendu par l’envie de ses frères et conduit en Égypte, préfigu
 
 [Pr 28:20 ; 27:18]{.rubric}
 
-[1]{.v} [L]{.rubric}’homme fidèle sera beaucoup loué. Et celui qui est le gardien de son Seigneur sera glorifié.\
+[1]{.v} L’homme fidèle sera beaucoup loué. Et celui qui est le gardien de son Seigneur sera glorifié.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [℟.br.]{.rubric} Il l’a constitué seigneur de sa maison, \* Alléluia, alléluia.\
@@ -1105,7 +1119,7 @@ On peut aussi se demander pourquoi, tandis que les disciples peinaient en mer, l
 [4]{.v} R. Ainsi soit-il.
 
 [5]{.v} [Leçon 6]{.rubric}\
-[L]{.rubric}’un a mis du blé en réserve, non pour lui, mais pour tout un peuple ; l’autre a reçu la garde du pain du ciel, tant pour lui que pour le monde entier. On ne peut douter que ce Joseph, à qui fut fiancée la mère du Sauveur, n’ait été un homme bon et fidèle. C’est, dis-je, le serviteur fidèle et prudent que le Seigneur a établi sur sa famille pour être le consolateur de sa mère, le nourricier de son enfance, enfin le seul et très digne coopérateur, ici-bas, de l’accomplissement de son grand dessein.\
+L’un a mis du blé en réserve, non pour lui, mais pour tout un peuple ; l’autre a reçu la garde du pain du ciel, tant pour lui que pour le monde entier. On ne peut douter que ce Joseph, à qui fut fiancée la mère du Sauveur, n’ait été un homme bon et fidèle. C’est, dis-je, le serviteur fidèle et prudent que le Seigneur a établi sur sa famille pour être le consolateur de sa mère, le nourricier de son enfance, enfin le seul et très digne coopérateur, ici-bas, de l’accomplissement de son grand dessein.\
 [6]{.v} V. Et vous Seigneur, ayez pitié de nous.\
 [7]{.v} R. Rendons grâces à Dieu.
 
@@ -1319,7 +1333,7 @@ En ceci, il nous faut considérer quelle était la force de l’amour enflammant
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez voulu que votre Verbe prît un corps humain à la parole de l’Ange dans le sein de la bienheureuse Vierge Marie ; accordez à ceux qui vous en supplient que, nous qui la croyons véritablement Mère de Dieu, nous soyons secourus auprès de vous grâce à son intercession.\
+Ô Dieu, qui avez voulu que votre Verbe prît un corps humain à la parole de l’Ange dans le sein de la bienheureuse Vierge Marie ; accordez à ceux qui vous en supplient que, nous qui la croyons véritablement Mère de Dieu, nous soyons secourus auprès de vous grâce à son intercession.\
 Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1474,7 +1488,7 @@ Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le 
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez élevé si haut le bienheureux Marc, Votre Évangéliste, par la grâce de la prédication évangélique, accordez-nous, s’il Vous plaît, de profiter toujours de sa doctrine et d’être toujours défendus par sa prière.\
+Ô Dieu, qui avez élevé si haut le bienheureux Marc, Votre Évangéliste, par la grâce de la prédication évangélique, accordez-nous, s’il Vous plaît, de profiter toujours de sa doctrine et d’être toujours défendus par sa prière.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1543,7 +1557,7 @@ Commencement du Livre des Actes des Apôtres
 [2]{.v} R. Car le soir tombe, alléluia.
 
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu qui, par l’humiliation de Votre Fils, avez relevé le monde abattu, accordez à Vos fidèles la joie sans fin ; afin que ceux que Vous avez arrachés aux risques d’une mort définitive, Vous les fassiez jouir des joies éternelles.\
+Ô Dieu qui, par l’humiliation de Votre Fils, avez relevé le monde abattu, accordez à Vos fidèles la joie sans fin ; afin que ceux que Vous avez arrachés aux risques d’une mort définitive, Vous les fassiez jouir des joies éternelles.\
 Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1600,7 +1614,7 @@ Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne av
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez rassemblé la diversité des nations dans la foi en Votre Nom, accordez à tous ceux que la fontaine baptismale a fait renaître, d’avoir une même foi dans leurs âmes et un même amour dans leurs actions.\
+Ô Dieu, qui avez rassemblé la diversité des nations dans la foi en Votre Nom, accordez à tous ceux que la fontaine baptismale a fait renaître, d’avoir une même foi dans leurs âmes et un même amour dans leurs actions.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -1889,12 +1903,12 @@ Ce n’était pas la bouche d’un homme, mais celle d’un Ange, qui devait exp
 [2]{.v} R. Rendons grâces à Dieu.
 
 [3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
-[L]{.rubric}’aurore empourpre le ciel,\
+L’aurore empourpre le ciel,\
 L’air retentit de louanges,\
 Le monde triomphe dans l’allégresse,\
 L’enfer s’épouvante et frémit.
 
-[4]{.v} [C]{.rubric}’est l’heure où le Roi tout puissant,\
+[4]{.v} C’est l’heure où le Roi tout puissant,\
 Entraîne sur ses pas vers la lumière de vie,\
 L’armée des anciens pères affranchie des ténèbres,\
 Où la mort les retenait captifs.
@@ -1914,7 +1928,7 @@ La joie pascale de nos âmes,\
 Daignez sauver de la cruelle mort du péché\
 Ceux que vous avez fait renaître à la vie.
 
-[8]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[8]{.v} À Dieu le Père soit la gloire,\
 Ainsi qu’au Fils ressuscité des morts,\
 Et au Consolateur,\
 Durant les siècles éternels.\
@@ -2148,7 +2162,7 @@ Il leur dit : « Paix à vous. Comme le Père m’a envoyé, moi aussi je vous e
 
 [Pr 28:20 ; 27:18]{.rubric}
 
-[1]{.v} [L]{.rubric}’homme fidèle sera beaucoup loué. Et celui qui est le gardien de son Seigneur sera glorifié.\
+[1]{.v} L’homme fidèle sera beaucoup loué. Et celui qui est le gardien de son Seigneur sera glorifié.\
 [2]{.v} R. Rendons grâces à Dieu.
 
 [Hymne]{.rubric}
@@ -2214,7 +2228,7 @@ Vous-même offrez nos vœux\
 Au Dieu qui, né pour nous,\
 Voulut naître de vous.
 
-[7]{.v} [Ô]{.rubric} Vierge incomparable,\
+[7]{.v} Ô Vierge incomparable,\
 Vierge douce entre toutes,\
 Affranchis du péché,\
 Rendez-nous doux et chastes.
@@ -2244,7 +2258,7 @@ Ainsi soit-il.
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui multipliez les fidèles de Votre Église par un enfantement toujours nouveau, accordez à vos serviteurs de garder dans leur vie le mystère sacramentel qu’ils ont reçu dans la foi.\
+Ô Dieu, qui multipliez les fidèles de Votre Église par un enfantement toujours nouveau, accordez à vos serviteurs de garder dans leur vie le mystère sacramentel qu’ils ont reçu dans la foi.\
 Par Notre Seigneur Jésus-Christ, Votre Fils, qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -2280,40 +2294,6 @@ Sermon de saint Bernard, Abbé de Clairvaux
 
 [1]{.v} V. Sa gloire est grande dans votre salut, alléluia.\
 [2]{.v} R. Vous placerez sur lui la gloire et une haute majesté, alléluia.
-
-## Capitule Hymne Verset {#occ360ac3512 .div}
-
-[{du Propre des Saints}]{.rubric}
-
-[Is 7:14-15]{.rubric}
-
-[1]{.v} Une vierge concevra, et Elle enfantera un fils, auquel on donnera le nom d’Emmanuel. Il mangera du beurre et du miel, en sorte qu’il sache rejeter le mal et choisir le bien.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[3]{.v} [Hymne]{.rubric}[{Doxology: Nat}]{.rubric}\
-[Ô]{.rubric} la plus glorieuse des vierges,\
-Élevée au-dessus des astres,\
-Vous nourrissez du lait de votre sein\
-Celui qui vous a créée, devenu petit enfant.
-
-[4]{.v} Vous nous rendez par votre auguste Fils,\
-Ce dont Ève nous avait malheureusement privés :\
-Vous ouvrez les portes du ciel\
-Pour y faire entrer ceux qui pleurent.
-
-[5]{.v} Vous êtes la porte du grand Roi,\
-Et son palais, éclatant de lumière :\
-Nations rachetées, célébrez toutes la vie\
-Qui nous est donnée par cette Vierge.
-
-[6]{.v} Gloire soit à vous, ô Jésus !\
-Qui êtes né de la Vierge :\
-Gloire au Père et à l’Esprit Saint,\
-Dans les siècles éternels.\
-Ainsi soit-il.
-
-[7]{.v} V. Je vous salue, Marie, pleine de grâce. Alléluia.\
-[8]{.v} R. Le Seigneur est avec vous. Alléluia.
 
 ## {#occf01944d0b .div}
 
@@ -2503,6 +2483,40 @@ Lecture du saint Évangile selon saint Jean
 
 [1]{.v} [Ant.]{.rubric} Je vous salue, Marie, pleine de grâce : \* Le Seigneur est avec vous. Alléluia.
 
+## Capitule Hymne Verset {#od6d59eba024 .div}
+
+[{du Propre des Saints}]{.rubric}
+
+[Is 7:14-15]{.rubric}
+
+[1]{.v} Une vierge concevra, et Elle enfantera un fils, auquel on donnera le nom d’Emmanuel. Il mangera du beurre et du miel, en sorte qu’il sache rejeter le mal et choisir le bien.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[3]{.v} [Hymne]{.rubric}[{Doxology: Nat}]{.rubric}\
+Ô la plus glorieuse des vierges,\
+Élevée au-dessus des astres,\
+Vous nourrissez du lait de votre sein\
+Celui qui vous a créée, devenu petit enfant.
+
+[4]{.v} Vous nous rendez par votre auguste Fils,\
+Ce dont Ève nous avait malheureusement privés :\
+Vous ouvrez les portes du ciel\
+Pour y faire entrer ceux qui pleurent.
+
+[5]{.v} Vous êtes la porte du grand Roi,\
+Et son palais, éclatant de lumière :\
+Nations rachetées, célébrez toutes la vie\
+Qui nous est donnée par cette Vierge.
+
+[6]{.v} Gloire soit à vous, ô Jésus !\
+Qui êtes né de la Vierge :\
+Gloire au Père et à l’Esprit Saint,\
+Dans les siècles éternels.\
+Ainsi soit-il.
+
+[7]{.v} V. Je vous salue, Marie, pleine de grâce. Alléluia.\
+[8]{.v} R. Le Seigneur est avec vous. Alléluia.
+
 ## {#od85a767d7ba .div}
 
 [2]{.v} V. Veuillez, père, bénir.\
@@ -2578,60 +2592,6 @@ Donc Marie, en pleurant, se pencha et regarda dans le tombeau. Certes elle avait
 [35]{.v} Que Votre miséricorde, Seigneur se répande sur nous, \* selon que nous avons espéré en Vous.\
 [36]{.v} J’ai espéré en Vous Seigneur ; \* que je ne sois pas confondu à jamais.
 
-## Capitule Hymne Verset {#odafe239a961 .div}
-
-[{du Propre du Temps}]{.rubric}
-
-[1 Pe 2:21-22]{.rubric}
-
-[1]{.v} Mes bien-aimés, le Christ a souffert pour nous, vous laissant un exemple pour que vous suiviez ses traces, lui qui n’a point commis de péché et dans la bouche de qui ne s’est pas trouvé de mensonge.\
-[2]{.v} R. Rendons grâces à Dieu.
-
-[3]{.v} [Hymne]{.rubric}[{Doxology: Pasch}]{.rubric}\
-Au festin royal de l’Agneau,\
-Convives revêtus de robes blanches,\
-Après le passage de la Mer Rouge,\
-Chantons au Christ notre Chef,
-
-[4]{.v} Dont la divine charité\
-Nous verse à boire Son sang sacré.\
-Son amour est le prêtre\
-Qui immole les membres de Son corps divin.
-
-[5]{.v} [L]{.rubric}’Ange dévastateur recule\
-Devant le sang qui couvre les portes ;\
-La mer divisée s’enfuit ;\
-Les ennemis sombrent dans les flots.
-
-[6]{.v} Notre Pâque, maintenant, c’est le Christ.\
-C’est Lui la victime pascale,\
-Et, pour les âmes pures,\
-Le pur azyme de sincérité.
-
-[7]{.v} [Ô]{.rubric} vraie victime envoyée du ciel,\
-Qui commande aux enfers,\
-Rompt les chaînes de la mort,\
-Nous rend les récompenses de la vie.
-
-[8]{.v} Vainqueur, les enfers terrassés,\
-Le Christ déploie ses trophées ;\
-Il ouvre le ciel\
-Et traîne en captif le roi des ténèbres.
-
-[9]{.v} Pour être toujours, ô Jésus,\
-La joie pascale de nos âmes,\
-Délivrez de la mort cruelle du péché\
-Ceux que Vous avez fait renaître à la vie.
-
-[10]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
-Ainsi qu’au Fils ressuscité des morts,\
-Et au Consolateur,\
-Durant les siècles éternels.\
-Ainsi soit-il.
-
-[11]{.v} V. Demeurez avec nous, Seigneur, alléluia.\
-[12]{.v} R. Car le soir tombe, alléluia.
-
 ## {#odb7740aa51a .div}
 
 [1]{.v} [Ant.]{.rubric} Voici le serviteur prudent et fidèle que le Seigneur a établi sur sa famille, alléluia.
@@ -2662,6 +2622,46 @@ Faites, Seigneur, s’il Vous plaît, que nous soyons secourus par les mérites 
 Vous qui étant Dieu, vivez et régnez dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
+## Capitule Hymne Verset {#oe4f86b2c8c4 .div}
+
+[{du Propre des Saints}]{.rubric}
+
+[Pr 28:20 ; 27:18]{.rubric}
+
+[1]{.v} L’homme fidèle sera beaucoup loué. Et celui qui est le gardien de son Seigneur sera glorifié.\
+[2]{.v} R. Rendons grâces à Dieu.
+
+[Hymne]{.rubric}
+
+[3]{.v} Celui dont nous, fidèles, célébrons la gloire ;\
+Celui dont nous chantons le glorieux triomphe,\
+Joseph est entré aujourd’hui\
+Dans les délices de l’éternelle vie.
+
+[4]{.v} Mortel heureux, trois fois heureux,\
+Qui à la dernière heure vit,\
+Autour de sa couche, le Christ et la Vierge\
+L’assister d’un visage serein.
+
+[5]{.v} Vainqueur de la mort,\
+Libre des liens de la chair,\
+Un doux sommeil l’a emporté vers l’éternel séjour ;\
+Et son front est ceint d’un diadème éclatant.
+
+[6]{.v} Maintenant qu’il règne, supplions-le tous\
+De nous être propice. Qu’il obtienne\
+Le pardon de nos fautes et nous procure\
+La paix avec le ciel.
+
+[7]{.v} À Vous la louange, à Vous l’honneur,\
+Trinité divine, Roi suprême,\
+Dont la main a placé une couronne d’or\
+Pour jamais sur le front du serviteur fidèle.\
+Amen.
+
+[8]{.v} V. La bouche du juste redira la sagesse, alléluia.\
+[9]{.v} R. Et sa langue publiera la justice, alléluia.
+
 ## Oraison {#oe7cda08e534 .div}
 
 [{du Propre des Saints}]{.rubric}
@@ -2669,7 +2669,7 @@ Vous qui étant Dieu, vivez et régnez dans l’unité du Saint-Esprit, Dieu, po
 [1]{.v} V. Seigneur, exaucez ma prière.\
 [2]{.v} R. Et que ma voix monte jusqu’à vous.\
 [3]{.v} Prions.\
-[Ô]{.rubric} Dieu, qui avez voulu que votre Verbe prît un corps humain à la parole de l’Ange dans le sein de la bienheureuse Vierge Marie ; accordez à ceux qui vous en supplient que, nous qui la croyons véritablement Mère de Dieu, nous soyons secourus auprès de vous grâce à son intercession.\
+Ô Dieu, qui avez voulu que votre Verbe prît un corps humain à la parole de l’Ange dans le sein de la bienheureuse Vierge Marie ; accordez à ceux qui vous en supplient que, nous qui la croyons véritablement Mère de Dieu, nous soyons secourus auprès de vous grâce à son intercession.\
 Par le même Jésus-Christ, Votre Fils, notre Seigneur, Lui qui vit et règne avec Vous et le Saint-Esprit, Dieu, maintenant et pour les siècles des siècles.\
 [4]{.v} R. Ainsi soit-il.
 
@@ -2797,7 +2797,7 @@ Mais il nous faut noter ce que signifie le fait que l ‘Ange apparaisse assis �
 
 [1]{.v} [Ant.]{.rubric} Jésus descendit avec eux et vint à Nazareth et Il leur était soumis, alléluia.
 
-## Capitule Hymne Verset {#ofb6e5d9eda0 .div}
+## Capitule Hymne Verset {#ofb0ca67a2a3 .div}
 
 [{du Propre du Temps}]{.rubric}
 
@@ -2817,7 +2817,7 @@ Nous verse à boire Son sang sacré.\
 Son amour est le prêtre\
 Qui immole les membres de Son corps divin.
 
-[5]{.v} [L]{.rubric}’Ange dévastateur recule\
+[5]{.v} L’Ange dévastateur recule\
 Devant le sang qui couvre les portes ;\
 La mer divisée s’enfuit ;\
 Les ennemis sombrent dans les flots.
@@ -2827,7 +2827,7 @@ C’est Lui la victime pascale,\
 Et, pour les âmes pures,\
 Le pur azyme de sincérité.
 
-[7]{.v} [Ô]{.rubric} vraie victime envoyée du ciel,\
+[7]{.v} Ô vraie victime envoyée du ciel,\
 Qui commande aux enfers,\
 Rompt les chaînes de la mort,\
 Nous rend les récompenses de la vie.
@@ -2842,7 +2842,7 @@ La joie pascale de nos âmes,\
 Délivrez de la mort cruelle du péché\
 Ceux que Vous avez fait renaître à la vie.
 
-[10]{.v} [À]{.rubric} Dieu le Père soit la gloire,\
+[10]{.v} À Dieu le Père soit la gloire,\
 Ainsi qu’au Fils ressuscité des morts,\
 Et au Consolateur,\
 Durant les siècles éternels.\
