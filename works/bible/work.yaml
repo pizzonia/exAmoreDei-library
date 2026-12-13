@@ -25,3 +25,9 @@ editions:
   id: psalterium-hebraicum-do
 - language: it
   id: martini
+synopses:
+- id: evangelia
+  title: {la: "Synopsis quattuor Evangeliorum", it: "Sinossi dei quattro Vangeli", en: "Synopsis of the Four Gospels"}
+  path: synopsis-evangeliorum.json
+  sha256: 3135d5aceabe90e372cf0b93c638f3af218ab7c67b408a02d540b0ba9e4d1ec8
+  bytes: 49023

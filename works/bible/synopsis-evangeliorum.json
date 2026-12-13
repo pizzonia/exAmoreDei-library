@@ -1,0 +1,2165 @@
+{
+ "format": "gdr-synopsis/1",
+ "title": {
+  "la": "Synopsis quattuor Evangeliorum",
+  "it": "Sinossi dei quattro Vangeli",
+  "en": "Synopsis of the Four Gospels"
+ },
+ "versification": "org",
+ "books": [
+  "MAT",
+  "MRK",
+  "LUK",
+  "JHN"
+ ],
+ "sections": [
+  {
+   "id": "prologi",
+   "title": {
+    "la": "Prologi: Verbum caro factum est",
+    "it": "I prologhi: il Verbo si fece carne",
+    "en": "The prologues: the Word became flesh"
+   },
+   "passages": [
+    "LUK 1:1-4",
+    "JHN 1:1-18"
+   ]
+  },
+  {
+   "id": "zacharias",
+   "title": {
+    "la": "Angelus Zachariae nuntiat nativitatem Ioannis",
+    "it": "L'angelo annuncia a Zaccaria la nascita di Giovanni",
+    "en": "The angel foretells to Zechariah the birth of John"
+   },
+   "passages": [
+    "LUK 1:5-25"
+   ]
+  },
+  {
+   "id": "annuntiatio",
+   "title": {
+    "la": "Annuntiatio beatae Mariae Virginis",
+    "it": "L'annuncio dell'angelo a Maria",
+    "en": "The Annunciation to Mary"
+   },
+   "passages": [
+    "LUK 1:26-38"
+   ]
+  },
+  {
+   "id": "visitatio",
+   "title": {
+    "la": "Visitatio Mariae; Magnificat",
+    "it": "Maria visita Elisabetta; il Magnificat",
+    "en": "Mary visits Elizabeth; the Magnificat"
+   },
+   "passages": [
+    "LUK 1:39-56"
+   ]
+  },
+  {
+   "id": "nativitas-ioannis",
+   "title": {
+    "la": "Nativitas et circumcisio Ioannis; Benedictus",
+    "it": "Nascita e circoncisione di Giovanni; il Benedictus",
+    "en": "Birth and circumcision of John; the Benedictus"
+   },
+   "passages": [
+    "LUK 1:57-80"
+   ]
+  },
+  {
+   "id": "genealogia",
+   "title": {
+    "la": "Genealogia Iesu Christi",
+    "it": "La genealogia di Gesù",
+    "en": "The genealogy of Jesus"
+   },
+   "passages": [
+    "MAT 1:1-17",
+    "LUK 3:23-38"
+   ]
+  },
+  {
+   "id": "somnium-ioseph",
+   "title": {
+    "la": "Angelus Ioseph apparet in somnis",
+    "it": "L'angelo appare in sogno a Giuseppe",
+    "en": "The angel appears to Joseph in a dream"
+   },
+   "passages": [
+    "MAT 1:18-25"
+   ]
+  },
+  {
+   "id": "nativitas",
+   "title": {
+    "la": "Nativitas Iesu in Bethlehem",
+    "it": "La nascita di Gesù a Betlemme",
+    "en": "The birth of Jesus in Bethlehem"
+   },
+   "passages": [
+    "LUK 2:1-7"
+   ]
+  },
+  {
+   "id": "pastores",
+   "title": {
+    "la": "Angelus pastoribus nuntiat",
+    "it": "L'annuncio ai pastori",
+    "en": "The angels and the shepherds"
+   },
+   "passages": [
+    "LUK 2:8-20"
+   ]
+  },
+  {
+   "id": "praesentatio",
+   "title": {
+    "la": "Circumcisio et praesentatio Iesu in templo",
+    "it": "La circoncisione e la presentazione di Gesù al Tempio",
+    "en": "The circumcision and the presentation of Jesus in the Temple"
+   },
+   "passages": [
+    "LUK 2:21-38"
+   ]
+  },
+  {
+   "id": "magi",
+   "title": {
+    "la": "Adoratio Magorum",
+    "it": "L'adorazione dei Magi",
+    "en": "The adoration of the Magi"
+   },
+   "passages": [
+    "MAT 2:1-12"
+   ]
+  },
+  {
+   "id": "aegyptus",
+   "title": {
+    "la": "Fuga in Aegyptum, caedes Innocentium et reditus Nazareth",
+    "it": "La fuga in Egitto, la strage degli innocenti e il ritorno a Nazaret",
+    "en": "The flight into Egypt, the massacre of the innocents and the return to Nazareth"
+   },
+   "passages": [
+    "MAT 2:13-23",
+    "LUK 2:39-40"
+   ]
+  },
+  {
+   "id": "in-templo",
+   "title": {
+    "la": "Iesus duodecim annorum in templo",
+    "it": "Gesù dodicenne nel Tempio",
+    "en": "The boy Jesus in the Temple"
+   },
+   "passages": [
+    "LUK 2:41-52"
+   ]
+  },
+  {
+   "id": "praedicatio-ioannis",
+   "title": {
+    "la": "Praedicatio Ioannis Baptistae",
+    "it": "La predicazione di Giovanni il Battista",
+    "en": "The preaching of John the Baptist"
+   },
+   "passages": [
+    "MAT 3:1-12",
+    "MRK 1:1-8",
+    "LUK 3:1-18",
+    "JHN 1:19-28"
+   ]
+  },
+  {
+   "id": "baptismus",
+   "title": {
+    "la": "Baptismus Iesu; testimonium Ioannis",
+    "it": "Il battesimo di Gesù; Giovanni gli rende testimonianza",
+    "en": "The baptism of Jesus; John bears witness to him"
+   },
+   "passages": [
+    "MAT 3:13-17",
+    "MRK 1:9-11",
+    "LUK 3:21-22",
+    "JHN 1:29-34"
+   ]
+  },
+  {
+   "id": "tentatio",
+   "title": {
+    "la": "Tentatio in deserto",
+    "it": "Le tentazioni nel deserto",
+    "en": "The temptation in the wilderness"
+   },
+   "passages": [
+    "MAT 4:1-11",
+    "MRK 1:12-13",
+    "LUK 4:1-13"
+   ]
+  },
+  {
+   "id": "in-galilaea",
+   "title": {
+    "la": "Ioannes in carcere; Iesus incipit praedicare in Galilaea",
+    "it": "Giovanni in carcere; Gesù comincia a predicare in Galilea",
+    "en": "John in prison; Jesus begins to preach in Galilee"
+   },
+   "passages": [
+    "MAT 4:12-17",
+    "MRK 1:14-15",
+    "LUK 3:19-20",
+    "LUK 4:14-15"
+   ]
+  },
+  {
+   "id": "primi-discipuli",
+   "title": {
+    "la": "Primi discipuli: \"Venite et videte\"",
+    "it": "I primi discepoli: \"Venite e vedrete\"",
+    "en": "The first disciples: \"Come and see\""
+   },
+   "passages": [
+    "JHN 1:35-51"
+   ]
+  },
+  {
+   "id": "cana",
+   "title": {
+    "la": "Nuptiae in Cana Galilaeae",
+    "it": "Le nozze di Cana",
+    "en": "The wedding at Cana"
+   },
+   "passages": [
+    "JHN 2:1-11"
+   ]
+  },
+  {
+   "id": "purificatio-templi",
+   "title": {
+    "la": "Iesus eicit vendentes de templo",
+    "it": "Gesù scaccia i venditori dal Tempio",
+    "en": "Jesus drives the traders out of the Temple"
+   },
+   "passages": [
+    "JHN 2:12-25"
+   ]
+  },
+  {
+   "id": "daemoniacus-capharnaum",
+   "title": {
+    "la": "In synagoga Capharnaum Iesus daemonium eicit",
+    "it": "Nella sinagoga di Cafarnao Gesù libera un indemoniato",
+    "en": "In the synagogue of Capernaum Jesus casts out an unclean spirit"
+   },
+   "passages": [
+    "MRK 1:21-28",
+    "LUK 4:31-37"
+   ]
+  },
+  {
+   "id": "socrus-petri",
+   "title": {
+    "la": "Sanatio socrus Petri",
+    "it": "La guarigione della suocera di Pietro",
+    "en": "The healing of Peter's mother-in-law"
+   },
+   "passages": [
+    "MAT 8:14-15",
+    "MRK 1:29-31",
+    "LUK 4:38-39"
+   ]
+  },
+  {
+   "id": "vespere",
+   "title": {
+    "la": "Vespere Iesus multos aegros sanat",
+    "it": "Al tramonto Gesù guarisce molti malati",
+    "en": "At evening Jesus heals many sick"
+   },
+   "passages": [
+    "MAT 8:16-17",
+    "MRK 1:32-34",
+    "LUK 4:40-41"
+   ]
+  },
+  {
+   "id": "oratio-mane",
+   "title": {
+    "la": "Iesus orat in deserto loco et praedicat in tota Galilaea",
+    "it": "Gesù prega in un luogo deserto e predica per tutta la Galilea",
+    "en": "Jesus prays in a lonely place and preaches throughout Galilee"
+   },
+   "passages": [
+    "MAT 4:23",
+    "MRK 1:35-39",
+    "LUK 4:42-44"
+   ]
+  },
+  {
+   "id": "leprosus",
+   "title": {
+    "la": "Sanatio leprosi",
+    "it": "La guarigione di un lebbroso",
+    "en": "The healing of a leper"
+   },
+   "passages": [
+    "MRK 1:40-45",
+    "LUK 5:12-16"
+   ]
+  },
+  {
+   "id": "paralyticus",
+   "title": {
+    "la": "Paralyticus per tectum demissus: \"Remittuntur tibi peccata\"",
+    "it": "Il paralitico calato dal tetto: \"Ti sono perdonati i peccati\"",
+    "en": "The paralytic let down through the roof: \"Your sins are forgiven\""
+   },
+   "passages": [
+    "MAT 9:1-8",
+    "MRK 2:1-12",
+    "LUK 5:17-26"
+   ]
+  },
+  {
+   "id": "piscatores",
+   "title": {
+    "la": "Captura piscium et vocatio primorum discipulorum",
+    "it": "La pesca miracolosa e la chiamata dei primi discepoli",
+    "en": "The miraculous catch and the call of the first disciples"
+   },
+   "passages": [
+    "MAT 4:18-22",
+    "MRK 1:16-20",
+    "LUK 5:1-11"
+   ]
+  },
+  {
+   "id": "matthaeus",
+   "title": {
+    "la": "Vocatio Matthaei; Iesus cum peccatoribus manducat",
+    "it": "La chiamata di Matteo; Gesù mangia con i peccatori",
+    "en": "The call of Matthew; Jesus eats with sinners"
+   },
+   "passages": [
+    "MAT 9:9-13",
+    "MRK 2:13-17",
+    "LUK 5:27-32"
+   ]
+  },
+  {
+   "id": "nazareth",
+   "title": {
+    "la": "Iesus in synagoga Nazareth: \"Hodie impleta est haec Scriptura\"",
+    "it": "Gesù nella sinagoga di Nazaret: \"Oggi si è compiuta questa Scrittura\"",
+    "en": "Jesus in the synagogue of Nazareth: \"Today this Scripture is fulfilled\""
+   },
+   "passages": [
+    "LUK 4:16-30"
+   ]
+  },
+  {
+   "id": "nicodemus",
+   "title": {
+    "la": "Colloquium cum Nicodemo: renasci denuo",
+    "it": "Il colloquio con Nicodemo: rinascere dall'alto",
+    "en": "The conversation with Nicodemus: born from above"
+   },
+   "passages": [
+    "JHN 3:1-21"
+   ]
+  },
+  {
+   "id": "amicus-sponsi",
+   "title": {
+    "la": "Ultimum testimonium Ioannis: amicus sponsi",
+    "it": "Ultima testimonianza di Giovanni: l'amico dello sposo",
+    "en": "The last witness of John: the friend of the bridegroom"
+   },
+   "passages": [
+    "JHN 3:22-36"
+   ]
+  },
+  {
+   "id": "samaritana",
+   "title": {
+    "la": "Samaritana ad puteum; Samaritani credunt",
+    "it": "La Samaritana al pozzo e i Samaritani che credono",
+    "en": "The Samaritan woman at the well; the Samaritans believe"
+   },
+   "passages": [
+    "JHN 4:1-42"
+   ]
+  },
+  {
+   "id": "filius-reguli",
+   "title": {
+    "la": "In Galilaea: sanatio filii reguli",
+    "it": "In Galilea: la guarigione del figlio del funzionario del re",
+    "en": "In Galilee: the healing of the official's son"
+   },
+   "passages": [
+    "JHN 4:43-54"
+   ]
+  },
+  {
+   "id": "ieiunium",
+   "title": {
+    "la": "Quaestio de ieiunio: sponsus, vinum novum in utres novos",
+    "it": "La questione del digiuno: lo sposo, il vino nuovo e gli otri nuovi",
+    "en": "The question about fasting: the bridegroom, new wine in new wineskins"
+   },
+   "passages": [
+    "MAT 9:14-17",
+    "MRK 2:18-22",
+    "LUK 5:33-39"
+   ]
+  },
+  {
+   "id": "duodecim",
+   "title": {
+    "la": "Electio duodecim Apostolorum",
+    "it": "Gesù sceglie i Dodici",
+    "en": "Jesus chooses the Twelve"
+   },
+   "passages": [
+    "MRK 3:13-19",
+    "LUK 6:12-16"
+   ]
+  },
+  {
+   "id": "turbae",
+   "title": {
+    "la": "Turbae sequuntur Iesum et sanat aegros",
+    "it": "Le folle seguono Gesù ed egli guarisce i malati",
+    "en": "The crowds follow Jesus and he heals the sick"
+   },
+   "passages": [
+    "MAT 4:24-25",
+    "MRK 3:7-12",
+    "LUK 6:17-19"
+   ]
+  },
+  {
+   "id": "beatitudines",
+   "title": {
+    "la": "Sermo in monte: beatitudines",
+    "it": "Il discorso della montagna: le beatitudini",
+    "en": "The Sermon on the Mount: the beatitudes"
+   },
+   "passages": [
+    "MAT 5:1-12",
+    "LUK 6:20-26"
+   ]
+  },
+  {
+   "id": "sal-lux",
+   "title": {
+    "la": "Sal terrae et lux mundi",
+    "it": "Sale della terra e luce del mondo",
+    "en": "The salt of the earth and the light of the world"
+   },
+   "passages": [
+    "MAT 5:13-16",
+    "MRK 4:21-23",
+    "LUK 8:16-17",
+    "LUK 14:34-35"
+   ]
+  },
+  {
+   "id": "lex",
+   "title": {
+    "la": "Adimpletio Legis; de ira et reconciliatione",
+    "it": "Il compimento della Legge; l'ira e la riconciliazione",
+    "en": "The fulfilment of the Law; anger and reconciliation"
+   },
+   "passages": [
+    "MAT 5:17-26"
+   ]
+  },
+  {
+   "id": "adulterium",
+   "title": {
+    "la": "De adulterio cordis et de repudio",
+    "it": "L'adulterio nel cuore e il ripudio",
+    "en": "Adultery in the heart and divorce"
+   },
+   "passages": [
+    "MAT 5:27-32"
+   ]
+  },
+  {
+   "id": "iuramentum",
+   "title": {
+    "la": "Non iurare omnino",
+    "it": "Non giurate affatto",
+    "en": "Do not swear at all"
+   },
+   "passages": [
+    "MAT 5:33-37"
+   ]
+  },
+  {
+   "id": "inimici",
+   "title": {
+    "la": "Diligite inimicos vestros; regula aurea",
+    "it": "Amate i vostri nemici; la regola d'oro",
+    "en": "Love your enemies; the golden rule"
+   },
+   "passages": [
+    "MAT 5:38-48",
+    "MAT 7:12",
+    "LUK 6:27-36"
+   ]
+  },
+  {
+   "id": "in-abscondito",
+   "title": {
+    "la": "Eleemosyna, oratio et ieiunium in abscondito",
+    "it": "Elemosina, preghiera e digiuno nel segreto",
+    "en": "Almsgiving, prayer and fasting in secret"
+   },
+   "passages": [
+    "MAT 6:1-8",
+    "MAT 6:14-18"
+   ]
+  },
+  {
+   "id": "thesaurus-providentia",
+   "title": {
+    "la": "Thesaurus in caelo; nemo potest duobus dominis servire; nolite solliciti esse",
+    "it": "Il tesoro nel cielo; non potete servire a due padroni; non affannatevi",
+    "en": "Treasure in heaven; no one can serve two masters; do not be anxious"
+   },
+   "passages": [
+    "MAT 6:19-34"
+   ]
+  },
+  {
+   "id": "nolite-iudicare",
+   "title": {
+    "la": "Nolite iudicare; trabes et festuca",
+    "it": "Non giudicate; la trave e la pagliuzza",
+    "en": "Judge not; the log and the speck"
+   },
+   "passages": [
+    "MAT 7:1-6",
+    "LUK 6:37-38",
+    "LUK 6:41-42"
+   ]
+  },
+  {
+   "id": "petite",
+   "title": {
+    "la": "Petite et dabitur vobis",
+    "it": "Chiedete e vi sarà dato",
+    "en": "Ask and it will be given you"
+   },
+   "passages": [
+    "MAT 7:7-11"
+   ]
+  },
+  {
+   "id": "fructus-petra",
+   "title": {
+    "la": "A fructibus eorum cognoscetis eos; domus supra petram",
+    "it": "Dai frutti li riconoscerete; la casa costruita sulla roccia",
+    "en": "By their fruits you will know them; the house built on rock"
+   },
+   "passages": [
+    "MAT 7:15-29",
+    "LUK 6:46-49"
+   ]
+  },
+  {
+   "id": "leprosus-de-monte",
+   "title": {
+    "la": "Descendens de monte Iesus leprosum mundat",
+    "it": "Sceso dal monte, Gesù guarisce un lebbroso",
+    "en": "Coming down from the mountain, Jesus cleanses a leper"
+   },
+   "passages": [
+    "MAT 8:1-4"
+   ]
+  },
+  {
+   "id": "centurio",
+   "title": {
+    "la": "Puer centurionis: \"Non sum dignus\"",
+    "it": "Il servo del centurione: \"Non sono degno\"",
+    "en": "The centurion's servant: \"I am not worthy\""
+   },
+   "passages": [
+    "MAT 8:5-13",
+    "LUK 7:1-10"
+   ]
+  },
+  {
+   "id": "sequi",
+   "title": {
+    "la": "Qui volunt sequi Iesum",
+    "it": "Le esigenze della sequela",
+    "en": "The cost of following Jesus"
+   },
+   "passages": [
+    "MAT 8:18-22",
+    "LUK 9:57-62"
+   ]
+  },
+  {
+   "id": "seminator",
+   "title": {
+    "la": "Parabola seminantis",
+    "it": "La parabola del seminatore",
+    "en": "The parable of the sower"
+   },
+   "passages": [
+    "MAT 13:1-9",
+    "MRK 4:1-9",
+    "LUK 8:4-8"
+   ]
+  },
+  {
+   "id": "cur-in-parabolis",
+   "title": {
+    "la": "Cur in parabolis loquitur; explanatio parabolae seminantis",
+    "it": "Perché Gesù parla in parabole; spiegazione del seminatore",
+    "en": "Why Jesus speaks in parables; the sower explained"
+   },
+   "passages": [
+    "MAT 13:10-23",
+    "MRK 4:10-20",
+    "MRK 4:24-25",
+    "LUK 8:9-15",
+    "LUK 8:18"
+   ]
+  },
+  {
+   "id": "zizania",
+   "title": {
+    "la": "Zizania in agro",
+    "it": "La zizzania nel campo",
+    "en": "The weeds among the wheat"
+   },
+   "passages": [
+    "MAT 13:24-30",
+    "MAT 13:36-43"
+   ]
+  },
+  {
+   "id": "sinapis",
+   "title": {
+    "la": "Semen quod crescit et granum sinapis",
+    "it": "Il seme che cresce da sé e il granello di senapa",
+    "en": "The seed growing by itself and the mustard seed"
+   },
+   "passages": [
+    "MAT 13:31-32",
+    "MRK 4:26-32",
+    "LUK 13:18-19"
+   ]
+  },
+  {
+   "id": "tempestas",
+   "title": {
+    "la": "Iesus sedat tempestatem",
+    "it": "Gesù calma la tempesta",
+    "en": "Jesus calms the storm"
+   },
+   "passages": [
+    "MAT 8:23-27",
+    "MRK 4:35-41",
+    "LUK 8:22-25"
+   ]
+  },
+  {
+   "id": "gerasa",
+   "title": {
+    "la": "Daemoniacus Gerasenus et porci",
+    "it": "L'indemoniato di Gerasa e i porci",
+    "en": "The demoniac of Gerasa and the swine"
+   },
+   "passages": [
+    "MAT 8:28-34",
+    "MRK 5:1-20",
+    "LUK 8:26-39"
+   ]
+  },
+  {
+   "id": "naim",
+   "title": {
+    "la": "Filius viduae in Naim",
+    "it": "Il figlio della vedova di Nain",
+    "en": "The widow's son at Nain"
+   },
+   "passages": [
+    "LUK 7:11-17"
+   ]
+  },
+  {
+   "id": "dives-lazarus",
+   "title": {
+    "la": "Dives epulo et Lazarus pauper",
+    "it": "Il ricco e il povero Lazzaro",
+    "en": "The rich man and Lazarus"
+   },
+   "passages": [
+    "LUK 16:19-31"
+   ]
+  },
+  {
+   "id": "pater-noster",
+   "title": {
+    "la": "Pater noster et perseverantia orandi",
+    "it": "Il Padre nostro e la preghiera perseverante",
+    "en": "The Lord's Prayer and persevering prayer"
+   },
+   "passages": [
+    "MAT 6:9-13",
+    "LUK 11:1-13"
+   ]
+  },
+  {
+   "id": "filius-prodigus",
+   "title": {
+    "la": "Pater misericors et filius prodigus",
+    "it": "Il padre misericordioso e il figlio prodigo",
+    "en": "The merciful father and the prodigal son"
+   },
+   "passages": [
+    "LUK 15:11-32"
+   ]
+  },
+  {
+   "id": "nuptiae",
+   "title": {
+    "la": "Parabola nuptiarum filii regis",
+    "it": "La parabola del banchetto di nozze",
+    "en": "The parable of the wedding feast"
+   },
+   "passages": [
+    "MAT 22:1-14"
+   ]
+  },
+  {
+   "id": "virgines",
+   "title": {
+    "la": "Parabola decem virginum",
+    "it": "La parabola delle dieci vergini",
+    "en": "The parable of the ten virgins"
+   },
+   "passages": [
+    "MAT 25:1-13"
+   ]
+  },
+  {
+   "id": "spicae",
+   "title": {
+    "la": "Spicae evulsae sabbato: Dominus est Filius hominis etiam sabbati",
+    "it": "Le spighe colte di sabato: il Figlio dell'uomo è signore del sabato",
+    "en": "Plucking grain on the sabbath: the Son of Man is lord of the sabbath"
+   },
+   "passages": [
+    "MAT 12:1-8",
+    "MRK 2:23-28",
+    "LUK 6:1-5"
+   ]
+  },
+  {
+   "id": "bethesda",
+   "title": {
+    "la": "Paralyticus ad piscinam; Filius facit opera Patris",
+    "it": "Il paralitico della piscina di Betzatà; il Figlio fa le opere del Padre",
+    "en": "The sick man at the pool; the Son does the works of the Father"
+   },
+   "passages": [
+    "JHN 5:1-47"
+   ]
+  },
+  {
+   "id": "iairus",
+   "title": {
+    "la": "Filia Iairi et mulier quae tangit vestimentum",
+    "it": "La figlia di Giairo e la donna che tocca il mantello",
+    "en": "Jairus' daughter and the woman who touches his garment"
+   },
+   "passages": [
+    "MAT 9:18-26",
+    "MRK 5:21-43",
+    "LUK 8:40-56"
+   ]
+  },
+  {
+   "id": "caeci-mutus",
+   "title": {
+    "la": "Duo caeci et mutus sanantur",
+    "it": "Due ciechi e un muto guariti",
+    "en": "Two blind men and a mute healed"
+   },
+   "passages": [
+    "MAT 9:27-34"
+   ]
+  },
+  {
+   "id": "ovis-perdita",
+   "title": {
+    "la": "Ovis perdita",
+    "it": "La pecora smarrita",
+    "en": "The lost sheep"
+   },
+   "passages": [
+    "MAT 18:11-14",
+    "LUK 15:1-7"
+   ]
+  },
+  {
+   "id": "peccatrix",
+   "title": {
+    "la": "Peccatrix remissa in domo Simonis pharisaei",
+    "it": "La peccatrice perdonata in casa di Simone il fariseo",
+    "en": "The sinful woman forgiven in the house of Simon the Pharisee"
+   },
+   "passages": [
+    "LUK 7:36-50"
+   ]
+  },
+  {
+   "id": "messis",
+   "title": {
+    "la": "Messis quidem multa, operarii autem pauci",
+    "it": "La messe è molta, ma gli operai sono pochi",
+    "en": "The harvest is plentiful but the labourers are few"
+   },
+   "passages": [
+    "MAT 9:35-38"
+   ]
+  },
+  {
+   "id": "thesaurus-margarita",
+   "title": {
+    "la": "Thesaurus absconditus, pretiosa margarita et sagena",
+    "it": "Il tesoro nascosto, la perla preziosa e la rete",
+    "en": "The hidden treasure, the pearl of great price and the net"
+   },
+   "passages": [
+    "MAT 13:44-52"
+   ]
+  },
+  {
+   "id": "drachma",
+   "title": {
+    "la": "Drachma perdita",
+    "it": "La moneta perduta",
+    "en": "The lost coin"
+   },
+   "passages": [
+    "LUK 15:8-10"
+   ]
+  },
+  {
+   "id": "propheta-in-patria",
+   "title": {
+    "la": "Non est propheta sine honore nisi in patria sua",
+    "it": "Nessun profeta è disprezzato se non nella sua patria",
+    "en": "A prophet is not without honour except in his own country"
+   },
+   "passages": [
+    "MAT 13:53-58",
+    "MRK 6:1-6"
+   ]
+  },
+  {
+   "id": "manus-arida",
+   "title": {
+    "la": "Homo manum habens aridam; servus Domini",
+    "it": "L'uomo dalla mano inaridita; il servo del Signore",
+    "en": "The man with the withered hand; the servant of the Lord"
+   },
+   "passages": [
+    "MAT 12:9-21",
+    "MRK 3:1-6",
+    "LUK 6:6-11"
+   ]
+  },
+  {
+   "id": "missio-duodecim",
+   "title": {
+    "la": "Missio duodecim Apostolorum",
+    "it": "La missione dei Dodici",
+    "en": "The mission of the Twelve"
+   },
+   "passages": [
+    "MAT 10:1-42",
+    "MRK 6:7-13",
+    "LUK 9:1-6"
+   ]
+  },
+  {
+   "id": "nuntii-ioannis",
+   "title": {
+    "la": "Nuntii Ioannis; testimonium Iesu de Ioanne",
+    "it": "I messaggeri di Giovanni; Gesù rende testimonianza a Giovanni",
+    "en": "The messengers of John; Jesus' witness to John"
+   },
+   "passages": [
+    "MAT 11:1-19",
+    "LUK 7:18-35"
+   ]
+  },
+  {
+   "id": "vae-civitatibus",
+   "title": {
+    "la": "Vae civitatibus quae non egerunt paenitentiam",
+    "it": "Guai alle città che non si sono convertite",
+    "en": "Woe to the unrepentant cities"
+   },
+   "passages": [
+    "MAT 11:20-24",
+    "LUK 10:13-15"
+   ]
+  },
+  {
+   "id": "confiteor-pater",
+   "title": {
+    "la": "\"Confiteor tibi, Pater\"; \"Venite ad me\"",
+    "it": "\"Ti benedico, o Padre\"; \"Venite a me\"",
+    "en": "\"I thank you, Father\"; \"Come to me\""
+   },
+   "passages": [
+    "MAT 11:25-30",
+    "LUK 10:21-22"
+   ]
+  },
+  {
+   "id": "beelzebul",
+   "title": {
+    "la": "Iesus et Beelzebub; ex fructu arbor agnoscitur",
+    "it": "Gesù e Beelzebul; l'albero si riconosce dal frutto",
+    "en": "Jesus and Beelzebul; a tree is known by its fruit"
+   },
+   "passages": [
+    "MAT 12:22-37",
+    "MRK 3:20-30",
+    "LUK 6:43-45",
+    "LUK 11:14-20"
+   ]
+  },
+  {
+   "id": "signum-ionae-spiritus",
+   "title": {
+    "la": "Signum Ionae; spiritus immundus qui revertitur",
+    "it": "Il segno di Giona; lo spirito impuro che ritorna",
+    "en": "The sign of Jonah; the return of the unclean spirit"
+   },
+   "passages": [
+    "MAT 12:38-45",
+    "LUK 11:24-26"
+   ]
+  },
+  {
+   "id": "mater-fratres",
+   "title": {
+    "la": "Mater et fratres Iesu",
+    "it": "La madre e i fratelli di Gesù",
+    "en": "The mother and brothers of Jesus"
+   },
+   "passages": [
+    "MAT 12:46-50",
+    "MRK 3:31-35",
+    "LUK 8:19-21"
+   ]
+  },
+  {
+   "id": "mors-ioannis",
+   "title": {
+    "la": "Mors Ioannis Baptistae",
+    "it": "La morte di Giovanni il Battista",
+    "en": "The death of John the Baptist"
+   },
+   "passages": [
+    "MAT 14:1-12",
+    "MRK 6:14-29"
+   ]
+  },
+  {
+   "id": "quinque-panes",
+   "title": {
+    "la": "Reditus Apostolorum et multiplicatio quinque panum",
+    "it": "Il ritorno degli apostoli e la moltiplicazione dei cinque pani",
+    "en": "The return of the apostles and the feeding of the five thousand"
+   },
+   "passages": [
+    "MAT 14:13-21",
+    "MRK 6:30-44",
+    "LUK 9:10-17"
+   ]
+  },
+  {
+   "id": "super-mare",
+   "title": {
+    "la": "Iesus ambulat super mare",
+    "it": "Gesù cammina sulle acque",
+    "en": "Jesus walks on the water"
+   },
+   "passages": [
+    "MAT 14:22-36",
+    "MRK 6:45-56",
+    "JHN 6:16-21"
+   ]
+  },
+  {
+   "id": "dives-stultus",
+   "title": {
+    "la": "Dives stultus; fiducia in Patre",
+    "it": "Il ricco stolto; la fiducia nel Padre",
+    "en": "The rich fool; trust in the Father"
+   },
+   "passages": [
+    "LUK 12:13-34"
+   ]
+  },
+  {
+   "id": "servi-vigilantes",
+   "title": {
+    "la": "Servi vigilantes; Iesus venit separare",
+    "it": "I servi vigilanti; Gesù porta la divisione",
+    "en": "The watchful servants; Jesus brings division"
+   },
+   "passages": [
+    "LUK 12:35-53"
+   ]
+  },
+  {
+   "id": "correptio",
+   "title": {
+    "la": "Correptio fraterna; ubi duo vel tres congregati in nomine meo",
+    "it": "La correzione fraterna; dove due o tre sono riuniti nel mio nome",
+    "en": "Correcting a brother; where two or three are gathered in my name"
+   },
+   "passages": [
+    "MAT 18:15-20",
+    "LUK 12:58-59"
+   ]
+  },
+  {
+   "id": "servus-nequam",
+   "title": {
+    "la": "Dimittere septuagies septies; servus nequam",
+    "it": "Perdonare settanta volte sette; il servo spietato",
+    "en": "Forgiving seventy times seven; the unforgiving servant"
+   },
+   "passages": [
+    "MAT 18:21-35"
+   ]
+  },
+  {
+   "id": "septuaginta-duo",
+   "title": {
+    "la": "Missio et reditus septuaginta duorum discipulorum",
+    "it": "La missione e il ritorno dei settantadue discepoli",
+    "en": "The mission and return of the seventy-two"
+   },
+   "passages": [
+    "LUK 10:1-12",
+    "LUK 10:16-20",
+    "LUK 10:23-24"
+   ]
+  },
+  {
+   "id": "samaritanus",
+   "title": {
+    "la": "Bonus Samaritanus",
+    "it": "Il buon Samaritano",
+    "en": "The good Samaritan"
+   },
+   "passages": [
+    "LUK 10:25-37"
+   ]
+  },
+  {
+   "id": "siloe",
+   "title": {
+    "la": "Nisi paenitentiam habueritis, omnes peribitis",
+    "it": "Se non vi convertite, perirete tutti",
+    "en": "Unless you repent you will all perish"
+   },
+   "passages": [
+    "LUK 13:1-5"
+   ]
+  },
+  {
+   "id": "tollere-crucem",
+   "title": {
+    "la": "Qui non baiulat crucem suam non potest meus esse discipulus",
+    "it": "Chi non porta la propria croce non può essere mio discepolo",
+    "en": "Whoever does not carry his cross cannot be my disciple"
+   },
+   "passages": [
+    "LUK 14:25-33"
+   ]
+  },
+  {
+   "id": "talenta",
+   "title": {
+    "la": "Parabola talentorum et mnarum",
+    "it": "La parabola dei talenti e delle mine",
+    "en": "The parable of the talents and of the pounds"
+   },
+   "passages": [
+    "MAT 25:14-30",
+    "LUK 19:11-27"
+   ]
+  },
+  {
+   "id": "mulieres",
+   "title": {
+    "la": "Mulieres quae sequebantur Iesum",
+    "it": "Le donne che seguivano Gesù",
+    "en": "The women who followed Jesus"
+   },
+   "passages": [
+    "LUK 8:1-3"
+   ]
+  },
+  {
+   "id": "beatus-venter",
+   "title": {
+    "la": "Qui non est mecum contra me est; beati qui audiunt verbum Dei",
+    "it": "Chi non è con me è contro di me; beati coloro che ascoltano la parola di Dio",
+    "en": "Whoever is not with me is against me; blessed are those who hear the word of God"
+   },
+   "passages": [
+    "LUK 11:21-23",
+    "LUK 11:27-28"
+   ]
+  },
+  {
+   "id": "traditiones",
+   "title": {
+    "la": "Traditiones hominum; quae coinquinant hominem",
+    "it": "Le tradizioni degli uomini; ciò che rende impuro l'uomo",
+    "en": "The traditions of men; what defiles a man"
+   },
+   "passages": [
+    "MAT 15:1-20",
+    "MRK 7:1-23",
+    "LUK 6:39-40"
+   ]
+  },
+  {
+   "id": "fermentum",
+   "title": {
+    "la": "Fermentum in farina; Iesus in parabolis loquitur",
+    "it": "Il lievito nella pasta; Gesù parla in parabole",
+    "en": "The leaven; Jesus speaks in parables"
+   },
+   "passages": [
+    "MAT 13:33-35",
+    "MRK 4:33-34",
+    "LUK 13:20-21"
+   ]
+  },
+  {
+   "id": "operarii",
+   "title": {
+    "la": "Operarii in vinea",
+    "it": "Gli operai della vigna",
+    "en": "The labourers in the vineyard"
+   },
+   "passages": [
+    "MAT 20:1-16"
+   ]
+  },
+  {
+   "id": "chananaea",
+   "title": {
+    "la": "Fides mulieris Chananaeae",
+    "it": "La fede della donna cananea",
+    "en": "The faith of the Canaanite woman"
+   },
+   "passages": [
+    "MAT 15:21-28",
+    "MRK 7:24-30"
+   ]
+  },
+  {
+   "id": "hydropicus",
+   "title": {
+    "la": "In domo pharisaei: hydropicus, novissimus locus, cena magna",
+    "it": "A pranzo da un fariseo: l'idropico, gli ultimi posti, il grande banchetto",
+    "en": "At table with a Pharisee: the man with dropsy, the lowest place, the great banquet"
+   },
+   "passages": [
+    "LUK 14:1-24"
+   ]
+  },
+  {
+   "id": "mulier-inclinata",
+   "title": {
+    "la": "Mulier inclinata sanatur sabbato",
+    "it": "La donna curva guarita di sabato",
+    "en": "The bent woman healed on the sabbath"
+   },
+   "passages": [
+    "LUK 13:10-17"
+   ]
+  },
+  {
+   "id": "ficus-infructuosa",
+   "title": {
+    "la": "Ficus infructuosa",
+    "it": "Il fico che non dà frutto",
+    "en": "The barren fig tree"
+   },
+   "passages": [
+    "LUK 13:6-9"
+   ]
+  },
+  {
+   "id": "effeta",
+   "title": {
+    "la": "Surdus et mutus: \"Ephphetha\"",
+    "it": "Il sordomuto: \"Effatà\"",
+    "en": "The deaf mute: \"Ephphatha\""
+   },
+   "passages": [
+    "MRK 7:31-37"
+   ]
+  },
+  {
+   "id": "signum-de-caelo",
+   "title": {
+    "la": "Petunt signum de caelo; signa temporum",
+    "it": "Chiedono un segno dal cielo; i segni dei tempi",
+    "en": "They ask for a sign from heaven; the signs of the times"
+   },
+   "passages": [
+    "MAT 16:1-4",
+    "MRK 8:11-13",
+    "LUK 12:54-57"
+   ]
+  },
+  {
+   "id": "fermentum-pharisaeorum",
+   "title": {
+    "la": "Cavete a fermento pharisaeorum",
+    "it": "Guardatevi dal lievito dei farisei",
+    "en": "Beware of the leaven of the Pharisees"
+   },
+   "passages": [
+    "MAT 16:5-12",
+    "MRK 8:14-21"
+   ]
+  },
+  {
+   "id": "confessio-petri",
+   "title": {
+    "la": "\"Tu es Christus\": confessio Petri",
+    "it": "\"Tu sei il Cristo\": la professione di Pietro",
+    "en": "\"You are the Christ\": Peter's confession"
+   },
+   "passages": [
+    "MAT 16:13-20",
+    "MRK 8:27-30",
+    "LUK 9:18-21"
+   ]
+  },
+  {
+   "id": "signum-ionae",
+   "title": {
+    "la": "Generationi huic dabitur signum Ionae",
+    "it": "A questa generazione sarà dato il segno di Giona",
+    "en": "This generation will be given the sign of Jonah"
+   },
+   "passages": [
+    "LUK 11:29-32"
+   ]
+  },
+  {
+   "id": "passio-prima",
+   "title": {
+    "la": "Prima praedictio passionis; si quis vult post me venire",
+    "it": "Primo annuncio della passione; chi vuole venire dietro a me",
+    "en": "The first prediction of the passion; whoever would come after me"
+   },
+   "passages": [
+    "MAT 16:21-28",
+    "MRK 8:31-9:1",
+    "LUK 9:22-27"
+   ]
+  },
+  {
+   "id": "caecus-bethsaida",
+   "title": {
+    "la": "Caecus in Bethsaida",
+    "it": "Il cieco di Betsaida",
+    "en": "The blind man of Bethsaida"
+   },
+   "passages": [
+    "MRK 8:22-26"
+   ]
+  },
+  {
+   "id": "herodes",
+   "title": {
+    "la": "Herodes quaerit quis sit Iesus",
+    "it": "Erode si domanda chi sia Gesù",
+    "en": "Herod asks who Jesus is"
+   },
+   "passages": [
+    "LUK 9:7-9"
+   ]
+  },
+  {
+   "id": "transfiguratio",
+   "title": {
+    "la": "Transfiguratio Domini",
+    "it": "La trasfigurazione",
+    "en": "The transfiguration"
+   },
+   "passages": [
+    "MAT 17:1-13",
+    "MRK 9:2-13",
+    "LUK 9:28-36"
+   ]
+  },
+  {
+   "id": "puer-lunaticus",
+   "title": {
+    "la": "Puer lunaticus; virtus fidei",
+    "it": "Il ragazzo indemoniato; la forza della fede",
+    "en": "The possessed boy; the power of faith"
+   },
+   "passages": [
+    "MAT 17:14-21",
+    "MRK 9:14-29",
+    "LUK 9:37-43"
+   ]
+  },
+  {
+   "id": "didrachma",
+   "title": {
+    "la": "Didrachma pro templo",
+    "it": "Il tributo per il Tempio",
+    "en": "The temple tax"
+   },
+   "passages": [
+    "MAT 17:24-27"
+   ]
+  },
+  {
+   "id": "maior",
+   "title": {
+    "la": "Quis maior est; vae qui scandalizaverit unum de pusillis",
+    "it": "Chi è il più grande; guai a chi scandalizza i piccoli",
+    "en": "Who is the greatest; woe to those who cause the little ones to sin"
+   },
+   "passages": [
+    "MAT 18:1-10",
+    "MRK 9:33-50",
+    "LUK 9:46-50",
+    "LUK 17:1-2"
+   ]
+  },
+  {
+   "id": "septem-panes",
+   "title": {
+    "la": "Multiplicatio septem panum",
+    "it": "La moltiplicazione dei sette pani",
+    "en": "The feeding of the four thousand"
+   },
+   "passages": [
+    "MAT 15:29-39",
+    "MRK 8:1-10"
+   ]
+  },
+  {
+   "id": "panis-vitae",
+   "title": {
+    "la": "\"Ego sum panis vitae\"",
+    "it": "\"Io sono il pane della vita\"",
+    "en": "\"I am the bread of life\""
+   },
+   "passages": [
+    "JHN 6:22-71"
+   ]
+  },
+  {
+   "id": "passio-secunda",
+   "title": {
+    "la": "Secunda praedictio passionis",
+    "it": "Secondo annuncio della passione",
+    "en": "The second prediction of the passion"
+   },
+   "passages": [
+    "MAT 17:22-23",
+    "MRK 9:30-32",
+    "LUK 9:43-45"
+   ]
+  },
+  {
+   "id": "repudium",
+   "title": {
+    "la": "Matrimonium indissolubile",
+    "it": "Il matrimonio indissolubile",
+    "en": "Marriage and divorce"
+   },
+   "passages": [
+    "MAT 19:1-12",
+    "MRK 10:1-12"
+   ]
+  },
+  {
+   "id": "porta-angusta",
+   "title": {
+    "la": "Angusta porta; lamentatio super Ierusalem",
+    "it": "La porta stretta; il lamento su Gerusalemme",
+    "en": "The narrow door; the lament over Jerusalem"
+   },
+   "passages": [
+    "MAT 7:13-14",
+    "LUK 13:22-35"
+   ]
+  },
+  {
+   "id": "martha-maria",
+   "title": {
+    "la": "Martha et Maria",
+    "it": "Marta e Maria",
+    "en": "Martha and Mary"
+   },
+   "passages": [
+    "LUK 10:38-42"
+   ]
+  },
+  {
+   "id": "parvuli",
+   "title": {
+    "la": "Iesus benedicit parvulis",
+    "it": "Gesù benedice i bambini",
+    "en": "Jesus blesses the children"
+   },
+   "passages": [
+    "MAT 19:13-15",
+    "MRK 10:13-16",
+    "LUK 18:15-17"
+   ]
+  },
+  {
+   "id": "villicus",
+   "title": {
+    "la": "Villicus iniquitatis; non potestis Deo servire et mammonae",
+    "it": "L'amministratore disonesto; non potete servire Dio e la ricchezza",
+    "en": "The dishonest steward; you cannot serve God and mammon"
+   },
+   "passages": [
+    "LUK 16:1-18"
+   ]
+  },
+  {
+   "id": "duo-filii",
+   "title": {
+    "la": "Duo filii missi in vineam",
+    "it": "I due figli mandati nella vigna",
+    "en": "The two sons sent into the vineyard"
+   },
+   "passages": [
+    "MAT 21:28-32"
+   ]
+  },
+  {
+   "id": "auge-fidem",
+   "title": {
+    "la": "\"Adauge nobis fidem\"",
+    "it": "\"Accresci in noi la fede\"",
+    "en": "\"Increase our faith\""
+   },
+   "passages": [
+    "LUK 17:5-6"
+   ]
+  },
+  {
+   "id": "lucerna-corporis",
+   "title": {
+    "la": "Lucerna corporis est oculus",
+    "it": "La lampada del corpo è l'occhio",
+    "en": "The lamp of the body is the eye"
+   },
+   "passages": [
+    "LUK 11:33-36"
+   ]
+  },
+  {
+   "id": "vae-pharisaeis",
+   "title": {
+    "la": "In domo pharisaei: vae vobis pharisaeis et legis peritis",
+    "it": "A pranzo da un fariseo: guai a voi, farisei e dottori della Legge",
+    "en": "At table with a Pharisee: woe to you Pharisees and lawyers"
+   },
+   "passages": [
+    "LUK 11:37-54"
+   ]
+  },
+  {
+   "id": "zachaeus",
+   "title": {
+    "la": "Zachaeus: \"Hodie salus domui huic facta est\"",
+    "it": "Zaccheo: \"Oggi la salvezza è entrata in questa casa\"",
+    "en": "Zacchaeus: \"Today salvation has come to this house\""
+   },
+   "passages": [
+    "LUK 19:1-10"
+   ]
+  },
+  {
+   "id": "nolite-timere",
+   "title": {
+    "la": "Cavete ab hypocrisi; nolite timere",
+    "it": "Guardatevi dall'ipocrisia; non abbiate paura",
+    "en": "Beware of hypocrisy; do not be afraid"
+   },
+   "passages": [
+    "LUK 12:1-12"
+   ]
+  },
+  {
+   "id": "servi-inutiles",
+   "title": {
+    "la": "Dimittere fratri; servi inutiles sumus",
+    "it": "Perdonare il fratello; siamo servi inutili",
+    "en": "Forgiving a brother; we are unworthy servants"
+   },
+   "passages": [
+    "LUK 17:3-4",
+    "LUK 17:7-10"
+   ]
+  },
+  {
+   "id": "panes-tiberiadis",
+   "title": {
+    "la": "Iesus turbam pascit ad mare Tiberiadis et fugit in montem",
+    "it": "Gesù sfama la folla presso il mare di Tiberiade e si ritira sul monte",
+    "en": "Jesus feeds the crowd by the Sea of Tiberias and withdraws to the mountain"
+   },
+   "passages": [
+    "JHN 6:1-15"
+   ]
+  },
+  {
+   "id": "fratres-iesu",
+   "title": {
+    "la": "Fratres Iesu non credunt in eum",
+    "it": "I fratelli di Gesù non credono in lui",
+    "en": "The brothers of Jesus do not believe in him"
+   },
+   "passages": [
+    "JHN 7:1-10"
+   ]
+  },
+  {
+   "id": "decem-leprosi",
+   "title": {
+    "la": "Decem leprosi",
+    "it": "I dieci lebbrosi",
+    "en": "The ten lepers"
+   },
+   "passages": [
+    "LUK 17:11-19"
+   ]
+  },
+  {
+   "id": "regnum-dei",
+   "title": {
+    "la": "Regnum Dei intra vos est",
+    "it": "Il regno di Dio è in mezzo a voi",
+    "en": "The kingdom of God is in your midst"
+   },
+   "passages": [
+    "LUK 17:20-25"
+   ]
+  },
+  {
+   "id": "scenopegia",
+   "title": {
+    "la": "Iesus in festo Scenopegiae: \"Unde venio et quo vado\"",
+    "it": "Gesù alla festa delle Capanne: \"Da dove vengo e dove vado\"",
+    "en": "Jesus at the feast of Tabernacles: \"Where I come from and where I am going\""
+   },
+   "passages": [
+    "JHN 7:11-36"
+   ]
+  },
+  {
+   "id": "aqua-viva",
+   "title": {
+    "la": "Flumina aquae vivae; dissensio in turba",
+    "it": "Fiumi di acqua viva; la gente è divisa su Gesù",
+    "en": "Rivers of living water; the people are divided over Jesus"
+   },
+   "passages": [
+    "JHN 7:37-52"
+   ]
+  },
+  {
+   "id": "adultera",
+   "title": {
+    "la": "Mulier in adulterio deprehensa",
+    "it": "La donna adultera",
+    "en": "The woman taken in adultery"
+   },
+   "passages": [
+    "JHN 7:53-8:11"
+   ]
+  },
+  {
+   "id": "iudex-iniquitatis",
+   "title": {
+    "la": "Iudex iniquitatis et vidua: semper orare",
+    "it": "Il giudice e la vedova: pregare sempre",
+    "en": "The judge and the widow: always pray"
+   },
+   "passages": [
+    "LUK 18:1-8"
+   ]
+  },
+  {
+   "id": "lux-mundi",
+   "title": {
+    "la": "\"Ego sum lux mundi\"; \"Antequam Abraham fieret, ego sum\"",
+    "it": "\"Io sono la luce del mondo\"; \"Prima che Abramo fosse, Io Sono\"",
+    "en": "\"I am the light of the world\"; \"Before Abraham was, I am\""
+   },
+   "passages": [
+    "JHN 8:12-59"
+   ]
+  },
+  {
+   "id": "caecus-natus",
+   "title": {
+    "la": "Sanatio caeci nati",
+    "it": "La guarigione del cieco nato",
+    "en": "The healing of the man born blind"
+   },
+   "passages": [
+    "JHN 9:1-34"
+   ]
+  },
+  {
+   "id": "pastor-bonus",
+   "title": {
+    "la": "Caecus sanatus credit; pastor bonus",
+    "it": "Il cieco guarito crede; il buon Pastore",
+    "en": "The healed man believes; the good shepherd"
+   },
+   "passages": [
+    "JHN 9:35-10:21"
+   ]
+  },
+  {
+   "id": "pharisaeus-publicanus",
+   "title": {
+    "la": "Pharisaeus et publicanus",
+    "it": "Il fariseo e il pubblicano",
+    "en": "The Pharisee and the tax collector"
+   },
+   "passages": [
+    "LUK 18:9-14"
+   ]
+  },
+  {
+   "id": "encaenia",
+   "title": {
+    "la": "In festo Encaeniorum: \"Ego et Pater unum sumus\"",
+    "it": "Alla festa della Dedicazione: \"Io e il Padre siamo una cosa sola\"",
+    "en": "At the feast of the Dedication: \"I and the Father are one\""
+   },
+   "passages": [
+    "JHN 10:22-42"
+   ]
+  },
+  {
+   "id": "lazarus",
+   "title": {
+    "la": "Resuscitatio Lazari",
+    "it": "La risurrezione di Lazzaro",
+    "en": "The raising of Lazarus"
+   },
+   "passages": [
+    "JHN 11:1-46"
+   ]
+  },
+  {
+   "id": "consilium",
+   "title": {
+    "la": "Concilium decernit mortem Iesu",
+    "it": "Il sinedrio decide la morte di Gesù",
+    "en": "The council decides that Jesus must die"
+   },
+   "passages": [
+    "JHN 11:47-57"
+   ]
+  },
+  {
+   "id": "samaritani-non-recipiunt",
+   "title": {
+    "la": "Samaritani non recipiunt Iesum",
+    "it": "Un villaggio di Samaritani non accoglie Gesù",
+    "en": "A Samaritan village does not receive Jesus"
+   },
+   "passages": [
+    "LUK 9:51-56"
+   ]
+  },
+  {
+   "id": "adulescens-dives",
+   "title": {
+    "la": "Adulescens dives; merces relinquentium omnia",
+    "it": "Il giovane ricco; la ricompensa di chi lascia tutto",
+    "en": "The rich young man; the reward of those who leave everything"
+   },
+   "passages": [
+    "MAT 19:16-30",
+    "MRK 10:17-31",
+    "LUK 18:18-30"
+   ]
+  },
+  {
+   "id": "passio-tertia",
+   "title": {
+    "la": "Tertia praedictio passionis; petitio filiorum Zebedaei",
+    "it": "Terzo annuncio della passione; la richiesta dei figli di Zebedeo",
+    "en": "The third prediction of the passion; the request of the sons of Zebedee"
+   },
+   "passages": [
+    "MAT 20:17-28",
+    "MRK 10:32-45",
+    "LUK 18:31-34"
+   ]
+  },
+  {
+   "id": "caeci-iericho",
+   "title": {
+    "la": "Caeci in Iericho",
+    "it": "I ciechi di Gerico",
+    "en": "The blind men of Jericho"
+   },
+   "passages": [
+    "MAT 20:29-34",
+    "MRK 10:46-52",
+    "LUK 18:35-43"
+   ]
+  },
+  {
+   "id": "consilium-sacerdotum",
+   "title": {
+    "la": "Principes sacerdotum quaerunt occidere Iesum et Lazarum",
+    "it": "I capi dei sacerdoti cercano di uccidere Gesù e Lazzaro",
+    "en": "The chief priests plot to kill Jesus and Lazarus"
+   },
+   "passages": [
+    "MAT 26:1-5",
+    "MRK 14:1-2",
+    "LUK 22:1-2",
+    "JHN 12:9-11"
+   ]
+  },
+  {
+   "id": "unctio-bethaniae",
+   "title": {
+    "la": "Unctio in Bethania",
+    "it": "L'unzione di Betania",
+    "en": "The anointing at Bethany"
+   },
+   "passages": [
+    "MAT 26:6-13",
+    "MRK 14:3-9",
+    "JHN 12:1-8"
+   ]
+  },
+  {
+   "id": "proditio",
+   "title": {
+    "la": "Iudas proditionem paciscitur",
+    "it": "Giuda pattuisce il tradimento",
+    "en": "Judas agrees to betray Jesus"
+   },
+   "passages": [
+    "MAT 26:14-16",
+    "MRK 14:10-11",
+    "LUK 22:3-6"
+   ]
+  },
+  {
+   "id": "ingressus",
+   "title": {
+    "la": "Ingressus in Ierusalem; Iesus flet super civitatem",
+    "it": "L'ingresso messianico in Gerusalemme; Gesù piange sulla città",
+    "en": "The entry into Jerusalem; Jesus weeps over the city"
+   },
+   "passages": [
+    "MAT 21:1-11",
+    "MRK 11:1-11",
+    "LUK 19:28-44",
+    "JHN 12:12-19"
+   ]
+  },
+  {
+   "id": "domus-orationis",
+   "title": {
+    "la": "\"Domus mea domus orationis vocabitur\"",
+    "it": "\"La mia casa sarà casa di preghiera\"",
+    "en": "\"My house shall be a house of prayer\""
+   },
+   "passages": [
+    "MAT 21:12-17",
+    "MRK 11:15-19",
+    "LUK 19:45-48"
+   ]
+  },
+  {
+   "id": "ficus-arida",
+   "title": {
+    "la": "Ficus arefacta; fides quae montes transfert",
+    "it": "Il fico seccato; la fede che sposta i monti",
+    "en": "The withered fig tree; faith that moves mountains"
+   },
+   "passages": [
+    "MAT 21:18-22",
+    "MRK 11:12-14",
+    "MRK 11:20-26"
+   ]
+  },
+  {
+   "id": "potestas-vinea",
+   "title": {
+    "la": "In qua potestate?; agricolae homicidae",
+    "it": "Con quale autorità?; i vignaioli omicidi",
+    "en": "By what authority?; the wicked tenants"
+   },
+   "passages": [
+    "MAT 21:23-27",
+    "MAT 21:33-46",
+    "MRK 11:27-33",
+    "MRK 12:1-12",
+    "LUK 20:1-19"
+   ]
+  },
+  {
+   "id": "caesar-resurrectio",
+   "title": {
+    "la": "Tributum Caesari; de resurrectione mortuorum",
+    "it": "Il tributo a Cesare; la risurrezione dei morti",
+    "en": "Tribute to Caesar; the resurrection of the dead"
+   },
+   "passages": [
+    "MAT 22:15-33",
+    "MRK 12:13-27",
+    "LUK 20:20-40"
+   ]
+  },
+  {
+   "id": "mandatum-magnum",
+   "title": {
+    "la": "Mandatum magnum; Christus filius et Dominus David",
+    "it": "Il comandamento più grande; il Cristo, figlio e Signore di Davide",
+    "en": "The great commandment; the Christ, son and Lord of David"
+   },
+   "passages": [
+    "MAT 22:34-46",
+    "MRK 12:28-37",
+    "LUK 20:41-44"
+   ]
+  },
+  {
+   "id": "vae-scribis",
+   "title": {
+    "la": "Vae vobis, scribae et pharisaei hypocritae",
+    "it": "Guai a voi, scribi e farisei ipocriti",
+    "en": "Woe to you, scribes and Pharisees, hypocrites"
+   },
+   "passages": [
+    "MAT 23:1-39",
+    "MRK 12:38-40",
+    "LUK 20:45-47"
+   ]
+  },
+  {
+   "id": "vidua",
+   "title": {
+    "la": "Vidua pauper",
+    "it": "L'offerta della vedova",
+    "en": "The widow's offering"
+   },
+   "passages": [
+    "MRK 12:41-44",
+    "LUK 21:1-4"
+   ]
+  },
+  {
+   "id": "novissima",
+   "title": {
+    "la": "Eversio templi et adventus Filii hominis",
+    "it": "La rovina del Tempio e la venuta del Figlio dell'uomo",
+    "en": "The destruction of the Temple and the coming of the Son of Man"
+   },
+   "passages": [
+    "MAT 24:1-51",
+    "MRK 13:1-37",
+    "LUK 17:26-37",
+    "LUK 21:5-38"
+   ]
+  },
+  {
+   "id": "iudicium",
+   "title": {
+    "la": "Iudicium extremum",
+    "it": "Il giudizio finale",
+    "en": "The last judgement"
+   },
+   "passages": [
+    "MAT 25:31-46"
+   ]
+  },
+  {
+   "id": "granum-frumenti",
+   "title": {
+    "la": "Graeci quaerunt Iesum: granum frumenti; incredulitas Iudaeorum",
+    "it": "I Greci cercano Gesù: il chicco di grano; l'incredulità dei Giudei",
+    "en": "The Greeks seek Jesus: the grain of wheat; the unbelief of the Jews"
+   },
+   "passages": [
+    "JHN 12:20-50"
+   ]
+  },
+  {
+   "id": "parasceve-paschae",
+   "title": {
+    "la": "Praeparatio Paschae",
+    "it": "La preparazione della Pasqua",
+    "en": "The preparation of the Passover"
+   },
+   "passages": [
+    "MAT 26:17-19",
+    "MRK 14:12-16",
+    "LUK 22:7-13"
+   ]
+  },
+  {
+   "id": "cena",
+   "title": {
+    "la": "Cena novissima: lotio pedum, Eucharistia, proditor",
+    "it": "L'ultima cena: la lavanda dei piedi, l'Eucaristia, il traditore",
+    "en": "The Last Supper: the washing of the feet, the Eucharist, the traitor"
+   },
+   "passages": [
+    "MAT 26:20-35",
+    "MRK 14:17-31",
+    "LUK 22:14-38",
+    "JHN 13:1-38"
+   ]
+  },
+  {
+   "id": "sermo-cenae",
+   "title": {
+    "la": "Sermo in cena: \"Ego sum via et veritas et vita\"; vitis et palmites",
+    "it": "I discorsi dell'ultima cena: \"Io sono la via, la verità e la vita\"; la vite e i tralci",
+    "en": "The discourse at the Supper: \"I am the way, the truth and the life\"; the vine and the branches"
+   },
+   "passages": [
+    "JHN 14:1-16:33"
+   ]
+  },
+  {
+   "id": "oratio-sacerdotalis",
+   "title": {
+    "la": "Oratio Iesu ad Patrem: \"Ut sint unum\"",
+    "it": "La preghiera di Gesù al Padre: \"Che siano una cosa sola\"",
+    "en": "The prayer of Jesus to the Father: \"That they may be one\""
+   },
+   "passages": [
+    "JHN 17:1-26"
+   ]
+  },
+  {
+   "id": "gethsemani",
+   "title": {
+    "la": "Gethsemani: agonia et comprehensio",
+    "it": "Il Getsemani: l'agonia e l'arresto",
+    "en": "Gethsemane: the agony and the arrest"
+   },
+   "passages": [
+    "MAT 26:36-56",
+    "MRK 14:32-52",
+    "LUK 22:39-53",
+    "JHN 18:1-11"
+   ]
+  },
+  {
+   "id": "sanhedrin",
+   "title": {
+    "la": "Iesus coram concilio; Petrus negat",
+    "it": "Gesù davanti al sinedrio; Pietro lo rinnega",
+    "en": "Jesus before the council; Peter denies him"
+   },
+   "passages": [
+    "MAT 26:57-27:2",
+    "MRK 14:53-15:1",
+    "LUK 22:54-71",
+    "JHN 18:12-27"
+   ]
+  },
+  {
+   "id": "pilatus",
+   "title": {
+    "la": "Iesus coram Pilato et Herode; damnatio",
+    "it": "Gesù davanti a Pilato ed Erode; la condanna",
+    "en": "Jesus before Pilate and Herod; the sentence"
+   },
+   "passages": [
+    "MAT 27:11-31",
+    "MRK 15:2-20",
+    "LUK 23:1-25",
+    "JHN 18:28-19:16"
+   ]
+  },
+  {
+   "id": "iudas",
+   "title": {
+    "la": "Finis Iudae",
+    "it": "La fine di Giuda",
+    "en": "The end of Judas"
+   },
+   "passages": [
+    "MAT 27:3-10"
+   ]
+  },
+  {
+   "id": "via-crucis",
+   "title": {
+    "la": "Ad Calvariam: Simon Cyrenaeus et filiae Ierusalem",
+    "it": "Verso il Calvario: Simone di Cirene e le donne di Gerusalemme",
+    "en": "On the way to Calvary: Simon of Cyrene and the women of Jerusalem"
+   },
+   "passages": [
+    "MAT 27:32",
+    "MRK 15:21",
+    "LUK 23:26-32"
+   ]
+  },
+  {
+   "id": "crucifixio",
+   "title": {
+    "la": "Crucifixio et mors Iesu",
+    "it": "La crocifissione e la morte di Gesù",
+    "en": "The crucifixion and death of Jesus"
+   },
+   "passages": [
+    "MAT 27:33-56",
+    "MRK 15:22-41",
+    "LUK 23:33-49",
+    "JHN 19:17-37"
+   ]
+  },
+  {
+   "id": "sepultura",
+   "title": {
+    "la": "Sepultura Iesu",
+    "it": "La sepoltura di Gesù",
+    "en": "The burial of Jesus"
+   },
+   "passages": [
+    "MAT 27:57-61",
+    "MRK 15:42-47",
+    "LUK 23:50-56",
+    "JHN 19:38-42"
+   ]
+  },
+  {
+   "id": "custodia",
+   "title": {
+    "la": "Custodes ad sepulcrum",
+    "it": "Le guardie al sepolcro",
+    "en": "The guard at the tomb"
+   },
+   "passages": [
+    "MAT 27:62-66"
+   ]
+  },
+  {
+   "id": "resurrectio",
+   "title": {
+    "la": "Resurrectio: sepulcrum vacuum et apparitio Mariae Magdalenae",
+    "it": "La risurrezione: il sepolcro vuoto e l'apparizione a Maria di Magdala",
+    "en": "The resurrection: the empty tomb and the appearance to Mary Magdalene"
+   },
+   "passages": [
+    "MAT 28:1-15",
+    "MRK 16:1-11",
+    "LUK 24:1-12",
+    "JHN 20:1-18"
+   ]
+  },
+  {
+   "id": "emmaus",
+   "title": {
+    "la": "Discipuli in Emmaus",
+    "it": "I discepoli di Emmaus",
+    "en": "The disciples on the road to Emmaus"
+   },
+   "passages": [
+    "MRK 16:12-13",
+    "LUK 24:13-35"
+   ]
+  },
+  {
+   "id": "apparitio-apostolis",
+   "title": {
+    "la": "Iesus apparet Apostolis: \"Pax vobis\"",
+    "it": "Gesù appare agli apostoli: \"Pace a voi\"",
+    "en": "Jesus appears to the apostles: \"Peace be with you\""
+   },
+   "passages": [
+    "LUK 24:36-43",
+    "JHN 20:19-23"
+   ]
+  },
+  {
+   "id": "thomas",
+   "title": {
+    "la": "Thomas: \"Dominus meus et Deus meus\"",
+    "it": "Tommaso: \"Mio Signore e mio Dio\"",
+    "en": "Thomas: \"My Lord and my God\""
+   },
+   "passages": [
+    "MRK 16:14",
+    "JHN 20:24-31"
+   ]
+  },
+  {
+   "id": "tiberias",
+   "title": {
+    "la": "Iesus ad mare Tiberiadis: \"Pasce oves meas\"",
+    "it": "Gesù risorto sul lago di Tiberiade: \"Pasci le mie pecore\"",
+    "en": "The risen Jesus by the Sea of Tiberias: \"Feed my sheep\""
+   },
+   "passages": [
+    "JHN 21:1-25"
+   ]
+  },
+  {
+   "id": "ascensio",
+   "title": {
+    "la": "Mandatum Apostolis et ascensio Domini",
+    "it": "Il mandato agli apostoli e l'ascensione",
+    "en": "The commission to the apostles and the ascension"
+   },
+   "passages": [
+    "MAT 28:16-20",
+    "MRK 16:15-20",
+    "LUK 24:44-53"
+   ]
+  }
+ ]
+}
