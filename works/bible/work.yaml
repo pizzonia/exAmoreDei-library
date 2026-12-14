@@ -29,5 +29,5 @@ synopses:
 - id: evangelia
   title: {la: "Synopsis quattuor Evangeliorum", it: "Sinossi dei quattro Vangeli", en: "Synopsis of the Four Gospels"}
   path: synopsis-evangeliorum.json
-  sha256: 3135d5aceabe90e372cf0b93c638f3af218ab7c67b408a02d540b0ba9e4d1ec8
-  bytes: 49023
+  sha256: 4bf39058421ea4e58e4ad60ecb01750ed0510d6becce8df2cec01c9b21cc94ef
+  bytes: 48328

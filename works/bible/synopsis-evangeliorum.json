@@ -306,6 +306,7 @@
     "en": "The healing of a leper"
    },
    "passages": [
+    "MAT 8:1-4",
     "MRK 1:40-45",
     "LUK 5:12-16"
    ]
@@ -571,17 +572,6 @@
    "passages": [
     "MAT 7:15-29",
     "LUK 6:46-49"
-   ]
-  },
-  {
-   "id": "leprosus-de-monte",
-   "title": {
-    "la": "Descendens de monte Iesus leprosum mundat",
-    "it": "Sceso dal monte, Gesù guarisce un lebbroso",
-    "en": "Coming down from the mountain, Jesus cleanses a leper"
-   },
-   "passages": [
-    "MAT 8:1-4"
    ]
   },
   {
@@ -974,13 +964,14 @@
   {
    "id": "mors-ioannis",
    "title": {
-    "la": "Mors Ioannis Baptistae",
-    "it": "La morte di Giovanni il Battista",
-    "en": "The death of John the Baptist"
+    "la": "Herodes audit famam Iesu; mors Ioannis Baptistae",
+    "it": "Erode sente parlare di Gesù; la morte di Giovanni il Battista",
+    "en": "Herod hears of Jesus; the death of John the Baptist"
    },
    "passages": [
     "MAT 14:1-12",
-    "MRK 6:14-29"
+    "MRK 6:14-29",
+    "LUK 9:7-9"
    ]
   },
   {
@@ -993,7 +984,8 @@
    "passages": [
     "MAT 14:13-21",
     "MRK 6:30-44",
-    "LUK 9:10-17"
+    "LUK 9:10-17",
+    "JHN 6:1-15"
    ]
   },
   {
@@ -1302,17 +1294,6 @@
    ]
   },
   {
-   "id": "herodes",
-   "title": {
-    "la": "Herodes quaerit quis sit Iesus",
-    "it": "Erode si domanda chi sia Gesù",
-    "en": "Herod asks who Jesus is"
-   },
-   "passages": [
-    "LUK 9:7-9"
-   ]
-  },
-  {
    "id": "transfiguratio",
    "title": {
     "la": "Transfiguratio Domini",
@@ -1534,17 +1515,6 @@
    "passages": [
     "LUK 17:3-4",
     "LUK 17:7-10"
-   ]
-  },
-  {
-   "id": "panes-tiberiadis",
-   "title": {
-    "la": "Iesus turbam pascit ad mare Tiberiadis et fugit in montem",
-    "it": "Gesù sfama la folla presso il mare di Tiberiade e si ritira sul monte",
-    "en": "Jesus feeds the crowd by the Sea of Tiberias and withdraws to the mountain"
-   },
-   "passages": [
-    "JHN 6:1-15"
    ]
   },
   {
