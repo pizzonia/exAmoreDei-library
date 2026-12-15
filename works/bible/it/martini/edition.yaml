@@ -16,38 +16,38 @@ files:
   - path: GEN.usfm
     book: GEN
     title: "Genesi"
-    sha256: 17b7acfcccf373a25eb8859e1439a761876d10a688fcbf3392c5a8ff24c7828c
-    bytes: 559150
+    sha256: 50021f7a037d1e768ab7b6f533545645ae51caf2cd01419782d6c3ea74d74126
+    bytes: 559155
   - path: EXO.usfm
     book: EXO
     title: "Esodo"
-    sha256: fdeb5ffdbca19864d5211b74af1d0ee6d2e658004e8431d7e39a3edaf167830f
-    bytes: 369432
+    sha256: 4c0c51befeba3d50252f18833ac35a94993da204477f0d7d4a2595a8b98b5ee1
+    bytes: 369554
   - path: LEV.usfm
     book: LEV
     title: "Levitico"
-    sha256: 091a1ab77220a2935404717d12080fb3ff2c93489c0fbfd42b41a4059be8ba73
-    bytes: 223182
+    sha256: f56bece59a9a64dd98091f8e82a8cc6be46d7a5c1b7e51aa6f06dc97d3ac1aea
+    bytes: 223183
   - path: NUM.usfm
     book: NUM
     title: "Numeri"
-    sha256: 17a2e5a9410fb5c64393d8ccf539fcbd6e3bf32ff1bd7396b4c86e87927fb818
-    bytes: 271078
+    sha256: 11a881265931f7acb3ebdb9479adac59ce7a3b918b0e1812db9de2adeb690c68
+    bytes: 271295
   - path: DEU.usfm
     book: DEU
     title: "Deuteronomio"
-    sha256: ba1f7ba663ddb9d553ea72c191d0bbcf3941b49f369ebdde1e38d4a2a5b33f1a
-    bytes: 247303
+    sha256: 425a6d651ab9b2a279d01fc19864a62b8d0ca763731599fbe4b9c79116e59665
+    bytes: 247421
   - path: JOS.usfm
     book: JOS
     title: "Giosuè"
-    sha256: 6e6e8841cb35a6a1e242977c3fa34aca46cd1183f88f616e1c9b853c49a3bf37
-    bytes: 172470
+    sha256: e86ca58012c338c30a584daffa95a027c8806a807fdf2635f8d6569f76592fa4
+    bytes: 172604
   - path: JDG.usfm
     book: JDG
     title: "Giudici"
-    sha256: c8dd437fd2db3d1ecc2d0ba1e78e5f580286e98d7e70a3756211bb4bf20df7b7
-    bytes: 192086
+    sha256: 5f4f4ed1a18ecc0abbbd34f1fee90d65c6156fd31d37566e04b8b06bae32b5ca
+    bytes: 192578
   - path: RUT.usfm
     book: RUT
     title: "Rut"
@@ -56,88 +56,88 @@ files:
   - path: 1SA.usfm
     book: 1SA
     title: "Primo libro di Samuele"
-    sha256: 51ff1787575654c3f0b9764bd87dcdaaaecf1f3ad1fe7c84dfb1356c620db39d
-    bytes: 256611
+    sha256: 02999dd7340d2de1fab1e62f3650172c0ad1a9ca830c7104612d51164c73f215
+    bytes: 257236
   - path: 2SA.usfm
     book: 2SA
     title: "Secondo libro di Samuele"
-    sha256: 39a8a5269be20d363cdd867b021795a8d5188cd38aac2507418f099b1cee761f
-    bytes: 200226
+    sha256: 7ebb446e3bfb85116f3755553cba1dcddb192f6661b2ca7449e8f69c3a396c66
+    bytes: 200453
   - path: 1KI.usfm
     book: 1KI
     title: "Primo libro dei Re"
-    sha256: 097eb0553de5fdc8c265a93eac2cc952f07a7070e10d1b78ec9b11baf7c521ee
-    bytes: 247781
+    sha256: ad3a16d8a55e84034c862f671fb79ab3ac10a052bdf6119e882cb71c050e2b18
+    bytes: 248326
   - path: 2KI.usfm
     book: 2KI
     title: "Secondo libro dei Re"
-    sha256: ab2728ea051de4e4eb94607508e0c35b8dbf8998bf4d4958061c0c7023588f91
-    bytes: 227354
+    sha256: 0d279c7002a132f301b1df918831f2e3e5bab48fc3208df43194d1da2e429b89
+    bytes: 228132
   - path: 1CH.usfm
     book: 1CH
     title: "Primo libro delle Cronache"
-    sha256: 87a61959b439b110a24cbd6570a7d686868420d67a2a8cd0d17cdc760bd6eabc
-    bytes: 172620
+    sha256: ea12b1f16d5646ae0b8638781c0cc6d645599b5b4c6f30bbb8d740d18d355bda
+    bytes: 173288
   - path: 2CH.usfm
     book: 2CH
     title: "Secondo libro delle Cronache"
-    sha256: 2e3ec8bb9b69811d37f7f5cd29281e6ff09b28261eef3756ba3ddc3713b9dffe
-    bytes: 196976
+    sha256: 7d0f5d2509aec9e03b2649bb9981322e24fadc79e4273056a374961eda2b987b
+    bytes: 199770
   - path: EZR.usfm
     book: EZR
     title: "Esdra"
-    sha256: b20781c8a07fd7d37b68e173c11d20ab684f83d1ad60a6deb7faa1f8f939d802
-    bytes: 66018
+    sha256: 76e610fee3a6c3738c4fc7b7bea139e8c0b88e341298e9a3404de43b8d03de8d
+    bytes: 66269
   - path: NEH.usfm
     book: NEH
     title: "Neemia"
-    sha256: 30aa3547741d9798d24d0853c0af41a9785ceb9d720e08198f83dff09b309de8
-    bytes: 91954
+    sha256: c73d5ebc814e9250272498baa8fc5073a9f0f9dde908685669f0157910bf0d41
+    bytes: 92237
   - path: TOB.usfm
     book: TOB
     title: "Tobia"
-    sha256: 4b3db4fde7446617e8d7780c31d2124366ae395cd5e7611081382481c9c43e4c
-    bytes: 64370
+    sha256: bee812c14ce41af12c8f489905d8e145cfe36443c5c0ec7a2166a627b5b13652
+    bytes: 64771
   - path: JDT.usfm
     book: JDT
     title: "Giuditta"
-    sha256: b1f43b3b63f3fdfeb743bfa81850bc92754f28fba115370b16bdab617acad5b5
-    bytes: 73394
+    sha256: cf782d2cc9bdc1d03a5d44700fd7c2cf3a77249f8df443c6d87c64c9fbb7043f
+    bytes: 74219
   - path: EST.usfm
     book: EST
     title: "Ester"
-    sha256: 380a72d647f2301fc82d2437a2936ba39e29394efb83e3b4e8a79f5ae42385ec
-    bytes: 75284
+    sha256: 18fa127dd2e24646ab3c339ee101b12f70b51813c6f91f3276b40110cd630945
+    bytes: 75711
   - path: 1MA.usfm
     book: 1MA
     title: "Primo libro dei Maccabei"
-    sha256: 2ded9497484e09ac9a0fc81a6b83ead1a171e69309c3ceab517cc6246c560c26
-    bytes: 182551
+    sha256: 2cb0c1ba0ba1ed8147dee40b3e9d553fd39892005abc2d7504d5e97032c68871
+    bytes: 183645
   - path: 2MA.usfm
     book: 2MA
     title: "Secondo libro dei Maccabei"
-    sha256: 74817cb2bf0e57fcf4cdaede39cc58f034dc5f7dca7e39be2a79b690ee9b248d
-    bytes: 129483
+    sha256: a0c8fd1325e1f10ad8a547aa4c1581a00af963d60e2c9f930cd73744e8002938
+    bytes: 130326
   - path: JOB.usfm
     book: JOB
     title: "Giobbe"
-    sha256: 847837f71487dd777010a51636417dafa5e2776fb501f0098e026981cd346afd
-    bytes: 431790
+    sha256: 16675bca0e5496c433ae4d170eae97e29ff0758a05bb6a14a8409116c001069e
+    bytes: 436384
   - path: PSA.usfm
     book: PSA
     title: "Salmi"
-    sha256: ffcc4cf0a3576595990bc29488f880a2b50c2bd2564b7b891d56d00339d35fa5
-    bytes: 1208313
+    sha256: f408bc2b08849e75791be071e18ad3a2b7b66ef7140de7fadf0998638d284967
+    bytes: 1225909
   - path: PRO.usfm
     book: PRO
     title: "Proverbi"
-    sha256: 4c681f09b07376e8f5115a9190193fa195d70c7c94a38082dec2fde289bb1a56
-    bytes: 391212
+    sha256: 1820b17320bc4aff2654e40f20221002ee7ba54c097ce496b36fed3992e83398
+    bytes: 393374
   - path: ECC.usfm
     book: ECC
     title: "Qoelet"
-    sha256: ce4b8249992c9534273c443efd16726f298568b467df998f1a24f11bb2ca395c
-    bytes: 185890
+    sha256: 212284287ffad1d8ee643f7a05523c25d6abef4586ccfff96202ad8646a46e9e
+    bytes: 186709
   - path: SNG.usfm
     book: SNG
     title: "Cantico"
@@ -146,23 +146,23 @@ files:
   - path: WIS.usfm
     book: WIS
     title: "Sapienza"
-    sha256: 2c6f5fe2a8cfad2ea1c9db584ddd226dd7a59dd4b9c37422da773458cb9f38d4
-    bytes: 232522
+    sha256: 06b09db7c084d5025e4cdcebe15fc6ca137879c1d11547e02a24872f95de5975
+    bytes: 235417
   - path: SIR.usfm
     book: SIR
     title: "Siracide"
-    sha256: 8ce00bfbb17accd72b082ffd04126e673419fc6365adf5da7bcc3f14f1b38347
-    bytes: 615512
+    sha256: 6ab6e0c5ee813ded955360a6c95d6c3274a456dcf0590e8ca31f681a1048f22d
+    bytes: 622756
   - path: ISA.usfm
     book: ISA
     title: "Isaia"
-    sha256: 90c5cc021fc5dc6459f565405fd3f15433aeb25f5d9c8ebcb91b5f4f890813df
-    bytes: 900945
+    sha256: b4c9e60caa89a4e2bec63ea59f51f313337711b890cebf8d8121601fa92511bc
+    bytes: 910952
   - path: JER.usfm
     book: JER
     title: "Geremia"
-    sha256: f151c32009f79923bf7b90a3e5bb345bf2bb3d5c22cbeb2d698764b912969080
-    bytes: 547375
+    sha256: 8b5abbacb8679a4d6ae9a3e90bb726c3f4d808ba4f66984cbcaf34be52a29ffa
+    bytes: 556647
   - path: LAM.usfm
     book: LAM
     title: "Lamentazioni"
@@ -171,210 +171,210 @@ files:
   - path: BAR.usfm
     book: BAR
     title: "Baruc"
-    sha256: 0af60b108b55890f46d1d87498ffc7e3a0052d4c5354331ea5f23418c938cb38
-    bytes: 67277
+    sha256: 752145892917d260badd880ca2996d9de27122092e530140b856225c9c46380f
+    bytes: 67641
   - path: EZK.usfm
     book: EZK
     title: "Ezechiele"
-    sha256: 42c2e344120c3247b1e905d12399f851fb1b610a0517a1839eb6aee514001f2a
-    bytes: 588077
+    sha256: 54999f31ed9b7ad292ef49b91d6cf53a0714c369b508b819b5ca8d133cf19a61
+    bytes: 597631
   - path: DAN.usfm
     book: DAN
     title: "Daniele"
-    sha256: 37922aa2872e24a2b4e2049c4b21a7548405cfa9da168752c6dd7eacdfcef616
-    bytes: 195302
+    sha256: 6ea5dda1dd6b99d2fda9caf6122459074006cbc24aa929c84c6b4be772cf0be0
+    bytes: 197508
   - path: HOS.usfm
     book: HOS
     title: "Osea"
-    sha256: 0dd12501cbff1ca0238c1e108e9d45220216e8aa9654db2c94f9456d9d82148d
-    bytes: 120744
+    sha256: 0c661c4b7730cc472b2f3cf6cf36c6c3114f67b7fac2cc0f5be48a5774d70b7e
+    bytes: 122710
   - path: JOL.usfm
     book: JOL
     title: "Gioele"
-    sha256: 2ccc4e51a97f86d5e5a6682969df4d390d2d1fc585dfe2e1bf3887b92de6fdab
-    bytes: 40220
+    sha256: 9d7dd37ec70e6d513594963b9047590f62e57d2ea91a9a172e3099b0c821394c
+    bytes: 40428
   - path: AMO.usfm
     book: AMO
     title: "Amos"
-    sha256: 6c935f4723dd88dcac3984e2640897deedabd4c92fb5d506a9d1bb8d226699c3
-    bytes: 79939
+    sha256: 07af2c4778114aa457416e258750bfe99c4f3c3bbba3d6f3e610fd8f55c7917e
+    bytes: 81251
   - path: OBA.usfm
     book: OBA
     title: "Abdia"
-    sha256: e6a23dd6b7a32539e6a3f840fb34a2023e5b40c3e41bb3868ddae4105660bcbc
-    bytes: 15255
+    sha256: 9a66bdb0603c32759c2290273d7b97c3ee292cc7da700a377524f0cecf9876a3
+    bytes: 15254
   - path: JON.usfm
     book: JON
     title: "Giona"
-    sha256: 962920f0dc092c1dee144919507239ed14dcc878d4969939c5158f6ed2e41d90
-    bytes: 32676
+    sha256: 5930d7ae3b92d6ce8723832c9f86e4fa1da898621301651896900b032982e1e9
+    bytes: 33196
   - path: MIC.usfm
     book: MIC
     title: "Michea"
-    sha256: ff223c4f51d6ff44e6d4c3177c029334623c009a2a2e33c17811c8acb75b320b
-    bytes: 77392
+    sha256: 21a07183875b7f932861b08ed0f723d701647ced66a0de33eb7dd1f97231eec9
+    bytes: 78326
   - path: NAM.usfm
     book: NAM
     title: "Naum"
-    sha256: 88474cc0a29f35538aee3b95288d87c57d921777257e1fe6740123c7d15b5c1d
-    bytes: 26767
+    sha256: 5a9013dd05378b641efa24212dc2b41eed8304d9b0cea117509dc047870c2bb8
+    bytes: 27027
   - path: HAB.usfm
     book: HAB
     title: "Abacuc"
-    sha256: f10ab6ef63b334fb15f90149df473abd8652a9d388573c1ea3b12b8f6332743d
-    bytes: 47909
+    sha256: 3823e2e194da51f0907d39f1f1ed24c3c45c266e0287a7e5166dd8bea233399a
+    bytes: 48184
   - path: ZEP.usfm
     book: ZEP
     title: "Sofonia"
-    sha256: 37cb1664f697710ede7473d5163e995fa03b7ab55a9f451bc805e3424f0520c0
-    bytes: 31369
+    sha256: e471ada665099f3f84e28fd11440ac2e631b6e7ab430cd276cf8a9c37261e780
+    bytes: 31670
   - path: HAG.usfm
     book: HAG
     title: "Aggeo"
-    sha256: 2eff5e28d4bb38d88bf7224c9a78473c94f5e5a88f014e7cd62aeb979857d06f
-    bytes: 21877
+    sha256: fb9930c8b7ad1dd44d54a36be42f0891453cbd75ce953cb403de2ca7027a8388
+    bytes: 22178
   - path: ZEC.usfm
     book: ZEC
     title: "Zaccaria"
-    sha256: dd514ac67a3a0bfdc07e02d3794f9a938bc9412926e692968d6488663e8b7452
-    bytes: 141860
+    sha256: e37b4437fafa679d33a0ce2b324edd7efc06eb9e59b4aea71fcdfba562ad6797
+    bytes: 145197
   - path: MAL.usfm
     book: MAL
     title: "Malachia"
-    sha256: ebc03d09db779f96420669c7f304d46ad47de6a77235c45ffb52fd698094806b
-    bytes: 43873
+    sha256: 513ab94dff1e2fb5cdae5414a898b76c80ce9d630c9d819ecaca305ca794f325
+    bytes: 44711
   - path: MAT.usfm
     book: MAT
     title: "Vangelo secondo Matteo"
-    sha256: 40732708ca476cd12f8a380024c4099200445113685c7c98198a2da950f861e5
-    bytes: 356365
+    sha256: 7f9c4176bc26ae5ef217275b78579ffddf75cb23c0dd69641d1083942d4e6cf1
+    bytes: 363862
   - path: MRK.usfm
     book: MRK
     title: "Vangelo secondo Marco"
-    sha256: afb61783f76e1c3e4c409254c1b74d2b471540e5a128bfef4dfc447ab2a69f6d
-    bytes: 121302
+    sha256: 732a5b3c35d534c2651057b3367362b61312bd66ceae25e1fc34d087f15c47ef
+    bytes: 127631
   - path: LUK.usfm
     book: LUK
     title: "Vangelo secondo Luca"
-    sha256: b8951e8358bbbf19a7501f6d909993c3649842148e050c3bd6cc462c2cb53232
-    bytes: 370620
+    sha256: 404b28e0e1cab98f770334edc0d216e4f9eff85538ce75f70b7e650ce01c30cc
+    bytes: 381887
   - path: JHN.usfm
     book: JHN
     title: "Vangelo secondo Giovanni"
-    sha256: 42fca2b7dd9c6ab01eb4711c77b52a8838f993f20ab2fe75c49e5ab4460ebed3
-    bytes: 366253
+    sha256: 56559c2de24e7869eb9dd27bd520ffb1e9e414c35e6943ced08012b6b2660f9e
+    bytes: 374628
   - path: ACT.usfm
     book: ACT
     title: "Atti degli Apostoli"
-    sha256: 31375abb3b814d2b8207cdfdaa263c023f999b7da93e9911ecd2d6b50bbb01c6
-    bytes: 410403
+    sha256: d1de14fa673c42dc70881c3783781428d0b0e0a5c7b06d58a5157bf2aead3c8c
+    bytes: 421420
   - path: ROM.usfm
     book: ROM
     title: "Lettera ai Romani"
-    sha256: 8536571197a346f85f42508d0fd1ca011dd6f026d0785f4bc3993341e3dd47be
-    bytes: 384152
+    sha256: 4d689f7951c4bc2c77a2e3651ddcc27625a9b77183453314adfbc993ccb94094
+    bytes: 391360
   - path: 1CO.usfm
     book: 1CO
     title: "Prima lettera ai Corinzi"
-    sha256: b08c7322fb257d71f3317d60f72305b176c7f8ec2b5ea4ce992ea8abf8c60ae5
-    bytes: 306359
+    sha256: 0414dd4f5e9ed99d68386a73ae1ee0400ffe2c4795bb243ac131f46c7f7f4328
+    bytes: 311503
   - path: 2CO.usfm
     book: 2CO
     title: "Seconda lettera ai Corinzi"
-    sha256: 3bd08bbdff3f715f072d131caec0ed6fccd1f8ebc7ff0459e8cc1cbfdf7a9ace
-    bytes: 160625
+    sha256: f3a7e9c4949f0747142296aa1c92c5718a7e42c2f979bd69d19242bceb7f2bb8
+    bytes: 164586
   - path: GAL.usfm
     book: GAL
     title: "Lettera ai Galati"
-    sha256: ec28f74b79ebc540e9af879f869f00c1efea2605df46ffd8bcfd8b9dbb89c274
-    bytes: 96469
+    sha256: d8ae6aa7cdd9fa14a63a77eb565e24d50e6fdf493065e599b6477bf7bf5bea42
+    bytes: 98844
   - path: EPH.usfm
     book: EPH
     title: "Lettera agli Efesini"
-    sha256: 03faf786206cb9632393aa252bfd6c103021a48ff283865e3ef9d4f22fb99388
-    bytes: 101490
+    sha256: 801778a1b52a1f198bc29c2e200f1c2e15b4c84884eafe43b8182e6f5167d721
+    bytes: 103525
   - path: PHP.usfm
     book: PHP
     title: "Lettera ai Filippesi"
-    sha256: 7619d5a5b31ae24b60fb493dd7e3336b7b2479a8fda89af32c805980f80ec228
-    bytes: 59871
+    sha256: 4aed59a03fc171e6d053ce0d0f4a503eefb02e35854017df5fd6fc45c32ffd58
+    bytes: 61302
   - path: COL.usfm
     book: COL
     title: "Lettera ai Colossesi"
-    sha256: 49760581406ebb48ef362ed0a39917aedeea63b28cd48fd9697fa1c31d6f8e03
-    bytes: 61245
+    sha256: 6a652a12c91a5576d61ad186cdcfb14f364141e163ac9749b9e6a6655209d78c
+    bytes: 62833
   - path: 1TH.usfm
     book: 1TH
     title: "Prima lettera ai Tessalonicesi"
-    sha256: 8a5ec0cb2052ec0438decc604490d332d76587c1d466b648eb7e085993fab466
-    bytes: 51262
+    sha256: ce38571b3a68c25d96179077248155fd657cc9fd9abe9b72c57ea87e9bbb94fa
+    bytes: 52909
   - path: 2TH.usfm
     book: 2TH
     title: "Seconda lettera ai Tessalonicesi"
-    sha256: dd69086cefda07a559cd51cffb87f6be7f76814ee7b9072ac897c2cc70fb936e
-    bytes: 30964
+    sha256: 7329583ff13835382ab130b0ac1c24cdf065d763c5f528d702b242cd9268823f
+    bytes: 31948
   - path: 1TI.usfm
     book: 1TI
     title: "Prima lettera a Timoteo"
-    sha256: 392a2c9d0b062e3c7cc20d41dfba14b22716e7973ec6fd8ac542d49de3f0979d
-    bytes: 87580
+    sha256: d953a8b5578cf57dd557e0eb0c431bf2cd124168c2a50959e7b1daf6827ef754
+    bytes: 89693
   - path: 2TI.usfm
     book: 2TI
     title: "Seconda lettera a Timoteo"
-    sha256: 825e8954b82cdad93b0408e5d308c2160a5489ffad02d25fd3001669849b667f
-    bytes: 50408
+    sha256: 0b76f5edc1c3322bb86d06d5157c7220f3c47519b7ef91aa555a7050bf4f0320
+    bytes: 51847
   - path: TIT.usfm
     book: TIT
     title: "Lettera a Tito"
-    sha256: da7ec12cbc430feda63174fb693404f384a86f13f1bdd63b743d17adad825c03
-    bytes: 27458
+    sha256: c87e94ab22dc5d2f28d4ef34ed676d2de11b4059ff7daee2081a5a8b2a5b5393
+    bytes: 28344
   - path: PHM.usfm
     book: PHM
     title: "Lettera a Filemone"
-    sha256: 991a2b9662d3b175ca7484781d4ec266fddec5d761b733c503412473e9be9320
-    bytes: 9330
+    sha256: 5d373d7c282de99e09f80350f383d973c8e77b36aaf98ea9aa66c05c52450e2a
+    bytes: 9565
   - path: HEB.usfm
     book: HEB
     title: "Lettera agli Ebrei"
-    sha256: 540c3f65b6988c2de94afea83382ea47dcd4f2f25479404956b8a3454f94ff5d
-    bytes: 298510
+    sha256: d717f903436ce4a23582156d2b2c37337bdaf2621d815a7378151c0b6f695f93
+    bytes: 302588
   - path: JAS.usfm
     book: JAS
     title: "Lettera di Giacomo"
-    sha256: 18fb652c79f60af2c9227d01bb751e5610cc7ee3b02a0d5a0bf342a629cd7e07
-    bytes: 96422
+    sha256: 2d82c9130dd71760f57274700b234b9e7b70a7db8e46e961eaf8c458beec1922
+    bytes: 97653
   - path: 1PE.usfm
     book: 1PE
     title: "Prima lettera di Pietro"
-    sha256: 00970bdfcb187ff31ebe289066da26258943838221bcf71ffe681f793435aa11
-    bytes: 89313
+    sha256: f9f06cbdafac290a873dc8f71ebe0eafa965b04983a4698c558ff6fc55d62dbe
+    bytes: 90642
   - path: 2PE.usfm
     book: 2PE
     title: "Seconda lettera di Pietro"
-    sha256: 073affc2932f511ae0f955f7b6baafdad27e15b8fc64e9d289997529abd44e9e
-    bytes: 58509
+    sha256: 7ef28ed84d49f3e437d34674ef4e8be43c34371d82450b1826fcbac40da8d503
+    bytes: 59344
   - path: 1JN.usfm
     book: 1JN
     title: "Prima lettera di Giovanni"
-    sha256: ca2e5553e736a6c0a4ecf1ca27980bcea6058d2774a7a8bcce33486a56a56dba
-    bytes: 86516
+    sha256: 0d4ee48d8eb8db0a92139fcf11f4d136197199fcfb184fa1f97e6a037d04ccef
+    bytes: 87954
   - path: 2JN.usfm
     book: 2JN
     title: "Seconda lettera di Giovanni"
-    sha256: 0d88ad42ccbcf8f6451bc0bb67d94107cd7ce283ad1b82a6b2217d34cc6e845c
-    bytes: 7453
+    sha256: 7736693f54aeb6601794523132b18f8d1bea5dd5efba6120b35468a53fcf0499
+    bytes: 7676
   - path: 3JN.usfm
     book: 3JN
     title: "Terza lettera di Giovanni"
-    sha256: e3a646f03040ad14b94f64239525f4130bfadf5a0167483147282440dd1be17f
-    bytes: 6888
+    sha256: 0a198bde468edb535ef358abb9053954668e2a8024209ebd648b745503c49d71
+    bytes: 7115
   - path: JUD.usfm
     book: JUD
     title: "Lettera di Giuda"
-    sha256: 4926ba8892cd6d1094bbeb28edce74fafd7f4ebd0c78f971075d71550bd6268b
-    bytes: 25937
+    sha256: 41651514a9b2e73065017d9810bb6f819affe4cb1188567f3d450e1d32e29375
+    bytes: 26347
   - path: REV.usfm
     book: REV
     title: "Apocalisse"
-    sha256: 2cf7138e7f8647aa7fc28795d6f23d8f172235dc1d90f49729d41031209d6a45
-    bytes: 261639
+    sha256: be6df65d221f6966dd4bd73bc2b1e8fe3b4f7a55c2d7eb25042291d538d244e5
+    bytes: 267564
