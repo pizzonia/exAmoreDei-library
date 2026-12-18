@@ -1,0 +1,12 @@
+id: litany-of-the-saints
+kind: prayer
+reference_scheme: units
+title:
+  la: "Litaniae Sanctorum"
+  it: "Litanie dei Santi"
+  en: "Litany of the Saints"
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026

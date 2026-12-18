@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: "Litaniae Sanctissimi Nominis Iesu"
+format: gdr-markdown/1
+direction: ltr
+copyright: "Public domain (Sacra Paenitentiaria Apostolica, Enchiridion indulgentiarum, Typis Polyglottis Vaticanis, 1952; text approved in 1886)."
+license: LicenseRef-PublicDomain
+source:
+  title: "Enchiridion indulgentiarum, 1952, n. 114"
+  url: https://archive.org/details/enchiridion_indulgentiarum_1952
+notes: "Text of the Enchiridion indulgentiarum of 1952 (n. 114), compared with the Raccolta di orazioni e pie opere of 1898 (n. 46), which lacks the invocation «Per sanctissimae Eucharistiae institutionem tuam»; responses written out in full; «consilii» as in 1898 (OCR of 1952: «consili»)."
+files:
+  - path: text.md
+    sha256: 4ec8b960c36d7b822058783e08444af69f1e225167699b028c7d857bc90d804b
+    bytes: 4243

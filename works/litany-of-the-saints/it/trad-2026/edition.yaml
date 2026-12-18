@@ -1,0 +1,12 @@
+language: it
+id: trad-2026
+title: "Litanie dei Santi"
+format: gdr-markdown/1
+direction: ltr
+copyright: "Translation prepared for the Ex Amore Dei library (2026)."
+license: CC0-1.0
+notes: "New Italian translation (2026), one unit per invocation as the Latin text."
+files:
+  - path: text.md
+    sha256: 5b821e2c33d65cf6f9d10a031fe9d89ad5f7659731da4a7b49c4e19c817d0c12
+    bytes: 11621

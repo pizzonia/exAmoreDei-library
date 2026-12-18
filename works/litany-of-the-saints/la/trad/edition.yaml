@@ -1,0 +1,15 @@
+language: la
+id: trad
+title: "Litaniae Sanctorum"
+format: gdr-markdown/1
+direction: ltr
+copyright: "Public domain (Rituale Romanum and Breviarium Romanum; digital text of the Divinum Officium project, MIT)."
+license: LicenseRef-PublicDomain
+source:
+  title: "Divinum Officium, Psalterium/Special/Preces.txt [Litania] (Breviarium Romanum, Rogation days)"
+  url: https://github.com/DivinumOfficium/divinum-officium
+notes: "Complete form, with the Pater noster, Psalm 69, the versicles and the ten orations, as in the Breviary for the Rogation days and in the Rituale Romanum (tit. X); Psalm 69 from the Vulgate psalter of Divinum Officium; accents omitted and «Iesu», «Ioannes» for «Jesu», «Joannes», as in the other litanies; the closing versicles as in the Rituale."
+files:
+  - path: text.md
+    sha256: fadb5cda627ec8a97743a329740f130f7f0f87e3be2db026b5774afb765ef9fd
+    bytes: 10845

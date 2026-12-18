@@ -1,0 +1,12 @@
+id: litany-of-the-holy-name
+kind: prayer
+reference_scheme: units
+title:
+  la: "Litaniae Sanctissimi Nominis Iesu"
+  it: "Litanie del Santissimo Nome di Gesù"
+  en: "Litany of the Holy Name of Jesus"
+editions:
+- language: la
+  id: trad
+- language: it
+  id: trad-2026
