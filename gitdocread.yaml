@@ -36,6 +36,11 @@ kinds:
     en: Novenas
     it: Novene
     la: Novendialia
+- id: theology
+  label:
+    en: Theology
+    it: Teologia
+    la: Theologia
 works:
 - bible
 - our-father
@@ -97,6 +102,7 @@ works:
 - montfort-vera-devozione
 - sales-filotea
 - imitatio-christi
+- summa-theologiae
 - denzinger-bannwart
 - enchiridion-indulgentiarum-1952
 - benedictus

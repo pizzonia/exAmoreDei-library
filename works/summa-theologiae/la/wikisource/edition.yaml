@@ -1,0 +1,834 @@
+language: la
+id: wikisource
+title: Summa Theologiae (textus Leoninus)
+copyright: Public domain (Leonine edition, Rome, 1888-1906).
+license: LicenseRef-PublicDomain
+source:
+  title: la.wikisource.org, Summa Theologiae
+  url: https://la.wikisource.org/wiki/Summa_Theologiae
+notes: 'Converted by gitdocread tools/import/summa.py. One file per question; divisions: the prologue and the articles
+  of the question. Units numbered by role from the number N of objections: objections 1..N, sed contra N+1, respondeo
+  N+2, replies N+2+k. No titles of questions and articles in the source.'
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 1-i-001.md
+    title: "I q. 1"
+    sha256: 566ce3608c08618141a0654a86dc0f8746bb6a0eb7b4a1206a38c2f01be0221c
+    bytes: 33567
+  - path: 1-i-002.md
+    title: "I q. 2"
+    sha256: 0022c4b3537e4a47ead564e67273a2853d14da878b5462723db3f6d87ca68b40
+    bytes: 14988
+  - path: 1-i-003.md
+    title: "I q. 3"
+    sha256: 4e289f7a58da6ab682eb57eb465a2d075ae42293c5de052c93e13f164fc31590
+    bytes: 29220
+  - path: 1-i-004.md
+    title: "I q. 4"
+    sha256: 48469ab70f2bf606cf584eab14091607fa2959691eb0fab261736a957a07b76b
+    bytes: 12258
+  - path: 1-i-005.md
+    title: "I q. 5"
+    sha256: 28760bb3998a838dc3352ddf056a6d7a05a00b1c17c6667e0c4fef417a853c7f
+    bytes: 22244
+  - path: 1-i-006.md
+    title: "I q. 6"
+    sha256: 08216fac4c600256011a552b66fcc6e9c741f89b69499e1c0de04c94b1893bb5
+    bytes: 11500
+  - path: 1-i-007.md
+    title: "I q. 7"
+    sha256: d2d022d87fb6ed227cbbd5f5076dc3cc2ba2eaf8ed1444bc371c39f70bce73d8
+    bytes: 16638
+  - path: 1-i-008.md
+    title: "I q. 8"
+    sha256: ae994a2f87a45b333e3e9162ed81efff2c789d8a19a1c89b8745ffd880256c13
+    bytes: 16917
+  - path: 1-i-009.md
+    title: "I q. 9"
+    sha256: a212caec3368dcd4b8ccf5248ab5a11bb8f8e7737def1052fc793e6bc8ee65a8
+    bytes: 9479
+  - path: 1-i-010.md
+    title: "I q. 10"
+    sha256: 9b9545493c25f8cb4ac635e4cac42a0083221fb94a21c27ded7eb68b64eab325
+    bytes: 24669
+  - path: 1-i-011.md
+    title: "I q. 11"
+    sha256: a037f428c215153144de8b4ac1c2513e483a041786c8748ad31e088802850d43
+    bytes: 14833
+  - path: 1-i-012.md
+    title: "I q. 12"
+    sha256: fa806c24ede9e747236a09768b743a82b581f9adcfb45397dcbd1ce43dbe58ca
+    bytes: 53083
+  - path: 1-i-013.md
+    title: "I q. 13"
+    sha256: acd1858448d2f6be75c390e556f6c4fd6d29b0491da93a98a7a5e7259224a4d6
+    bytes: 60302
+  - path: 1-i-014.md
+    title: "I q. 14"
+    sha256: c5928b14fe95b8036bb0b1c65f5b20d6013c99bcd72c61691d0365fa0a33ce44
+    bytes: 67853
+  - path: 1-i-015.md
+    title: "I q. 15"
+    sha256: ff03d68860544bcce1766ab7a276aca203f7b9678085c81e6da0effd773fa4af
+    bytes: 12260
+  - path: 1-i-016.md
+    title: "I q. 16"
+    sha256: 684b6aff11dc8689a1b792db751ec2689dab36eeb49132ab1b0832be33d9287d
+    bytes: 28168
+  - path: 1-i-017.md
+    title: "I q. 17"
+    sha256: a67407d94318f1d3a3e0473e39aaf01df45d25b3101360cab301eba3f4398302
+    bytes: 15982
+  - path: 1-i-018.md
+    title: "I q. 18"
+    sha256: f17e98bfe4cb7df22f3fd91f455d45b6f53f4a9d8801ebde75ed8e12dab38b2a
+    bytes: 18668
+  - path: 1-i-019.md
+    title: "I q. 19"
+    sha256: 9fec17197c2bbc788c49de996530bca908cf364f837df9990df1b2e1eb6a4049
+    bytes: 49211
+  - path: 1-i-020.md
+    title: "I q. 20"
+    sha256: 1bcb10185680882ec34f41047e241dc87fa88a1098dc6cd4eb2cd3d7b9923b88
+    bytes: 18037
+  - path: 1-i-021.md
+    title: "I q. 21"
+    sha256: 034901ee2c0df18ed3e0a2e64ca72b67ba7b1ff7cf20678cde5158a64d7e4709
+    bytes: 15245
+  - path: 1-i-022.md
+    title: "I q. 22"
+    sha256: 474bdd36202e1c3db44bc2695cb46a9502a18f59bd639b969919fedd4e633b0d
+    bytes: 19085
+  - path: 1-i-023.md
+    title: "I q. 23"
+    sha256: 89e4efc8f8f2c6e5823cebe1d868fa2a16761167aacd504b767ae98b7c35190b
+    bytes: 38050
+  - path: 1-i-024.md
+    title: "I q. 24"
+    sha256: b70ebffd47e663d93ac311c4e473ad5b3704f77f6667a2c7e50758189125c013
+    bytes: 9600
+  - path: 1-i-025.md
+    title: "I q. 25"
+    sha256: e673bff3d8873d0be4068e90ad1d60d56f41afe6ef5c496a7d2cc66ef436159f
+    bytes: 27927
+  - path: 1-i-026.md
+    title: "I q. 26"
+    sha256: 8d172a3b90d198610f7275d107de14d7c20ac8e3991f2443fba18c940c2398dd
+    bytes: 8094
+  - path: 1-i-027.md
+    title: "I q. 27"
+    sha256: f2b56501f328f0dc18e41adffacc19351358c80ffc17acc0cd8ae53e07997180
+    bytes: 19631
+  - path: 1-i-028.md
+    title: "I q. 28"
+    sha256: 47835ada81369d777dae1040ff079119b6b9aecdbb981c5eb43201f48be14c45
+    bytes: 18945
+  - path: 1-i-029.md
+    title: "I q. 29"
+    sha256: 8198d434ec6a179cfeeea357251d207f1bd48f5e1175b90b44bde95bd4b53295
+    bytes: 23669
+  - path: 1-i-030.md
+    title: "I q. 30"
+    sha256: d13bc72d5d6577e3707ae490331ea3eb3be2505fa3022095ac44cd551ff7c78b
+    bytes: 19186
+  - path: 1-i-031.md
+    title: "I q. 31"
+    sha256: 0df0726fa34cb4d09e2f27f32eadf91ee798e136b0ddd8feb1b2f830889b9188
+    bytes: 18568
+  - path: 1-i-032.md
+    title: "I q. 32"
+    sha256: 569b68f24eb93e4ca413944d2f858f5a23c3a0c6313eb1c25fbadda6de9653ab
+    bytes: 22556
+  - path: 1-i-033.md
+    title: "I q. 33"
+    sha256: c4b71234b3eab099b20a44e5bb1c4884cc18c4384cebc934f1e2047a53d04169
+    bytes: 19236
+  - path: 1-i-034.md
+    title: "I q. 34"
+    sha256: 45bdfec66b461d996085d839ecfdc6f0fac6eddf6ba4dd4cdfc84821ac9b9652
+    bytes: 17535
+  - path: 1-i-035.md
+    title: "I q. 35"
+    sha256: 7ebae681ee21920bb9bbca203201bc5a200721e3af54d0135449d78148d9def5
+    bytes: 6270
+  - path: 1-i-036.md
+    title: "I q. 36"
+    sha256: 5378f7f2bfe815e5fbbd26252cf77b296147e5ce86fcfcd8e8a436a876d19fa4
+    bytes: 27647
+  - path: 1-i-037.md
+    title: "I q. 37"
+    sha256: 050c7f65c3e9280864e456cd9d0425268a5a21a39ebce5f85f7e6d45bedc1334
+    bytes: 13057
+  - path: 1-i-038.md
+    title: "I q. 38"
+    sha256: b5fb2cfd0a10fdc5f9a2792958812b8d37682c7cdbe646a4fc2ec6c73cf5534f
+    bytes: 7193
+  - path: 1-i-039.md
+    title: "I q. 39"
+    sha256: 96c3b1883db0dd92cf313a0c975e0d0326fba6f3f639208e4e5f39d33c469320
+    bytes: 46820
+  - path: 1-i-040.md
+    title: "I q. 40"
+    sha256: fe19f374445568a62fbc823b8c800430cd4d511bc79e06d80614163088fb41e9
+    bytes: 18929
+  - path: 1-i-041.md
+    title: "I q. 41"
+    sha256: cd2abbf0f0b566efbf7abad3cb1e18dca78947d57f99b862f89a83ec6521c6e3
+    bytes: 28271
+  - path: 1-i-042.md
+    title: "I q. 42"
+    sha256: 2af3fb757c2ddb3a61641da93fbc74707d8ca9bec24af1e3d7ee7b37f92a613e
+    bytes: 25792
+  - path: 1-i-043.md
+    title: "I q. 43"
+    sha256: eb965001f5991245b30c8b027d8e7757740ce3b3c464cd94f56291acef42466f
+    bytes: 31137
+  - path: 1-i-044.md
+    title: "I q. 44"
+    sha256: b3bb5d7841639bb13213d4bf0435a6109c5d47cbb6c36ede5e00b18c8948fe67
+    bytes: 15272
+  - path: 1-i-045.md
+    title: "I q. 45"
+    sha256: 2482b4c190ac2bc64944c1609acc5ff835ed0f91af28d14489e74608718e13fb
+    bytes: 33983
+  - path: 1-i-046.md
+    title: "I q. 46"
+    sha256: aa9feb8048536201666ff6e374d750f4694ab23096900a00ca76d690eca4d694
+    bytes: 23546
+  - path: 1-i-047.md
+    title: "I q. 47"
+    sha256: 7f00a00c8d55977887285103086ca4352c6a41bfb337ebbb1fc52596c0758a42
+    bytes: 13234
+  - path: 1-i-048.md
+    title: "I q. 48"
+    sha256: d089a34eca9ab912f0b7c2834c8edf8af669a4cd5e9cc80ba9d022bfabbc9901
+    bytes: 24962
+  - path: 1-i-049.md
+    title: "I q. 49"
+    sha256: d0cf131ae104724e4033fe6ac553512bfc88a1ef73b06745fa6909ba3efbc28a
+    bytes: 15020
+  - path: 1-i-050.md
+    title: "I q. 50"
+    sha256: ac90c8aada576379742832452714042d8dd0b40bcf8268cfee33b0e7280d887a
+    bytes: 24786
+  - path: 1-i-051.md
+    title: "I q. 51"
+    sha256: 8c1a4b5458501f3b0c934cbf9f01b77092c355f5a824f99cf81590bf9d026c7b
+    bytes: 14779
+  - path: 1-i-052.md
+    title: "I q. 52"
+    sha256: 1ae64632f2c429a999d2e2ef28fafc64493759396e085d2b142abbf4604fc1d2
+    bytes: 7850
+  - path: 1-i-053.md
+    title: "I q. 53"
+    sha256: 12f697cfdfb764ec10e3ee2ac41cf42ce3d15f31d108e6ac654f9abbb33fb85e
+    bytes: 16732
+  - path: 1-i-054.md
+    title: "I q. 54"
+    sha256: b8cf53e3f9cf21102fa5b0fc040ab2d261a9d311a3ed8d66bb8b2d5ec7250a72
+    bytes: 16375
+  - path: 1-i-055.md
+    title: "I q. 55"
+    sha256: fb35c06af04b770323ea32df4b77d4656c01e2ca63e7bde29d802d5c481246a6
+    bytes: 13258
+  - path: 1-i-056.md
+    title: "I q. 56"
+    sha256: 8aa785804761545b3087e0bb3383b44c11aa6821f8660923eedc1e0efcc0a7da
+    bytes: 13051
+  - path: 1-i-057.md
+    title: "I q. 57"
+    sha256: 9ecb17ec5fdd50a10ef79884d919a73862c2b6c58f57155bc4b27a46be795366
+    bytes: 23239
+  - path: 1-i-058.md
+    title: "I q. 58"
+    sha256: e4c69edc1f1edb6f864a1714faf374f96b73fd802417822274473a1b82bc47d1
+    bytes: 25407
+  - path: 1-i-059.md
+    title: "I q. 59"
+    sha256: 891543b04da9d46c06bb9aeded515bea32498aa4681613a186b2f4a19e1300dc
+    bytes: 15993
+  - path: 1-i-060.md
+    title: "I q. 60"
+    sha256: 2085fa34abad0c0f80802cb1b785ee245249c36f01b39b529aa4af5536effbf2
+    bytes: 20045
+  - path: 1-i-061.md
+    title: "I q. 61"
+    sha256: 1ca0e3c83b811e64e16fe1fd384e009215ed0feb01deed53b0e4303fbe10bcc1
+    bytes: 11149
+  - path: 1-i-062.md
+    title: "I q. 62"
+    sha256: 1a22b8006ad2a27e36e3ae7cdd534baf61efd3c2403dfabf7a1a850f910a87fb
+    bytes: 33190
+  - path: 1-i-063.md
+    title: "I q. 63"
+    sha256: be2cf91ef1fb83b9fcbf43789a2eb93734dd11812d20f6b345429c24ae2d129d
+    bytes: 37245
+  - path: 1-i-064.md
+    title: "I q. 64"
+    sha256: a079807627e9720c22e2cab3afa5dfa7a1b8df7766cc6be251feee40eee72fb4
+    bytes: 20365
+  - path: 1-i-065.md
+    title: "I q. 65"
+    sha256: e166a60eaccdd7c8a1ff74e121f7b38c8a6cfc7ab7099762d343a9f7638aa889
+    bytes: 19538
+  - path: 1-i-066.md
+    title: "I q. 66"
+    sha256: 94d904e121f9fa62037084d8991b871dff7147050a26e874fbaa5d14c9257db8
+    bytes: 25267
+  - path: 1-i-067.md
+    title: "I q. 67"
+    sha256: b5e510ae4334b061531a0a447691b7e53766ad0ca53750cfb498cb8938f0a37a
+    bytes: 17042
+  - path: 1-i-068.md
+    title: "I q. 68"
+    sha256: 901d742c4a7e723ef2d3b6d6fb68fcd9767c6be2a7a05a4359681978be84cff0
+    bytes: 21052
+  - path: 1-i-069.md
+    title: "I q. 69"
+    sha256: a3b866303f6d135600412de7ca14de246f3969d70beaf03e2ac62e846dd8772f
+    bytes: 12557
+  - path: 1-i-070.md
+    title: "I q. 70"
+    sha256: 67468ff3e2bdee40c1934b3675757cecce503f5c767308954d0e327c0d1c49e0
+    bytes: 18517
+  - path: 1-i-073.md
+    title: "I q. 73"
+    sha256: c4dc5080e1dfd72714e3e2fbe706ed03259878ead07715d1be9ad6fcf0879f6d
+    bytes: 11052
+  - path: 1-i-074.md
+    title: "I q. 74"
+    sha256: 8fa3df1bef2d308125a3429441c583d2a5d1414efb5ad35000f344c0a9fb3789
+    bytes: 18746
+  - path: 1-i-075.md
+    title: "I q. 75"
+    sha256: 406f039d889e78b7f65d2eb5754a02b8ad87d06b9210a0b063d30374a6fd8224
+    bytes: 32262
+  - path: 1-i-076.md
+    title: "I q. 76"
+    sha256: 32875d66d90fcf80eeaeb40f35ca38fd34e0da15c1180289aad8187950578382
+    bytes: 59040
+  - path: 1-i-077.md
+    title: "I q. 77"
+    sha256: e88eec88e668b60789006df533c10e2a5e5457538675007656d368128abc620e
+    bytes: 34057
+  - path: 1-i-078.md
+    title: "I q. 78"
+    sha256: e66be29dce436b6294c9b1ce857cd79ab6a516554fc6c56596b91a1852262f02
+    bytes: 28940
+  - path: 1-i-079.md
+    title: "I q. 79"
+    sha256: 2e43553579a98b264f10260dae45a4e77805bf4f44c0cef457ba79c18b6a9e5b
+    bytes: 57406
+  - path: 1-i-080.md
+    title: "I q. 80"
+    sha256: 483b2e1eaef14d4c3c5e5744ce881888e2e857c636ab821eee87932602e3f419
+    bytes: 7044
+  - path: 1-i-081.md
+    title: "I q. 81"
+    sha256: b6b71e44cd659894f44241f5f34cac42275b8dbda343d168998186a4a320c33f
+    bytes: 12541
+  - path: 1-i-082.md
+    title: "I q. 82"
+    sha256: c9effd60e7d0695d0cae6ca5f01a8f7f82b815b83d923480c9517f4909f7c1e4
+    bytes: 21666
+  - path: 1-i-083.md
+    title: "I q. 83"
+    sha256: 81de32d3e7fde988fdfffb1a98067dff362734d7b37f724c290090f2054daf67
+    bytes: 16109
+  - path: 1-i-084.md
+    title: "I q. 84"
+    sha256: e413a912cd0fe91a583b3fb417fab061b049f497106466507ffbd9df7adb2462
+    bytes: 46691
+  - path: 1-i-085.md
+    title: "I q. 85"
+    sha256: 8cf2a095cb4ef246195619a276dd7638a293f4de18abab1d8437e998789c896c
+    bytes: 45155
+  - path: 1-i-086.md
+    title: "I q. 86"
+    sha256: 2cbea40d171e684f45441b42ac07444951f61849a37eb2ea8b090e88d839e647
+    bytes: 15662
+  - path: 1-i-087.md
+    title: "I q. 87"
+    sha256: 0bcc47014cee267c64175baa36c76d4c72bff050d91df5b672af71bacbabf74c
+    bytes: 17778
+  - path: 1-i-088.md
+    title: "I q. 88"
+    sha256: 1dfd1beb46184f6b1e1625f802b7db9f84e4ebfcc0ada222334d4e010fcaa4e1
+    bytes: 18404
+  - path: 1-i-089.md
+    title: "I q. 89"
+    sha256: 9682368b2fa44538f39d9076a116ad28601e7ebfdc282c09478c4c455afadaf2
+    bytes: 32760
+  - path: 1-i-090.md
+    title: "I q. 90"
+    sha256: 4c4bd0b23bcc7111ee83b026ec42e4d34c8631a2ba5657047ff9fa93b344e597
+    bytes: 13601
+  - path: 1-i-091.md
+    title: "I q. 91"
+    sha256: de5b5fe13d41b368760b89d37a746140d6514e71941f6d224d9c4704fc10e0ad
+    bytes: 20292
+  - path: 1-i-092.md
+    title: "I q. 92"
+    sha256: 8b2a7a3c3852b35c83b111d2679eee740c07255bf5417248870f8864897286f9
+    bytes: 13721
+  - path: 1-i-093.md
+    title: "I q. 93"
+    sha256: 7459f1eb9f04d728babf20da9979f9ec14b05666b47807cbe0db916d9c230d89
+    bytes: 41777
+  - path: 1-i-094.md
+    title: "I q. 94"
+    sha256: 0ed20e34a164319de0c05f573e1a1a627bc0f9e9e2be83d62e9118e67bc07a8c
+    bytes: 19420
+  - path: 1-i-095.md
+    title: "I q. 95"
+    sha256: f43ca086f9f16aae120f1d96a8a6de779f3684878ca7b825c76938d5531959db
+    bytes: 17535
+  - path: 1-i-096.md
+    title: "I q. 96"
+    sha256: 95099342be6650720e130c3eed7b49e7e9219aff650c4d9b24675f1ed7ea43e9
+    bytes: 14277
+  - path: 1-i-097.md
+    title: "I q. 97"
+    sha256: c82562d02e36b3d867eef24c57315dedb287ce603f2099c89cdf9a2b281d466f
+    bytes: 14257
+  - path: 1-i-098.md
+    title: "I q. 98"
+    sha256: dd1bad675b8040273fdf340eba1372eea73657a32a0d8da4662241cb76b0926f
+    bytes: 10195
+  - path: 1-i-099.md
+    title: "I q. 99"
+    sha256: 6fd2dd28195d323359aca83e16826056f0e0e08a2263908a8a8f170dd3057fdd
+    bytes: 7167
+  - path: 1-i-100.md
+    title: "I q. 100"
+    sha256: 4769a60bec20294211f64b9ba48998e466eb93db007b6e225de147a3ee386be0
+    bytes: 6777
+  - path: 1-i-101.md
+    title: "I q. 101"
+    sha256: 02b2cc9f93cf230dededacb0961d39cf0ac65beaba887ae0d48bcc0090a530be
+    bytes: 5051
+  - path: 1-i-102.md
+    title: "I q. 102"
+    sha256: dfec1ba946d1eeeb9991d24f049a8e4bbf8f1b5cc0bdeb618abcc3e4739abfc0
+    bytes: 14528
+  - path: 1-i-103.md
+    title: "I q. 103"
+    sha256: 0a9d66765f30db10e41c2291b59404e46b5ec6c14d92f53eceae8ceafebc99f0
+    bytes: 26705
+  - path: 1-i-104.md
+    title: "I q. 104"
+    sha256: 35657aa36f0aa258375c9c4ea385c46408e85e8af03e0963348436a7ca420bc0
+    bytes: 18948
+  - path: 1-i-105.md
+    title: "I q. 105"
+    sha256: a6b9a72c6c03772f9972f6a72d7c33ee2f0937d40fdff55f53694ec63f879d8d
+    bytes: 28731
+  - path: 1-i-106.md
+    title: "I q. 106"
+    sha256: 38ab28ffc17dd4bb241c6250afa96a3c1486a8c3d8096a456bcfcc8ff0c32425
+    bytes: 16436
+  - path: 1-i-107.md
+    title: "I q. 107"
+    sha256: 9d6d09dee19e14eb2933cf24b19afbbf986de5af5b30482102083281e1687801
+    bytes: 14264
+  - path: 1-i-108.md
+    title: "I q. 108"
+    sha256: 28697d73328038c1eb8726451ede90c56191bd5da77a091d4985a541bc13101d
+    bytes: 41609
+  - path: 1-i-109.md
+    title: "I q. 109"
+    sha256: aea6b8e2d7e7a95ca3dd041106a823e516633d1f84f156e1f57f3e9c655f9b94
+    bytes: 10460
+  - path: 1-i-110.md
+    title: "I q. 110"
+    sha256: 526382e3ca714cac654ac273e30a15bd2234f07ba2387cdea689c1590254ce52
+    bytes: 16736
+  - path: 1-i-111.md
+    title: "I q. 111"
+    sha256: d3823111afe4ed2a6a90d0ad24acd1a6704a0819dbe1c251506427942f167421
+    bytes: 15075
+  - path: 1-i-112.md
+    title: "I q. 112"
+    sha256: 3e0a9715634dad6aad083d2ee565649b6f03b4697db59fb876380d24f778eed1
+    bytes: 17149
+  - path: 1-i-113.md
+    title: "I q. 113"
+    sha256: ac632bfa5bd27179811065a2f5dea824e8c6c6f71ef5a5449a35c97b95c4bd6d
+    bytes: 25481
+  - path: 1-i-114.md
+    title: "I q. 114"
+    sha256: 07430ff2a6251374aa1c6e1ba6f25c60dafcb22a61bef74b8fa653be826f3cae
+    bytes: 16185
+  - path: 1-i-115.md
+    title: "I q. 115"
+    sha256: 4aacd79c2e2497e58786656395daeb6507ad1211cb741ca079c798bf4fbc140e
+    bytes: 30978
+  - path: 1-i-116.md
+    title: "I q. 116"
+    sha256: c9d90a6d2636a091bbfe8cc383ddd5d85332890266b23da7d4e8505a9e5b567c
+    bytes: 12350
+  - path: 1-i-117.md
+    title: "I q. 117"
+    sha256: 5e2fb57308e5fa69054a7d3a74975c050021b614ddd0d288180db7898e00bcd4
+    bytes: 18563
+  - path: 1-i-118.md
+    title: "I q. 118"
+    sha256: 2381385f46044f44fa41ab31e9c3e94abd8c7ddfcbc6c649162b2e60b4181243
+    bytes: 18879
+  - path: 1-i-119.md
+    title: "I q. 119"
+    sha256: 332d8abfea3bcd6254774c7b605ab1a637fa297df0738131b9da24c33a5a0ab6
+    bytes: 18441
+  - path: 2-i-ii-001.md
+    title: "I-II q. 1"
+    sha256: ea7480d6870f47bc05731945b3d0eb8197d14bbbb6b3fd42c8b21c6d401ff32f
+    bytes: 27825
+  - path: 2-i-ii-002.md
+    title: "I-II q. 2"
+    sha256: 65ac619ae6c259b157cf851f0ab7c44e2954df1139adc84b766197cdd367a57d
+    bytes: 30433
+  - path: 2-i-ii-003.md
+    title: "I-II q. 3"
+    sha256: 76149f9f1789b80762c2ae12c169773b035f0378f2a4955377ecc39dc3e9153a
+    bytes: 32317
+  - path: 2-i-ii-004.md
+    title: "I-II q. 4"
+    sha256: 35f27c9fa6849e65efa6ca9aa773e3cd7902131fed26f8a8e872386c7cebdbf8
+    bytes: 30633
+  - path: 2-i-ii-005.md
+    title: "I-II q. 5"
+    sha256: 40bd535dbbf8a3e3cb491fac74b8414a56bbf5e4144e6cb8072203855d53769f
+    bytes: 31105
+  - path: 2-i-ii-006.md
+    title: "I-II q. 6"
+    sha256: 4c5de9d832ea7e654765c2f733234cdd993a60f44defdae703534c2c6865ab6e
+    bytes: 32023
+  - path: 2-i-ii-007.md
+    title: "I-II q. 7"
+    sha256: 3f158be8984a5375fb9271a4de678d0f2a06d3609d5572f9be32fcf854aee4d7
+    bytes: 13748
+  - path: 2-i-ii-008.md
+    title: "I-II q. 8"
+    sha256: 00002a9470b462792a5a51696ea24819187c51ec30fb612032a3053864282ce1
+    bytes: 11992
+  - path: 2-i-ii-009.md
+    title: "I-II q. 9"
+    sha256: 005224ae72c8e5c3343533bad90c9a19ab448657363d000f8145ef71f339ff02
+    bytes: 21437
+  - path: 2-i-ii-010.md
+    title: "I-II q. 10"
+    sha256: ad271ad025afb742276ca72abd2c488c2a216e179496dc3d8f182181bdf884f7
+    bytes: 15615
+  - path: 2-i-ii-011.md
+    title: "I-II q. 11"
+    sha256: b884ed5664575d19213902fa58b4dc1bb967150a04fa2959119c3c0ec5d255f6
+    bytes: 12333
+  - path: 2-i-ii-012.md
+    title: "I-II q. 12"
+    sha256: 5162ef6cc6732f7d454199506df293c2595c0bd8bb7dd139ddb5d00359c54817
+    bytes: 13839
+  - path: 2-i-ii-013.md
+    title: "I-II q. 13"
+    sha256: 3160aff4b5bfe30a3cc15ebc3cc85af919d9fed1b5600a8d7d7ab26905592181
+    bytes: 19524
+  - path: 2-i-ii-014.md
+    title: "I-II q. 14"
+    sha256: 7cc257c80211616279e2558fc2993493e29a84ab3158ae808c04636ed5ee9948
+    bytes: 16945
+  - path: 2-i-ii-015.md
+    title: "I-II q. 15"
+    sha256: f6a54517a14802c0d6c2be6e9405909566e68299e65e5469e84554e221205683
+    bytes: 11864
+  - path: 2-i-ii-016.md
+    title: "I-II q. 16"
+    sha256: 39614cb38703372e57e4d607a81c5fd3344e8a157373960a883742ee517874e6
+    bytes: 11183
+  - path: 2-i-ii-017.md
+    title: "I-II q. 17"
+    sha256: a8fc0d7c1689d68cb715b4cee651d0f6cd2128116bce0c78eb0e0c5412bd5fc8
+    bytes: 636
+  - path: 2-i-ii-018.md
+    title: "I-II q. 18"
+    sha256: 63c55f5357f2f069db85c3aaae659c2e15c72d8b513334efc1b9f6db86d62dae
+    bytes: 1400
+  - path: 2-i-ii-019.md
+    title: "I-II q. 19"
+    sha256: aeb98c71965ccbe21ad8d591b778852c34b3f963fe6618aa63570bffa8dec00c
+    bytes: 907
+  - path: 2-i-ii-020.md
+    title: "I-II q. 20"
+    sha256: 9a96b8a534990dcfd7167d129ea4cc42149f2e687111170f5266d2a2908785ed
+    bytes: 736
+  - path: 2-i-ii-021.md
+    title: "I-II q. 21"
+    sha256: c21cdab070d09df09596be3bf8e79b6f49643a13b2a92e6d979b262c8b16ebbd
+    bytes: 535
+  - path: 2-i-ii-022.md
+    title: "I-II q. 22"
+    sha256: 2a7e02de6bd42c2b35f2d9300d49d8bb88a031a6a59207e8a8959a5f1b1e83ad
+    bytes: 658
+  - path: 2-i-ii-023.md
+    title: "I-II q. 23"
+    sha256: 511176d19db78f1fb0e8b668d3b486da0689fae117e94ff27f834f5288733bcd
+    bytes: 577
+  - path: 2-i-ii-024.md
+    title: "I-II q. 24"
+    sha256: 242fe947b62c2533a81e88c76c6adac4e9624146a54b03dab4dafb46ad4cd85f
+    bytes: 504
+  - path: 2-i-ii-025.md
+    title: "I-II q. 25"
+    sha256: 21f392a7d9f46457d90bb8f815c299a54d47cb5096c3bfe331c3841e8860366a
+    bytes: 449
+  - path: 2-i-ii-026.md
+    title: "I-II q. 26"
+    sha256: 8619c369a785d02a7b884698a30e7327355144281bb1d381d29a502a328f3328
+    bytes: 12817
+  - path: 2-i-ii-027.md
+    title: "I-II q. 27"
+    sha256: 5ee3fd31dfdd2a68f54418d88c7753f2927ed10d68fac6af3107ab39891e95c8
+    bytes: 12607
+  - path: 2-i-ii-028.md
+    title: "I-II q. 28"
+    sha256: d3862b7caa34ef0c2623de7df48b1353493c30a7c29eda52dc1aca220ad6a748
+    bytes: 20008
+  - path: 2-i-ii-029.md
+    title: "I-II q. 29"
+    sha256: a6a9c273f902c7e19a6ae65a72d9eb4f12624f409bd35402ecdc1c2253dd82a1
+    bytes: 17481
+  - path: 2-i-ii-030.md
+    title: "I-II q. 30"
+    sha256: 4a855a5e1ef2f33dc18946184757b5ba54b699e8f8b870214d4701af919472ca
+    bytes: 14663
+  - path: 2-i-ii-031.md
+    title: "I-II q. 31"
+    sha256: 05e4da6a05fd3050fe3fdfc3429e384968c402122345beaa231929ddb2778332
+    bytes: 28676
+  - path: 2-i-ii-032.md
+    title: "I-II q. 32"
+    sha256: 78dab6536cc54a4ea07939a258b2adbfb4035399015114ba4267995d961366ac
+    bytes: 27646
+  - path: 2-i-ii-033.md
+    title: "I-II q. 33"
+    sha256: f0393b2b4da39c8f109d31901657802dcc8ebdb52c6a9fa25d08ee6552f71ec0
+    bytes: 13850
+  - path: 2-i-ii-034.md
+    title: "I-II q. 34"
+    sha256: 48ad0e6dbd8b12dcbaf9fdc0f7d885ab055d558bd604ab0a95f712bd1a3e60ca
+    bytes: 15736
+  - path: 2-i-ii-035.md
+    title: "I-II q. 35"
+    sha256: ac09da00b28f9efe184b28ac1add0a1d9343fc7b2d09a35dc7b20aeee4a1d7f5
+    bytes: 36221
+  - path: 2-i-ii-036.md
+    title: "I-II q. 36"
+    sha256: 7fc0bd003cf8fe514ebef1911bb0f03d1b06d5bb71c921c2968d2dd1b6c920da
+    bytes: 13115
+  - path: 2-i-ii-037.md
+    title: "I-II q. 37"
+    sha256: 8ab949591f5e265cb28dc61871a9ef986f56194e740029a4c3bdee406a38127e
+    bytes: 13368
+  - path: 2-i-ii-038.md
+    title: "I-II q. 38"
+    sha256: 3d78f630f3cf9397a9c58ca7e28132b6b61a8df2d8bc3700fd39bd3e92cf0f6a
+    bytes: 13540
+  - path: 2-i-ii-039.md
+    title: "I-II q. 39"
+    sha256: a8a9c59f8190c4ac8719969077b6c5d3c1ffb54c0fdaf9663b2f20392833746d
+    bytes: 12383
+  - path: 2-i-ii-040.md
+    title: "I-II q. 40"
+    sha256: 609ae44aa7741b7d5adf0897beb6683ad9f1354e7328faf270eb5d2fb5bcc16a
+    bytes: 22353
+  - path: 2-i-ii-041.md
+    title: "I-II q. 41"
+    sha256: a5dd201d62c1e0c7125499ab5f741e99a655396b56231ec0e3a99c2f9ad123b2
+    bytes: 13600
+  - path: 2-i-ii-042.md
+    title: "I-II q. 42"
+    sha256: ec7da739b12007232bf9817a07110fa080cf75d94ac140efe4791309e6a419e6
+    bytes: 17926
+  - path: 2-i-ii-043.md
+    title: "I-II q. 43"
+    sha256: b795c415cdd44446d430e43b3abb6d17657977d3df0eddea3ff5a84c8ac25cdb
+    bytes: 5988
+  - path: 2-i-ii-044.md
+    title: "I-II q. 44"
+    sha256: cabf064bebc44cef46c4ec1c740131d990c4958d01758735027e5648ea2c600a
+    bytes: 12974
+  - path: 2-i-ii-045.md
+    title: "I-II q. 45"
+    sha256: 14bb0b0162dc6c40a62520809ed343d882e69010bcd89128c703aafd43cf074a
+    bytes: 13081
+  - path: 2-i-ii-046.md
+    title: "I-II q. 46"
+    sha256: d3563b39e456a2b51efaf459b6b66d1382bf2327c6b0b04e2ce37590707fb1ff
+    bytes: 26065
+  - path: 2-i-ii-047.md
+    title: "I-II q. 47"
+    sha256: 2a9f9b84c5cabfce52af8f929ebcabb0bb14481f771ec00db4a32f4e87067e18
+    bytes: 13176
+  - path: 2-i-ii-048.md
+    title: "I-II q. 48"
+    sha256: 849ee1297003d092bcb9f430b8dde96a9e58efc87b3087f0ff67391cb594f5c2
+    bytes: 13776
+  - path: 2-i-ii-049.md
+    title: "I-II q. 49"
+    sha256: 621123df8eed6cd147ef5b79a6c0ba8988796a991e746a36936b1be49c1fc41d
+    bytes: 21151
+  - path: 2-i-ii-050.md
+    title: "I-II q. 50"
+    sha256: 21e672b180f135955b3c89f1648ff31eeacf0b41fe27ea7748ff3d36654f1947
+    bytes: 26794
+  - path: 2-i-ii-051.md
+    title: "I-II q. 51"
+    sha256: d7123e5a7ca1f6437ae2d9a8291a35188bb5f8f4eada730212e9e0d7b9b04e7c
+    bytes: 15991
+  - path: 2-i-ii-052.md
+    title: "I-II q. 52"
+    sha256: e96fc945459a6f0a8806d49cc33e8a9f9eab81101dd89f1c194d46cc7f7ed104
+    bytes: 16960
+  - path: 2-i-ii-053.md
+    title: "I-II q. 53"
+    sha256: cbeaa36b6e5d514c1948846755429e015d0a86c1c7ba7e2962a366191c95115b
+    bytes: 13487
+  - path: 2-i-ii-054.md
+    title: "I-II q. 54"
+    sha256: 2e47757a329e4adea60ba362648d0c4ab018fab53c8cf5b5be5297caa09c4e49
+    bytes: 14836
+  - path: 2-i-ii-055.md
+    title: "I-II q. 55"
+    sha256: 2734024a1b5773f518889e3797592676f90111ef953fa49748cd3f06e7893b08
+    bytes: 16285
+  - path: 2-i-ii-056.md
+    title: "I-II q. 56"
+    sha256: b15bf2885f2881629343c1121f9eaecafa369c0967107b943bb2d682557c7659
+    bytes: 22302
+  - path: 2-i-ii-057.md
+    title: "I-II q. 57"
+    sha256: 7a74052d875aa03a5dfc360c007d9d46f9fc5e5d5d4e7d2b8d384cc3249d4b1c
+    bytes: 25752
+  - path: 2-i-ii-058.md
+    title: "I-II q. 58"
+    sha256: ec139e7333001683f9c1f45de81c2f13fb9f57f5a5641a20838b631e7436cc6a
+    bytes: 20180
+  - path: 2-i-ii-059.md
+    title: "I-II q. 59"
+    sha256: d82d96eabe6b0287dd1af0a8c22eec8dc2b1c527b6e7459291d37cd5fff68983
+    bytes: 17993
+  - path: 2-i-ii-060.md
+    title: "I-II q. 60"
+    sha256: 0cd20db7618a69953f9fa1f83874192b4fd02190036cf0bd304a4ae2ebfc5d92
+    bytes: 22729
+  - path: 2-i-ii-061.md
+    title: "I-II q. 61"
+    sha256: e0f9f4ed9603f76fc2ed5bd0d8e4fbdea6775d4b2c73ae6f4040b20233b7276c
+    bytes: 21840
+  - path: 2-i-ii-062.md
+    title: "I-II q. 62"
+    sha256: 688942380fe23a6f06fabebdaa1d14e18a59a28cc97f04a3f111739780d615df
+    bytes: 13570
+  - path: 2-i-ii-063.md
+    title: "I-II q. 63"
+    sha256: deebc20a95dc832ee25a9b676c9d8988453457c6b0a6d2652f39986737fe5f99
+    bytes: 15561
+  - path: 2-i-ii-064.md
+    title: "I-II q. 64"
+    sha256: 1dfeb34c7f0fbe8d6207d70ae1474209c04d0fca4bdb0eeaf280ff40c62bcea6
+    bytes: 15393
+  - path: 2-i-ii-065.md
+    title: "I-II q. 65"
+    sha256: aad47bacd442737d2e4bae42ddca3a40be16de72485ab702a133cfb7c42a1aa6
+    bytes: 22756
+  - path: 2-i-ii-066.md
+    title: "I-II q. 66"
+    sha256: ad83a2c7a6032ef3ba86fac59a939471955eb36cbbda8d44fbad8d1e93192f26
+    bytes: 26913
+  - path: 2-i-ii-067.md
+    title: "I-II q. 67"
+    sha256: 98c8e483a186cffb40cd6d6e58f524b92f192c7c619a789639dddb7640ff5611
+    bytes: 26014
+  - path: 2-i-ii-068.md
+    title: "I-II q. 68"
+    sha256: 7a927c9b36c2170dc59abb11e19824feff94a1c8e6761f400ab3ed05812b1343
+    bytes: 39592
+  - path: 2-i-ii-069.md
+    title: "I-II q. 69"
+    sha256: 14ae4156587c2be4b0373dd9fb9cd609099c93ab3bae472dca6a9e3f917b44ba
+    bytes: 22174
+  - path: 2-i-ii-070.md
+    title: "I-II q. 70"
+    sha256: 19c5ec466dcc1bd552aad89bf4d3d25a633c888b2c47e00b7d2a4cb4f495b2a1
+    bytes: 16915
+  - path: 2-i-ii-071.md
+    title: "I-II q. 71"
+    sha256: 7d1eb9bffdf1c1ac7f91dac686418aaec00d58fe8dbb8a0936734a5362998881
+    bytes: 26058
+  - path: 2-i-ii-072.md
+    title: "I-II q. 72"
+    sha256: d6288e09ceb3cac9ab38a8386708301528cace480d2c12eca6504b611d9a81be
+    bytes: 35840
+  - path: 2-i-ii-073.md
+    title: "I-II q. 73"
+    sha256: 40ed11046ebd3ac56fae0b85af3ddb301ef8c0f766c149a0bcc87ded34ae5558
+    bytes: 41403
+  - path: 2-i-ii-074.md
+    title: "I-II q. 74"
+    sha256: b23f6d91e5cd4d352784c21a1b64c81069afbea39cffddf362416a1af8c15987
+    bytes: 38738
+  - path: 2-i-ii-075.md
+    title: "I-II q. 75"
+    sha256: 04577e236fc7364f0245151da1e90f4dd4769927af58df2c9d66f9b4782b5d65
+    bytes: 14286
+  - path: 2-i-ii-076.md
+    title: "I-II q. 76"
+    sha256: f052cf9898f4da9242f0321dc6335edbf6683a195667ad2d1cfd4a56e1cba2cb
+    bytes: 17498
+  - path: 2-i-ii-077.md
+    title: "I-II q. 77"
+    sha256: 05300c896f3618b82824777d3ac66a679bcd058bcba5f42e9c3e1bd89d328751
+    bytes: 32353
+  - path: 2-i-ii-078.md
+    title: "I-II q. 78"
+    sha256: e779f625ffc8ff7ecea7a41d0e30c033be12cce939297cb316cc29f88a4477d5
+    bytes: 16846
+  - path: 2-i-ii-079.md
+    title: "I-II q. 79"
+    sha256: 97973b99fb99143eda7d31a7a0f2e6c8e22f37993d37cb6d7e95e068bf96fbbf
+    bytes: 15052
+  - path: 2-i-ii-080.md
+    title: "I-II q. 80"
+    sha256: 06b6088cd8fa83c1ef640e7c58daa6d0b0630d63ab3d7d9bb857fcee4683610b
+    bytes: 14053
+  - path: 2-i-ii-081.md
+    title: "I-II q. 81"
+    sha256: 04041c85e2d744ad323e1efaccf7516598c09762b5bc187e3aee3c46ee5ea7e4
+    bytes: 20762
+  - path: 2-i-ii-082.md
+    title: "I-II q. 82"
+    sha256: 1e8344624b2b5af57c795319093ce69ecebf6f79a3cd61296260b6ae3e282b16
+    bytes: 13894
+  - path: 2-i-ii-083.md
+    title: "I-II q. 83"
+    sha256: 12483ffb48546785eda16922a95fcba24ec00dc5b456676d0b5e0a3205fff4c9
+    bytes: 14759
+  - path: 2-i-ii-084.md
+    title: "I-II q. 84"
+    sha256: e30e624a8bd6aae72536944622e7ea629a0a67070f1a53d5810d782c1d1c3ee7
+    bytes: 17479
+  - path: 2-i-ii-085.md
+    title: "I-II q. 85"
+    sha256: e3524d3df3e372d2dbd2f9c33e9a7934923bed1b92405a2f11a685d44c166c3c
+    bytes: 25413
+  - path: 2-i-ii-086.md
+    title: "I-II q. 86"
+    sha256: d798578823bc348f1981ea853fa5ca348b6e407d0299b1ae4d1df01817d94739
+    bytes: 6330
+  - path: 2-i-ii-087.md
+    title: "I-II q. 87"
+    sha256: 401667e4234dc466301e15542edf64a00ab2802efd2e83df6157bb1be91ca91c
+    bytes: 30443
+  - path: 2-i-ii-088.md
+    title: "I-II q. 88"
+    sha256: 10f959ddbbdd80b6a507de6d24608b58f576e56bda9d3b27b0f3dd8cc511faf2
+    bytes: 26281

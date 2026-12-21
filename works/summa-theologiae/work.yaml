@@ -1,0 +1,21 @@
+id: summa-theologiae
+kind: theology
+reference_scheme: units
+title:
+  la: Summa Theologiae
+  it: Somma teologica
+  en: Summa Theologiae
+description:
+  it: 'San Tommaso d’Aquino (1225-1274): la Somma teologica, in quattro parti (Prima, Prima della seconda, Seconda
+    della seconda, Terza) e il Supplemento; ogni articolo con le obiezioni, il «sed contra», la risposta e la soluzione
+    delle obiezioni.'
+  en: 'St Thomas Aquinas (1225-1274): the Summa Theologiae in its parts (First, First of the Second, Second of the
+    Second, Third) and the Supplement; every article with its objections, «sed contra», answer and replies to the
+    objections.'
+authors:
+- name: Thomas de Aquino
+  role: author
+date: 1265-1274
+editions:
+- language: la
+  id: wikisource
