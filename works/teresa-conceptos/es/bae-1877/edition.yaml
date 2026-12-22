@@ -19,5 +19,5 @@ direction: ltr
 files:
   - path: 1-capitulos-1-7.md
     title: "Capítulos 1-7"
-    sha256: eb1082f769d79323410d9d64997c04ef5b51b7d375f4e6e59e509632ba52984d
-    bytes: 89410
+    sha256: f06303adff3ae9f9914c3db7a50e62c8c8677dbef4731f0a9a9cf967d771b499
+    bytes: 89140

@@ -8,7 +8,9 @@ source:
   url: https://www.gutenberg.org/ebooks/8120
 source_ids:
   gutenberg: '8120'
-notes: 'The introduction of B. Zimmerman, the preface of the translator, the notes and the Relations printed after the Life are left out. The numbered paragraphs of the translator (§) are grouped under the paragraphs of the Spanish edition by their length: the grouping may be off by one paragraph in a few places.'
+notes: 'The introduction of B. Zimmerman, the preface of the translator, the notes and the Relations printed
+  after the Life are left out. The numbered paragraphs of the translator (§) are grouped under the paragraphs
+  of the Spanish edition by their length: the grouping may be off by one paragraph in a few places.'
 format: gdr-markdown/1
 direction: ltr
 files:
