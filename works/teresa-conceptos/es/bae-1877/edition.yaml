@@ -1,0 +1,23 @@
+language: es
+id: bae-1877
+title: Conceptos del amor de Dios
+copyright: Public domain (text of St Teresa of Jesus, 1515-1582; edition of Vicente de la Fuente, 1861,
+  reprinted 1877).
+license: LicenseRef-PublicDomain
+source:
+  title: archive.org, OCR of three scans of Biblioteca de Autores Españoles, vol. 53, Escritos de Santa
+    Teresa (Madrid, Rivadeneyra, 1861 and 1877)
+  url: https://archive.org/details/bibliotecadeauto53madruoft
+source_ids:
+  archive.org: bibliotecadeauto53madruoft, escritosdesanta01fuengoog, escritosdesanta00jesgoog
+notes: 'Text of the edition of Vicente de la Fuente (spelling of the autographs, as printed in 1877).
+  The editor''s notes, variants and introductions are left out. Text established by a word-by-word vote
+  of the OCR of three scans; OCR errors remain (about a few words in a thousand). Units: the paragraphs
+  of the edition; the summary of each chapter precedes its units.'
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 1-capitulos-1-7.md
+    title: "Capítulos 1-7"
+    sha256: eb1082f769d79323410d9d64997c04ef5b51b7d375f4e6e59e509632ba52984d
+    bytes: 89410

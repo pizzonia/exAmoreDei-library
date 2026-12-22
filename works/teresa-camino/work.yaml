@@ -1,0 +1,19 @@
+id: teresa-camino
+kind: spiritual
+reference_scheme: units
+title:
+  it: Cammino di perfezione
+  es: Camino de perfección
+  en: The Way of Perfection
+description:
+  it: 'Santa Teresa di Gesù (1515-1582): insegnamenti sull''orazione alle monache di San Giuseppe di Avila,
+    con il commento del Padre nostro.'
+  en: 'St Teresa of Jesus (1515-1582): teachings on prayer for the nuns of St Joseph''s at Avila, with
+    a commentary on the Our Father.'
+authors:
+- name: Teresa de Jesús
+  role: author
+date: '1566'
+editions:
+- language: es
+  id: bae-1877

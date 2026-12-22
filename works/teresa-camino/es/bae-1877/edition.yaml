@@ -1,0 +1,51 @@
+language: es
+id: bae-1877
+title: Camino de perfección
+copyright: Public domain (text of St Teresa of Jesus, 1515-1582; edition of Vicente de la Fuente, 1861,
+  reprinted 1877).
+license: LicenseRef-PublicDomain
+source:
+  title: archive.org, OCR of three scans of Biblioteca de Autores Españoles, vol. 53, Escritos de Santa
+    Teresa (Madrid, Rivadeneyra, 1861 and 1877)
+  url: https://archive.org/details/bibliotecadeauto53madruoft
+source_ids:
+  archive.org: bibliotecadeauto53madruoft, escritosdesanta01fuengoog, escritosdesanta00jesgoog
+notes: 'Text of the edition of Vicente de la Fuente (spelling of the autographs, as printed in 1877).
+  The editor''s notes, variants and introductions are left out. Text established by a word-by-word vote
+  of the OCR of three scans; OCR errors remain (about a few words in a thousand). Units: the paragraphs
+  of the edition; the summary of each chapter precedes its units.'
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 1-capitulos-1-10.md
+    title: "Capítulos 1-10"
+    sha256: 3adf66c2b0ccf3b5abef89fffc8590890095e740958520a2269a530e14a2c1d4
+    bytes: 56523
+  - path: 2-capitulos-11-20.md
+    title: "Capítulos 11-20"
+    sha256: 43296aae79328fc7ab574fbde606307e62621ac8e9b3550f67281dda9272cab8
+    bytes: 36654
+  - path: 3-capitulos-21-30.md
+    title: "Capítulos 21-30"
+    sha256: 39806bfb2adfce31a4b09388029ff3e6e133b2cb2150bab21310013c39363ed5
+    bytes: 41980
+  - path: 4-capitulos-31-40.md
+    title: "Capítulos 31-40"
+    sha256: f6ce5dfa44fbcedbb71f5e05ce3abcd3dee04337b6ffc1993f714892e9051d3c
+    bytes: 39237
+  - path: 5-capitulos-41-50.md
+    title: "Capítulos 41-50"
+    sha256: 8fce33ebc5165e9ce6a8c6f93eaf40f36d5023a852a7880847d98c306afa86a8
+    bytes: 31648
+  - path: 6-capitulos-51-60.md
+    title: "Capítulos 51-60"
+    sha256: c2c8d3f53b60627b9920c5de6db82147e3bcc125b996546b342abb1264b9cd4a
+    bytes: 40591
+  - path: 7-capitulos-61-70.md
+    title: "Capítulos 61-70"
+    sha256: 6d3f76c2b1a56fafb9070bba921aacf713584774941d8a56fff7726d82728138
+    bytes: 48472
+  - path: 8-capitulos-71-76.md
+    title: "Capítulos 71-76"
+    sha256: 216aa6b42504fe666cc29f6124385e9f1e324856ab6e87d58c462c3606e80457
+    bytes: 23390

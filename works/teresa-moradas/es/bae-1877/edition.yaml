@@ -1,0 +1,47 @@
+language: es
+id: bae-1877
+title: Las moradas o Castillo interior
+copyright: Public domain (text of St Teresa of Jesus, 1515-1582; edition of Vicente de la Fuente, 1861,
+  reprinted 1877).
+license: LicenseRef-PublicDomain
+source:
+  title: archive.org, OCR of three scans of Biblioteca de Autores Españoles, vol. 53, Escritos de Santa
+    Teresa (Madrid, Rivadeneyra, 1861 and 1877)
+  url: https://archive.org/details/bibliotecadeauto53madruoft
+source_ids:
+  archive.org: bibliotecadeauto53madruoft, escritosdesanta01fuengoog, escritosdesanta00jesgoog
+notes: 'Text of the edition of Vicente de la Fuente (spelling of the autographs, as printed in 1877).
+  The editor''s notes, variants and introductions are left out. Text established by a word-by-word vote
+  of the OCR of three scans; OCR errors remain (about a few words in a thousand). Units: the paragraphs
+  of the edition; the summary of each chapter precedes its units.'
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 1-moradas.md
+    title: "Moradas primeras"
+    sha256: 1b5856eb9a40bc2ed016ad33276d3ec5e8cd606099dbabd4405fdb8265e042ee
+    bytes: 29492
+  - path: 2-moradas.md
+    title: "Moradas segundas"
+    sha256: f11f69f4981909c5ab76168becce2bd4b139ae50307e44e3d384f66d83511537
+    bytes: 13196
+  - path: 3-moradas.md
+    title: "Moradas terceras"
+    sha256: ae00fca723c70e2e4f50f1cfa4fca82b9f52c456da88377307381fd977671cf7
+    bytes: 22715
+  - path: 4-moradas.md
+    title: "Moradas cuartas"
+    sha256: 55534ed71ed61ba874e476474d044da20cf12c6b08b6be11a92f27f3bf99f037
+    bytes: 36473
+  - path: 5-moradas.md
+    title: "Moradas quintas"
+    sha256: 3920b7624ba17d61a52c0e9ddc3fb0fb6467d7fc10279872142dc28add82a430
+    bytes: 45949
+  - path: 6-moradas.md
+    title: "Moradas sextas"
+    sha256: 54bef53f28a20130da95c7de0471c6753d9d892cabe8c48871cd6b92830c683b
+    bytes: 130063
+  - path: 7-moradas.md
+    title: "Moradas séptimas"
+    sha256: 74dc117c1cb5bff947a08d96acedd3c6f2b6d3405a21e2a62f233c193aaa17c6
+    bytes: 48741

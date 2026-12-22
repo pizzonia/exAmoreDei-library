@@ -1,0 +1,18 @@
+id: teresa-moradas
+kind: spiritual
+reference_scheme: units
+title:
+  it: Il castello interiore (Le mansioni)
+  es: Las moradas o Castillo interior
+  en: The Interior Castle (The Mansions)
+description:
+  it: 'Santa Teresa di Gesù (1515-1582): le sette mansioni dell''anima nel cammino verso l''unione con
+    Dio (1577).'
+  en: 'St Teresa of Jesus (1515-1582): the seven mansions of the soul on the way to union with God (1577).'
+authors:
+- name: Teresa de Jesús
+  role: author
+date: '1577'
+editions:
+- language: es
+  id: bae-1877

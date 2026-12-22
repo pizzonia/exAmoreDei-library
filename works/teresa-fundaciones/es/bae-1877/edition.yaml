@@ -1,0 +1,35 @@
+language: es
+id: bae-1877
+title: Libro de las fundaciones
+copyright: Public domain (text of St Teresa of Jesus, 1515-1582; edition of Vicente de la Fuente, 1861,
+  reprinted 1877).
+license: LicenseRef-PublicDomain
+source:
+  title: archive.org, OCR of three scans of Biblioteca de Autores Españoles, vol. 53, Escritos de Santa
+    Teresa (Madrid, Rivadeneyra, 1861 and 1877)
+  url: https://archive.org/details/bibliotecadeauto53madruoft
+source_ids:
+  archive.org: bibliotecadeauto53madruoft, escritosdesanta01fuengoog, escritosdesanta00jesgoog
+notes: 'Text of the edition of Vicente de la Fuente (spelling of the autographs, as printed in 1877).
+  The editor''s notes, variants and introductions are left out. Text established by a word-by-word vote
+  of the OCR of three scans; OCR errors remain (about a few words in a thousand). Units: the paragraphs
+  of the edition; the summary of each chapter precedes its units.'
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 1-capitulos-1-10.md
+    title: "Capítulos 1-10"
+    sha256: b6c2bdd0159a3ea741198ecb4f59fde88541d7c7a736d81b72d5384fc813682a
+    bytes: 111356
+  - path: 2-capitulos-11-20.md
+    title: "Capítulos 11-20"
+    sha256: 289ef1dbdb596728a34852b3704c7fbb1b53736736d1f8d5eb5c25bbd609625e
+    bytes: 104586
+  - path: 3-capitulos-21-30.md
+    title: "Capítulos 21-30"
+    sha256: 15971c987fea040fa3e7df2f33b1f5b5a720b65fcd2e4711b4f836d7a1b8defd
+    bytes: 164071
+  - path: 4-capitulo-31.md
+    title: "Capítulo 31"
+    sha256: 872e8387b30ce2fdc634d95f81c0803184c3e37455739b07df12b7ec30f08fb1
+    bytes: 45868

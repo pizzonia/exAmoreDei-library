@@ -1,0 +1,30 @@
+language: en
+id: lewis-1904
+title: The Life of St. Teresa of Jesus
+copyright: Public domain (translation by David Lewis, 1870; third edition, London, Thomas Baker, 1904).
+license: LicenseRef-PublicDomain
+source:
+  title: Project Gutenberg, eBook 8120 (transcription of the third edition)
+  url: https://www.gutenberg.org/ebooks/8120
+source_ids:
+  gutenberg: '8120'
+notes: 'The introduction of B. Zimmerman, the preface of the translator, the notes and the Relations printed after the Life are left out. The numbered paragraphs of the translator (§) are grouped under the paragraphs of the Spanish edition by their length: the grouping may be off by one paragraph in a few places.'
+format: gdr-markdown/1
+direction: ltr
+files:
+  - path: 1-capitulos-1-10.md
+    title: "Chapters 1-10"
+    sha256: ef37442665222eea928bae44332dca1d24186b1d6c5baa5c12e2ac08086b414d
+    bytes: 132411
+  - path: 2-capitulos-11-20.md
+    title: "Chapters 11-20"
+    sha256: fb6e81da10c8f507476c4e2e58055900977c06fb0cbee11d68eae31074661c10
+    bytes: 176410
+  - path: 3-capitulos-21-30.md
+    title: "Chapters 21-30"
+    sha256: d50ffdbebf1fa109f6c1eae90bb7f8d2eaef356fabf4d26a2d0d0d5e8007b3ae
+    bytes: 184885
+  - path: 4-capitulos-31-40.md
+    title: "Chapters 31-40"
+    sha256: 07616f8c43f274593fdef86159970cb892fbd8eef065745dc6a050514c477233
+    bytes: 233622
