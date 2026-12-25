@@ -1,0 +1,21 @@
+id: scintillae-ignatianae
+kind: spiritual
+reference_scheme: units
+title:
+  la: Scintillae Ignatianae
+  it: Scintille ignaziane
+  en: Ignatian Sparks
+description:
+  la: "Sancti Ignatii de Loyola apophthegmata sacra per singulos anni dies distributa et ulteriori
+    consideratione proposita."
+  it: "I detti di sant'Ignazio di Loyola, uno per ogni giorno dell'anno, con una breve considerazione, raccolti
+    da Gabriel Hevenesi SJ (1656–1715). Le unità sono i giorni di ogni mese."
+  en: "The sayings of St Ignatius of Loyola, one for each day of the year, with a short consideration, gathered
+    by Gabriel Hevenesi SJ (1656–1715). The units are the days of each month."
+authors:
+- name: Gabriel Hevenesi
+  role: author
+date: "1705"
+editions:
+- language: la
+  id: wratislavia-1757
