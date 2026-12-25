@@ -331,3 +331,33 @@ Documento aliena vitia sint ad cautelam, non incitamento ad sequelam. Qui malis 
 [28]{.v} *Mensura profectus ex vultu, gestibus, naturæ facilitate, aut amore solitudinis malè sumitur, cùm à vi, quam sibi quisque infert, sit desumenda* S Ig ap. Maff.
 
 Ignava sanctitas est, quæ laudem captat ex iis, quæ plùs stupor quidam naturæ, quàm virtus operatur. Nisi tu etiam lignum sanctum esse dicas, quod nec ira unquam, nec libidine commovetur.
+
+An et quam actio quævis laudem mereatur, illud sit argumento, quantum sibi quisque operans vim quamque e sincero motivo inferat. Arduitas hic pretium facit.
+
+Quosdam non malos esse pura felicitas, immo casus est, quod in mala vel exempla vel occasiones non venerint; has experti evasissent pessimi. Qui non tentatur, quid scit (Sir 34, 9)?
+
+Nulla speretur sine certamine corona. Solitudinis et silentii nativus amor, hominum fuga usque adeo ad virtutem non assurgit, ut inter morositatis vitia potius censenda veniat.
+
+## XXIX. Junii
+
+[29]{.v} *Quanto utilior est ferventis conversatio cum externis, si bona sit, tanto damnosior est, si dissoluta sit.* S. Ignatius ap. Nolarc.
+
+Solis maculæ aut lunæ deliquia palam sunt omnibus: sic late diffunditur scandalum, quod venit ab eo, quem vocationis altitudo terris altiorem evexit in sublime.
+
+Væ homini illi, per quem venit scandalum (Mt 18, 7)! Plurium conatus vix restituit, quod pravum unius exemplum corrupit. In oculis, lingua et manibus quisque totius ordinis honorem circumfert vel dissipat.
+
+Ab uno vulgus ducit ad omnes argumentum, mala quidem dialectica, interim tamen perfrequenti. Judicia hominum quanto in malum proniora, tanto majorem suadent cautelam iis, quos populus omnis observat.
+
+Sal, quo condiendus erat populus, si corrumpatur, ad quid valet, nisi ut mittatur foras (Mt 5, 13)? Præstat, ut unus homo quam tota gens pereat (Io 11, 50).
+
+## XXX. Junii
+
+[30]{.v} *Magna in proficiendo utilitas est amicum habuisse, cui defectuum tuorum te monere sit indultum.* S. Ignatius in comp. vitæ.
+
+Ut vultum, sic suum quisque cultum et mores non cernit vel non satis sincere discernit; alio hic opus est oculo, qui te, qui tua in censuram vocet.
+
+Velle semper laudari aut credere, nihil in se nota vel censura dignum reperiri grandis est arrogantia. Qui dicit, se sine peccato esse, mendax est (cfr. 1 Io 1, 8. 10). Quanto pauciores advertis, tanto plures alis defectus.
+
+Si de macula in vultu, de plica minus ordinata in veste monitus inter gratias reponis, cur ægre feras in iis admoneri, quæ plus officiunt, latius nocent?
+
+Plus amat, qui quod sequius est monet, quam qui laudat; hic adulator, ille amator est. Bonum te vult, vult laudem te et amorem omnium promereri. Inter benefactores computa, qui tui sic curam gerunt.

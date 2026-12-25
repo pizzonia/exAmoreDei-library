@@ -1,20 +1,28 @@
 language: la
 id: wratislavia-1757
-title: "Scintillæ Ignatianæ (Wratislaviæ, 1757)"
+title: "Scintillæ Ignatianæ (Wratislaviæ, 1757; Ratisbonæ, 1919)"
 format: gdr-markdown/1
 direction: ltr
-copyright: "Public domain (Gabriel Hevenesi, 1656-1715; reprint of 1757)."
+copyright: "Public domain (Gabriel Hevenesi, 1656-1715; reprint of 1757 and edition of 1919)."
 license: CC0-1.0
 source:
-  title: "Scintillæ Ignatianæ, reimpressa Wratislaviæ typis Academicis 1757; scan of the Jagiellonian Library
-    (Biblioteka Jagiellońska), on archive.org"
+  title: "1 January - 28 June: Scintillæ Ignatianæ, reimpressa Wratislaviæ typis Academicis 1757, scan of the
+    Jagiellonian Library (Biblioteka Jagiellońska) on archive.org. 28 June - 31 December: Scintillae ignatianae
+    sive S. Ignatii de Loyola sententiae et effata sacra, Ratisbonae, Pustet, 1919, scan of the Universitäts-
+    und Landesbibliothek Tirol (ulb-digital.uibk.ac.at/content/structure/45381, Public Domain Mark)"
   url: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR021835
-notes: "Converted by gitdocread tools/import/scintillae.py. The text is read on the scan (the OCR, Tesseract,
-  served only to find the days): sayings, sources and considerations as printed, misprints included; the
-  long s written s, drop capitals normalised; some full stops that did not print and some dots missing in
-  the sources are added; letters hidden by stains or missing in the print are in brackets. The copy of the
-  scan ends at page 150: only the days from 1 January to 28 June, whose consideration breaks off.
-  Left out: the title page and the dedication to St Ignatius. Units are the days of each month (division)."
+notes: "Converted by gitdocread tools/import/scintillae.py and scintillae_1919.py. The text is read on the
+  scans (the OCR, Tesseract, served only to find the days and as a draft). The scan of 1757 ends at page 150,
+  in the consideration of 28 June: the days from 1 January to 28 June are from 1757, the rest of the
+  consideration of 28 June and the days from 29 June to 31 December from 1919. 1757: sayings, sources and
+  considerations as printed, misprints included; the long s written s, drop capitals normalised; some full
+  stops that did not print and some dots missing in the sources are added; letters hidden by stains or
+  missing in the print are in brackets (the edition of 1919 confirms them). Where 1919 corrects the print of
+  1757: 6 January utilitatem (1919: vilitatem), 21 January justitia (justitiæ), 24 April Ità (Ira), 18 May
+  impendadatur (impendatur), 15 June tonatur (conatur), 24 June telis (talis). 1919: as printed, with its
+  spelling (no accents, et for &) and the editor's references to Scripture in brackets; the sources name
+  S. Ignatius in full. Left out: the title pages, the dedication of 1757, the preface of the editor of 1919,
+  the sayings of St Philip Neri and the index of 1919. Units are the days of each month (division)."
 files:
   - path: 01-januarius.md
     title: "Januarius"
@@ -38,5 +46,29 @@ files:
     bytes: 28358
   - path: 06-junius.md
     title: "Junius"
-    sha256: f6ece47a66e6ae032e0e0f623a32484dece38cdef43ec7905bf63d76343211b4
-    bytes: 24485
+    sha256: 884218ae8ad339c2b135698a93d983ea823c166fe9377e345577a2429bcbe303
+    bytes: 26778
+  - path: 07-julius.md
+    title: "Julius"
+    sha256: ad6cad122f1facbac5ca251aecd480884b2c7324dea9c31ea5c48eae38633650
+    bytes: 28411
+  - path: 08-augustus.md
+    title: "Augustus"
+    sha256: eda47415ca4ca978a7b91efa595dbd30bc0c7710435e75386e5139efdccc6029
+    bytes: 29685
+  - path: 09-september.md
+    title: "September"
+    sha256: 284295e4c79032e169bf65cf7277abb6530891219b22f0b05a13e07282d47d75
+    bytes: 27750
+  - path: 10-october.md
+    title: "October"
+    sha256: 8e8d202f00332eb6b9729cb45a2b6c8a6bb715eadcbf515e360eca31c83fbb83
+    bytes: 29534
+  - path: 11-november.md
+    title: "November"
+    sha256: c4c61e6d3a85e3ea9972eea49c70284618d2e0262fd8356fa326127603695e33
+    bytes: 29457
+  - path: 12-december.md
+    title: "December"
+    sha256: 79eecbf1c617cf7ffc976af62f60525c115d514d804177352a5874a8ff9fb330
+    bytes: 31080
