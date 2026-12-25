@@ -6,9 +6,9 @@ title: "Majus"
 
 ## I. Maji
 
-[1]{.v} *In ferendo de legendis rebus judicio, hære dum non est in fuco, quem præferunt, sed profpiciendun, quò desinant.* S. 1g. apud
+[1]{.v} *In ferendo de legendis rebus judicio, hærendum non est in fuco, quem præferunt, sed prospiciendum, quò desinant.* S. Ig. apud Nolar.
 
-Nolar. Rrant, qui nouà fineincipiunt. Exitium
+Erant, qui nouà fineincipiunt. Exitium
 
 citiùs, quàm exitum allatura sunt negotia, quæ sine matura deliberatione ex impes tu sunt'inthoata. Hæc quidem ubique, in salutis tamen negotio, ubi æternus error est, maxime necessaria.
 
@@ -18,7 +18,7 @@ Oculum sceptro præfixum tutò sequuntur populi: nos. in manibus & pedibus: ocul
 
 ## II. Maji
 
-[2]{.v} *Duplici nos via instituit. Deus, yná per seque quia occulta, 1deosgnota, alterá instrui per mm mit,* S. 1g. apud Bartl, f, 22.
+[2]{.v} *Duplici nos via instituit Deus, unâ per se, quæ quia occulta, ideo ignota, alterâ instrui per hominem sinit.* S. Ig. apud Bart. l. 1 f. 22.
 
 spinis, ità difficultatibus plena est ad cœlum via; felix, qui hic perit um uaé us est ducem, sinè hoc facitis descensus aver. ui, pronum est. præcipitium. iN
 
@@ -30,7 +30,7 @@ Cum simplicibus sermocinatio: ejts. Que ambulant in mirabilibus supra se, non {p
 
 ## III. Maji
 
-[3]{.v} *Praftat beatitudinis incertum vivere, c5 Dee interim, ac proximorum at uti serviret Am certum ejusdem gloria statio TOTIS* S. Ignat. apud Biderm.
+[3]{.v} *Præstat beatitudinis incertum vivere, & Deo interim, ac proximorum saluti servire, quàm certum ejusdem gloriæ statim mori.* S. Ignat apud Biderm. l. 2. c 3.
 
 A FA Genus Dei fruitione gelis nescivit A I afcefis, nunc hâc ipsà foblimius didicit aliquid: Deo, & proximo servire. Amare quidem Deum, eóque frui, nobis dulcius, propter illum laborare, illi gratis est.
 
@@ -54,9 +54,9 @@ A 108: SOINTILLÆ tiplicare? Quanta solatii #te tui feges, pluxinios conatu suo 
 
 ## IV. Maji
 
-[4]{.v} *In rebus humanis minds ac curarè reu sari, jre forsan ignoperit quispiam, at inmov, zai. Deo ferire: neglipenter dd vero nullo. pacto ferendiin efti* S. Ignat, apud Maff,
+[4]{.v} *In rebus humanis minùs accuratè versari, jure forsan ignoverit quispiam, at immortali Deo servire negligenter, id verò nullo pacto ferendum est.* S. Ignat. apud Maff. l. 2. c. 3.
 
-I. 2. c... i Onum, nisi bene fiat, boni nomen amit-
+i Onum, nisi bene fiat, boni nomen amit-
 
 tit & pretium; Majestatis immensæ non tam cultorem, quàm irriforem se ostendit, qui opera ei propria,; vel ejus causa suscepta ob iter facit, Princip:s sæculi quam rere. tentet sibi ferviri exigunt 1 Maximus rerum etiam optimatum hostis Bcorruptor-est, long us usus, -Quod sæpe sit, abit in consuetudinem; hac sociam trahit negligentiam. Præstat. rem sanctam iure te mittere; quam non sancté tractare,
 
@@ -66,11 +66,9 @@ Seminamns mulm, & me rimus parum, quia unita, sed ofcitanter agimus, "Gratius De
 
 ## V. Maji
 
-[5]{.v} *Deus perfpican trapezita, magis ab operibus,*
+[5]{.v} *Deus perspicax trapezita, magìs ab operibus, quàm à verbis amorem æstimat.* S. Ignat. in contempl de amore Dei.
 
-quam verbis amorem aftimat. §. Ignat.’ incontempl de amore Dei. A sinè opere, arbor foliis plena est,
-
-sed sinè fruétu, jactantiam' habet, non emolumentum; Opera loquuntur amorem, non verba; habent illa linguam suam, habent etiam, bar tacente, facundiam.
+A sinè opere, arbor foliis plena est, sed sinè fruétu, jactantiam' habet, non emolumentum; Opera loquuntur amorem, non verba; habent illa linguam suam, habent etiam, bar tacente, facundiam.
 
 Una lingua, duæ manus nobis à natura obtigere: plus nempe agere; quàm loqui nos voluit,. Mortua vox sinè opere,. Universa sinè ainiøre nihil valent, Amor sedem non in’ ore, sed in corde fixit. ii
 
@@ -80,17 +78,17 @@ Nuúcleus donorum animus est; illud solùm &octo acceptum, quod ille, non quod m
 
 ## VI. Maji
 
-[6]{.v} *Tria sunt indubia Religiose domús ritè ini iudicia iudicia: si claufura, si munditia. si Zex silentii ex aérè observetur.* S. Ig, apud
+[6]{.v} *Tria sunt indubia Religiosæ domûs ritè institutæ indicia: si clausura, si munditia, si lex silentii exactè observetur.* S. Ig. apud Lancic. opusc. 5. c. 4.
 
-Lancie. opufe. 5, c. 4.! i E Qu lot SCEN TFERÆ (QU promifcuè omnibus pater aécaffus,: tusbasillèc,cleti, sordes inferri fanst quietis. perturbari, -est ia, propatulo; Urbs siné custodia hostium est. suorum, iudi-, brium; adai: dat
+i E Qu lot SCEN TFERÆ (QU promifcuè omnibus pater aécaffus,: tusbasillèc,cleti, sordes inferri fanst quietis. perturbari, -est ia, propatulo; Urbs siné custodia hostium est. suorum, iudi-, brium; adai: dat
 
 Munditia; virtus Angelica, odit inquinamentum, nec id solum in anima, sed & uiis, quæ sub manus& sub oculos cadunt, Exte. rior hæc interioris. uota est, & animi, ad in-. genuitatem educati character Lex silentii legum: omnium. est comper. ditm; ubi. (everior illius-observantia folidiorillicvirtus, major ædificatio Ubi mi. uùs verborum, ibi piis prudentia, tam, sanE&æ, quàm profane.. Fa
 
 ## VII. Maji
 
-[7]{.v} *Contra dA vitium. capefenda sunt arma, quo, 10£e præcipuè urgeri sentis. nec antè. canendum receptui, quam illud, Deo, duce, debet ndaveris.. S. Wgnat; apod;* Maff, 1.5, c.r;
+[7]{.v} *Contra id vitium capessenda sunt arma, quo te præcipuè urgeri sentis, nec antè canendum receptui, quàm illud, Deo duce, debellaveris.* S Ignat. apud Maff. l. 3. c. 1
 
-E long us; ità inanis labor est, folia eat: pete; vel minutatim noxia: arboris ra. mos præcidere, etiam putata revirefcet, nisi ea penitus evellatur... Securis applicanda radici, unde maálumomne:progerminat.
+c.r; "E long us; ità inanis labor est, folia eat: pete; vel minutatim noxia: arboris ra. mos præcidere, etiam putata revirefcet, nisi ea penitus evellatur... Securis applicanda radici, unde maálumomne:progerminat.
 
 Implacabile debet bellum, intercedere. te inter & vitiumilluid;quod tam diu calcaneo tuo’ insidiabitur quamdiu vita supererit, Non morietur hostis ille, nisì te mortuo Ue ille semper in armis, ità tu semper esto in vigilia, ConContra niútta simul vitia decertare, est omribus indulgere. "Nec Hercules contra duos. Uiiuay defigandum: est; quod in singulare: certainen deligas, altas nullum vinces. u
 
@@ -98,9 +96,9 @@ Ut capite succiso membra omnia concidunt: sublato duce dissipatur exercitiis it�
 
 ## VIII. Maji
 
-[8]{.v} *Duisquis occulte improbus eos inter v'tamteUgit, qui probitate deleantur, multà illic: Zempore durare non potest,* S. Ignat, apud Bar tot.
+[8]{.v} *Quisquis occultè improbus eos inter vitam degit, qui probitate delectantur, multò illic tempore durare non potest.* S. Ignat. apud Bartol. l. 4 § 37.
 
-§37. HS9 RUR V^“ sepulchris dealbatis, quæ candida ut
+Es9 RUR V^“ sepulchris dealbatis, quæ candida ut
 
 forìs colorem nientiuntir, intus plena putredine. Hypocritam nemo diligit, non bono, quia societatem humanam tollit; non Deus, quia veritas est: N
 
@@ -114,11 +112,9 @@ Deus non fallitur, rimatur intima. Frit‘sita sunt tenebræ, & latibula, oculus
 
 ## IX. Maji
 
-[9]{.v} *Luem ira vexat intemperies, malè se aliorum*
+[9]{.v} *Quem iræ vexat intemperies, malè se aliorum consuetudini subtrahit: hæc enim vitia non fugiendo, sed resistendo vincuntur.* S. Ignat. in Exer.
 
-consuetudini subtrahit: hac enim vitia u01 fugiendo, sed resistendo vincuntur, S.
-
-Tgnat, in Exer, i pe malum, non aufertur, quam diu
+i pe malum, non aufertur, quam diu
 
 iræ jura non dictat ratio; sub-hujus ii. la jugum mitti debet, secus: te føbjugabit, Quàm diu vel ei utilia glifcit, pronum est incendium timere.:
 
@@ -130,9 +126,9 @@ Quamdiu vivet hydra hæc domestica, tutúsnon vives à vulnere, adimendz sunt ei
 
 ## X. Maji
 
-[10]{.v} *Mulierum,etiam earumque spirituales sunt, vitanda fauiliavitas, quarum à con saa; je dine vel sumas sequitur, vel flamma!* S. 1g
+[10]{.v} *Mulierum, etiam earum, quæ spirituales sunt, vitanda familiaritas, quarum è consuetudine vel fumus sequitur, vel flamma.* S. Ig. apud Bartol l. 4
 
-apud, Bar tot la ESER Uicalefieri tenuit, ignem non accedat,
+Aser Uicalefieri tenuit, ignem non accedat,
 
 hic enim in nolentem diffundit’ calorem, Cur appetis ibi agere, & versari, ubi vel perire debes, vel vincere. AS trcum hostibus, ita cnni mulieribus'con. verfindum,/ Illi cervicem, Hæ cor petunt apertis illi armis, hæ occultis pugnant; Ma». jor ab his, quàm illis metus; quia: certius exi» tium, Si frufus, qui sperati, & damna, quæ sérui possunt, æqua lance penfentur, hæ illis longe præponderant, Cedros libani dejéciti + hæc pestis, de quorum casu tam parùm ti mendum erat, quàm de casu Antonii.
 
@@ -140,9 +136,11 @@ Quantos leones domuit una infirmitas de licata! affectus, qui spiritualis est, f
 
 ## XI. Maji
 
-[11]{.v} *Angelos in juvandis proximis oportet fnita"Ut, qui in procuranda Hominum salute uni sum prcttermittunt genus industriæ ex successu autem, quisenngue sit, nihil beate su, gtevnaque pacis amittumt.* S. Ignat, apud Ribaden. i capti.
+[11]{.v} *Angelos in juvandis proximis oportet imitari, qui in procuranda hominum salute nullum prætermittunt genus industriæ, ex successu autem, quiscunque sit, nihil beatæ suæ, æternæque pacis amittunt.* S. Ignat. apud Ribaden. l 5 cap 11.
 
-nunc irritus videtur ‘cêcidisse conatus, fortè dabit frufiumintempore, De núl:
+capti. nunc irritus videtur ‘cêcidisse conatus,
+
+fortè dabit frufiumintempore, De núl:
 
 ii. liusetiam pessimi salute defpenaniditin, qu ant diu vivit, & spirat, viator manet, Quod riuus) vel alter potuit conatus, tertiusefficict;. Curam Deus pracepit, nonciuratioe nem proximis |Seminare nostrum est, Deus. est, qui dat incrementum; inah Agi
 
@@ -154,11 +152,9 @@ Si fructus-longo labore, partus, &in spem egregiam largo, sudore educatus repent
 
 ## XII. Maji
 
-[12]{.v} *Malo Dei. servas: virtute: praæflare, quàm nu-*
+[12]{.v} *Malo Dei servos virtute præstare, quàm numero, & re magis ipsa, quàm nomine cultuque distingui.* S. Ignat. in Hist. Soc. l. 5.
 
-uero, 5 1e magis ipsa, quam nomine cui tuque:dislingui. S, Agnat. in Hif.Soc. is: M^ exercitus magnis cladibus sunt ob»
-
-noli: Virtus nor ih censu; sed.in fortitudine; k2ononin sum ero, sed.animo confitit, Ut sol anusmille stellis amplius ducety; ità fortis unus præ mille fungis-robur alit.
+M^ exercitus magnis cladibus sunt ob» noli: Virtus nor ih censu; sed.in fortitudine; k2ononin sum ero, sed.animo confitit, Ut sol anusmille stellis amplius ducety; ità fortis unus præ mille fungis-robur alit.
 
 Ipsa res vilescunt, & facilè fatietatef imo: contemptum parit; quod lium, & semper est ad manam,- Raritas pretium facit r
 
@@ -168,9 +164,11 @@ Non semper meliùs sit quod à pluribus; qtiod" in commune curatur; in communi r
 
 ## XIII. Maji
 
-[13]{.v} *Eamus -alacriter securi, crucem quecunque ferenda sit, sinè Christo minime futuram, ejusque prafidium adf ore seu per, nobis holium. omnium -conguvartote. patentiur,* S, Ignat.apud Bart. i,2. i
+[13]{.v} *Eamus alacriter, securi, crucem quæcunque ferenda sit, sinè Christo minimè futuram, ejusque præsidium adfore semper nobis hostium omnium conjuratione potentius.* S. Ignat. apud Bart. l. 2.
 
-& indocttus patiendi. patitur, qui: didicit pati, iré imò sinè sensu vivit; quibus commovetur ille,:lætatur. iste, (ub quo onere alter gemit, exultat iste. 'Fantàm interest inter. volentem. & nolentem pati,: EN
+i & indocttus patiendi. patitur, qui:
+
+didicit pati, iré imò sinè sensu vivit; quibus commovetur ille,:lætatur. iste, (ub quo onere alter gemit, exultat iste. 'Fantàm interest inter. volentem. & nolentem pati,: EN
 
 Praparandus ad: dura:animus.: Se pius in dieqiuid dolere) quid:sustinere possis, oc cur-: rat:2U Prævisa minus, volita nihilo, ferient. In maninoftraeft, parum; aut nihil pati:
 
@@ -180,7 +178,7 @@ Filias Dei non fuit sinè cruce. Crux non erit sine Christo, sì hanc velut ex e
 
 ## XIV. Maji
 
-[14]{.v} *Vestis æa, ut quad ret, sic bone\[14, it ad usum doci, in quo vivis, accommodata, sit Ratus tui profefioni congrua,* S. Ignat, vitæ |, 3. f. 21r.
+[14]{.v} *Vestis tua, ut quadret, sit honesta, sit ad usum loci, in quo vivis, accommodata, sit status tui professioni congrua.* S. Ignat. vitæ l. 3. f. 211.
 
 ex veste quærit æstimationem, alio se carere pretio, satis docet. Tu vestem, non te vestis ornet, Parûm interest glabra,an feabra sit concha, quæ regit mar. garitam; huic pretium illa non detrahet,
 
@@ -192,7 +190,7 @@ Ut regat, ut à frigore, ac reliquis cœli in- \* júriis corpus tueatur, non ut
 
 ## XV. Maji
 
-[15]{.v} *Si pulsi: pravorum affeétuum infolenti aniuunc ad scelus cacodæmon proti ter, remediis quoque insolitis spontanee afftictionis, prater consuetas, occtrrendum* S. 1gnat. apud Bart, i 3,f, 218.
+[15]{.v} *Si pulsu pravorum affectuum insolenti animum ad scelus cacodæmon provitet, remediis quoque insolitis spontaneæ afflictionis, præter consuetas, occurrendum* S. Ignat. apud Bart. l 3. f. 218.
 
 clarus clavo; sic infoliti morbi tron os litis pellendi sunt medici uis ubi diferimen certius, potenti ora illic apporenda sunt subsidia, Contraria- contrariis eliduntur.
 
@@ -204,7 +202,7 @@ Si multi, sì frequentes te hostes imperant, crede tibi fuggeri materiam vir ori
 
 ## XVI. Maji
 
-[16]{.v} *Caveant, qui regunt, nè suos asperitate 7 faciant alienos: velfiufpicio severitatis nocet.* S. Ig. apud Bart, I. 3. f. 264,
+[16]{.v} *Caveant, qui regunt, nè suos asperitate à se faciant alienos: vel suspicio severitatis nocet.* S. Ig. apud Bart. l. 3. f. 265.
 
 Uir duris afperantur, illi mollioribus cedunt remediis. Adamasimmobilis per sat sub idibus, ad tepidi sanguinis contaCtum
 
@@ -218,11 +216,9 @@ Non morum præses metus sefy: nec dii nec feliciter; illos moderatur: Ut. ignis 
 
 ## XVII. Maji
 
-[17]{.v} *Religione ingvefiuvrus sciat»:rnon fore sibi:*
+[17]{.v} *Religionem ingressurus sciat: non fore sibi perpetuam, & quietam illic sedem, nisi pede conjunctim utroque, voluntate nimirum, & judicio limen transiliat.* S. Ignat. ibid. l. 3. f. 270.
 
-perpetuam, 5 quietam illic sed en; nisi le de conjuntliup utvegue voluntate miti-
-
-zinn judicio limen aan sAN 8; elgnaty iBid\]1H.230 £. a70; A esse oportetReligiofum: Chris
+a70; A esse oportetReligiofum: Chris
 
 fiusReligioforutn Alphasineapite libri de se scribi: voluit, ut faceret voluntatem Pa: tris::hoc nempe capit summa: vitæ atria.: ris est: caput posse subjicere.
 
@@ -234,11 +230,9 @@ Cert instar mollis, facilique:manir tractabilis semper lætus,fôrmas in omnes f
 
 ## XVIII. Maji
 
-[18]{.v} *Fovendo quidquid peculii adest, 41mm*
+[18]{.v} *Fovendo infirmo quidquid peculii adest, impendadatur; nos qui rectè valemus, si alia non suppetant, duro pane facilè vivemus.* S. Ignat. apud Bart. l. 3. f. 274.
 
-pendaduturs nos qui valemus; si alia fuppetanty' duro: facile facilèvivenus,
-
-dgnatiapudsBarti d. 3.0274: s\] Po suis feuiper digna: encomiis, te
+s\] Po suis feuiper digna: encomiis, te
 
 ipsa major sit; si in egros diffundaturg: hæc debitorem'facit Deum, est, quód ti. meatpatpertatisanguftias, qui in ægros libe: TSEN \[ s
 
@@ -250,7 +244,7 @@ Geminum malun est, si corporis infirmitas auiti secum trahat egritudinem: quam t
 
 ## XIX. Maji
 
-[19]{.v} *Tanta in Deum uiri oportet fiducia; ut mare ipsum, si navis deesset, nuda se in tabula fuperaturum credat,* S. Ignat. ap, Maff,
+[19]{.v} *Tanta in Deum niti oportet fiducia, ut mare ipsum, si navis deesset, nuda se in tabula superaturum credat.* S. Ignat. ap. Maff.
 
 Pura est Dei potentia, immerfa liberalitas, tit humana spe, quantacunque sit, mítùs exhanriri, quàm mare tenui cochleagri possit, -^Minus accipimus, quía mimis speramus, accepturi multa, imo plorima; si tantundem sperare didicissemus Non Deus, sed pufilJæ spes nostræ, nos pauperes faciunt,
 
@@ -262,7 +256,7 @@ Irt causa Dei necessaria nunquam deerunt subsidia; vel, si desint hæc, aderunt 
 
 ## XX. Maji
 
-[20]{.v} *Cum superior aliquid tibi præcipit, non vetat te prudentia uti.* S. Ignat. viret 3 fa8i,
+[20]{.v} *Cum superior aliquid tibi præcipit, non vetat te prudentia uti.* S. Ignat. vitæ l 3 f 281.
 
 In adeo ftupida virtus est, ut in iis ratiocinationem excludat, quæ: cùm nom definiverit obedientia, exequentis induftriæy circumfpetionique permififfe censeri debet,
 
@@ -274,7 +268,7 @@ Discretio ubique, in via virtutis tame maximè neceflaria, quantò res intenta p
 
 ## XXI. Maji
 
-[21]{.v} *Miraculum sanè fuerit maximun, si desit De1s sua ope iis, qui sua ejus amore reliquezunt,* S. Ignat apud Bart.i. 4. 345.
+[21]{.v} *Miraculum sanè fuerit maximum, si desit Deus sua ope iis, qui sua ejus amore reliquerunt.* S. Ignat apud Bart. l. 4. f 345.
 
 Ui electione, non turpi neceifitate, paupêr est, non egebit, Fert iis ager Dei manus est, quidquid in eam te ponis, fructum reddet centuplum.: Plus dat voluntaria paupertas, quam fortune prodigalitas dare, imó quam avaritia. nostra desiderare possit; dat enim: nihil appetere; quo habito, plús possides, quàm haberi possit. í
 
@@ -284,7 +278,7 @@ Quidquid nátura deberet, aut fortuna da: re posset, utrumque superat! paupertas
 
 ## XXII. Maji
 
-[22]{.v} *Tu cur dives gradim enitatur, ut possessor sit eorum, que possidet, nec ab iis possideri se fluat,* S. 1gnat, apud Nol. uir,
+[22]{.v} *In eum dives gradum enitatur, ut possessor sit eorum, quæ possidet, nec ab iis possideri se sinat.* S. Ignat. apud Nol. c ult.
 
 tP votis fatigantur mortales! consequi opum dominium non valent: ab ipfispoffdentur rebus; hæ dominantur, voce vulgi;. dominis, ità subsunt, qui præesse debuiflent.
 
@@ -298,7 +292,7 @@ i: XXIII,
 
 ## XXIII. Maji
 
-[23]{.v} *Precandi studio deditis par periculum faciunt successus, Gg aviditas illo: proclive est, ut animus intunmeftcat; hac facilè adteditim provocatur.* S. Ig apud Bart. i. 4, £579,
+[23]{.v} *Precandi studio deditis par periculum faciunt successus, & ariditas: illo proclive est, ut animus intumescat; hac facilè ad tædium provocatur.* S. Ig apud Bart. l. 4. f. 379.
 
 Uita te magis, quam oratione egemus; hæc vitæ melioris anima est; nec uita tamen in te sæpius bonis mentibus dæmon s| illudit,. |. Sic optima maximis periculis sunt
 
@@ -324,9 +318,11 @@ sapit,
 
 ## XXIV. Maji
 
-[24]{.v} *Non sumus domini corporis, sed Deus} ideo ejus afflictiones und singulis enfura diris di non po\[sunt.* S. Ygnat, ap. Bart.i. 4. £391, ”
+[24]{.v} *Non sumus domini corporis, sed Deus; ideo ejus afflictiones unâ singulis mensura dividi non possunt.* S. Ignat. ap Bart. l. 4. f. 381.
 
-i domini non sumus corporis, ita servi efle non debemus, nec ejus parendum cupi litatibus, nec necessitatibus aliquid fubtrahendam,.
+i domini non sumus corporis, ita fer-
+
+vi efle non debemus, nec ejus parendum cupi litatibus, nec necessitatibus aliquid fubtrahendam,.
 
 Nobilisjumenti curam. nobis imposita ut eredainus; foveri debet, non ultra modum, nè recalcitret; e uia nè oneribus impar succumbat 5. sentiat calcaria, nè otio {fOKpPSfeat, sed & frenorevocetuira præcipiti cursu ad quietem,
 
@@ -334,7 +330,7 @@ Facilius est flagris verbera te cor piis, quàm: ferocem flectere voluntatem; ci
 
 ## XXV. Maji
 
-[25]{.v} *Usi ratum est dæ noni, foris, qu duæ domi res poti gerere: Contra Deus tnterids Magi, GUAM EXTIR TE elaborat, C9 eXcolit,* S. Yg. ibid. £3
+[25]{.v} *Usitatum est dæmoni, foris, quàm domi res potiùs gerere: contra Deus interiùs magìs, quàm exteriùs hominem elaborat, & excolit.* S. Ig. ibid. f. 383.
 
 In cera virtus Deo Sa gestit, non homini; latebras potiùs quærit quam pu. blicu; Dei, qui videt in abfeòridito, non hominum oculòs requirit, teste contenta conscientia
 
@@ -344,7 +340,7 @@ Omne hominis pretiumaninma, omnis hujus decor virtus.est; hanc qui nonexcolit, t
 
 ## XXVI. Maji
 
-[26]{.v} *Irmpuguatuvus hoininem demen primim cir-"enmfpicit, quà parte debilior, quare neglectior sit: ed machinas admovet, illic am«o preffionem facit,* S; Ignat, apud Bart, i, 4,
+[26]{.v} *Impugnaturus hominem dæmon primùm circumspicit, qua parte debilior, quave neglectior sit: eò machinas admovet, illic impressionem facit.* S. Ignat. apud Bart. l. 4. f. 328.
 
 N/A Aximum ad vir an bonam' compendiAVA am est sui notitia "Sepe hostem per"sequimur, qui parùm nocet; interea capitalis, "quia latet ignotus, in mala nostra tutò grafatúr. f
 
@@ -356,7 +352,7 @@ Si nos inanimznoftræ lucra'ita vigiles ef sem us, ut hostis est in detrimenta, 
 
 ## XXVII. Maji
 
-[27]{.v} *Luc retro sunt, queæfo, in gratiam Jesi Chrisblivifeimini quasi quafinuncprimo tam longum iter fufciperetis Virtutis viamiindeo sese progveffu alacriter metimini, 1g, ép. ad Hifp.*
+[27]{.v} *Quæ retro sunt, quæso, in gratiam Jesu Chri\[sti\] obliviscimini, & quasi nunc primo tam longum iter susciperetis virtutis viam indefesso progressu alacriter metimini.* S. Ig. ep. ad Hisp.
 
 friget focus, quem non quotidianus ignis accendit, sic pronum est ad naturam redire vitia, nisi quotidiana iis domandis infudetdiligentia, Sol quotidie cursum in. choat, virtutis quoque semita novo in dies paffu est aufpicanda, í \`. Cur negemusanimæ,quod tam folerti cura præftamus corpori? hujus imbecillitatem novo quotidie alimento confortamus; suum etiam illi debetur nutrimentum Nisì oleum aff undas, lumen & flamma deficient,
 
@@ -366,7 +362,7 @@ Non bene sin ier, qui non quotidie incipit. Quotidie potest malè agi, vel ideo 
 
 ## XXVIII. Maji
 
-[28]{.v} *Certum est pigros quód. se ipsos non vincant, nec ad animi pacem, nec ad perfectam unquam Virtutis pofefionen: venire, eàm tas “new diligentes utrumque paucis diebus fac ità consequantur,* S, 1g. ep. ad Hifp.
+[28]{.v} *Certum est pigros, quòd se ipsos non vincant, nec ad animi pacem, nec ad perfectam unquam virtutis possessionem venire, cùm tamen diligentes utrumque paucis diebus facilè consequantur.* S. Ig. ep. ad Hisp.
 
 Quidquid bellorum, & moleftiarum paX. tim ut, intra nos est. Frustra diffidiorum causas, & perturbatæ pacis fontes alibi quærimus, aut querimur; domi est fcaturigo:
 
@@ -376,7 +372,7 @@ Tua, non aliorum culpa hæc acciderunt, quacunque animi tui pacem. everterunt, D
 
 ## XXIX. Maji
 
-[29]{.v} *Si in bello generofius miles pugnat, ut fur ite gloriam S9 exuvias colligat, quam vos, i 3 He vobis victoria strenuè parta’ aternane gloriam in cælefii regno consecuti trium phetis, Christi situm nec nomen, nec anim08: Trpletis..* S. Ig, ibid,
+[29]{.v} *Si in bello generosius miles pugnat, ut futilem gloriam & exuvias colligat, quàm vos, ut de vobis victoria strenuè parta æternam gloriam in cœlesti regno consecuti triumphetis, Christi militum nec nomen, nec animos impletis.* S. Ig. ibid.
 
 N°: est monfirum (ut pius, quàm nomen habere militis, & animos feminæ; ga leatus nempe lepus risum meretur, non glo. riam, colo dignior, quàm arena,
 
@@ -386,7 +382,7 @@ Turpe eff gaudere velle stipendiis, & nolle vigilias obire’ turpius «terna sp
 
 ## XXX. Maji
 
-[30]{.v} *llòs in caio pretiosissima manet, qui opera sua omii, qua possint, agunt dili gen tia,nec enim sufficit opera per se bona face: te, sed benefacere* S, Ignat. apud Notate,
+[30]{.v} *Illos in cælo pretiosissima corona manet, qui opera sua omni, qua possunt, agunt diligentia, nec enim sufficit opera per se bona facere, sed bene facere* S. Ignat. apud Nolarc,
 
 Iliud est bona facere, aliud bonum efi. eli nec enim quia bona feceris, contis unó satus es bonus, nisi bene eadem feceris; Bona, & non bene facere, idem est. ac charaeres, quos formas, litura obliterare.
 
@@ -398,9 +394,11 @@ Bene facere, est rem ad legum amuflim faceres suo rem. quamque tempore & modo fa
 
 ## XXXI. Maji
 
-[31]{.v} *P7ræteromnia velim unumquemque verum veumizelo gloria Dei. proximormmque faluiseju Uva fti alvatorasarofiri puro, st is ero amdtelucene, Yg Epi. de m*
+[31]{.v} *Præter omnia velim unumquemque vestrum cum zelo gloriæ Dei, proximorumque salutis, Jesu Christi Salvatoris nostri puro, & sincero amore lucere.* S. Ig. Epist. de perf.
 
-Hnuste est, guidquidawas; infra tua ui defcendis dignitaten, quoties As præter Deun amas: omne enim illud terra est, aut sub terra natum, quibus teprepofuit natura turpiter infra illa tua te abjicit concupifdentia, -> Licèt omne aurum, quadhars hactenus, aut natura produit, amore inercari posses, tanti emendum non elet; plùs amor: valet, quàm omnes thesauri,
+\[Hnuste est, guidquidawas; infra tua ui
+
+defcendis dignitaten, quoties As præter Deun amas: omne enim illud terra est, aut sub terra natum, quibus teprepofuit natura turpiter infra illa tua te abjicit concupifdentia, -> Licèt omne aurum, quadhars hactenus, aut natura produit, amore inercari posses, tanti emendum non elet; plùs amor: valet, quàm omnes thesauri,
 
 Si creàtisamorem tribuas, te’ perdis; quia das non recúperaturus, das rion redditur is; qui horum semel: amore illaqueatus hæret, gentis est maximè, quis’ enim egentior, quàm sui?
 

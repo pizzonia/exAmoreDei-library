@@ -6,9 +6,9 @@ title: "Januarius"
 
 ## I. Januarii
 
-[1]{.v} *OMNIA AD MAJOREM DEP GLORIAM! Hac, 9 his equi valentia verba trecentis septuagintà sex vicibus te petræ in suis Cone flitutionibus* S, P, Ignatius, Suar, rom, 4. de Relig, lib, §. & 6. D, 1; EAE
+[1]{.v} *OMNIA AD MAJOREM DEI GLORIAM! Hæc, & his æqui valentia verba trecentis septuaginta sex vicibus repetit in suis Constitutionibus S. P. Ignatius.* Suar. tom. 4. de Relig. lib. 8. c. 6. n. 1.
 
-Nowi anni, & totius vitæ felicitas in § coconhiftit, ut ohia temposis; actionum nostrarum momenta ad Dei solius dirigantur. Hoc Deus jure fupre1T Dorminii'exigit;) hoc nos effentiali servitutis titulo debemus.
+EAE Nowi anni, & totius vitæ felicitas in § coconhiftit, ut ohia temposis; actionum nostrarum momenta ad Dei solius dirigantur. Hoc Deus jure fupre1T Dorminii'exigit;) hoc nos effentiali servitutis titulo debemus.
 
 Qui suam, non Dei, gloriam quærit; fur est & latro- nam soli Deo gloria, nobis autem confusio debetur. & opprobrium. Illa debiti nostri & calcat est, & teffera.
 
@@ -18,7 +18,7 @@ Qued ipsi, sed nimiùm sero, fatebuntur: "Fota nocte laborantes, nihil cepimus, 
 
 ## II. Januarii
 
-[2]{.v} *Hac prima sit atentarum tegula sic Deo fide, quasi rerum successus omnis à te, nihil a Deo pendet et ità tamen ii Opera or nem ad more, quasi tu nihil, Deus omnia Solus fitfatturus,* S, Ignat. ap, Nota rei.
+[2]{.v} *Hæc prima sit agendorum regula: sic Deo fide, quasi rerum successus omnis à te, nihil à Deo penderet: ità tamen iis operam omnem admove, quasi tu nihil, Deus omnia solus sit facturus.* S. Ignat. ap. Nolarci.
 
 spes imbecilli stat pede, quæ manibus'deftituitúr, Qui te, cùm necdum esses, creavit sinè te, nunc nec fa trahit, nec juvabit te, sin& te,
 
@@ -28,7 +28,7 @@ Gratia Dei, quæ tanta in aliis potuit, in te UNO non ainittet vires, modò tu i
 
 ## III. Januarii
 
-[3]{.v} *Qleum perdit §9 operam, qui áliorum mores emendaturus non incipit à sé ipso,* S, Ignat, apud Barto, 1, 4, '§. 36,
+[3]{.v} *Oleum perdit & operam, qui aliorum mores emendaturus non incipit à se ipso.* S. Ignat. apud Barto. l. 4. §. 36.
 
 pw planè res! alios volumus bo. nos, cùm ipsi non simus; ex ore nostra condemnandi, cùm bona præcipimus, lata agimus,
 
@@ -40,7 +40,7 @@ Miseri mortales! domi talpa, foris linces. Non videmus, quid à tergo sit mauri 
 
 ## IV. Januarii
 
-[4]{.v} *nutat mores caii mutatio; nisi feimper: fetus deserat, vix erit alibi, quàm ifthic melior,* S. Ignat, apud Bart. È 4, §:36.
+[4]{.v} *Non mutat mores cæli mutatio; nisi se imperfectus deserat, vix erit alibi, quàm isthic melior.* S. Ignat. apud Bart. l. 4. §. 36.
 
 vidi, qui melior ex peregrinatio„ ne redierit, Mulàm illa curiofitatis, parùm habet utilitatis.
 
@@ -56,7 +56,7 @@ ocus nullum fecit sanctum, Non Jerosolymis fuisse, verùm Jerosolymis bene vixif
 
 ## V. Januarii
 
-[5]{.v} *Yuverwm virtuti periculefa negotia perpezam creduntur,* S, Ignat, apud Bart. lib; 4. §. 37.
+[5]{.v} *Juvenum virtuti periculosa negotia perperam creduntur.* S. Ignat. apud Bart. lib. 4. §. 37.
 
 TOvitia virtus instar florum est in arboribus, qui ad primos veris calores te res protrudunt, sed fluxi adeò, ut pene &9nfactu, vel etiam solo rigidioris auræ astat, exarefcant,
 
@@ -70,7 +70,7 @@ Festina lente: rata est celeritatis una, & constantiæ prærogativa, Errat facil
 
 ## VI. Januarii
 
-[6]{.v} *Ba tum aliquod, & eximium facinus fexceuzisvulparibus longissime antecellit,* S. Ig, apud Bart. È 4. §. 17.
+[6]{.v} *Rarum aliquod, & eximium facinus sexcentis vulgaribus longissime antecellit.* S. Ig. apud Bart. l. 4. §. 17.
 
 resobviz, que ad manum sunt, & facile passim occurrunt, nec sui desiderium, ut obtineantur, nec obtentæ solatium, et cant; ità opera vulgaria numerum nos pretium, faciunt. i virtus coronam constituit, Eo MEER virtus coronam constituit, Eo Ara segnis aspirat, quo nullus elucttabit r, nisi, quem insignis rei gerendæ difficultas manuduxerit. Aude aliquid. Nihilinviuny est animo forti.
 
@@ -80,7 +80,7 @@ Nec utilitatem aut paupertatem (naui caus sare: locuples est Dei gratia, cujus a
 
 ## VII. Januarii
 
-[7]{.v} *Unusquisque persvasum habeat: tantum se in spiritualibus profer tutum, quantum ab amore sui, 5 commodi proprii assertione Sese subtraxerit,* S, Ignat, apud Bart. i, 4.
+[7]{.v} *Unusquisque persvasum habeat: tantum se in spiritualibus profecturum, quantum ab amore sui, & commodi proprii affectione sese subtraxerit.* S. Ignat. apud Bart. l. 4. §. 22.
 
 Del; No potest duobus Dominis servire,
 
@@ -94,9 +94,11 @@ Irrationalis, brutusque appetitus quatndiu penitus extinctus non est, semper adv
 
 ## VIII. Januarii
 
-[8]{.v} *Non potest fieri quid dignum Deo, quin vél mundus tumultuetuv, vel infernus turbas cieat* S. Ignat apud Nolar:
+[8]{.v} *Non potest fieri quid dignum Deo, quin vel mundus tumultuetur, vel infernus turbas cieat.* S. Ignat. apud Nolar.
 
-dii infeftz luci sunt tenebræ, nec bonos inter! & malos firma coalefcit amicitia. Ut vermis frufétus magis maturos, ità malitia eos plerumque arrodit acerbius, qui meliores, 7
+dii infeftz luci sunt tenebræ, nec bo-
+
+nos inter! & malos firma coalefcit amicitia. Ut vermis frufétus magis maturos, ità malitia eos plerumque arrodit acerbius, qui meliores, 7
 
 Certum bonitatis iudicium est, malis displicuisse; vituperium foret à talibus amari, & commendari. Nihil pensi habe, fide te ii loquantur malè, qui nihil faciunt bene
 
@@ -106,7 +108,7 @@ Quid times? nec mundus, nec infernus totus quidquam in te possunt! ubi plura sun
 
 ## IX. Januarii
 
-[9]{.v} *Multð avdentids insistendum homini interiori domando, quàm corpori, 5 frangendis animi moribus, quan ossibus,* S, Ignat. apud Bart. 4. S. 12.
+[9]{.v} *Multò ardentiùs insistendum homini interiori domando, quàm corpori, & frangendis animi motibus, quàm ossibus.* S. Ignat. apud Bart. l. 4. §. 12.
 
 Eo ASh SEIN TIELÆ Neruditum vulgus, quod ultra corticem
 
@@ -120,7 +122,7 @@ Illud bonum tibi cupio, quod mihi, nem-pe internum. Hoc sanè nen vulgi opinio,,
 
 ## X. Januarii
 
-[10]{.v} *Liberalis est Deus, è manibus illius accipio, que non invenio in manibus hominum, si nihil hi dederint, accepturus sum à Deo omnia.* S,Ygnat, vite i. 4. § 23.
+[10]{.v} *Liberalis est Deus, è manibus illius accipio, quæ non invenio in manibus hominum, si nihil hi dederint, accepturus sum à Deo omnia.* S. Ignat. vitæ l. 4. §. 23.
 
 Ngufia est hominum liberalitas, modi. cum est omne, quod habent, quod ip-
 
@@ -134,11 +136,9 @@ Nec minus dat, quàm pro miserit Verba enim amantis, opera sunt? lingua benefice
 
 ## XI. Januarii
 
-[11]{.v} *Proprium Divina bonitati est ea folertius dea E que A Diabolo acrids oppugnan. r.* S. Ignat. in Hift.Soc.
+[11]{.v} *Proprium Divinæ bonitati est ea solertius defendere, quæ à Diabolo acriùs oppugnantur.* S. Ignat. in Hist. Soc. P. I. lib. 9.
 
-P. lib. 9. Eus totus oculus est, in nostra commo-
-
-da semper vigil; Et sicut Dux magni exercitus, eô fuppetias mittit, ubi validior instat inimicus.
+Deus totus oculus est, in nostra commoda semper vigil; Et sicut Dux magni exercitus, eô fuppetias mittit, ubi validior instat inimicus.
 
 Felix pugna, ubi de fuccurfu dubitare non licet; quam nec nervi, nec an non, nec ullus medio tum defectus moratur. Quid diffidat, qui Omnipotentem habet fæœderatum?
 
@@ -148,11 +148,9 @@ Portis, & mille fraudum artifex hostis cf, qui teoppugiat; cave solus cum eo con
 
 ## XII. Januarii
 
-[12]{.v} *Nisi charitaii; §5 humanitati comes eat devitas, jaw. nec charitas, nec charitas, nec bunanitas fuerit, sed stans, vanitas.* S, Ignat: apud Bart.
+[12]{.v} *Nisi charitati, & humanitati comes eat veritas, jam nec charitas, nec humanitas fuerit, sed fraus, & vanitas.* S. Ignat. apud Bart. l. 4. fol. 381.
 
-sol. 381. Oftis apertus minùs nocet, quàm fletus
-
-amicus; illum mediocri diligentia fa. cilè quis cavebit, hunc nulla satis, Qui svavi quadam eloquentia cordis tui intima subiit, quam certa, tam grandia tibi vulnera infligére potest,
+Eftis apertus minùs nocet, quàm fletus amicus; illum mediocri diligentia fa. cilè quis cavebit, hunc nulla satis, Qui svavi quadam eloquentia cordis tui intima subiit, quam certa, tam grandia tibi vulnera infligére potest,
 
 Oculata debet esse conversatio, sed magis. amicitia, Diu delige, priusquam diliga Sæpe sub læto gramine serpens latet, sed cui? vide.
 
@@ -162,7 +160,7 @@ Nullus: Deo (incerior est amicus: Verba vitæ, & veritatis æternæ habet; Huic 
 
 ## XIII. Januarii
 
-[13]{.v} *Luantd arctius (equis Deo aftrinxerit, liber alorem erga summam Ma jeftatem præJt'itezity tanto eum ih se liberati ovem expe: Fiet ut;!* S: 1gnat. Con. 'p. 3. u.1,
+[13]{.v} *Quantò arctiùs se quis Deo astrinxerit, & liberaliorem ergà summam Majestatem præstiterit, tantò eum in se liberaliorem experietur.* S. Ignat. Con. p. 3. n. 1.
 
 N: perit, quod Deo datur; quo liber alius terrà. vapores ad caium mittit, tantò uberiores indé imbres recipit, quibus fecundetur: imò, si terra bona centesimo frucctd reddit sementem, quam accepit, nun quid aut stetit lot, aut illiberalior erit creator sú creaturá?
 
@@ -174,9 +172,11 @@ illud attende: parte contentus non eff, totum, quod habes, imó quod es, exigit 
 
 ## XIV. Januarii
 
-[14]{.v} *Jlle Relreiofi nomen implere se credat, qui integrè non foldm a sæculo liber fuerit, sed erraui se ipso,* S. Ignat, vitæ i, 3, §.38. O ma-
+[14]{.v} *Ille Religiosi nomen implere se credat, qui integrè non solùm à sæculo liber fuerit, sed etiam à se ipso.* S. Ignat. vitæ l. 3. §. 38.
 
-Magnum Religiosi nomen! grandis prærogativa! cui tot privilegia principes, tot præmia Deus præparavit! sed ut. noinen hoc impleatur, multa, eaque minime vulgaria exigit.
+O maMagnum Religiosi nomen! grandis
+
+prærogativa! cui tot privilegia principes, tot præmia Deus præparavit! sed ut. noinen hoc impleatur, multa, eaque minime vulgaria exigit.
 
 Ingens Religiosorum est copia, si ntimerentur, fortè non ita grandis, si pondere na tur Siteftinionium, & fidem vestis faciat, innumeri, ii sola sata, ùt decet, vocem inVeniant, ut illam plures! r
 
@@ -186,9 +186,9 @@ Quid juvat Christum sequi, non detur dife consequi; qui vult venire post illum, 
 
 ## XV. Januarii
 
-[15]{.v} *O mi Deus! fite néffeut homines!* S, Ignat, C
+[15]{.v} *O mi Deus! si te nôssent homines!* S. Ignat. vitæ l. 4. c. 28.
 
-vitæ i4: c. 238, i hus, Mnis homo naturaliter scire desiderat; toti.
+i hus, Mnis homo naturaliter scire desiderat; toti.
 
 hinc tanta in multis fudiorum aviditas, qlin ut præ rerum cognitione opes contemple- Si rint, & honores. Sed ô vana mortalium ftu- sim dia, ut quid diligitis vanitatem, & quæritis modi mendacium! Sapientia hvjus mundi fiultitia N
 
@@ -202,11 +202,9 @@ Quid beatos in cælo facit, nisi Dei cogni„tio? vide, quàm facilè beati esse
 
 ## XVI. Januarii
 
-[16]{.v} *Vanitas, e SI inanis glorie vitium ex ignoran-*
+[16]{.v} *Vanitas, & inanis gloriæ vitium ex ignorantia, & cæco sui amore, nascitur.* S. Ignat. vitæ. l. 4. c. 4.
 
-mss caco siti arnore, nascitur. §. Ignat. vitæ. I, 4.04 -
-
-Ommune mundi malum, ambitio, à pri-
+Commune mundi malum, ambitio, à pri-
 
 mis-parentibus, divinitatem ambientibus, ad nos usque traducta! Hæc, f'affentaforis alicujus elogió, velut brachió fulciatur, quam altè, Deum bonum! assurgit.
 
@@ -218,9 +216,9 @@ Profundibs. te inspice, quis sis? quod ut pr Te ias, Deum cogita; tantum siquide
 
 ## XVII. Januarii
 
-[17]{.v} *Relinguere. Deum propter Det, magnum. prafe lucri spiritualis compendium est, uultu vivit, difpendium.* S, Ignat apud Bart.
+[17]{.v} *Relinquere Deum propter Deum, magnum lucri spiritualis compendium est, nullum dispendium.* S. Ignat. apud Bart. l. 4. §. 37.
 
-§:37. |- De A” propria comnioda, lucra etiam fpirt- sopor
+De A” propria comnioda, lucra etiam fpirt- sopor
 
 tu alia, cæcus esse debet vertis amor; ir- pie te retortó hic oculô amat unius, placitum; te- mieri fpicit; aliàs nos, non Deum, amaremus; noa naui donaremus, sed commutarnemts» mercena- Sac rii, non filii. tim;
 
@@ -238,7 +236,7 @@ Ign propter Deum? qui plura dat, plura/recipiet.
 
 ## XVIII. Januarii
 
-[18]{.v} *Ad quem virtutis gradum piger per multos annos non potest pervenire, ed modic temporis intercapedine diligens mirabiliter volat.* S: Ygnat. in epist. de perfect.
+[18]{.v} *Ad quem virtutis gradum piger per multos annos non potest pervenire, eò modicâ temporis intercapedine diligens mirabiliter volat.* S. Ignat. in epist. de perfect.
 
 Na dies ferventí um, plus facit, quàm tepidorum longissima ætas, imò una bo» ra bebe aca etiam inumortalitati otioforum præferenda, Frustra vivit, qui bene non vivit, j
 
@@ -250,13 +248,9 @@ An arbore fructus, ab agro segetem expetas, erit fructum tui contemnis? Esto tui
 
 ## XIX. Januarii
 
-[19]{.v} *Inrolevabilis tum mihi vita foret; si quid in*
+[19]{.v} *Intolerabilis tum mihi vita foret, si quid in anima mea humanum, & non omni ex parte divinum latere, comperirem.* S. Ignat. vitæ l. 4. §. 5.
 
-anima mea humanum, 5 non omni ex parte divinum latere, comperiren S,
-
-Ignat, vite 1 4. §. s.
-
-Onum ex integra causa, malum ex quo-
+§. s. Onum ex integra causa, malum ex quo-
 
 vis defectu; Felix non eris, nisi aut omnia contempseris, aut omnia habueris. Delicata felicitas est: miser es, si aliquid desit. Nallahoc arte faciliùs obtinebis, quam Deum solum amando.
 
@@ -268,13 +262,9 @@ Totus, quantus es Dei, & à Deo es, Si non totum reddis Deo, injurius es; Dividi
 
 ## XX. Januarii
 
-[20]{.v} *Non tantda Dei habenda est ratio, sed eti-*
+[20]{.v} *Non tantùm Dei habenda est ratio, sed etiam hominum, propter Deum.* S. Ignat. vitæ l. 3. n. 27.
 
-am hominum, propter Deum. S. 3gnat, vite 13.127:
-
-Ui sic amávit hominem Deus, ut se pro
-
-ejus amore immolaret, sic vult se amari ab homine, ut homo non negligatur. Nihil amori divino detrahit, qui proximum, propter Deum, diligit
+Ui sic amávit hominem Deus, ut se pro ejus amore immolaret, sic vult se amari ab homine, ut homo non negligatur. Nihil amori divino detrahit, qui proximum, propter Deum, diligit
 
 Nemo tam vitis est, qui nos, quod amari & æstimari pollit, habeat, & si hac deficerent quia res Def, pretium sanguinis Chrifii, & imago divinitatis &f, amor ei sine scelere negari non potest,
 
@@ -284,7 +274,7 @@ Non hominum malitia facit, ut- minus proximumamemus: nostra pallio & antipathiae
 
 ## XXI. Januarii
 
-[21]{.v} *Si fieri posset,ut amans Deum absque sua eubpa damnaretur, facilids penas omnes iJevni toleravet, quàm blalpbemias, quibus. damnati Deum execrantur, audiret,* S, Ignat, apud Bart. i. 2 § 27.
+[21]{.v} *Si fieri posset, ut amans Deum absque sua culpa damnaretur, faciliùs pœnas omnes inferni toleraret, quàm blasphemias, quibus damnati Deum execrantur, audiret.* S. Ignat. apud Bart. l. 2. §. 27.
 
 Coena sensus mala non est, utpote quam decernit Deus, imo bona: quia peccati pawdivine justitia instrumentum est: blafphesiam autem non potest non odisse Deus, &, qui Dei amator est, bono.
 
@@ -296,7 +286,7 @@ Innocentem pati videre, difficilè est, difficilius benefactorem, & quid esset, 
 
 ## XXII. Januarii
 
-[22]{.v} *Irà homo quandoque patitur à diabolo, ut de mentis exitffe potestate videatur: indè sit interdum naturæ adscribi, morbo nonnunguan, quod tentatio ui essèt adferibendum,* S, Ignat. in reg. de diferet. fpir.
+[22]{.v} *Ità homo quandoque patitur à diabolo, ut de mentis exiisse potestate videatur: indè fit: interdum naturæ adscribi, morbo nonnunquam, quod tentationi esset adscribendum.* S. Ignat. in reg. de discret. spir.
 
 dæmon eff, quàm ut artes ejus +) ab ob viis nofci possint. Princeps tenebrarum còm sit, ut securiùs lateat, in abdito cudit technas; altiori- hic opus lumine,
 
@@ -310,9 +300,11 @@ Permittitanimz hosti hanc potestatem Deus, vel ut humilitati nofira consulat, ve
 
 ## XXIII. Januarii
 
-[23]{.v} *Plus plerumque latet pericula in minimis peccatis contemnendis, qudm in maximis,* S, Ignat. apud Ribaden, i. 5, c, 2.
+[23]{.v} *Plus plerumque latet periculi, in minimis peccatis contemnendis, quàm in maximis.* S. Ignat. apud Ribaden. l. 5. c. 7.
 
-Ibit patrum est, seu bona, seu malaattendàs, cùm utraque sint terna. Semper quippe verum manebit: hoc bene, aut perperam fatum fuisse; ità nihil non ad xternitatein facit, felicem, vel in felicem.
+Ibit patrum est, seu bona, seu mala at-
+
+reu dàs, cùm utraque sint terna. Semper quippe verum manebit: hoc bene, aut perperam fatum fuisse; ità nihil non ad xternitatein facit, felicem, vel in felicem.
 
 Qui vitia- rem uir, eò, quòd modica sint, quod viatorem tenuis etiam ferupulus morari poflit, expertus non est. Tenue filum sat est, nè, quod vellet, nubibus se avis inz ferat.
 
@@ -324,7 +316,7 @@ Non quid, sed cui agamus? attendendum, ‘Magnus est Deus, nihil est patrum, tan
 
 ## XXIV. Januarii
 
-[24]{.v} *Nihil diu præponderat veritati; oppugnat qutdem potest, expugnari non potest, S. gnat,* apud Nota rei.
+[24]{.v} *Nihil diu præponderat veritati; oppugnari quidem potest, expugnari non potest.* S. Ignat. apud Nolarci.
 
 Primus colorum candor est Fraus & dolus nulli patrocinatur; ut nive solis radiis decoa sordium acervus, qui diu tactu erat, apparet; sic à veritate, pufis fraudibus, doli deteguntur. j
 
@@ -332,7 +324,7 @@ Ut so! nebulis rectus latet quidem, aft has tandem decoquit, & puriori lúce fer
 
 ## XXV. Januarii
 
-[25]{.v} *Diabolus, cdn adoriri quempiam, exagitareque infefltus cupit, notturnum tennpus via alme observat. S. -lgnat. in* Exercit
+[25]{.v} *Diabolus, cùm adoriri quempiam, exagitaréque infestius cupit, nocturnum tempus maximè observat.* S. Ignat. in Exercit.
 
 Illud vigiliam inter & somnum quasi cre+ puféulum, ut dubiæ lucis, ità dubie vo-
 
@@ -346,7 +338,7 @@ Quàm sollicitus in nostri ruinam est dæmon? dies illi non sufficit, noctes add
 
 ## XXVI. Januarii
 
-[26]{.v} *Abstinere à titi hus non solam: liberate est, 5 Christiana pace dignum, sed 5 fructuosum.* S, Ignat. vitæ1 4. §. 7.:
+[26]{.v} *Abstinere à litibus non solùm liberale est, & Christiana pace dignum, sed & fructuosum.* S. Ignat. vitæ l. 4. §. 7.
 
 I quam rerum temporalium jacturam virWi tutis amore feceris, solet eam Dominus abunde compenfare. Melior est pugillusin pace, quàm thesauri cum jurgio.. Quid juvat augere censum, & imminuere charitatem,
 
@@ -360,9 +352,11 @@ Punctum est, pro quo tantopere certams. Si lucra petimus, æterna quæramus, Qui
 
 ## XXVII. Januarii
 
-[27]{.v} *Periculi plenum est, unâ omnes vii cogeread profectum; pejus alios ex se meriti.* S, Ig. in vita,:
+[27]{.v} *Periculi plenum est, unâ omnes viâ cogere ad profectum; pejus alios ex se metiri.* S. Ig. in vita.
 
-Cot homines, tot sententiæ, tot diversi vultus, tas variæ voces; ità, ut pro digitum sit, unum in his cum alio convenire; major in anima rebusque hanc spe errantibus diverfitas. Non fluunt se ad unam omnes modeliam cogi
+Cot homines, tot sententiæ, tot diversi
+
+vultus, tas variæ voces; ità, ut pro digitum sit, unum in his cum alio convenire; major in anima rebusque hanc spe errantibus diverfitas. Non fluunt se ad unam omnes modeliam cogi
 
 Si suus pedi cuilibet aptatur calces, nec unum cuique par eliæ servit operculum; qui fieri peflit, ut unâ singuli animarum ma curentur medicinâ. Hoc non esset sanare, sed perdere
 
@@ -372,7 +366,7 @@ Dum Spiritus Sanctus animarum Magister venit, in varias se partitus est linguas,
 
 ## XXVIII. Januarii
 
-[28]{.v} *Si que à Deo creata sunt bona omnia in nn, r& in altera lance carcer, catene, probra locarentur; illa præ istis momentum habete deberent multum. S. gnat. apad* Ribad. is. c10.
+[28]{.v} *Si quæ à Deo creata sunt bona omnia in una, & in altera lance carcer, catenæ, probra locarentur; illa præ istis momentum habere deberent nullum.* S. Ignat. apud Ribad. l. 5. c. 10.
 
 Tua, quæ mundus -ità nominat, mala potis sunt, quàm bona, quia sunt anim: detrimenta, peccatorum illic ia, perses &iouis impedimenta, Divini amoris obices. Et hæc tu bona credas 2 credas optabilia?
 
@@ -384,13 +378,9 @@ Cùm bona fortunæ largitur Deus, dona miserit, an pœnas? jare ambigas; aft cù
 
 ## XXIX. Januarii
 
-[29]{.v} *Perpetuæ felicitati non fidendum: túm que*
+[29]{.v} *Perpetuæ felicitati non fidendum: túmque metuendum maximè, cùm ad nutum fluunt omnia.* S. Ignat. in hist. Soc. l. 14. n. 9.
 
-metuendum maximè, eàm ad nutum flutmn oninia, S, gnat. in hift, Soc. i, 14.1.9.
-
-mare, dum maximè placidum ridet;
-
-tempestates coquit; & nunquam, certiùs periclitantur. arces, quàm dum pacatis foris omnibus hostis cuniculos agit: ità pia. nè pericali plenum est animæ, non timere.
+mare, dum maximè placidum ridet; tempestates coquit; & nunquam, certiùs periclitantur. arces, quàm dum pacatis foris omnibus hostis cuniculos agit: ità pia. nè pericali plenum est animæ, non timere.
 
 Non sunt tantæ amicæ fortis vires, ut copulet tranquillitatem ctum perpetuitate; eò brevior esse solet, quò grandior. Qui es hæc, laffitudini potius, quàm fidei tribuenda; fugiet, evolabit, Vide, quantum ei sidere possis.
 
@@ -400,13 +390,9 @@ Quidquid felicitatis habes, intra te est, imo ipse és; nulli tibi thesauri sunt
 
 ## XXX. Januarii
 
-[30]{.v} *Certis in causis fulere, qudm loqui præstat: nec*
+[30]{.v} *Certis in causis silere, quàm loqui præstat: nec vindice opus est stylo, ubi sui ipsius vindex est veritas.* S. Ignat. in hist. Soc. l. 15. n. 44.
 
-vindice opus est stylo, ubi sui ipsius vindex est veritas, S, §gnat in hift. Soc 1. 15. u, 44.
-
-Ullum certius vindictæ genus est, quàm
-
-tacere ad calumniam, nec dignum agnoscere maledicum, ex quo vindicta sumat ut. Verbum fuit, non fulmen: non est, quod commoveatris.
+Ullum certius vindictæ genus est, quàm tacere ad calumniam, nec dignum agnoscere maledicum, ex quo vindicta sumat ut. Verbum fuit, non fulmen: non est, quod commoveatris.
 
 Si hostis arma heber es, pariter vincis, ac si eadem fregiffes: Utere prudente silentio, clypeuserit, rejiciet ictum, nè vulneret. Tui us est clypeo, quàm gladio vincere.
 
@@ -416,7 +402,7 @@ Tum magnum probabis animum, si his verbis major fuerit, nec ad. quoslibet invidi
 
 ## XXXI. Januarii
 
-[31]{.v} *§i quid vogeris, qaod noxium credis, tlud es va: ut & quod poftudatur neges, E7 etig agni pofiulat, amicum serues,* S. Ignat. apud Nota rei.
+[31]{.v} *Si quid rogeris, quod noxium credis, illud cura: ut & quod postulatur neges, & eum, qui postulat, amicum serves.* S. Ignat. apud Nolarci.
 
 Onecedere, quod nocere potest, nocet A. tiffimum inimicitiæ genus, non beneficium est. -Mater est, quæ cultrum subtrahit, ne filius vulneretur; tum amat efficacius, dum negat nocitura. Nescimus quid.petamus. Si quid negandum est, ità fiat, ut benevolentia suppleat rem per iram; sic enim fiet, ut petens plus accipiaf, quàm rogaverit,
 

@@ -6,7 +6,7 @@ title: "Junius"
 
 ## I. Junii
 
-[1]{.v} *Ad quem finem vocati estis, ad cum in fratris animis enitimini, cùm tot ejus causa vobis a auxilia, & infirumentafiuppetant,* S, Ignat. apud Bart, ij 4, 528;
+[1]{.v} *Ad quem finem vocati estis, ad eum infractis animis enitimini, cùm tot ejus causa vobis à Deo auxilia, & instrumenta suppetant.* S. Ignat. apud Bart. l. 4. 328.
 
 Nnumeràs habet gratias vocatio pediffe\` quas, seriem illarum huic Deus alligavit, Ut annulum annulus in catena, sic gratiam gratia in vocatione excipit. Dum tamemnaugentur dona, rationes etiam augentur donorum:
 
@@ -18,7 +18,7 @@ Nec pericula hìc nec difficultates metue; & has, 4 illa gratia vocationis immin
 
 ## II. Junii
 
-[2]{.v} *Quanta illorum paucitas, qui sanguinis se sic pretio ad salutem utantur?..S-3gnat* ibid;
+[2]{.v} *Quanta illorum paucitas, qui sanguinis Jesu pretio ad salutem utantur?* S. Ignat ibid.
 
 Cw asinus; est, qui subter et, & si cada anima, quis ei levandz manum admovet? sic pretium sanguinis Christi, sic infini. ti valoris merces contemnitur!
 
@@ -30,9 +30,9 @@ Christi plùs, quàm Abel justi, sanguis clamat-e terra vindiétam,. Sic,qui fus
 
 ## III. Junii
 
-[3]{.v} *Vec duntaxat invicem vos perpetuo diligere, amare debetis, sed amorem illum in omaesconaunicare,* S. Ig ibid, f, 3 4r.
+[3]{.v} *Nec duntaxat invicem vos perpetuò diligere, & amare debetis, sed amorem illum in omnes communicare.* S. Ig ibid. f. 331.
 
-S! vera charitas est, vel sol sit in universos &s vel punétuniin circulo: ex hoc rectæ ad. universa circúli punta ducuntur diu et 3: ille lucere, prodefle pari luce conatur omnibus;
+r. S! vera charitas est, vel sol sit in universos &s vel punétuniin circulo: ex hoc rectæ ad. universa circúli punta ducuntur diu et 3: ille lucere, prodefle pari luce conatur omnibus;
 
 Fé: Qm.
 
@@ -44,7 +44,7 @@ Imitatores ejus simus, qui ut charitatem si08 doceret, 'pro uno non magis, quàm
 
 ## IV. Junii
 
-[4]{.v} *Paucissimi sunt, quì intelligant, quid illis Des faceret, si totos, se ei per mittet cur,"* S. Ig. 151d. §. 36.
+[4]{.v} *Paucissimi sunt, qui intelligant, quid illis Deus faceret, si totos se ei permitterent.* S. Ig. ibid. §. 36.
 
 Ncertæ sunt providentiæ nostræ, & myopes eca ii, paca cernant, pauciora difeetnunt; alius proinde oculus ‘nos regere, alia de nòbis providentia disponere debet,ea nempe, quam nihil latet.
 
@@ -56,7 +56,7 @@ Si'cæcus cæcuni ducat, ambo in foveam ea. dunt; ubi eaca voluntas ab excæcati
 
 ## V. Junii
 
-[5]{.v} *Qui inviti, ac diffenrientes, attu tamen juja grafidum exequuntuvgmter vilissima mane E ut numerandi.:* S. Ygnat. op. Maff. 1. 30 7,
+[5]{.v} *Qui inviti, ac dissentientes, actu tamen jussa præsidum exequuntur, inter vilissima mancipia sunt numerandi.* S. Ignat. ap. Maff. l. 3. c. 7.
 
 Honefta, & generosa indoles calcaribus non eget; facit limo ductu ad virtutem omnem impellituns dura contra, &illiberalis, etiam. mille veFbis, aut verberibus vix compelli se-sinit.
 
@@ -68,9 +68,11 @@ Qħaut rm-onus imponit superiori morofus obediens! faciliùs ipse opus per ager,
 
 ## VI. Junii
 
-[6]{.v} *Sicut viribus corporis, 5, animi abusi sumus, ut contra Dei legem faceremus; itd ìecupevata per pænitentia gratia; iisdem: viribus emendationem utamur.* S. Igy ap. Orland, p. ti. 5 u02:
+[6]{.v} *Sicut viribus corporis, & animi abusi sumus, ut contra Dei legem faceremus; ità recuperata per pœnitentiam gratia, iisdem viribus ad vitæ emendationem utamur.* S. Ig. ap. Orland. p. 1. l. 5 n. 7.
 
-At pari reddere, lexveft justitiæ 3 qui mi: uus; quàm debeat, dedit, legem non implevit: Heu me! in quarto debitores sumus, quàm segnes in exolvendo,
+u02: At pari reddere, lexveft justitiæ 3 qui mi:
+
+uus; quàm debeat, dedit, legem non implevit: Heu me! in quarto debitores sumus, quàm segnes in exolvendo,
 
 Unius peccati malitiæ vita, imò æternitas non sufficit expiandz, & ubi injuriæ compenfatió?-ubi pro -remissa culpa gratitudo? ubi prò pctænafatisfatio? non intres in judicium cum servo tuo Deus,
 
@@ -80,13 +82,9 @@ Corpus magis reum sit, an anima, frustra difceptas, par utrumque culpa complecti
 
 ## VII. Junii
 
-[7]{.v} *Ut omnes lucri faciat sapiens hominum ipifea:*
+[7]{.v} *Ut omnes lucrifaciat sapiens hominum piscator, omnibus attemperare se debet, licèt minor conatui fructus respondeat.* S. Ig. in vita l. 5. c. 11.
 
-tot,omnibus attemperare se debet, licèt mi tot conatufrubtus respondeat, S1 Igi in
-
-vita d, 4 tr.
-
-Nmagnisètian voluisse, laudem meretur;
+d, 4 tr. Nmagnisètian voluisse, laudem meretur;
 
 licèt infra intentionem sit successus,: Ex conatu, non ex eventu meritum nobis expectandum: Ie quippe solus in nostra; hic in unius Dei, est potestate,
 
@@ -98,7 +96,7 @@ Si tua intentio: effectu careat; subtrahitur tibi non occasio meriti, sed vanita
 
 ## VIII. Junii
 
-[8]{.v} *Ubi secundo cursu fluunt omnia; suspicio sit, an non illic par am felix sit Divini obsequi cursus!* S, Ignat, ibid,
+[8]{.v} *Ubi secundo cursu fluunt omnia, suspicio sit, an non illic parùm felix sit Divini obsequii cursus!* S. Ignat. ibid.
 
 Nimia maris tranquillitas navigantibus solet esse fufpeMa; diuturna quippe malae ia gravior um 'prodroma>est tempestatum. Non bene res agitur, «ubi» bene semper agi videtur; i
 
@@ -110,9 +108,9 @@ Ut vulnere non gemmant vires, sinè vomere non speratur meflis, nec igois in fla
 
 ## IX. Junii
 
-[9]{.v} *Mos fpontaneemortificationis pálam extra ordinem fiufceptæ utiliter prohibet: tumm cur meminerint præfture WIEmis obedientiary tum nè fetirtaniter efferanty* S. Ig; in
+[9]{.v} *Mos spontaneæ mortificationis palam extra ordinem susceptæ utiliter prohibetur: tum ut meminerint præstare victimis obedientiam, tum nè se inaniter efferant.* S. Ig. in Hist. Soc. p. 1. l 11. n 6.
 
-aHiftSo0e. prnh no6.1 70d I triumphus sonsadátidilmnihoniliis de-
+no6.1 70d I triumphus sonsadátidilmnihoniliis de-
 
 est stimulus ad majorai Inter ea, que vincenda veniunt, principatum tenet voluntas. Capite mali sublato; reliqua fac litus vincentur:
 
@@ -124,13 +122,9 @@ Nulla tutiorad virtutem via, quàm ordinaria: Hanttrivere tot Antecessores; monf
 
 ## X. Junii
 
-[10]{.v} *Iisdem caniya dænmonem utendum est armis*
+[10]{.v} *Iisdem contra dæmonem utendum est armis ad salutem, quibus ille abutitur ad nostram perniciem.* S. Ig. in Hist. Soc l. 3 n 48.
 
-ad faln, quibus ille abutitur ad nostram perniciem) S. Ig. in Hift, Soc 1,3 u.48.
-
-Alio reddendus est orco, ut confusum-
-
-redire pudeat ad certamen; dolos,quos in nostri ruinam fabricat, ipse sentiat.- Siarrogantia tentet, submissione occufrendiim,
+Alio reddendus est orco, ut confufumredire pudeat ad certamen; dolos,quos in nostri ruinam fabricat, ipse sentiat.- Siarrogantia tentet, submissione occufrendiim,
 
 Si mille illi sint nocendi'artes, totidem nobis resistendi nova sunt præsidia, nihil est, quod metuamus, iis ipsis, quæ contra u0s acuit, telis vinci potest, modó iis uti sciamus.
 
@@ -140,9 +134,11 @@ Adeò nempe imbellis est. dzzmon; ut; nisi nos arma illi miniftremus, nihil adve
 
 ## XI. Junii
 
-[11]{.v} *Quos at ire bonitas, ad amplani fortunam in sæculo erat provestura hi quoque in Dei glerta strenue proferenda successus habenti uberiores.* S. lg: ap. Bart dia.) 3.
+[11]{.v} *Quos naturæ bonitas ad amplam fortunam in sæculo erat provectura, hi quoque in Dei gloria strenuè proferenda successus habent uberiores.* S. Ig ap. Bart l. 1. c. 1.
 
-D“ ftanda parentum avaritia; qui; filios Religioni, divino que cultui deffinant, quos vel deformes, vel ftupidos suis natura donis deftituit, -Hoc nempe est cum Caino deteriora Deo offerre in holocauflifg
+dia.) 3. D“ ftanda parentum avaritia; qui; filios
+
+Religioni, divino que cultui deffinant, quos vel deformes, vel ftupidos suis natura donis deftituit, -Hoc nempe est cum Caino deteriora Deo offerre in holocauflifg
 
 Optima debentur Optimo, Non gratiam, sed indignationem relatuurus; quisquis mancilm, aut cœ cum immolaverit holocaustum. Maximus divin Majestatis contemptus est, vilibus coli. s
 
@@ -152,9 +148,11 @@ Sacrilegi proventuum. Ecclesiasticorum depeculatores sunt, qui ministrari, non m
 
 ## XII. Junii
 
-[12]{.v} *Tempestas absque nostra culpa in nos sæviens, est quædam futuri, E fecuturi brevi pro: ventus significatio,* S. igin Hift, Soc. æ, \]. 11. 60, XIII,
+[12]{.v} *Tempestas absque nostra culpa in nos sæviens, est quædam futuri, & secuturi brevi proventus significatio.* S. Ig. in Hist. Soc p 1. l. 11. n 60.
 
-gravissima sævit tempestas, ibi proximaimsinet serenitas, ubi supremas in nos vires exeruerit invidia, ibi sella: conquiescet, In spe sit fortitudo tva.
+XIII, gravissima sævit tempestas, ibi pro-
+
+ximaimsinet serenitas, ubi supremas in nos vires exeruerit invidia, ibi sella: conquiescet, In spe sit fortitudo tva.
 
 Omnemomentum nostrae felicitatis patientia est, magnum domesticæ paris Sacramentutn, asylum securitatis, præco & caduceus felicitatis Feramus patienter, quæ muta se non: possumus,; #
 
@@ -164,7 +162,7 @@ Nec minimam artem pura- patientiæ. Compendio quodam se à dolore & suppliciis t
 
 ## XIII. Junii
 
-[13]{.v} *Perfecutiofiabellum est, quo virtus nostra excitetur si illa, quod absit, deficiat, marcescet iudà, nec vità munere suo perfungetuv. fg;* ap. Corn. à lap. in Prophet. maj. c.13.
+[13]{.v} *Persecutio flabellum est, quo virtus nostra excitetur; si illa, quod absit, deficiat, marcescet indè, nec ritè munere suo perfungetur.* S Ig. ap. Corn. à lap in Prophet maj. c. 13.
 
 Tp quantò infiftit gravior, tantò nos in virtute folidiores facit, non secùs, ac validiores venti urgent arborem, ut pro‘fundioresin terram radices mittat. illa nempe follicitosnos facit, ne in nobis inveniatur aliquid, quod jure persecutionem mereatur,
 
@@ -178,9 +176,11 @@ Si nulla nobis in hominibus pes, cogimur Omnem in Deum transferre: illis dum nos
 
 ## XIV. Junii
 
-[14]{.v} *Do nunc,ecguid ego volo? aut quid velle pofp extra te?* S, 1g: ap. Wibad. 1 5.c4.
+[14]{.v} *Domine, ecquid ego volo? aut quid velle possum extra te?* S. Ig. ap. Ribad. l 5. c. 1.
 
-Er hominis parvulum est, magna tamen desiderare potest, = Votis ejas mundus totis! goH sufficit; capacem quippe Dei antmim, quidquid Deo minús est, non explebif.
+c4. Or hominis parvulum est, magna tamen
+
+desiderare potest, = Votis ejas mundus totis! goH sufficit; capacem quippe Dei antmim, quidquid Deo minús est, non explebif.
 
 Fluxa omnia, &'inftabilia ii uel nisi COr ánmóbiliaffixeris; continuo Bastoabis An horam figein Deo. Fige per fidem, fige per spem, fige per charitatem, Runicùllis iste trip! ex nunquam riumpetur <Ia voluntas; qua habet quidquid vult qod in mani tordis' hosti cb, nemo potest eripere, alia omnia fortune fubjectta sunt. Detra si amas, uenio tibi thesaurum eripere potest
 
@@ -188,7 +188,7 @@ Si quærenti regnum Dei, reliqua omnia adjicfenttir, quid deesse poterit Deum qu
 
 ## XV. Junii
 
-[15]{.v} *Quivoluntatefolim.ohediuntrepugnanterazione, uno tanta pede tu Relig ionesverfantur.* S, Ignate apud Naft.
+[15]{.v} *Qui voluntate solùm obediunt, repugnante ratione, uno tantùm pede in Religione versantur.* S. Ignat. apud Maff.
 
 Erichlofa statio, uni tantun ibi- pedi inL iste te, uni de facitis ad ruinaa impolfis. Tit edito stas, toto mundo superior, umus sta, tus sufficit, ut: deserta statione infelix flylita coincidas. pn: Aa
 
@@ -200,15 +200,17 @@ garem capere debuisset::
 
 ## XVI. Junii
 
-[16]{.v} *Cum intivo, muximoque'dolore videte r15 quanta ubique gentium igR07atione Deus veretur, Ag. ap* Bart, 1,4. Heu
+[16]{.v} *Cum intimo, maximoque dolore videte, in quanta ubique gentium ignoratione Deus versetur.* S. Ig. ap Bart. l. 4.
 
-H“: quanta in Dei agnitione caligo! no: ut vivimus, te tuæ lucis ignara! te ncbras nobis; nom tam: mysterii sublimitas, quàmnegligentiz rioftrz veterum affundit,
+Heu H“: quanta in Dei agnitione caligo! no:
+
+ut vivimus, te tuæ lucis ignara! te ncbras nobis; nom tam: mysterii sublimitas, quàmnegligentiz rioftrz veterum affundit,
 
 Quopnon anni rerum creata tum cognitio: ui tribbuntur, atteruntur vires,tas inipen. ditur;'ut ut sciamus’'nocitura, é& in difeenda sanctorum scientia, in consequenda Dei cognitione nec tempus est, nec labor. O vana hominum studia! ut opes; ut aliquis honeris gradus, ut hominum notitia obtineat ut, quæ curæ? quanti conatus? & quis est, qui recogitet corde, quid Deo debeat? Sedent in tenebris, &in umbra mortis tot hominum millia, in tenebras ternas ruitura, nisì tu iis facem accendas, qua duce ad cognitionem Dei, ad veræ fidei lumen adducantur, Quid moraris?
 
 ## XVII. Junii
 
-[17]{.v} *Qui contentione laborandum) utid) quod séquimur, assequamur 7 pevfettionis viam ingressæ perveniamus ad id, quod perfettif: fimum est,* S. 1g, ap Lancie.
+[17]{.v} *Omni contentione laborandum, ut id, quod sequimur, assequamur, & perfectionis viam ingressi, perveniamus ad id, quod perfectissimum est.* S. Ig. ap Lancic.
 
 Uiri, cùm bene cœperint, malè confunimarunt, de decore digniores; quàm elogio: quòd rei majora viribus cœperint, malè providi, vel bene:cœpta'turpi defectione deferuerint,:
 
@@ -218,13 +220,9 @@ Taconftantis animi eftymulta inchoare. Uni te præftatimpendere, donec:plenè co
 
 ## XVIII. Junii
 
-[18]{.v} *Nulla est bestia super terram demone effera*
+[18]{.v} *Nulla est bestia super terram dæmone efferatior, acrior, & pertinacior in hominem, ut cum pernicie nostra, malignæ, obstinatæque mentis suæ desiderium adimpleat.* S. Ignat. de spir. dignit.
 
-Ptior, acrior, 5 pertinacior in hominem, ut cum pernicienofiva, maligna,obfiinataguie
-
-mentis sue desiderium ad impleat. §. Ignat.
-
-de fpir, dignit. S: cecidit de cœlo Angeli is,exApoftolatu Jn-
+S: cecidit de cœlo Angeli is,exApoftolatu Jn-
 
 das, quis est, qui stare sine justo timore an sit? nec Salomone doctior, nec Davide fandior es, ner Petro melius inftructtus, & necdum times?
 
@@ -236,7 +234,7 @@ Initium sapientiæ timor Domini, sinè quo malè tu ros in via virtutis gressus 
 
 ## XIX. Junii
 
-[19]{.v} *Cum nullo mortalium licet pefimo, de rebus Det sermo miscetur, quin plurimam indè luerireferatur,* S: 1g. apud Nad, 41, Julii.
+[19]{.v} *Cum nullo mortalium licèt pessimo, de rebus Dei sermo miscetur, quin plurimùm indè lucri referatur.* S Ig. apud Nad. 31. Julii.
 
 í Agna vis eff gratia! momentum sufficit, LVE &è Saulo- Apostolum, èpefMitno efficit fanétiffimum. Sic nempe tuæ illata orbi, momento tenebras omnes expellit.
 
@@ -248,9 +246,11 @@ Utinam» plures ad nos.venirentyut fiant fanétiares, non ut redeant spebus suis
 
 ## XX. Junii
 
-[20]{.v} *Nunquam tantis aures ditande sunt promissis, quin facta valeant ipsis ex œquorefpondere* S. Igrat,ap. Bart, 1, 4.£.291.
+[20]{.v} *Nunquam tantis aures ditandæ sunt promissis, quin facta valeant ipsis ex æquo respondere* S. Ignat. ap. Bart. l. 4. f. 281.
 
-N? promittendum, quod uotis; mi ritis, quod ron possis explete. Fide semel 'remifia, nihil superest; quod perdas. Vilescit -authoritas, imd humana societas cessat.
+N? promittendum, quod uotis; mi ritis,
+
+quod ron possis explete. Fide semel 'remifia, nihil superest; quod perdas. Vilescit -authoritas, imd humana societas cessat.
 
 Unam
 
@@ -262,7 +262,7 @@ Si quid negari debeat, ità blande fiat, nè his animus vulneretur, negatione, &
 
 ## XXI. Junii
 
-[21]{.v} *Nimium alienorum: de seruum odium plus alienationis auium gignit, quam emendationiszjuvatque ad fugandos potids alios, quam juvandos.* S. Ig. in Comp. vitæ.
+[21]{.v} *Nimium alienorum defectuum odium plus alienationis animi gignit, quàm emendationis: juvatque ad fugandos potiùs alios, quàm juvandos.* S. Ig. in Comp. vitæ.
 
 Æpe defectus gravi ore defeétu corrigi) mus, dum propri’ passioni nimiùn in. dulgemus; unde sit, ut non tam illas emere datos, quam indignatio ui nostræ fatisfatum, cupiamus
 
@@ -274,9 +274,11 @@ Fratri, quantumvis reo, nemo, indignatursnisi qui domi suæ talpa proprios errox
 
 ## XXII. Junii
 
-[22]{.v} *In afflittionum genere præferendæ sunt ille, que sensum inferunt. acvioren, sed damauni levius: his enim corpus I moleftids, & durabilids affligitur, Ignat. in vita* apud Maf,
+[22]{.v} *In afflictionum genere præferendæ sunt illæ, quæ sensum inferunt acriorem, sed damnum levius: his enim corpus & molestiùs, & durabiliùs affligitur.* S Ignat. in vita apud Maff.
 
-Iu mensuram prudentia statuat, nè quid uiuis, uére quid justo. minùs fiat; hujus amor proprius, illius periculum impetus fervoris facit,
+Iu mensuram prudentia sta-
+
+tuat, nè quid uiuis, uére quid justo. minùs fiat; hujus amor proprius, illius periculum impetus fervoris facit,
 
 Afflictationum corpora lium finis. sensus est corporis,non detrimentum: plùs facit; qui diutius:exceffuscum constantia conjungi nequit, qui se mulam vult mortificare, moderatè caftiget, ista durant.
 
@@ -286,7 +288,7 @@ Etiam culi cum morsus martyrii palmam mereri poflunt, non semper opus est fangum
 
 ## XXIII. Junii
 
-[23]{.v} *Nihilagenduw jast tribendun unde tancot, saur amator aliquis nasci possit. Ag.* ibid.
+[23]{.v} *Nihil agendum, aut scribendum, unde rancor, aut amaror aliquis nasci possit.* S. Ig. ibid.
 
 Semini danda est justa'offenfieicanifa, Neino:tam. pusillus; ant vitis, qui ob esse non possit, Et muscis sua hi iis; &culi ei aculeus est, qui sensum faciat, & tumorem creet.
 
@@ -298,7 +300,7 @@ Neminem/ad bonam frugem: revocabiinis; nisi animum prius, quàm vitia expugresat
 
 ## XXIV. Junii
 
-[24]{.v} *Magnum dæmon gaudium est, anima incom Jntrà procedens, sinè fræno illius, à quo Tegt deberet; quanto enim telis altids enititur, tantò gravius vuet,* S. Ig, apud Nol,
+[24]{.v} *Magnum dæmoni gaudium est, anima inconsultò procedens, sinè fræno illius, à quo regi deberet; quantò enim telis altiùs enititur, tantò gravius ruet.* S. Ig. apud Nol.
 
 certiùs labitur, qua in qui se credit esse fecuriffimum: ignorantia periculi
 
@@ -312,7 +314,7 @@ Alta semper periculis obnoxia! Vertigisnem time, qui de se fubmifiè sentit, han
 
 ## XXV. Junii
 
-[25]{.v} *Oportet par loqui, multdnm audire.* S. Ignat. apud Bart. i. 4,
+[25]{.v} *Oportet parùm loqui, & multùm audire.* S. Ignat. apud Bart. l. 4.
 
 Et verba effunditur animus, vox genium prodit, hac ministra cordis patentintima, quæ tamen ità recondita -volebat esse natura, ut nec Momo feneftrellam; eo indulferit,
 
@@ -324,7 +326,7 @@ Nec aliquid est honorificum magis, quàm verborum parfimonia, Etiam fatuus, quà
 
 ## XXVI. Junii
 
-[26]{.v} *Qui Deum secum fert in corde, circumfert feeunt paradisum.* S, 1g. in compend, vitæ:
+[26]{.v} *Qui Deum secum fert in corde, circumfert secum paradisum.* S. Ig. in compend. vitæ.
 
 Olus Dei ador sinceræ foris est lætitiæ, fimè ullius adimixtione fuci limpidiflimus, absque uitis ceffationis periculo perpetuus, Quid fodimus nóbis cisternas dissipatas?
 
@@ -334,7 +336,7 @@ Pacta dissolvi alia possit, quoniam eadem voluntate; qua fiunt, refcindi possunt
 
 ## XXVII. Junii
 
-[27]{.v} *Compendiofiffama, 5 fer? sata ad fa uéritatem G3 vis \\ via est abhonvere ab omnibusque mundus amat, ammplectitur* S. Ig,in Exam 4.
+[27]{.v} *Compendiosissima, & ferè sola ad sanctitatem via est, abhorrere ab omnibus, quæ mundus amat, & amplectitur* S. Ig. in Exam c 4.
 
 Us vetus Romani Sapientis querela siuit, eadem hodie est virtutis: malorum causas esse, quód exeinplis, non ratione componamur. -Vivimus, ùt passim vivitur.
 
@@ -346,6 +348,6 @@ Documento aliena vitia sint ad cantet at, norn incitamento ad sequelam. Qui nati
 
 ## XXVIII. Junii
 
-[28]{.v} *Mensura profert us ex vultu, geflibus, natu te facilitate, aut amore solitudinis malè fimitur, cdm À vi, quam sibi quisque infert, sit de sumenda -. S. Mg* ap, Maff,
+[28]{.v} *Mensura profectus ex vultu, gestibus, naturæ facilitate, aut amore solitudinis malè sumitur, cùm à vi, quam sibi quisque infert, sit desumenda* S Ig ap. Maff.
 
 Gnava fanâitas eff, que laudem captat ex jis, quæ plús stupor quidam naturæ, quàm virtus operatur. Nisi tú etiam lignum sanctum esse dicas, quod nec ira unquam, nec si. þidine commovetur.
