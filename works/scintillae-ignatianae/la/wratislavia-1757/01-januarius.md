@@ -124,7 +124,7 @@ Spes nostras Deus vincit beneficiis. Solemus sperare plùs, quàm possideamus, o
 
 Tot syngraphas Divinæ liberalitatis, quot spes, quot vota, habemus; quidquid petitis, credite, quia accipietis. Vide, quàm facilè sit divitem fieri.
 
-Nec minùs dat, quàm promiserit Verba enim amantis, opera sunt: lingua beneficentiæ, manus. Faciliùs liberali est dare, quàm negare. Cur pauca petimus?
+Nec minùs dat, quàm promiserit. Verba enim amantis, opera sunt: lingua beneficentiæ, manus. Faciliùs liberali est dare, quàm negare. Cur pauca petimus?
 
 ## XI. Januarii
 
@@ -132,7 +132,7 @@ Nec minùs dat, quàm promiserit Verba enim amantis, opera sunt: lingua benefice
 
 Deus totus oculus est, in nostra commoda semper vigil; Et sicut Dux magni exercitus, eò suppetias mittit, ubi validior instat inimicus.
 
-Felix pugna, ubi de succursu dubitare non licet; quam nec nervi, nec annonæ, nec ullus mediorum defectus moratur Quid diffidat, qui Omnipotentem habet fœderatum?
+Felix pugna, ubi de succursu dubitare non licet; quam nec nervi, nec annonæ, nec ullus mediorum defectus moratur. Quid diffidat, qui Omnipotentem habet fœderatum?
 
 Causam Deus suam non destituet. Si nos ab orco premimur, ille à nobis impetitur; ideò tam prona in nostri defensionem mittit subsidia, modò nos iis uti, non negligamus.
 
@@ -168,7 +168,7 @@ Illud attende: parte contentus non est, totum, quod habes, imò quod es, exigit 
 
 O magnum Religiosi nomen! grandis prærogativa! cui tot privilegia principes, tot præmia Deus præparavit! sed ut nomen hoc impleatur, multa, eaque minimè vulgaria exigit.
 
-Ingens Religiosorum est copia, si numerentur, fortè non ità grandis, si ponderentur Si testimonium, & fidem vestis faciat, innumeri, si sola facta, ùt decet, vocem inveniant, utinam plures!
+Ingens Religiosorum est copia, si numerentur, fortè non ità grandis, si ponderentur. Si testimonium, & fidem vestis faciat, innumeri, si sola facta, ùt decet, vocem inveniant, utinam plures!
 
 Magnum quidem est, & suâ laude dignum: Christi amore res, & spes generoso pede conculcasse: verùm nisi se ipsum cum omnibus concupiscentiis suis reliquerit. Mundum in Religione quærit.
 
@@ -216,7 +216,7 @@ Si pro domo, ex Dei amore, deserta hìc centuplum, & ibi vitam æternam pollicet
 
 Una dies ferventium plus facit, quàm tepidorum longissima ætas, imò una hora bene acta etiam immortalitati otiosorum præferenda. Frustra vivit, qui bene non vivit.
 
-Desidia in spiritu est mors superstes, vigil sopor; nam vacua est vita, quam non implet cura bene vivendi. Tales, cùm dormierint somnum suum, nihil inveniunt in manibus suis
+Desidia in spiritu est mors superstes, vigil sopor; nam vacua est vita, quam non implet cura bene vivendi. Tales, cùm dormierint somnum suum, nihil inveniunt in manibus suis.
 
 Sacra res tempus est, tantùm valet quantùm æternitas. Hanc ut beatam obtineas, agendum est, ne sinê fructu vita, sinè bonorum operum fervore, dies elabatur.
 
@@ -238,7 +238,7 @@ Totus, quantus es Dei, & à Deo es. Si non totum reddis Deo, injurius es; Dividi
 
 [20]{.v} *Non tantùm Dei habenda est ratio, sed etiam hominum, propter Deum.* S. Ignat. vitæ l. 3. n. 27.
 
-Qui sic amàvit hominem Deus, ut se pro ejus amore immolaret, sic vult se amari ab homine, ut homo non negligatur. Nihil amori divino detrahit, qui proximum, propter Deum, diligit
+Qui sic amàvit hominem Deus, ut se pro ejus amore immolaret, sic vult se amari ab homine, ut homo non negligatur. Nihil amori divino detrahit, qui proximum, propter Deum, diligit.
 
 Nemo tam vilis est, qui non, quod amari & æstimari possit, habeat, & si hæc deficerent quia res Dei, pretium sanguinis Christi, & imago divinitatis est, amor ei sine scelere negari non potest.
 
@@ -266,7 +266,7 @@ Subtilior dæmon est, quàm ut artes ejus ab obviis nosci possint. Princeps tene
 
 Ut arcem oppugnaturus externa priùs opera demolitur, sic strategus infernalis, dum animam quærit, corpus aggreditur. Time cuniculos: nimia securitas maximum hic periculum est.
 
-Corpus impetit, ut animæ noceat: maniam simulat, ut bonorum operum interruptionem impetret Ità solers in damna nostra, ut, si maxima nequeat, aliqua tamen inferre gaudeat O si nos in lucra spiritûs tam avidi viveremus!
+Corpus impetit, ut animæ noceat: maniam simulat, ut bonorum operum interruptionem impetret. Ità solers in damna nostra, ut, si maxima nequeat, aliqua tamen inferre gaudeat. O si nos in lucra spiritûs tam avidi viveremus!
 
 Permittit animæ hosti hanc potestatem Deus, vel ut humilitati nostræ consulat, vel ut suum in nos dominium exerceat; ità dum dæmon tyrannum agit, Deus manet Pater.
 
@@ -304,13 +304,13 @@ Miser diabolus! aperto marte congredi veritus, latebras quærit; ut fur, noctem 
 
 Diei primitias occupat: ut enim dimidium facti, qui bene cœpit, habet; sic à malo, quòd absit, diei principio, ægrè melior exitus posset exspectari. Prima debentur Primo.
 
-Quàm sollicitus in nostri ruinam est dæmon? dies illi non sufficit, noctes addit, præoccupat vigilias Væ segni, & in aurem utramque sinè sui cura, sinè superum præsidiis, dormienti;
+Quàm sollicitus in nostri ruinam est dæmon? dies illi non sufficit, noctes addit, præoccupat vigilias. Væ segni, & in aurem utramque sinè sui cura, sinè superum præsidiis, dormienti;
 
 ## XXVI. Januarii
 
 [26]{.v} *Abstinere à litibus non solùm liberale est, & Christiana pace dignum, sed & fructuosum.* S. Ignat. vitæ l. 4. §. 7.
 
-Si quam rerum temporalium jacturam virtutis amore feceris, solet eam Dominus abunde compensare. Melior est pugillus in pace, quàm thesauri cum jurgio Quid juvat augere censum, & imminuere charitatem,
+Si quam rerum temporalium jacturam virtutis amore feceris, solet eam Dominus abunde compensare. Melior est pugillus in pace, quàm thesauri cum jurgio. Quid juvat augere censum, & imminuere charitatem,
 
 Difficilè est litem movere, nec violare charitatem. Ut aliena ametur iniquitas, non præcipio; solùm dico: nunquam ità odio habendam esse injuriam, ut illum, qui fecit, odisse liceat. Cave, nè indignaturus factis, simul & homini indigneris,
 
@@ -322,11 +322,11 @@ Punctum est, pro quo tantopere certamus. Si lucra petimus, æterna quæramus. Qu
 
 [27]{.v} *Periculi plenum est, unâ omnes viâ cogere ad profectum; pejus alios ex se metiri.* S. Ig. in vita.
 
-Quot homines, tot sententiæ, tot diversi vultus, tam variæ voces; ità, ut prodigium sit, unum in his cum alio convenire; major in anima rebúsque hanc spectantibus diversitas Non sinunt se ad unam omnes modelam cogi
+Quot homines, tot sententiæ, tot diversi vultus, tam variæ voces; ità, ut prodigium sit, unum in his cum alio convenire; major in anima rebúsque hanc spectantibus diversitas. Non sinunt se ad unam omnes modelam cogi.
 
-Si suus pedi cuilibet aptatur calceus, nec unum cuique patellæ servit operculum; qui fieri possit, ut unâ singuli animarum mo\[rbi\] curentur medicinâ. Hoc non esset sanare, sed perdere
+Si suus pedi cuilibet aptatur calceus, nec unum cuique patellæ servit operculum; qui fieri possit, ut unâ singuli animarum mo\[rbi\] curentur medicinâ. Hoc non esset sanare, sed perdere.
 
-Ars artium est regimen animarum, ùt quæstuosissima omnium, ità longè difficillima Ut corpus, ità, & animam, non cuilibet medico fidas Quæras optimum.
+Ars artium est regimen animarum, ùt quæstuosissima omnium, ità longè difficillima. Ut corpus, ità, & animam, non cuilibet medico fidas. Quæras optimum.
 
 Dum Spiritus Sanctus animarum Magister venit, in varias se partitus est linguas, & variis linguis loquebantur Apostoli; omnibus nempe omnia fieri debet, qui audire vult Apostolus.
 
@@ -336,9 +336,9 @@ Dum Spiritus Sanctus animarum Magister venit, in varias se partitus est linguas,
 
 Bona, quæ mundus ità nominat, mala potiùs sunt, quàm bona, quia sunt animæ detrimenta, peccatorum illicia, perfectionis impedimenta, Divini amoris obices. Et hæc tu bona credas? credas optabilia?
 
-Et licèt mala non essent, bona non forent, nec amorem mererentur. Quid enim sunt? si originem inspicis? nihilum: si naturam examinas? fluxa: si durationem attendas? brevia Et hæc tam stultè deperimus!
+Et licèt mala non essent, bona non forent, nec amorem mererentur. Quid enim sunt? si originem inspicis? nihilum: si naturam examinas? fluxa: si durationem attendas? brevia. Et hæc tam stultè deperimus!
 
-Quæ mala mundus judicat, optima sunt: à perituris mentem abstrahunt; cogunt ad \[De\]um; peccati occasionem adimunt Cùm enim tædet vivere, qui peccare delectet?
+Quæ mala mundus judicat, optima sunt: à perituris mentem abstrahunt; cogunt ad \[De\]um; peccati occasionem adimunt. Cùm enim tædet vivere, qui peccare delectet?
 
 Cùm bona fortunæ largitur Deus, dona miserit, an pœnas? jure ambigas; ast cùm premit adversis; nullum certius divini amoris argumentum.
 
@@ -362,9 +362,9 @@ Nullum certius vindictæ genus est, quàm tacere ad calumniam, nec dignum agnosc
 
 Si hostis arma hebetes, pariter vincis, ac si eadem fregisses. Utere prudente silentio, clypeus erit, rejiciet ictum, nè vulneret. Tutius est clypeo, quàm gladio vincere.
 
-Dolebit, quia contemni se credet convitians, si ad calumnias nihil reposueris; Tace, ictum, quasi non senseris, dissimula Sic æmulus expectatione delusus, gravius sentiet, & dolorem, quem alteri intentavit, ipse feret, bis miser, in se afflicto, ac in altero non afflicto.
+Dolebit, quia contemni se credet convitians, si ad calumnias nihil reposueris; Tace, ictum, quasi non senseris, dissimula. Sic æmulus expectatione delusus, gravius sentiet, & dolorem, quem alteri intentavit, ipse feret, bis miser, in se afflicto, ac in altero non afflicto.
 
-Tum magnum probabis animum, si his verbis major fuerit, nec ad quoslibet invidi motus commoveatur Ranarum coaxatio lunæ splendori nihil detrahit, nec tibi oberunt calumniæ, si eas non tam verbis, quàm factis diluas.
+Tum magnum probabis animum, si his verbis major fuerit, nec ad quoslibet invidi motus commoveatur. Ranarum coaxatio lunæ splendori nihil detrahit, nec tibi oberunt calumniæ, si eas non tam verbis, quàm factis diluas.
 
 ## XXXI. Januarii
 

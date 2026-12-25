@@ -18,20 +18,20 @@ notes: "Converted by gitdocread tools/import/scintillae.py. The text is read on 
 files:
   - path: 01-januarius.md
     title: "Januarius"
-    sha256: e5552e8d0c7709b8648d7cb6873079b64d12b6e05f02244fb4d24b4261e0e615
-    bytes: 28820
+    sha256: 5da69a75aa8e672a986423361667b5af7d362acc6d814c3166e42ef9f2b80292
+    bytes: 28838
   - path: 02-februarius.md
     title: "Februarius"
     sha256: 8aadb5a2e4df0995b577d2f77de2cfb79d36f1ae9d064a6e980e3f62605aac15
     bytes: 26264
   - path: 03-martius.md
     title: "Martius"
-    sha256: ed5fb19537cff72464ae5b0ab45ac4048cb9d0eb37dfa440bb9fd43e8584bfc5
-    bytes: 28645
+    sha256: f19ba8eafe0ff510c1a139a03bd807641b8469933f601a2ce3332ba3533709d9
+    bytes: 28646
   - path: 04-aprilis.md
     title: "Aprilis"
-    sha256: 5b5a19b750c78f806966033afe140db0f9095bc70f6d16a490942fff7588399a
-    bytes: 28953
+    sha256: 6fa59f9b80f30bb014eec517748f8fb9be7af4d7c7f7b03fcda9d43bf268bb73
+    bytes: 28963
   - path: 05-majus.md
     title: "Majus"
     sha256: 2bff34b06c0f6038085c221b57bc767f60614bab626231a13a4ab4f005e09fe1

@@ -368,7 +368,7 @@ Ut argilla figuli manum prompta subit, quamvis formam recipere facilis, quam art
 
 [31]{.v} *Qui obliviscitur sui, & suorum commodorum propter obsequium Dei, habet vigilem pro se Deum.* S. Ignat. apud Bart. l. 4. §. 35.
 
-Fac pro Deo, quæcunque potes, & ille pro te faciet, quæ tu non potes; nec enim illi difficile est tibi succurrere nec potestas illi deest, nec voluntas. Promptior ille est ad dandas, quàm tu accipiendas gratias Nemo meliorem sui curam habet, quàm qui sic negligit.
+Fac pro Deo, quæcunque potes, & ille pro te faciet, quæ tu non potes; nec enim illi difficile est tibi succurrere nec potestas illi deest, nec voluntas. Promptior ille est ad dandas, quàm tu accipiendas gratias. Nemo meliorem sui curam habet, quàm qui sic negligit.
 
 Malè tibi consulis, dum tempus divinis obsequiis addictum ad alia derivas: quem potes rei sperare successum? si Deo displices, unde tibi erit benedictio?
 

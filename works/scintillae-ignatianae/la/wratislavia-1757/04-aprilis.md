@@ -14,13 +14,13 @@ Honorem & vitam pari passu tueri, ambitionis tessera est; quàm remotum ab hoc C
 
 Qui magnus esse vult, id media sui depressione obtinebit. Si enim nihil honore sublimius orbis habet, hunc contempsisse, parùm esse non potest, sic enim major fit eo, quod maximum orbis æstimat.
 
-Verbis se contemnere vulgare jam est, etiam arrogantes id agunt, sed ut contemptus ipse contemnatur, huc si virtus assurrexerit, apicem perfectionis attigit
+Verbis se contemnere vulgare jam est, etiam arrogantes id agunt, sed ut contemptus ipse contemnatur, huc si virtus assurrexerit, apicem perfectionis attigit.
 
 ## II. Aprilis
 
 [2]{.v} *Ut in salutem animarum efficaces sint naturæ dotes, interiori virtutis impulsu eas agi oportet, indeque vires ad rem bene gerendam ducere.* S. Ignat apud Bart. l. 4.
 
-Non semper ille metit ampliùs, qui ampliùs seminavit Semen inutile nullum reddet fructum, nisi incrementum det Deus. Ubi deest spiritus, ibi semen est effœtum.
+Non semper ille metit ampliùs, qui ampliùs seminavit. Semen inutile nullum reddet fructum, nisi incrementum det Deus. Ubi deest spiritus, ibi semen est effœtum.
 
 Cassus est organœdi labor, nisi fistulas impleverit spiritus, melos non edent. Nec Apostoli docendæ plebi se priùs accinxerunt, quàm repleti essent spiritu ex alto.
 
@@ -134,7 +134,7 @@ Nec Christus, animarum nostrarum Zelator maximus, alia eas via quæsivit, quàm 
 
 Posse Deo cooperari in salutem animarum, gratiarum est maxima: hanc arrogans sui æstimator sperare non potest, nec enim dat, nisi humilibus gratiam.
 
-Nulla vox ad persuadendum aptior sui demissione, plus hæc adjumenti, quàm integra bibliotheca dabit Vide: quid talentis, quid annis, quid experientiæ tribuendum.
+Nulla vox ad persuadendum aptior sui demissione, plus hæc adjumenti, quàm integra bibliotheca dabit. Vide: quid talentis, quid annis, quid experientiæ tribuendum.
 
 ## XII. Aprilis
 
@@ -176,7 +176,7 @@ Etiam parva multum nocent, spina res exilis est, leonem tamen, nè designatam cu
 
 [15]{.v} *Nec sordidum, atque incompositum in te quidquam patere, sed & affectatam diligentiam, quæ mollius aliquid, & arrogantius sapit, procul habe.* S. Ig apud Bart l. 4.
 
-Ut suam mundities laudem, ità risum meretur superstitiosa vanitas, quæ crines in aciem locat, tingit, fingitque, & curas, Deo, ac æternitati debitas, his crepundiis impendit
+Ut suam mundities laudem, ità risum meretur superstitiosa vanitas, quæ crines in aciem locat, tingit, fingitque, & curas, Deo, ac æternitati debitas, his crepundiis impendit.
 
 Etiam in cilicio exosæ debent esse tibi sordes, nè horrore arceas, quos allicere debuisses. Sui usque ad pædorem, & sordes neglectus, ejus virtus sit, qui sibi soli vivit, & spontaneo abditus sepulchro, vivus putrescere incipit.
 
@@ -192,7 +192,7 @@ Non opus est valentibus medico, sed malè habentibus; ubi corruptio major, pesti
 
 Si piscator se mergat, ut unionem inveniat; si se medicus occidat, ut æger sanetur, non piscatio, non curatio hæc, sed insania fit. Idem est, qui animæ suæ labem aspergeret, dum abluit alienam.
 
-Non obviæ virtutis esse debet, qui peccatorum conversioni operam suam vult addicere. Magnum est, quod aggreditur, nec satìs tutum, nisi quasi inpeccabilis sit, alias dum minuere vult, numerum facilè augebit scelestorum
+Non obviæ virtutis esse debet, qui peccatorum conversioni operam suam vult addicere. Magnum est, quod aggreditur, nec satìs tutum, nisi quasi inpeccabilis sit, alias dum minuere vult, numerum facilè augebit scelestorum.
 
 Nisi passiones in fræno habeas, cave præcipitium, quo malorum, inter quos agis, exemplum invitat, quo natura impellit. Facilis est descensus averni.
 
@@ -200,13 +200,13 @@ Nisi passiones in fræno habeas, cave præcipitium, quo malorum, inter quos agis
 
 [17]{.v} *Cave cujusquam factum criminis damnare; spectanda mens est proximi, quæ sæpe proba est, & innocens, licèt exterior facti species deterior videatur.* S. Ig. apud Bart. l. 4. f. 387.
 
-Noli à sensibus mutuare sententiam, si nolis errare Testimonium horum falsum est. Cautè pariter fide cogitatui tuo, cautiùs relationi alienæ. Sed ùt in nocte, nè impingamus, auxiliari lumine cavemus; ità in alienis, quod certum non vides, non judica.
+Noli à sensibus mutuare sententiam, si nolis errare. Testimonium horum falsum est. Cautè pariter fide cogitatui tuo, cautiùs relationi alienæ. Sed ùt in nocte, nè impingamus, auxiliari lumine cavemus; ità in alienis, quod certum non vides, non judica.
 
 Malè de aliis judicare, est malitiam suam prodere. Araneus est, qui venenum haurit è flore, unde apis mel suxisset. Stomachus corruptus omnia in bilem convertit.
 
 Dominus est, qui judicat. Cur te misces ejus officio? ille scrutator est renum, & ponderator cogitationum, nos vix ultra spitamam, nec nisi rerum corticem videmus, & tamen Orbis Judices simus. Indè tot errores.
 
-Magna illa dies aperiet, quàm frivola fuerint nostra de aliis judicia. Multi sunt sancti occulti, qui nihil eximium produnt forìs, tantò majores coram Deo, quantò studiosius bene gesta coram hominibus celare studuerunt
+Magna illa dies aperiet, quàm frivola fuerint nostra de aliis judicia. Multi sunt sancti occulti, qui nihil eximium produnt forìs, tantò majores coram Deo, quantò studiosius bene gesta coram hominibus celare studuerunt.
 
 ## XVIII. Aprilis
 
@@ -230,7 +230,7 @@ Viva Spiritûs Sancti templa ruinæ proxima fulcire, nè corruant, majoris est m
 
 Non facilè dici potest, quantùm inter corporis languores animi crescat infirmitas, dum æger spe destitutum se videt: duplici sic premitur malo, morbi uno, inclementiæ tuæ altero, qui eum, quem potes, imò debes, non consolaris.
 
-Nec est immisericordia major, quàm eum deserere, qui se juvare non potest. Qui se, suaque Deo dedit, meretur ibi non egere, ubi summa est necessitas
+Nec est immisericordia major, quàm eum deserere, qui se juvare non potest. Qui se, suaque Deo dedit, meretur ibi non egere, ubi summa est necessitas.
 
 ## XX. Aprilis
 
@@ -298,7 +298,7 @@ Qui malis irasci nescit, cùm deberet, præcipuam regiminis partem negligit: qui
 
 Quantùm fabrica declinat à regula, tantùm inclinat ad interitum. Regula est cui accommodari debent omnia. Cæterum non erigitur ædificium, sed cumulus paratur ad ruinam. Idem esto de spirituali vitæ fabrica judicium.
 
-Regula sit norma vitæ, sit singularum actionum amussis Ut enim errat, & nobilis etiam structuræ decorem tollit, quisquis à regula exerrat lapis: ità quævis actio regulæ difformis ordinem impedit: dedecori est, non utilitati.
+Regula sit norma vitæ, sit singularum actionum amussis. Ut enim errat, & nobilis etiam structuræ decorem tollit, quisquis à regula exerrat lapis: ità quævis actio regulæ difformis ordinem impedit: dedecori est, non utilitati.
 
 Nec à vulgi opinione patrocinium quære: peccat facilè multitudo: ponderanda potiùs, quàm numeranda veniunt judicia. Indignus censetur ratione, qui mavult credere, quàm judicare.
 
@@ -326,7 +326,7 @@ Hoc unum hominis à pecude discrimen est, ratione agi, & agere; hoc si desit, ne
 
 Impetus dux cæcus est, cæca pariter voluntas: væ si cæcus cæco ducatum præstet! Impetus est equus sinè fræno navis absque remo; quorsum ista? nisi in præcipitia, nisi in naufragia?
 
-Quò certior regula, eò feliciùs surgit ædificium Ratio, quæ te, ac tua dirigat, æterna sit, ab hac nec latum unguem recede. Si te ducant aliæ, seducent.
+Quò certior regula, eò feliciùs surgit ædificium. Ratio, quæ te, ac tua dirigat, æterna sit, ab hac nec latum unguem recede. Si te ducant aliæ, seducent.
 
 ## XXVIII. Aprilis
 
