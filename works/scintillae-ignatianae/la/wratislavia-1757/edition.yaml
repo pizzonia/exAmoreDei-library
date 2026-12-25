@@ -9,34 +9,34 @@ source:
   title: "Scintillæ Ignatianæ, reimpressa Wratislaviæ typis Academicis 1757; scan of the Jagiellonian Library
     (Biblioteka Jagiellońska), on archive.org"
   url: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR021835
-notes: "Converted by gitdocread tools/import/scintillae.py. The sayings of St Ignatius and their sources are
-  read on the scan (dots missing in some sources added). The considerations are a new OCR of the scan
-  (Tesseract, two models collated word by word, corrected with a list of Latin words), not proofread:
-  misread words remain there. The long s is written s. The copy of the scan ends at page 150:
-  only the days from 1 January to 28 June (the consideration of the last may go on in the pages lost).
+notes: "Converted by gitdocread tools/import/scintillae.py. The text is read on the scan (the OCR, Tesseract,
+  served only to find the days): sayings, sources and considerations as printed, misprints included; the
+  long s written s, drop capitals normalised; some full stops that did not print and some dots missing in
+  the sources are added; letters hidden by stains or missing in the print are in brackets. The copy of the
+  scan ends at page 150: only the days from 1 January to 28 June, whose consideration breaks off.
   Left out: the title page and the dedication to St Ignatius. Units are the days of each month (division)."
 files:
   - path: 01-januarius.md
     title: "Januarius"
-    sha256: decc70134093195ee475ca511b10a9d0ee2a69ddc37ea39e66d59cee36cb5f4a
-    bytes: 29137
+    sha256: e5552e8d0c7709b8648d7cb6873079b64d12b6e05f02244fb4d24b4261e0e615
+    bytes: 28820
   - path: 02-februarius.md
     title: "Februarius"
-    sha256: 563fb07beac2e58ef9f918afbd833ab72981764000f0c330aa5a676a24fb260b
-    bytes: 26439
+    sha256: 8aadb5a2e4df0995b577d2f77de2cfb79d36f1ae9d064a6e980e3f62605aac15
+    bytes: 26264
   - path: 03-martius.md
     title: "Martius"
-    sha256: a20afbd2fdb86e0b772f44b54e19038bf18b83df051995c241d8f89f93b24fc8
-    bytes: 28802
+    sha256: ed5fb19537cff72464ae5b0ab45ac4048cb9d0eb37dfa440bb9fd43e8584bfc5
+    bytes: 28645
   - path: 04-aprilis.md
     title: "Aprilis"
-    sha256: 12571a844f392b465881a803a41b91f59c33afb4b8b5b040359d21b870c9e150
-    bytes: 29336
+    sha256: 5b5a19b750c78f806966033afe140db0f9095bc70f6d16a490942fff7588399a
+    bytes: 28953
   - path: 05-majus.md
     title: "Majus"
-    sha256: 3e884b5dd480886e1dfeddffe36a05c4ccb6431d1e7c8f323fc3222ca000a82a
-    bytes: 28792
+    sha256: 2bff34b06c0f6038085c221b57bc767f60614bab626231a13a4ab4f005e09fe1
+    bytes: 28358
   - path: 06-junius.md
     title: "Junius"
-    sha256: a7607b87fe45d97ae4533046ca1466eba834596f841c39eeb683f1766f23534b
-    bytes: 24685
+    sha256: f6ece47a66e6ae032e0e0f623a32484dece38cdef43ec7905bf63d76343211b4
+    bytes: 24485
