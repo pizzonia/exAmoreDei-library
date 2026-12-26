@@ -1,0 +1,62 @@
+language: it
+id: trad-2026
+title: "Scintille ignaziane (traduzione italiana, 2026)"
+format: gdr-markdown/1
+direction: ltr
+copyright: Translation prepared for the Ex Amore Dei library (2026).
+license: CC0-1.0
+notes: "New Italian translation of the Latin edition of this library (1 January - 28 June from the reprint of
+  Breslau, 1757; the rest from the edition of Ratisbon, 1919), prepared for this library (2026); the same
+  months and day numbers as the Latin, paragraph by paragraph, for the parallel view. In the sources only
+  'S. Ignatius', 'apud', 'ibid.' and 'Vita' are translated, the rest is as in the Latin; the references to
+  Scripture of 1919 use the Italian abbreviations of the books. The misprints of the Latin are translated in
+  the right sense (e.g. 6 January vilitatem, 24 April Ira, 15 June conatur)."
+files:
+  - path: 01-januarius.md
+    title: "Gennaio"
+    sha256: 0696532af04d31b856ca0fcb939c5791ad6201c9dd6a4bb72f52237c74d99049
+    bytes: 34284
+  - path: 02-februarius.md
+    title: "Febbraio"
+    sha256: ab168bbd73717769c8a5e98746838d29f713e84486e20e747977419b3d0ed23f
+    bytes: 31082
+  - path: 03-martius.md
+    title: "Marzo"
+    sha256: 22c0036cefb6f25e171a8b837815478609145da7696a660d1ff10e56b8f37b7d
+    bytes: 33910
+  - path: 04-aprilis.md
+    title: "Aprile"
+    sha256: 06b76826dda306a25e9aa893bb20a73a56b1418096221f08f7beed176647b928
+    bytes: 34652
+  - path: 05-majus.md
+    title: "Maggio"
+    sha256: db183677995b5325ef5c04d4b252abcd357f7156d1882dfc52cfd62e165d69be
+    bytes: 34145
+  - path: 06-junius.md
+    title: "Giugno"
+    sha256: 5eba1fdc61344d3ae3f892c2642befe700b4799e0b654ecec4a291080ea9abed
+    bytes: 31642
+  - path: 07-julius.md
+    title: "Luglio"
+    sha256: b525c3b352a40d6fc3dda28c742f4c902e1887aac7f39cdd17d80380e718a62a
+    bytes: 34239
+  - path: 08-augustus.md
+    title: "Agosto"
+    sha256: 4faadc5480d0fdc491509a2491c6249960cef19543231c464fa9237413377e05
+    bytes: 36041
+  - path: 09-september.md
+    title: "Settembre"
+    sha256: 8addcf41c6778e0f5a909e3913d58913786278ec47633c44019eb599fb082c26
+    bytes: 33421
+  - path: 10-october.md
+    title: "Ottobre"
+    sha256: f30208573cca467e26c147ece1ab5df73ae06fa11c0889e12707373c93581eba
+    bytes: 35463
+  - path: 11-november.md
+    title: "Novembre"
+    sha256: c8740bd3d66e964057b4d46211a7de3879eee7ad15d44313b1ec3fb57ab0b971
+    bytes: 34844
+  - path: 12-december.md
+    title: "Dicembre"
+    sha256: 1cc05a88bdcdf4b70f8f5de17d917ea37e08d8a6247efbcb346ea33c0a5332aa
+    bytes: 37049

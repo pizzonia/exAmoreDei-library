@@ -172,7 +172,7 @@ Ut tegat, ut à frigore, ac reliquis cœli injuriis corpus tueatur, non ut ornet
 
 ## XV. Maji
 
-[15]{.v} *Si pulsu pravorum affectuum insolenti animum ad scelus cacodæmon provitet, remediis quoque insolitis spontaneæ afflictionis, præter consuetas, occurrendum* S. Ignat. apud Bart. l 3. f. 218.
+[15]{.v} *Si pulsu pravorum affectuum insolenti animum ad scelus cacodæmon proritet, remediis quoque insolitis spontaneæ afflictionis, præter consuetas, occurrendum* S. Ignat. apud Bart. l 3. f. 218.
 
 Ut clavus clavo, sic insoliti morbi non solitis pellendi sunt medicinis; ubi discrimen certius, potentiora illic apponenda sunt subsidia. Contraria contrariis eliduntur.
 

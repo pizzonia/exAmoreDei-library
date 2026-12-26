@@ -252,7 +252,7 @@ Nescimus quid boni lateat in morbis. Inter hispidos cortices dulcis latet medull
 
 Dum languet corpus, vegetatur spiritus. Multos meliores fecit ægritudo, quos sanitas perdidisset. Ut tenebræ juvant ad splendorem; sic morbi ad vitam meliorem. Deseruntur à vitiis qui ea deserere noluerunt.
 
-Usus rei rem bonam facit. Dissipat, modò prosit; etiam medicina ingrata est palato, sed quia profutura speratur, amatur, avidè sumitur. Quod potest desiderium valetudinis corporalis, cur non possit spiritualis?
+Usus rei rem bonam facit. Dissipiat, modò prosit; etiam medicina ingrata est palato, sed quia profutura speratur, amatur, avidè sumitur. Quod potest desiderium valetudinis corporalis, cur non possit spiritualis?
 
 Es infirmus? gaude: peccare non potes. Lecto affigeris? tempus tibi suppetit, ut ad cor redeas. Langues? miseriam humanam cogita, cogita præ foribus æternitatem. Quanta hinc bona!
 
