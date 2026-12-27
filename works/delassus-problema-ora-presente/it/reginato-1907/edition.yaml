@@ -1,0 +1,87 @@
+language: it
+id: reginato-1907
+title: Il problema dell'ora presente. Antagonismo tra due civiltà (traduzione di Natale Reginato, 1907)
+format: gdr-markdown/1
+direction: ltr
+versification: vul-clementine
+copyright: Public domain. Henri Delassus (1836-1921), Le problème de l'heure présente (1904; 2nd edition);
+  Italian translation of Natale Reginato, archpriest of Santa Bona (Treviso), on the 2nd French edition, Roma,
+  Desclée, 1907, 2 volumes (imprimatur of the Master of the Sacred Palace and of the Vicegerent of Rome).
+  Reginato was already parish priest of Santa Bona in 1891 (frescoes of its church); his date of death is not
+  known, but he would have been over ninety in 1956.
+license: LicenseRef-PublicDomain
+source:
+  title: Text of the two volumes (PDF) given by the owner of the library, from the site L'Armeria
+    (utenti.lycos.it/armeria)
+notes: 'Converted by gitdocread tools/import/delassus.py. The structure and the titles of the parts, sections
+  and chapters are those of the indexes of the two volumes, whose summaries are printed under the title of each
+  chapter; titles cut or misprinted in the indexes are completed from the body. Units are the paragraphs of
+  each chapter, numbered from 1: the paragraphs are rebuilt from the printed lines, and here and there two
+  paragraphs may be joined or one split. The notes, at the end of each chapter in the text, are footnotes.
+  Typing errors of the text are not corrected; in the appendix some lines have lost their last letters. Not in
+  the text, so left out: the note of the preface of the second edition, the first document of the appendix
+  (condemnations of freemasonry), the indexes of persons and works. Citations of Scripture with chapter and
+  verse are links in the numbering of the Vulgate. Historical note: among the documents of appendix VI, the
+  letter of Simonini to Barruel (1806) and the speech of a rabbi (IV, from the novel Biarritz of H. Goedsche,
+  1868) are held by historians to be forgeries.'
+files:
+  - path: 00-introduzione.md
+    title: "Frontespizio, dedica, lettere, introduzione e prefazione"
+    sha256: f81d78452ed1ebe809296a8be679fbcf6d15ca1cbc94685065581271757e164c
+    bytes: 19401
+  - path: 01-p1-s1.md
+    title: "Parte prima, sezione prima. L'ora presente"
+    sha256: 98c2a402b57935e4a87ad6fca5f9acaa47b2414eff7b19f65930840157f890ab
+    bytes: 56565
+  - path: 02-p1-s2.md
+    title: "Parte prima, sezione seconda. Le due vie"
+    sha256: 58136787724b38e15cb7d6030fa0cbb6588ec9d09fce7ef70ce2c51ba556c024
+    bytes: 70978
+  - path: 03-p1-s3.md
+    title: "Parte prima, sezione terza. L'agente misterioso"
+    sha256: 1f127f1e912ce7e1fbfbfa45f29ebe6f1bfa0a07c04ca618f40c822c3efa63cd
+    bytes: 265206
+  - path: 04-p1-s4.md
+    title: "Parte prima, sezione quarta. L'organismo segreto"
+    sha256: 81222f7c254ea7ceac8b5a382b89688b19a294934fd659a1577ac954fa8fc325
+    bytes: 102009
+  - path: 05-p1-s5.md
+    title: "Parte prima, sezione quinta. All'opera"
+    sha256: a879f3b0636374f0178ec0cbe011c6be745f729d2d3ba433d24848631f6c3f6f
+    bytes: 252958
+  - path: 06-p1-s6.md
+    title: "Parte prima, sezione sesta. Il Tempio, coronamento dell'opera massonica"
+    sha256: 78244be1c93eb7e36acc67751d1c59d39d0441e15d9ef84741607950c1c70009
+    bytes: 389995
+  - path: 07-p1-appendice.md
+    title: "Parte prima, appendice. Documenti riguardanti la framassoneria"
+    sha256: d741c05113aeb548cfe25082fef3608c986bb93387d2f0ed2e82951dca47ddb8
+    bytes: 343955
+  - path: 08-p2-s1.md
+    title: "Parte seconda, sezione prima. La Rivoluzione"
+    sha256: 07446a332860b0a0a063de6019779bac64fc3218342a56ab411b978d3611e767
+    bytes: 133847
+  - path: 09-p2-s2.md
+    title: "Parte seconda, sezione seconda. La Rinnovazione"
+    sha256: 5c9f268fee5fd117d408ef6d37e486c8762598104ed877004eaf8b5b27114b9a
+    bytes: 216367
+  - path: 10-p2-s3.md
+    title: "Parte seconda, sezione terza. Le tre prime condizioni della Rinnovazione"
+    sha256: 5ab56c744514719378f3cab5f8ff38498af27ea450fdbc8efb264f2f9ec7d041
+    bytes: 160379
+  - path: 11-p2-s4.md
+    title: "Parte seconda, sezione quarta. Quarta condizione della Rinnovazione: ritornare alla verità teologica"
+    sha256: 5d87f8f7459f99fa01ab31468453484dd3f22ea2ce60c94ece802561e203fef7
+    bytes: 238462
+  - path: 12-p2-s5.md
+    title: "Parte seconda, sezione quinta. Quinta condizione della Rinnovazione: ritornare alla verità economica"
+    sha256: 55edf68cfdeb3b171afb6c95096f3a629b20efdd8e7a547bad539c69a60c0499
+    bytes: 373243
+  - path: 13-p2-s6.md
+    title: "Parte seconda, sezione sesta. Sesta condizione della Rinnovazione: ritornare alla verità sociale"
+    sha256: 9b80a949c15bb1cf84bfaa6478e58dcae2be08bdd06d6742d99da2ce1d7061c2
+    bytes: 320464
+  - path: 14-epilogo.md
+    title: "Epilogo"
+    sha256: a270df7cacba58f51d718c120eeee2e8f96b4da1e3206f8afc3207ce8bb96822
+    bytes: 94070

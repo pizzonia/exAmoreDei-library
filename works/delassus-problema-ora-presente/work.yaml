@@ -1,0 +1,23 @@
+id: delassus-problema-ora-presente
+kind: theology
+reference_scheme: units
+title:
+  it: Il problema dell'ora presente. Antagonismo tra due civiltà
+  fr: Le problème de l'heure présente. Antagonisme de deux civilisations
+  en: The Problem of the Present Hour. Antagonism between Two Civilisations
+description:
+  it: 'Mons. Henri Delassus (1836–1921), prelato domestico di Sua Santità, direttore della Semaine religieuse
+    di Cambrai: la guerra della setta massonica alla civiltà cristiana, dal Rinascimento alla Terza Repubblica,
+    e le condizioni della rinnovazione della società. Le unità sono i paragrafi di ciascun capitolo.'
+  en: 'Mgr Henri Delassus (1836–1921), domestic prelate of His Holiness, editor of the Semaine religieuse of
+    Cambrai: the war of the masonic sect on Christian civilisation, from the Renaissance to the Third Republic,
+    and the conditions of the renewal of society. The units are the paragraphs of each chapter.'
+authors:
+- name: Henri Delassus
+  role: author
+- name: Natale Reginato
+  role: translator
+date: '1904'
+editions:
+- language: it
+  id: reginato-1907
