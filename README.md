@@ -13,6 +13,7 @@ Officium is accepted (GitDocRead requirement SYS025).
 |------|------|----------|--------|---------|
 | `bible` | scripture | **la** Biblia Sacra Vulgata Clementina (73 books), **en** Douay-Rheims, Challoner revision (73 books) | [open-bibles](https://github.com/seven1m/open-bibles) | public domain |
 | `bible` | scripture | **it** La Sacra Bibbia, translation by Antonio Martini (73 books, 1769–1781), with Martini's notes | [Scrutatio](https://www.scrutatio.it/bibbia/lettura/it/martini), extracted 2026-11 | public domain |
+| `bible` | scripture | **he** Masoretic text of the Hebrew Bible after the Leningrad Codex (39 books, Hebrew numbering): consonants, vowel points and accents; ketiv in parentheses, qere in square brackets; open and closed paragraphs marked פ and ס | [Unicode/XML Leningrad Codex](https://tanach.us/) (UXLC 2.6, October 2026), converted by `tools/import/masoretic.py` | public domain (the text may be copied without restriction) |
 | `bible` (psalter) | scripture | psalter of the Roman Breviary (150 psalms): **la**, **it**, **en**, **he** | [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) | MIT |
 | `our-father`, `hail-mary`, `gloria-patri`, `apostles-creed`, `confiteor`, `te-deum`, `requiem-aeternam`, `fidelium-animae`, `deus-in-adjutorium` | prayer, creed, hymn, liturgy | la, it, en | Divinum Officium | MIT |
 | `alma-redemptoris-mater`, `ave-regina-caelorum`, `regina-caeli`, `salve-regina` | hymn (Marian antiphons) | la, it, en | Divinum Officium | MIT |

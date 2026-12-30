@@ -1,0 +1,210 @@
+language: he
+id: masoretic-leningradensis
+title: "Textus Masoreticus, Codex Leningradensis"
+abbreviation: MT
+format: usfm/3
+direction: rtl
+versification: org
+copyright: "Public domain (the Leningrad Codex, about 1008). Transcription: Unicode/XML Leningrad Codex, Tanach.us Inc., copied without restriction."
+license: LicenseRef-PublicDomain
+source:
+  title: Unicode/XML Leningrad Codex (UXLC)
+  url: https://tanach.us/
+  version: "UXLC 2.6 (27.7), Oct 2026"
+notes: "The Masoretic text of the Hebrew Bible (39 books, in the order of the Tanach) after the Leningrad Codex (Firkovich B 19 A), as transcribed by the Unicode/XML Leningrad Codex, a fork of the Westminster Leningrad Codex 4.20 corrected on the images of the codex. Consonants, vowel points and accents as in the codex; ketiv in parentheses and qere in square brackets; the open and closed paragraphs marked פ and ס. Numbering of the Hebrew text. Converted by gitdocread tools/import/masoretic.py (23213 verses)."
+files:
+  - path: GEN.usfm
+    book: GEN
+    title: "בראשית"
+    sha256: 9fa7b3a6f851add39bc97fca6a64c02182d6979d3d98e24749fea62fc4ea7373
+    bytes: 362926
+  - path: EXO.usfm
+    book: EXO
+    title: "שמות"
+    sha256: d7e3af0ebdc08a0b3e97f42d378c2567f76407307137b9112f3ae6a68d535d4f
+    bytes: 297363
+  - path: LEV.usfm
+    book: LEV
+    title: "ויקרא"
+    sha256: a55acde32c3e51f3b447b30fa498e8200d98f1929a559e4c8b190258ecb57794
+    bytes: 208195
+  - path: NUM.usfm
+    book: NUM
+    title: "במדבר"
+    sha256: 431598f1f719e1a9cb9a12779905e4daa4a559bc2350d2a238db542a361a7876
+    bytes: 295953
+  - path: DEU.usfm
+    book: DEU
+    title: "דברים"
+    sha256: f5b68a4f4ecb1f527ad89ab1eb2551cb258fbc13c880ddf0a80225667c487b69
+    bytes: 255202
+  - path: JOS.usfm
+    book: JOS
+    title: "יהושע"
+    sha256: 1db2ed8890246122cbea9a65a3fb9f720dd736bb7201635a643469fd5e45b876
+    bytes: 183106
+  - path: JDG.usfm
+    book: JDG
+    title: "שופטים"
+    sha256: fa60d495b44c2c6a0c8f3053a553349e50ebd832700033fc13244c3a06938402
+    bytes: 179556
+  - path: 1SA.usfm
+    book: 1SA
+    title: "שמואל א"
+    sha256: 39a2c6325ccf29dec9eb2119d23ede68bf3d8d8c3596365653904b3237e1fadc
+    bytes: 238153
+  - path: 2SA.usfm
+    book: 2SA
+    title: "שמואל ב"
+    sha256: 9c308a07070aeb3efa28157bb9596f6224a51f366bd4db754f44b7b1c2a58724
+    bytes: 197012
+  - path: 1KI.usfm
+    book: 1KI
+    title: "מלכים א"
+    sha256: 88777f4c66fef2278267e4e2300b623b66148c9e66855051e3ce818add426d14
+    bytes: 235658
+  - path: 2KI.usfm
+    book: 2KI
+    title: "מלכים ב"
+    sha256: 2d68abe2de2c4ba3b5d9fe4d7c7daefdc72da3ff050727fcc716a52dd60b7f03
+    bytes: 221303
+  - path: ISA.usfm
+    book: ISA
+    title: "ישעיה"
+    sha256: 14b74f01508cce653386e95278ef881e2e74024e8b9d22134c92838e49a6899a
+    bytes: 308001
+  - path: JER.usfm
+    book: JER
+    title: "ירמיה"
+    sha256: 3acc30003d4501f96ce88d83e194df21a2ec2182659576385633d05f85438a57
+    bytes: 389982
+  - path: EZK.usfm
+    book: EZK
+    title: "יחזקאל"
+    sha256: 6c475142ff2970e9618b4617f5ab30aac9357660e472bee78fab8fcd9c9f9760
+    bytes: 343669
+  - path: HOS.usfm
+    book: HOS
+    title: "הושע"
+    sha256: 41a301c3badf7b01441c10c0a1f176924e5c0a1238e9d2018157aebe2f2fe8db
+    bytes: 43480
+  - path: JOL.usfm
+    book: JOL
+    title: "יואל"
+    sha256: 9ea2adf62be131030871355474b33ad0140cf56804e810039797b44c67cca4bb
+    bytes: 17619
+  - path: AMO.usfm
+    book: AMO
+    title: "עמוס"
+    sha256: a7ed2e95e471820bde7b6cd46665cd3a5aa87eae77c7f5874ddff8ea354cecd8
+    bytes: 36733
+  - path: OBA.usfm
+    book: OBA
+    title: "עבדיה"
+    sha256: 1dedb9f2cd910e464255dad332c826528a4459f27952bdb97aeb4a5af60e433a
+    bytes: 5230
+  - path: JON.usfm
+    book: JON
+    title: "יונה"
+    sha256: b0203665bca9b5abe1d5cfb889ee737236666ff5d93c8723ae6191592c7ed4bf
+    bytes: 12407
+  - path: MIC.usfm
+    book: MIC
+    title: "מיכה"
+    sha256: ead5dd7f89d64307f617750165ba452dc0ffab664e0e017521a4a9c53163fd77
+    bytes: 25605
+  - path: NAM.usfm
+    book: NAM
+    title: "נחום"
+    sha256: 1a2ff7b5c6bae9e2fbfc3ead30f52c8b39ee63091483c10fb5f2d714c86d5e68
+    bytes: 10546
+  - path: HAB.usfm
+    book: HAB
+    title: "חבקוק"
+    sha256: ec1ef15e6ee6ddddb4ed9c9795f68fe2d3c6c1da2f8d2bd43b4bc99df31002c1
+    bytes: 12059
+  - path: ZEP.usfm
+    book: ZEP
+    title: "צפניה"
+    sha256: 89bf051ca7ad25efcbbdc3e0d8f3417f5e6f5a5a4430d6434c54e3a86bdc532b
+    bytes: 13788
+  - path: HAG.usfm
+    book: HAG
+    title: "חגי"
+    sha256: 6e730e5e7888cd88b678bdefeaf581a6fe1528f5857d4a10e902ceb64d7252a4
+    bytes: 10658
+  - path: ZEC.usfm
+    book: ZEC
+    title: "זכריה"
+    sha256: 772bc34ec61e26270a2cf9e1d0123ada34cc22c5c803c4b57ae45502784e6937
+    bytes: 56484
+  - path: MAL.usfm
+    book: MAL
+    title: "מלאכי"
+    sha256: 27cdac830db1d736019044cca96b3cb8e82b375f834118f2b666341e526bd8d8
+    bytes: 15678
+  - path: PSA.usfm
+    book: PSA
+    title: "תהלים"
+    sha256: 48258603b986f97d4a21fcc2cded7d3b826466ff51d2bdfd786c098eb152a078
+    bytes: 374770
+  - path: PRO.usfm
+    book: PRO
+    title: "משלי"
+    sha256: dcc800ff5c4a05c79969f927be44feb12a02d38b03fab3c3a828e4ce30cce33c
+    bytes: 127262
+  - path: JOB.usfm
+    book: JOB
+    title: "איוב"
+    sha256: 5b6951c40009f59b41cb3f71523d9baaa00cb24591bb66496c8318155124615a
+    bytes: 153008
+  - path: SNG.usfm
+    book: SNG
+    title: "שיר השירים"
+    sha256: 08261193b4ce9105957cec47e2c781505fbfbcdff4b9c5ca3f890abc332927d3
+    bytes: 24241
+  - path: RUT.usfm
+    book: RUT
+    title: "רות"
+    sha256: 87328fa484de193e59bd95867a6388d69699e74871426031259a8b4aa59818a8
+    bytes: 23257
+  - path: LAM.usfm
+    book: LAM
+    title: "איכה"
+    sha256: fbf99c7874c6b800d9015dd918358ea04889407573846ece0d1c10b86b1d3885
+    bytes: 28778
+  - path: ECC.usfm
+    book: ECC
+    title: "קהלת"
+    sha256: 87f6d68d1f00d68896c81cd631fb04fed5d238480889dea087c36ff90e6eb72e
+    bytes: 51136
+  - path: EST.usfm
+    book: EST
+    title: "אסתר"
+    sha256: b6c82b2876190eb016ec2dcd9e1d8128120cf6b03f343421d8f7f8390fa5e294
+    bytes: 56467
+  - path: DAN.usfm
+    book: DAN
+    title: "דניאל"
+    sha256: a383ad52e1db4df2271cdd374a725f4476891ac8b2a470b0bc25e5e041268df5
+    bytes: 112663
+  - path: EZR.usfm
+    book: EZR
+    title: "עזרא"
+    sha256: e7f39e31eebe59a8779c62174195d62eb816959680228646bb68018754c1cf8e
+    bytes: 73540
+  - path: NEH.usfm
+    book: NEH
+    title: "נחמיה"
+    sha256: 1cbb4a351bfcb70dbe57fdaf9a5f2f964445d0178799e9a9e9085376bbcbfb33
+    bytes: 103070
+  - path: 1CH.usfm
+    book: 1CH
+    title: "דברי הימים א"
+    sha256: c6c5a7338137892b163fb882eb3264232d7f25b5a00b0eb0245b7ca3cd113964
+    bytes: 204117
+  - path: 2CH.usfm
+    book: 2CH
+    title: "דברי הימים ב"
+    sha256: 1c70bf0042939d0ed6a68b1516e86e5d3ec11271a3e99d29a98dac2a2bc215c1
+    bytes: 250361

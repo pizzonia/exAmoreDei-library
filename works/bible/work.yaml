@@ -7,9 +7,9 @@ title:
   en: Holy Bible
 description:
   en: The Clementine Vulgate and the Douay-Rheims Bible (73 books), La Sacra Bibbia, traduzione di Antonio
-    Martini (73 books), and the psalter of the Roman Breviary in Latin, Italian, English and Hebrew.
+    Martini (73 books), Textus Masoreticus, Codex Leningradensis (39 books), and the psalter of the Roman Breviary in Latin, Italian, English and Hebrew.
   it: La Vulgata Clementina e la Bibbia Douay-Rheims (73 libri), La Sacra Bibbia, traduzione di Antonio
-    Martini (73 libri), e il salterio del Breviario Romano in latino, italiano, inglese ed ebraico.
+    Martini (73 libri), Textus Masoreticus, Codex Leningradensis (39 libri), e il salterio del Breviario Romano in latino, italiano, inglese ed ebraico.
 editions:
 - language: la
   id: vulgata-clementina
@@ -25,6 +25,8 @@ editions:
   id: psalterium-hebraicum-do
 - language: it
   id: martini
+- language: he
+  id: masoretic-leningradensis
 synopses:
 - id: evangelia
   title: {la: "Synopsis quattuor Evangeliorum", it: "Sinossi dei quattro Vangeli", en: "Synopsis of the Four Gospels"}
